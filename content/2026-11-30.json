@@ -1,0 +1,363 @@
+{
+  "date": "2026-11-30",
+  "title": "Musk's mega-merger, Spain's new math, and a last-day test for a bad November",
+  "dek": "SpaceX and Tesla are reportedly closing in on the biggest merger ever, Spain's right-wing bloc won a clear majority and lifted Spanish banks, stock futures rose into November's final session, and in biotech a split Novartis result, a 13% biotech rally and a shift in where drug trials happen.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Good morning. Today is the **last trading day of November**, and markets arrive at it in a strange spot. Last week was the best for U.S. stocks in years: the S&P 500 rose **5.6%** and the Nasdaq **6.7%**. Yet the month as a whole is still a loser. Going into Monday, the S&P 500 is down **3.73%** for November, the Nasdaq **5.14%** and the Dow **1.92%**. Stock futures were higher early Monday, led by chip stocks, after South Korea's market jumped more than **6%** on a government-backed stabilization fund.",
+    "The weekend's biggest business story came from the Wall Street Journal: **SpaceX and Tesla**, the two Elon Musk companies, are getting closer to an **all-stock merger** that would be the largest corporate combination ever, with both companies worth about **$1.6 trillion to $1.8 trillion** each. The interesting question isn't whether Musk wants it. It's how you fairly swap shares of one giant for another when the same person runs both. Our Investing concept today walks through the math of an exchange ratio, using this deal's real prices.",
+    "In Europe, Spain's conservative **People's Party (PP)** and the far-right **Vox** party won a combined majority in Sunday's election, ending Pedro Sánchez's Socialist government. Spanish bank stocks rose on hopes that a special bank tax will be rewritten or scrapped. It's a clean example of how elections move specific sectors, not just whole markets.",
+    "In biotech, **Novartis** reported that its pill **Rhapsido** worked in one of two identical late-stage trials for a painful skin disease but missed in the other, which raises a basic question: why do regulators usually want *two* successful trials? That's our Biotech concept. We also look at why biotech stocks rose more than twice as much as the S&P 500 last week, and at a new industry report showing that early-stage drug trials are falling while **China** has become the world's most common place to run them."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Nov. 27 (stocks closed early at 1 p.m. ET; bonds at 2 p.m.), with change versus Wednesday, Nov. 25. These are unchanged since Saturday because markets were closed for the weekend. Notes add Monday pre-market moves as of about 6 a.m. ET. Bitcoin, which trades around the clock, is a Monday-morning quote. Approximate figures are marked with ~.",
+    "items": [
+      { "name": "S&P 500", "value": "7,297.49", "change": "+1.60%", "direction": "up", "note": "+5.6% for the week; −3.73% for November. Needs a ~3.9% gain Monday to finish the month flat" },
+      { "name": "Nasdaq Composite", "value": "24,129.50", "change": "+2.31%", "direction": "up", "note": "+6.7% for the week; −5.14% for November. Still about 13% below its early-October record (Reuters)" },
+      { "name": "Dow Jones", "value": "50,774.94", "change": "+591.99 (+1.18%)", "direction": "up", "note": "+5.5% for the week; −1.92% for November" },
+      { "name": "S&P 500 futures (Mon.)", "value": "~7,348", "change": "+~0.4% to +0.5%", "direction": "up", "note": "Early Monday: Nasdaq-100 futures +~0.7% to +1.1%, Dow futures +~0.1% to +0.3% (Reuters, WSJ, CNBC)" },
+      { "name": "VIX (fear gauge)", "value": "23.81", "change": "−11.2%", "direction": "flat", "note": "WSJ data showed ~23.4 early Monday. Above 20 still signals unusual stress" },
+      { "name": "10-yr Treasury", "value": "4.94%", "change": "+9 bp", "direction": "flat", "note": "Official Treasury close. WSJ data showed ~4.93% early Monday; rising yields mean falling bond prices" },
+      { "name": "Gold (Feb. futures)", "value": "~$3,690/oz", "change": "+~0.6% Mon.", "direction": "up", "note": "Friday settlement ~$3,670. Yahoo Finance and WSJ data both showed ~$3,690 early Monday; still down for November" },
+      { "name": "Brent crude", "value": "$95.44/bbl", "change": "−1.2% Fri.", "direction": "down", "note": "January contract ~$96.2–96.6 early Monday (+~1%, CNBC); it expires Monday. U.S. WTI ~$84, up ~1%" },
+      { "name": "Bitcoin", "value": "~$59,600", "change": "~flat to −1% vs. Sun.", "direction": "down", "note": "Yahoo Finance $59,649 and WSJ $59,622 early Monday. Down about 27% over 30 days" }
+    ],
+    "summary": [
+      "Read the board in two layers. The closing levels are Friday's, and they show the end of a strong rebound week: stocks up, the VIX down by about a third in a week, gold bouncing. The notes show where things stood early Monday: futures pointing higher again, led by technology, with Treasury yields roughly flat near **4.93%** and oil a little firmer.",
+      "The month-end math matters for headlines, not for your portfolio. The S&P 500 would need to rise roughly **3.9%** on Monday to finish November unchanged, which almost never happens in one day. So November will very likely go down as a losing month, and possibly the worst November since 2008. What actually matters more this week: Nvidia CEO **Jensen Huang's** appearances before Congress (closed-door on Tuesday, public on Thursday) and Friday's **November jobs report**, the last big data point before the Fed's Dec. 8–9 meeting, where a quarter-point rate **hike** is fully priced in."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A record deal in the making, an election that moved bank stocks, and November's last day",
+      "stories": [
+        {
+          "headline": "SpaceX and Tesla close in on the biggest merger ever, and the hard part is the exchange rate",
+          "tags": ["M&A", "Tesla", "SpaceX", "Corporate governance"],
+          "takeaway": "The Wall Street Journal reported Sunday that SpaceX and Tesla are getting closer to an all-stock merger, possibly by year-end, and that Tesla shareholders would likely need a premium of around 20% or more to vote yes.",
+          "whatHappened": [
+            "On **Sunday, Nov. 29**, the **Wall Street Journal** reported that **SpaceX** and **Tesla** are getting closer to a deal that would combine Elon Musk's two biggest companies and rank as the largest corporate tie-up of all time. People familiar with the talks told the Journal an agreement could come **before the end of 2026 or shortly after**, though they cautioned that talks could drag on.",
+            "The deal is being discussed as an **all-stock** merger, meaning Tesla shareholders would receive shares rather than cash. The key unsettled number is the **exchange ratio**: how many SpaceX shares each Tesla share would be swapped for. The Journal reported that investors and advisers believe Tesla holders would likely need a premium of **around 20% or more** to support the deal. Earlier this month, an HSBC analyst modeled a **33%** premium, Benzinga reported.",
+            "Both companies set up **special committees** of independent directors in October, after Musk said on SpaceX's third-quarter earnings call that he is a conflicted party and would stay out of the negotiations. According to reports citing the Financial Times, SpaceX's committee is advised by **Goldman Sachs** and **Morgan Stanley** and Tesla's by **Evercore**. Some people involved had hoped to reach terms before Tesla's **annual meeting this Thursday, Dec. 3**, the Journal reported; that now looks unlikely.",
+            "On Friday, **Tesla** rose **5.22%** to **$400.00** and **SpaceX** rose **4.83%** to **$133.59**. Benzinga put their market values at about **$1.58 trillion** and **$1.81 trillion**. Early Monday, Tesla was up about **1.5%** before the bell while SpaceX slipped about **1%**, CNBC reported."
+          ],
+          "whyItMatters": [
+            "Watch the pre-market moves: the company expected to receive a premium (Tesla) went up, and the company expected to pay it (SpaceX) went down. That's the normal pattern in mergers, and it tells you the market already thinks some value will flow from SpaceX holders to Tesla holders.",
+            "In an all-stock deal, a 'premium' is paid in the buyer's own shares. If SpaceX issues extra shares to pay Tesla holders 20% more than their stock is worth today, existing SpaceX holders end up owning a smaller slice of the combined company. Unless the merger creates real extra value (cheaper chips, shared factories, shared AI work), that premium is a transfer from one group of shareholders to the other. Our Investing concept works through the numbers.",
+            "Governance is the other big issue. Musk is CEO of both companies and a major owner of each. That's why independent committees are negotiating, and why the WSJ separately reported Monday that most directors on both boards have financial or personal ties to Musk. A merger with a conflicted controlling figure on both sides gets extra scrutiny from courts and shareholders, especially over whether the price was fair.",
+            "There's also a timing wrinkle. Benzinga reported that up to about **797.6 million** SpaceX shares could become eligible for sale around **Dec. 8**, when a post-IPO lockup ends. A lockup is a period after a stock listing when insiders agreed not to sell. More shares able to trade can push a price down, and one CEO quoted by Benzinga argued the companies should wait to set terms until SpaceX's price reflects that extra supply."
+          ],
+          "bigPicture": [
+            "This would continue a pattern. SpaceX already absorbed Musk's AI startup **xAI** earlier this year before listing its shares in June. Folding Tesla in would put rockets, satellites (Starlink), cars, batteries, robots and AI work under one roof. Supporters call that vertical integration; skeptics call it concentration of control and risk in one person. Any deal would also need regulatory reviews in several countries."
+          ],
+          "whatToWatch": [
+            "- Tesla's annual meeting on Thursday, Dec. 3, and whether shareholders press for details.\n- Any announced exchange ratio and the premium it implies at the time.\n- How SpaceX shares trade around the lockup expiry near Dec. 8.\n- Whether Tesla's vote requires a majority of *all* shares, not just votes cast, as some outlets have reported."
+          ],
+          "sources": [
+            { "name": "WSJ: SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire", "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e" },
+            { "name": "WSJ: The Board Ties Complicating a Potential SpaceX-Tesla Merger", "url": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7" },
+            { "name": "Benzinga: Tesla shareholders may need 20% premium in SpaceX merger", "url": "https://www.benzinga.com/markets/tech/26/11/63691673/spacex-tesla-merger-20-percent-premium-shay-boloor-tesla-stock" },
+            { "name": "Yahoo Finance: SpaceX and Tesla near all-stock merger deal, WSJ reports", "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html" },
+            { "name": "CNBC: Stock market live updates, Nov. 30", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" }
+          ]
+        },
+        {
+          "headline": "Spain's right wins a clear majority, and Spanish bank stocks jump on hopes for a tax rollback",
+          "tags": ["Europe", "Elections", "Banks"],
+          "takeaway": "With nearly all votes counted, the conservative People's Party and the far-right Vox won about 184 to 186 of 350 seats, well above the 176 needed, and Spanish banks rose as Goldman Sachs predicted a special bank levy will be overhauled or removed.",
+          "whatHappened": [
+            "In Sunday's election, Spain's **People's Party (PP)**, led by **Alberto Núñez Feijóo**, won the most seats, and together with the far-right **Vox** party it cleared the **176** seats needed for a majority in the 350-seat lower house. Counts differed slightly by outlet: with more than 99% of votes counted, AP, NBC and ABC Australia reported **132** seats for the PP, while DW and Al Jazeera reported **134**. All agreed on **52** seats for Vox, up from **33** in 2023, and about **116** for Prime Minister **Pedro Sánchez's** Socialists. Sánchez conceded defeat.",
+            "Turnout was close to a modern record at roughly **79%**. Yesterday we reported exit polls that gave Vox **44 to 48** seats; its final result was higher, which makes it more powerful in coalition talks. El País reported that Vox's leader, **Santiago Abascal**, will likely become deputy prime minister, which would make Vox part of a national government for the first time.",
+            "On Monday morning, Spain's **Ibex 35** stock index opened up about **1.5%** before giving back most of the gain by mid-morning, CNBC reported. Spanish banks led: **Sabadell** rose **2.2%**, **Santander** about **1.6% to 2.2%**, **CaixaBank** **1.3% to 2.3%** and **BBVA** about **1% to 2%** in early trading.",
+            "Goldman Sachs economist Filippo Taddei wrote that special taxes on single industries are likely to be 'deeply reformed or removed', including Spain's **bank levy**. Sánchez's outgoing government extended that tax by decree last week for another year, aimed at raising about **€1.4 billion** (~$1.5 billion) for housing."
+          ],
+          "whyItMatters": [
+            "Elections often matter most for specific sectors. A bank tax takes a slice of profit that would otherwise go to shareholders. If investors expect a new government to cut or end it, they expect higher future profits, so they pay more for bank shares today. That's what Monday's moves reflect: a change in expected cash flows, not a change in how the banks are run.",
+            "The fade in the Ibex after the open is also a lesson. The result had been widely expected, so much of it was already in prices. Markets move on *surprises*, and the main surprise here was the size of Vox's gain, which could make coalition talks and budget policy harder to predict.",
+            "For Europe, Spain has been one of the faster-growing large economies, and Sánchez was the last left-wing leader of a major EU country, Al Jazeera noted. A government that depends on a hard-right partner could shift Spain's positions on immigration, EU budget rules and energy, which matters for Spanish government bonds and the euro over time."
+          ],
+          "whatToWatch": [
+            "- Coalition talks between the PP and Vox, and when Feijóo faces a parliamentary investiture vote.\n- Any concrete plan for the bank levy and other industry taxes.\n- Spanish government bond yields versus Germany's, a gauge of how investors view Spain's fiscal path."
+          ],
+          "sources": [
+            { "name": "AP: Conservative and far-right parties win Spain's national election", "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c" },
+            { "name": "El País: Spain shifts to the right as PP and Vox win clear majority", "url": "https://english.elpais.com/international/2026-11-29/spain-shifts-to-the-right-as-pp-and-vox-win-clear-majority-amid-record-turnout.html" },
+            { "name": "DW: Spain's conservatives, far-right secure majority of seats", "url": "https://www.dw.com/en/spains-conservative-peoples-party-and-far-right-vox-secure-majority-of-seats-in-general-elections/live-80088854" },
+            { "name": "Al Jazeera: Spain swings to the right, handing Vox kingmaker role", "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power" },
+            { "name": "CNBC: Spanish lenders rise as Goldman sees bank levy overhaul (live updates)", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+            { "name": "WSJ: Conservatives Win Spanish Elections", "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b" }
+          ]
+        },
+        {
+          "headline": "November's last day: futures rise as chip stocks lead and South Korea props up its market",
+          "tags": ["Stocks", "AI", "Asia", "Fed"],
+          "takeaway": "U.S. stock futures rose early Monday as AI-linked shares extended last week's rebound, South Korea's Kospi jumped 6.2% after authorities expanded a market stabilization fund, and investors turned to a week built around Jensen Huang and the jobs report.",
+          "whatHappened": [
+            "As of about 5 a.m. ET, **S&P 500 futures** were up **0.37%**, **Nasdaq-100 futures** **0.71%** and **Dow futures** **0.13%**, Reuters reported; by about 6 a.m., WSJ data showed Nasdaq futures up about **1%**. Chipmaker **Micron** rose **4%** before the bell, and **AMD** and **Broadcom** were each up more than **1.8%**. **Microchip Technology** gained **2.4%** after raising its revenue forecast and saying it will split off its data-center chip unit into a standalone business.",
+            "In Asia, South Korea's **Kospi** closed up **6.21%** at **5,221.17** after financial authorities and major financial institutions agreed to expand a **stock market stabilization fund** first set up in 2020 with commitments of **10.76 trillion won** (about $8 billion), CNBC reported. The fund began receiving previously pledged money on Monday. Memory-chip giants **SK Hynix** and **Samsung Electronics** rose about **8.8%** and **5%**. Japan's **Nikkei 225** rose **2.3%** to **60,070.75**.",
+            "This week's calendar is heavy. Nvidia's developer conference opens in **Washington** on Monday, Reuters reported. CEO **Jensen Huang**, back in the job after a turbulent month, has closed-door interviews with House committees on Tuesday and testifies publicly before the **Senate Banking Committee** on Thursday about whether a personal relationship created national-security risks. On Friday comes the **November jobs report**: economists polled by Reuters expect **90,000** new jobs (FactSet's survey: **85,000**), after **165,000** in October.",
+            "Money markets fully price a quarter-point Fed rate **increase** at the Dec. 8–9 meeting, Reuters noted, after last week's data showed resilient growth and inflation still well above the Fed's 2% goal."
+          ],
+          "whyItMatters": [
+            "A stabilization fund is a pool of money that big institutions commit to buy stocks when markets fall sharply. Calling in that money tells investors there's a large, patient buyer waiting, which can stop a panic. It doesn't change any company's profits, so it works best as a bridge until fundamentals improve. Korea's market is unusually concentrated in a few memory-chip makers, which is why it swings so hard with the AI trade.",
+            "The WSJ noted Monday that many AI stocks now look cheap on forecast earnings after their fall, but skeptics argue those earnings forecasts assume growth that may not last. That's the forward P/E problem we covered on Saturday: a low ratio is only as good as the 'E' in it.",
+            "The jobs report matters because the Fed is raising rates to fight inflation. A strong number makes a December hike even more certain and raises the odds of more in 2027. Higher rates make future profits worth less today, which weighs most on fast-growing tech stocks. So this week the AI rally faces both a political test (Huang) and a rates test (jobs)."
+          ],
+          "whatToWatch": [
+            "- Whether the S&P 500 can hold last week's gains into the month-end close.\n- Tuesday: ISM manufacturing and JOLTS job openings at 10 a.m. ET; Marvell earnings after the close.\n- Thursday: Huang before the Senate Banking Committee.\n- Friday 8:30 a.m. ET: November payrolls and the unemployment rate."
+          ],
+          "sources": [
+            { "name": "Reuters: Wall St futures rise as AI trade steadies after volatile run", "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/" },
+            { "name": "CNBC: Nasdaq futures rise as Wall Street tries to build on last week's bounce", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+            { "name": "WSJ: Stock Market Today: Tech Stocks Set to Keep Regaining Ground", "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026" },
+            { "name": "WSJ: AI Stocks Look Cheap, but Skeptics Say It's a Mirage", "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0" },
+            { "name": "Korea Financial Services Commission statement", "url": "https://www.fsc.go.kr/no010101/88266" },
+            { "name": "Yahoo Finance: S&P 500 historical data", "url": "https://finance.yahoo.com/quote/%5EGSPC/history/" }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": ["Quick hits"],
+          "takeaway": "A $4.7 billion chemicals deal, a third mined tanker near Hormuz, Japan's inflation warning, and more.",
+          "whatHappened": [
+            "- **Clariant buys Ashland.** Swiss chemicals maker **Clariant** agreed to buy U.S.-listed **Ashland** for **$74 a share** in cash, an enterprise value of about **$4.7 billion**, the WSJ reported. That's only about a 4% premium to Ashland's Friday close of $71.19, a sign the stock had already risen on deal talk. Reuters reported the price equals **12.1 times** Ashland's trailing core earnings (EBITDA), or **8.4 times** after expected cost savings. To pay for it, Clariant is selling its adsorbents unit to **Minerals Technologies** for about **$957 million** and taking an equity investment of nearly **$1.8 billion** from private-equity firm **Clayton, Dubilier & Rice**, which gets a **30%** stake, CNBC reported.\n- **Oil firms as war risk returns.** Brent crude rose about **1%** early Monday after OPEC+ failed to settle its fight over production capacity on Sunday. Iran's Revolutionary Guard said a **third tanker** exploded after hitting a naval mine in the **Strait of Hormuz**, CNBC reported. Brent has still fallen about **13%** in November. Note that Brent's January contract expires Monday, so quoted prices will soon switch to later contracts, which Yahoo Finance data showed trading several dollars lower.\n- **Japan's inflation warning.** Bank of Japan Governor **Kazuo Ueda** said monthly core inflation could top **3%** toward the end of the fiscal year ending March 2027, citing producer prices near **7%**, AI-related demand, high oil prices and a weak yen (about **159.4** per dollar), CNBC reported. Rising inflation strengthens the case for more BOJ rate hikes, which can pull money back to Japan from abroad.\n- **China's factories shrink again.** China's official manufacturing PMI was **49.4** in November, up from 49.3 but below 50 for a second month, meaning activity contracted. Weak home demand and high costs offset strong exports, CNBC reported.\n- **A cruise deal for Condé Nast's owner.** **Advance**, the Newhouse family company that owns Condé Nast, is nearing a roughly **$2.7 billion** deal for expedition-cruise operator **Lindblad**, the WSJ reported.\n- **Cyber Monday.** After a record **$13.1 billion** in U.S. online Black Friday spending (+11%, Adobe), Adobe expects about **$15.1 billion** today, which would make it the biggest online shopping day of the year."
+          ],
+          "whyItMatters": [
+            "The Clariant deal shows a common way to fund a big purchase without straining the balance sheet: sell a non-core unit and bring in an equity partner. The **EV/EBITDA** multiple (enterprise value divided by earnings before interest, taxes, depreciation and amortization) is how buyers compare prices across companies with different debt levels, and the 'after synergies' figure shows how much of the price depends on cost cuts actually happening."
+          ],
+          "whatToWatch": [
+            "- Ashland shareholder vote and regulatory approvals for the Clariant deal.\n- Tanker traffic and insurance costs in the Strait of Hormuz.\n- Adobe's final Cyber Monday tally on Tuesday."
+          ],
+          "sources": [
+            { "name": "WSJ: Clariant Agrees to $4.7 Billion Acquisition of Ashland", "url": "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809" },
+            { "name": "Yahoo Finance (Reuters): Clariant to buy Ashland for $4.7 bln", "url": "https://finance.yahoo.com/markets/stocks/articles/clariant-buy-ashland-4-7-070811401.html" },
+            { "name": "CNBC: Live updates (Clariant, oil, BOJ, China PMI)", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+            { "name": "Bank of Japan: Governor Ueda speech, Nov. 30", "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf" },
+            { "name": "WSJ: Condé Nast Owner Nears $2.7 Billion Deal for Lindblad", "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af" },
+            { "name": "Reuters: Black Friday online shopping rises to $13.1 billion", "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "One trial yes, one trial no; a sector-wide rally; and where drug trials now happen",
+      "stories": [
+        {
+          "headline": "Novartis's Rhapsido wins one of two identical skin-disease trials and misses the other",
+          "tags": ["Clinical trials", "Immunology", "Novartis"],
+          "takeaway": "Novartis said its oral BTK inhibitor Rhapsido met the main goal in one Phase 3 trial for hidradenitis suppurativa but not in an identical twin trial, though a pooled analysis of both was positive; the company will talk to regulators about next steps.",
+          "whatHappened": [
+            "On **Monday, Nov. 30**, **Novartis** reported first results from **RECHARGE-1** and **RECHARGE-2**, two identically designed Phase 3 trials of **Rhapsido** (remibrutinib) in moderate to severe **hidradenitis suppurativa (HS)**. Together the trials enrolled **1,153** patients at **284** sites.",
+            "The main goal (**primary endpoint**) was the share of patients reaching **HiSCR50** at **week 16**: at least a 50% drop in painful abscesses and inflamed nodules, with no increase in abscesses or draining tunnels. **RECHARGE-2 met it**, with significantly more patients responding on Rhapsido than on placebo. **RECHARGE-1 did not**: response rates were numerically higher on the drug but not by enough to be statistically significant. In a **pooled analysis** of both trials, both doses tested showed a significant benefit, Novartis said. The company did not release response rates.",
+            "Rhapsido was well tolerated, consistent with its safety record. The trials will continue as planned, and Novartis said it will review the data with regulators to decide next steps. Novartis shares fell about **1.75%** in overnight U.S. trading to **$151.38**, RTTNews reported.",
+            "Rhapsido is already approved for **chronic spontaneous urticaria** (long-lasting hives) in the U.S., EU, China and Japan, and Novartis recently reported positive Phase 3 results in **relapsing multiple sclerosis**."
+          ],
+          "whyItMatters": [
+            "HS is a chronic, painful inflammatory skin disease that causes boil-like lumps, often in skin folds, and can leave scars. It affects roughly **1 in 100** people, Novartis says, and current advanced options are injected antibodies. A pill that works would be a big commercial opportunity, so the value at stake here is large.",
+            "A split result like this is hard to file. U.S. regulators usually look for **two adequate and well-controlled trials**, or one trial plus strong supporting evidence. Pooled data help, but a pooled analysis is typically a secondary look, not a substitute for the pre-planned primary test in each trial. Our Biotech concept explains why replication matters so much.",
+            "It's also a reminder of how drug value builds. Rhapsido is a 'pipeline in a product': one drug tested in many diseases. Each extra approved use adds revenue on top of the same research spending. A miss in HS doesn't change the hives or MS stories, which is why the stock move was modest."
+          ],
+          "whatToWatch": [
+            "- The full response rates, which Novartis will present after the trials finish.\n- Whether Novartis files in HS now or runs another trial.\n- Rhapsido's regulatory path in multiple sclerosis, the bigger market."
+          ],
+          "sources": [
+            { "name": "Novartis: Topline results from Phase III trials of Rhapsido in HS", "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs" },
+            { "name": "RTTNews: Novartis reports mixed Phase 3 results for Rhapsido", "url": "https://www.rttnews.com/3718899/novartis-nvs-reports-mixed-phase-3-results-for-rhapsido-in-hidradenitis-suppurativa.aspx" }
+          ]
+        },
+        {
+          "headline": "Biotech stocks rose 13% in a week, more than double the S&P 500, with a busy week of data ahead",
+          "tags": ["Biotech stocks", "XBI", "Catalysts"],
+          "takeaway": "The SPDR S&P Biotech ETF (XBI) climbed about 13% in the holiday-shortened week, versus 5.6% for the S&P 500, and this week brings trial results from Sol-Gel, CG Oncology and others plus a $350 million payment due to Biohaven.",
+          "whatHappened": [
+            "The **SPDR S&P Biotech ETF (XBI)** closed at **$158.50** on Friday, up from **$140.18** on Nov. 20, a gain of about **13.1%**, according to Yahoo Finance data. Stocktwits reported that the **iShares Biotechnology ETF (IBB)** gained about **10%** and the broader health-care fund **XLV** about **4%**, while the S&P 500 rose **5.6%**.",
+            "The rally came in a week that included **Sanofi's $41 billion deal to buy Insmed** (announced Nov. 24), a string of FDA decisions, and a broad rebound in riskier stocks after November's selloff.",
+            "This week's scheduled biotech events, per Stocktwits and company statements: **Sol-Gel** reports Phase 3 results Monday at 8 a.m. ET for **patidegib** gel (SGT-610), which aims to prevent new facial skin cancers in people with **Gorlin syndrome**, a rare inherited condition. **CG Oncology** presents bladder cancer data on Wednesday and Friday at the Society of Urologic Oncology meeting. **Helus Pharma** discusses Phase 3 depression data on Wednesday. **Biohaven** expects to close an epilepsy licensing deal with SK Biopharmaceuticals on Thursday, with **$350 million** due at closing. **EyePoint** and **Ocular Therapeutix** present eye-disease data Thursday, and the American Epilepsy Society meeting opens Friday."
+          ],
+          "whyItMatters": [
+            "XBI weights its holdings roughly equally, so it's dominated by small and mid-size biotechs that often have no profits yet. Those stocks behave like long-dated bets: most of their value depends on cash flows years away. That makes them very sensitive to investors' appetite for risk, which swung sharply back last week.",
+            "Big acquisitions also lift the whole group. When Sanofi pays $41 billion for Insmed, investors re-price other companies that a large drugmaker might buy, because a takeover usually comes at a premium. With many big drug companies facing patent expirations later this decade, buyers need new products, and that demand supports smaller biotech valuations.",
+            "Single-company readouts like Sol-Gel's are 'binary events': the stock can double or halve in a day. That's why biotech investors spread money across many companies or use funds like XBI. It's diversification in its purest form."
+          ],
+          "whatToWatch": [
+            "- Sol-Gel's results Monday morning and the stock's reaction.\n- Whether XBI holds its gains if Treasury yields climb after Friday's jobs report.\n- More M&A announcements ahead of the J.P. Morgan Healthcare Conference in January."
+          ],
+          "sources": [
+            { "name": "Stocktwits: Biotech stocks more than doubled the S&P 500's gain", "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-cancer-data-potential-350m-payday-lead-week-ahead/cNR42DbR9nz" },
+            { "name": "Yahoo Finance: XBI historical prices", "url": "https://finance.yahoo.com/quote/XBI/history/" },
+            { "name": "BioSpace: Sol-Gel to host call on Phase 3 SGT-610 results", "url": "https://www.biospace.com/press-releases/sol-gel-technologies-to-host-conference-call-to-discuss-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-in-gorlin-syndrome" },
+            { "name": "Endpoints: Sanofi to buy Insmed for $41B", "url": "https://endpoints.news/sanofi-to-buy-insmed-for-41b-in-industrys-largest-acquisition-in-years/" }
+          ]
+        },
+        {
+          "headline": "Early-stage drug trials are falling, and China is now the world's top place to run them",
+          "tags": ["R&D", "China", "Clinical trials", "Policy"],
+          "takeaway": "A new EFPIA-IQVIA report found that starts of industry-sponsored Phase 1 trials fell 9% in 2025 while China's share of global trial activity rose to 22.5%, ahead of North America's 19.5%.",
+          "whatHappened": [
+            "The European pharmaceutical industry group **EFPIA** and data firm **IQVIA** published their biennial review of the global drug pipeline, Fierce Biotech reported Monday. Industry-sponsored trial starts peaked at **6,522** in **2024**, including **3,004** Phase 1 trials. In **2025**, total starts slipped to **6,385** and **Phase 1** starts fell **9%** to **2,732**.",
+            "The decline continued in 2026: in the first five months, Phase 1 studies made up **40.4%** of new trials, the lowest share since at least 2018 (the full-year share had never been below 41.9% and peaked at 48.9% in 2023).",
+            "**China** extended its lead as the most common location for industry trials run in a single country. It accounted for **22.5%** of global trial activity in 2025 versus **19.5%** for North America, up from **8.3%** in 2018, the Financial Times reported. Companies headquartered in China sponsored **32%** of trials last year, and **88%** of those ran only in China.",
+            "**Obesity** was the single largest indication at about **3.5%** of studies, making endocrinology the fastest-growing area since the pandemic, though cancer remains the biggest therapeutic area overall."
+          ],
+          "whyItMatters": [
+            "Phase 1 trials are the start of the pipeline: the first tests of a drug in people. Fewer of them today means fewer drugs reaching late-stage trials in five to ten years. The report didn't name a cause, but Fierce noted that venture investors and big drugmakers have shifted money toward later-stage programs, which are closer to revenue and less risky. Cheaper early-stage work in China may also be pulling studies away from the U.S. and Europe.",
+            "China's rise changes how deals are done. Many recent licensing deals involve Western drugmakers buying rights to molecules first tested in China, often for less money upfront than a U.S. biotech would demand. That's good for buyers' costs, but it raises policy questions in Washington, where lawmakers have debated limits on biotech ties to China, and it means more of the early data regulators see comes from Chinese patients.",
+            "For investors, this is a supply story. If fewer new drugs start development in the West, the companies that do have promising mid-stage assets become scarcer and potentially more valuable to acquirers."
+          ],
+          "whatToWatch": [
+            "- Whether venture funding for early-stage biotech recovers in 2027.\n- U.S. policy on licensing drugs from Chinese companies.\n- How regulators treat trials run mostly or only in China when reviewing applications."
+          ],
+          "sources": [
+            { "name": "Fierce Biotech: Phase 1 trial starts dip as China attains 'dominant position'", "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms" },
+            { "name": "EFPIA-IQVIA: 2026 Innovation Pipeline Review (PDF)", "url": "https://efpia.eu/media/bokhobqx/efpia-iqvia_2026-innovation-pipeline-review.pdf" },
+            { "name": "Financial Times: China widens lead in clinical trials as west falls behind", "url": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "All-stock mergers: exchange ratios, and who really pays the premium",
+      "body": [
+        "In a cash deal, the buyer pays a fixed price per share and the seller's shareholders walk away with money. In an **all-stock** deal, the target's shareholders get shares of the buyer instead. The key term is the **exchange ratio**: the number of buyer shares each target share converts into.",
+        "The ratio is usually set so the target's holders receive a **premium**: more than their shares were worth before the deal. You compute it like this: exchange ratio = (target share price × (1 + premium)) ÷ buyer share price.",
+        "Two things make stock deals trickier than cash deals. First, the premium is measured at the buyer's price on the day terms are set. If the buyer's stock falls before closing, the target's holders get less than the headline premium. Some deals use a **fixed ratio** (number of shares locked, value floats); others use a **fixed value** with a 'collar' that adjusts the ratio within a range.",
+        "Second, the premium is paid by the buyer's existing shareholders, through dilution. The buyer issues new shares, so its old owners hold a smaller slice of the combined company. If the merger creates no extra value (no cost savings, no new revenue), the target's gain is exactly the buyer's loss. That's why buyers' shares often fall when a deal is announced, as SpaceX's did slightly in pre-market trading Monday."
+      ],
+      "example": [
+        "Use Friday's closes and Benzinga's market values. This is an illustration, not a forecast of actual terms. Tesla: **$400.00** a share, about **$1.58 trillion** total. SpaceX: **$133.59** a share, about **$1.81 trillion**.",
+        "**Exchange ratio with a 20% premium:** $400 × 1.20 = $480. Divide by SpaceX's price: $480 ÷ $133.59 ≈ **3.59 SpaceX shares per Tesla share**.",
+        "**Ownership split:** Tesla holders receive SpaceX shares worth 1.20 × $1.58T = **$1.90 trillion** at today's SpaceX price. SpaceX's existing holders have $1.81T. So Tesla holders would own $1.90T ÷ ($1.81T + $1.90T) ≈ **51%** of the combined company, and SpaceX holders ≈ **49%**.",
+        "**What each side really gets if there are no synergies:** the combined company is worth $1.58T + $1.81T = **$3.39 trillion**. Tesla holders' 51% is worth about **$1.73T**, roughly **10%** more than the $1.58T they had, not 20%. SpaceX holders' 49% is worth about **$1.66T**, roughly **8% less** than before. The 'missing' half of the premium is the drop in SpaceX's share price needed to pay for it.",
+        "**If SpaceX stock falls 5% before terms are fixed:** 3.59 × ($133.59 × 0.95 ≈ $126.91) ≈ $456 per Tesla share, a **14%** premium instead of 20%. To break even for SpaceX holders, the merger would need to create at least ~$0.15 trillion of extra value, the size of the premium transfer in this example."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Why regulators want two trials: replication, significance and pooled analyses",
+      "body": [
+        "A clinical trial compares a drug with a placebo and asks whether the difference is bigger than chance alone would produce. The standard test uses a **p-value**: the probability of seeing a difference at least this large if the drug truly did nothing. By convention, a result counts as **statistically significant** if p is below **0.05** (two-sided), which means about a 1-in-40 chance of a false positive in the direction of benefit.",
+        "1 in 40 isn't very rare when thousands of trials run every year. That's why the FDA has long looked for **two adequate and well-controlled trials** (or one trial plus strong confirmatory evidence). If each trial has about a 1-in-40 chance of a false positive in the drug's favor, the chance that *both* are false positives is about 1 in 1,600. Replication is a cheap, powerful way to separate real effects from luck.",
+        "When one trial wins and its twin misses, as with Novartis's Rhapsido, companies often report a **pooled analysis** that combines both trials. Pooling increases the sample size, which shrinks random noise and can turn a modest effect into a significant one. But regulators treat it with caution: the pooled test usually wasn't the pre-specified primary test, and choosing analyses after seeing the data raises the false-positive risk. That's the problem of **multiplicity**: the more tests you run, the more likely one comes up 'significant' by chance.",
+        "A miss doesn't always mean a drug doesn't work. Trials can fail because of high placebo responses, differences between trial sites, or too few patients to detect a real but smaller effect (low **statistical power**). Investors read the size and consistency of the effect, not just the yes/no verdict."
+      ],
+      "example": [
+        "Hypothetical numbers, not Novartis's data. Two identical trials each randomize **150** patients to drug and **150** to placebo.",
+        "**Trial A:** 45% respond on drug vs. 33% on placebo, a 12-point difference. The standard error of that difference is about 5.6 points, so the difference is about 2.15 standard errors from zero: **p ≈ 0.03**, significant.",
+        "**Trial B:** 40% vs. 34%, a 6-point difference. With a similar standard error (~5.6 points), that's about 1.1 standard errors: **p ≈ 0.28**, not significant. The drug looked better, but not by enough to rule out chance.",
+        "**Pooled:** across 300 patients per group, 127.5 of 300 respond on drug (42.5%) vs. 100.5 of 300 on placebo (33.5%), a 9-point difference. With twice the patients, the standard error drops to about 4 points, so the difference is about 2.3 standard errors: **p ≈ 0.02**, significant.",
+        "The lesson: the pooled result is real evidence that the drug probably helps, but the effect looks smaller and less consistent than Trial A alone suggested. A regulator would ask why Trial B differed before accepting the pooled number as proof."
+      ]
+    }
+  ],
+  "weekAhead": [
+    { "when": "Mon, Nov. 30", "event": "Last trading day of November; Cyber Monday; Sol-Gel Phase 3 results (8 a.m. ET); Nvidia developer conference opens in Washington; Brent January contract expires", "why": "Month-end positioning, the biggest online shopping day of the year (Adobe forecasts ~$15.1 billion), and a binary biotech readout." },
+    { "when": "Tue, Dec. 1 · 10 a.m. ET", "event": "ISM manufacturing index and JOLTS job openings; Huang's closed-door interviews with House committees; Marvell earnings; Society of Urologic Oncology meeting opens", "why": "Factory and labor data feed the Fed's decision; Marvell is an AI-chip bellwether." },
+    { "when": "Wed, Dec. 2", "event": "Salesforce earnings; CG Oncology bladder cancer data; Helus Phase 3 depression discussion", "why": "A test of whether AI is lifting software sales, plus two biotech catalysts." },
+    { "when": "Thu, Dec. 3", "event": "Huang testifies before the Senate Banking Committee; Tesla annual meeting; Biohaven-SK Biopharmaceuticals deal expected to close ($350 million to Biohaven); Snowflake, Kroger and Dollar General earnings", "why": "Political risk for Nvidia, possible questions on the SpaceX merger, and a cash infusion for Biohaven." },
+    { "when": "Fri, Dec. 4 · 8:30 a.m. ET", "event": "November jobs report", "why": "Economists expect ~85,000–90,000 jobs. The last big data point before the Fed meets." },
+    { "when": "Around Dec. 8", "event": "SpaceX post-IPO lockup expiry (up to ~797.6 million shares, per Benzinga)", "why": "More shares able to trade could pressure SpaceX's price, which matters for any merger exchange ratio." },
+    { "when": "Dec. 8–9 · Dec. 10", "event": "Fed meeting (FOMC) with new projections; November CPI", "why": "A quarter-point hike to 4.00%–4.25% is fully priced in; guidance for 2027 is the open question." },
+    { "when": "Dec. 12–15", "event": "FDA deadline for Vanda's imsidolimab (Dec. 12); ASH annual meeting", "why": "The first of several dated December FDA decisions, and the year's biggest blood-cancer meeting." }
+  ],
+  "glossary": [
+    { "term": "All-stock merger", "definition": "A deal in which the target's shareholders are paid with shares of the buyer rather than cash." },
+    { "term": "Exchange ratio", "definition": "The number of buyer shares each target share converts into in a stock deal." },
+    { "term": "Takeover premium", "definition": "How much more a buyer pays than the target's market price before the deal." },
+    { "term": "Dilution", "definition": "The shrinking of existing shareholders' ownership share when a company issues new stock." },
+    { "term": "Special committee", "definition": "A group of independent directors set up to negotiate a deal when management or a controlling owner has a conflict of interest." },
+    { "term": "Lockup expiry", "definition": "The end of a period after a stock listing during which insiders agreed not to sell, often adding supply to the market." },
+    { "term": "Bank levy", "definition": "A special tax on banks, on top of normal corporate taxes; Spain's raised about €1.4 billion a year." },
+    { "term": "Stabilization fund", "definition": "A pool of money committed by institutions to buy stocks during sharp market falls to calm panic." },
+    { "term": "EV/EBITDA", "definition": "Enterprise value divided by earnings before interest, taxes, depreciation and amortization; a common way to compare takeover prices." },
+    { "term": "Synergies", "definition": "Cost savings or extra revenue expected from combining two companies." },
+    { "term": "PMI", "definition": "Purchasing managers' index, a survey of business activity; above 50 means expansion, below 50 contraction." },
+    { "term": "Primary endpoint", "definition": "The main pre-specified result a clinical trial is designed to test." },
+    { "term": "p-value", "definition": "The probability of seeing a result at least as extreme as the one observed if the treatment truly had no effect." },
+    { "term": "Pooled analysis", "definition": "An analysis that combines data from more than one trial to increase sample size." },
+    { "term": "Multiplicity", "definition": "The rising chance of a false positive when many statistical tests are run on the same data." },
+    { "term": "BTK inhibitor", "definition": "A drug that blocks Bruton's tyrosine kinase, an enzyme involved in immune-cell signaling." },
+    { "term": "Hidradenitis suppurativa (HS)", "definition": "A chronic inflammatory skin disease that causes painful lumps, abscesses and tunnels under the skin." },
+    { "term": "XBI", "definition": "The SPDR S&P Biotech ETF, an equal-weighted fund dominated by small and mid-size biotech stocks." },
+    { "term": "Phase 1 trial", "definition": "The first test of a drug in people, mainly checking safety and dosing." }
+  ],
+  "quiz": [
+    {
+      "topic": "Stock mergers",
+      "question": "Tesla closed at $400 and SpaceX at $133.59 on Friday. If SpaceX offered Tesla holders a 20% premium in stock, roughly how many SpaceX shares would each Tesla share receive?",
+      "choices": ["About 2.99", "About 3.59", "About 4.20", "About 0.28"],
+      "answer": 1,
+      "explanation": "Target price × 1.20 = $480. Divide by the buyer's price: $480 ÷ $133.59 ≈ 3.59. Without a premium, the ratio would be $400 ÷ $133.59 ≈ 2.99."
+    },
+    {
+      "topic": "Who pays the premium",
+      "question": "In an all-stock merger that creates no extra value, who effectively pays the premium the target's shareholders receive?",
+      "choices": ["The government, through tax breaks", "The investment banks advising on the deal", "The buyer's existing shareholders, through dilution", "Nobody; a premium in stock is free"],
+      "answer": 2,
+      "explanation": "The buyer issues extra shares to pay the premium, so its existing owners hold a smaller slice of the same total value. Without synergies, the target's gain equals the buyer's loss. That's why SpaceX dipped and Tesla rose before the bell Monday."
+    },
+    {
+      "topic": "Deal mechanics",
+      "question": "Why do the SpaceX-Tesla talks use special committees of independent directors?",
+      "choices": ["Because Musk leads and owns large stakes in both companies, creating a conflict of interest", "Because U.S. law bans CEOs from attending board meetings", "Because the deal is being paid in cash", "Because Tesla is not publicly traded"],
+      "answer": 0,
+      "explanation": "Musk is CEO of both and a major owner of each, so he can't fairly negotiate for either side. Independent committees with their own advisers (Goldman Sachs and Morgan Stanley for SpaceX, Evercore for Tesla, per reports) are meant to protect each company's other shareholders."
+    },
+    {
+      "topic": "Spain",
+      "question": "Why did Spanish bank stocks rise on Monday after the election?",
+      "choices": ["The European Central Bank cut interest rates", "Investors expect a PP-led government to overhaul or scrap a special bank tax, raising expected profits", "Spain left the euro", "The banks announced mergers with each other"],
+      "answer": 1,
+      "explanation": "Goldman Sachs said industry-specific levies, including the bank tax extended through 2027, are likely to be reformed or removed. A smaller tax bill means more profit for shareholders, so investors pay more for the shares today."
+    },
+    {
+      "topic": "Pricing in",
+      "question": "Spain's Ibex 35 opened up about 1.5% but was only about 0.1% higher by mid-morning. What's the best explanation?",
+      "choices": ["The election result was widely expected, so much of it was already in prices", "Trading was halted for the election", "The PP lost the election", "Spanish stocks only trade in the afternoon"],
+      "answer": 0,
+      "explanation": "Markets move on surprises. Polls had pointed to a right-wing win for weeks, so investors had largely priced it in before Sunday. The main surprise was Vox's stronger-than-expected 52 seats."
+    },
+    {
+      "topic": "Korea",
+      "question": "South Korea's Kospi jumped 6.2% on Monday. What did authorities do?",
+      "choices": ["Cut the corporate tax rate to zero", "Banned short selling permanently", "Expanded a market stabilization fund that commits institutions' money to buy stocks", "Devalued the won by 20%"],
+      "answer": 2,
+      "explanation": "Financial authorities and major institutions agreed to expand a fund set up in 2020 with 10.76 trillion won in commitments, and it began receiving pledged money Monday. A large, patient buyer can calm a panic, though it doesn't change companies' profits."
+    },
+    {
+      "topic": "Replication",
+      "question": "If each of two independent trials has about a 1-in-40 chance of a false positive in the drug's favor, roughly what is the chance both are false positives?",
+      "choices": ["1 in 80", "1 in 40", "1 in 20", "1 in 1,600"],
+      "answer": 3,
+      "explanation": "Independent probabilities multiply: 1/40 × 1/40 = 1/1,600. That's why regulators usually want two successful trials: replication makes a lucky result far less likely."
+    },
+    {
+      "topic": "Pooled analyses",
+      "question": "Novartis said a pooled analysis of its two HS trials was positive even though one trial missed. Why do regulators treat pooled results cautiously?",
+      "choices": ["Pooling always makes a drug look worse", "The pooled test usually wasn't the pre-specified primary test, and choosing analyses after seeing data raises false-positive risk", "Pooled analyses can't use placebo groups", "Regulators never accept data from more than one trial"],
+      "answer": 1,
+      "explanation": "Pooling adds patients and reduces noise, so it is real evidence. But it's typically a secondary analysis. Picking tests after the results are known is the multiplicity problem: run enough tests and one will look significant by chance."
+    },
+    {
+      "topic": "Biotech rally",
+      "question": "XBI rose about 13% last week versus 5.6% for the S&P 500. Which explanation from today's edition fits best?",
+      "choices": ["XBI holds mostly large, profitable drugmakers that pay big dividends", "Biotech stocks are guaranteed to rise when yields rise", "XBI is equal-weighted toward smaller biotechs whose value depends on distant cash flows and on takeover hopes, so they swing more with risk appetite and M&A news", "The FDA approved every drug in the index"],
+      "answer": 2,
+      "explanation": "Small biotechs are like long-dated bets, so they move more when investors' risk appetite changes. Sanofi's $41 billion Insmed deal also lifted expectations that other biotechs could be bought at a premium."
+    },
+    {
+      "topic": "Clinical trial trends",
+      "question": "According to the EFPIA-IQVIA report, what happened to industry-sponsored Phase 1 trial starts in 2025, and where did China stand?",
+      "choices": ["They fell 9% to 2,732, and China's 22.5% share of trial activity topped North America's 19.5%", "They doubled, and China's share fell below 5%", "They were unchanged, and North America remained far ahead of China", "They rose 9%, and China banned foreign trials"],
+      "answer": 0,
+      "explanation": "Phase 1 starts dropped from 3,004 in 2024 to 2,732 in 2025. China's share of global trial activity rose from 8.3% in 2018 to 22.5% in 2025, ahead of North America. Fewer early trials today means fewer drugs reaching late-stage tests years from now."
+    }
+  ],
+  "footer": "Monday edition. Stock index closes are final for Friday, Nov. 27, and were checked against Yahoo Finance index history; weekly and monthly changes are computed from those closes. The 10-year yield is the official U.S. Treasury close; Brent is Friday's settlement; gold, bitcoin and futures notes are early-Monday quotes from Yahoo Finance, the WSJ, Reuters and CNBC, which differed slightly, so we give approximate figures. Spain's seat counts differed by outlet (132 or 134 for the PP) with more than 99% counted; official results may differ slightly. Sol-Gel's Phase 3 results were due at 8 a.m. ET Monday, after this edition was written. The Brent note on later-dated contracts uses Yahoo Finance data for the March 2027 contract. SpaceX lockup figures come from Benzinga and were not confirmed in a company filing. Both concept examples use simplified or hypothetical numbers to illustrate the mechanics and are not forecasts of actual deal terms or trial results. Some WSJ, Reuters, Endpoints and FT articles cited are paywalled; we used their headlines, summaries and freely visible details. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}
