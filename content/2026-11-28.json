@@ -1,0 +1,741 @@
+{
+  "date": "2026-11-28",
+  "title": "A great week inside a bad month: what Monday decides",
+  "dek": "Stocks just had their best week in years but November is still on track to be the worst since 2008; Americans have more riding on the market than ever, the Fed is set to raise rates, OPEC+ meets Sunday, and in biotech a hepatitis B 'functional cure' reaches China while a twice-a-year cholesterol shot passes its biggest test.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Welcome to the weekend edition. Markets are closed, so today is part week-in-review and part deeper explainer. Here's the short version of the week: the **S&P 500** rose about **5.6%**, the **Nasdaq** about **6.7%** and the **Dow** about **5.5%**, the S&P's best week since April 2025 and the Dow's best since October 2022. The VIX, Wall Street's 'fear gauge', fell by about a third. And yet, with one trading day left, the S&P 500 is still down **3.7%** for November. To avoid its worst November since 2008, it needs to rise about **3%** on Monday, according to 24/7 Wall St. A great week inside a bad month: that's where we are.",
+    "Why does this matter beyond Wall Street? Because, as the WSJ reported Saturday, stocks now make up **more than 40%** of American households' financial assets, the highest share in records going back to the 1950s, according to Ned Davis Research. Investors poured more than **$450 billion** into U.S. stock funds this year, even through the selloff. When stocks swing, more family wealth swings with them, and economists worry that losses can feed back into spending. We look at what that exposure means, and at a question that sits under every rebound: are stocks actually expensive? Our Investing concept, the **forward P/E ratio**, shows how prices fell this fall even as analysts *raised* their profit forecasts.",
+    "The bond market isn't celebrating. The 10-year Treasury yield ended the week at **4.94%**, and futures put the odds of a Federal Reserve rate **hike** on Dec. 9 near 99%. Next week brings the November jobs report, Jensen Huang's appearances before Congress, and the last day of the month. Before any of that, **OPEC+** meets on Sunday, with oil up about 3% this week after three straight weekly losses.",
+    "In biotech, the week's themes were time and evidence. China approved GSK's **Hibsago**, a six-month treatment that can leave some hepatitis B patients with no detectable virus after they stop all medicine. Novartis said its twice-yearly cholesterol shot **Leqvio** cut heart attacks and strokes in a large trial, but it held back the actual numbers. And a small company called PolyPid showed that an FDA approval doesn't always lift a stock. Our Biotech concept, **risk-adjusted net present value (rNPV)**, explains how investors put a price on drugs that aren't approved yet, using this week's Vertex delay as the example."
+  ],
+  "marketPulse": {
+    "asOf": "Final closing levels from Friday, Nov. 27 (stocks closed early at 1 p.m. ET; bonds at 2 p.m.), with Friday's change versus Wednesday, Nov. 25. Weekly and monthly changes are in the notes. Treasury yields are official U.S. Treasury closing figures. Bitcoin, which trades around the clock, is a Saturday quote. Approximate figures are marked with ~.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.49",
+        "change": "+1.60%",
+        "direction": "up",
+        "note": "+~5.6% for the week; −3.73% for November with one day left (24/7 Wall St.)"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,129.50",
+        "change": "+2.31%",
+        "direction": "up",
+        "note": "+~6.7% for the week, best since April; −5.14% for November"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,774.94",
+        "change": "+591.99 (+1.18%)",
+        "direction": "up",
+        "note": "+~5.5% for the week, best since October 2022; −1.92% for November"
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "23.81",
+        "change": "−11.2%",
+        "direction": "flat",
+        "note": "Down ~34% from 35.89 a week earlier; its biggest weekly drop since December 2021 (Schaeffer's)"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.94%",
+        "change": "+9 bp",
+        "direction": "flat",
+        "note": "Up from 4.85% Wednesday and 4.92% a week earlier (U.S. Treasury)"
+      },
+      {
+        "name": "2-yr Treasury",
+        "value": "4.69%",
+        "change": "+8 bp",
+        "direction": "flat",
+        "note": "Up from 4.63% a week earlier; the 2-year tracks expected Fed moves most closely"
+      },
+      {
+        "name": "Gold (Feb. futures)",
+        "value": "~$3,670/oz",
+        "change": "+~3.9%",
+        "direction": "up",
+        "note": "Reuters-cited data: $3,671.90; spot ~$3,672. Up ~4–5% for the week, after briefly dipping below $3,500 earlier in the week"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$95.44/bbl",
+        "change": "−1.2%",
+        "direction": "down",
+        "note": "+3.1% for the week, its first weekly gain in November. U.S. WTI: $83.08"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$59,200",
+        "change": "−~1% vs. Fri.",
+        "direction": "down",
+        "note": "Traded ~$58,900–$59,350 Saturday morning; spot bitcoin ETFs had record November outflows"
+      }
+    ],
+    "summary": [
+      "Read this board as two markets telling two stories. **Stocks** had a relief rally: the S&P 500 climbed from its Nov. 20 low of 6,910 to 7,297, and the VIX, which measures how big a move options traders expect over the next 30 days, dropped from near 36 to below 24. **Bonds** went the other way. Yields on notes and bonds, from 2 to 30 years, rose 8 to 9 basis points on Friday because a December Fed hike is all but certain and investors moved money out of safe Treasuries and into stocks. Notice that the 3-month Treasury bill yields **4.35%**, well above the Fed's current 3.75%–4.00% target range: short-term bills already 'price in' higher rates to come.",
+      "Two updates to yesterday's board, which used early-afternoon quotes. The **VIX** closed at **23.81**, the low end of the range we showed. **Brent** settled at **$95.44**, down 1.2% on the day rather than the ~2% drop it showed around 1 p.m., and up 3.1% for the week. Gold futures finished up about 3.9%, inside our range. And keep the monthly picture in mind: a 5.6% weekly gain still leaves the S&P 500 about 3.7% below where it started November, and about 0.8% below its 200-day moving average, a widely watched trend line."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "Week in review: a sharp rebound, a stubborn bond market, and the stakes for households",
+      "stories": [
+        {
+          "headline": "The best week in years still leaves stocks on track for their worst November since 2008",
+          "tags": [
+            "Stocks",
+            "Weekly review",
+            "AI"
+          ],
+          "disclosure": "This story mentions Anthropic's stock. The Daily Compound is written by Claude, an AI model made by Anthropic. We report Anthropic news the same way as any other company's.",
+          "takeaway": "A four-day holiday week turned a near-panic into a broad rally, but one strong week hasn't erased the month's losses, and Monday's close will decide how November goes into the record books.",
+          "whatHappened": [
+            "Over four trading days (markets were closed Thursday for Thanksgiving), the **S&P 500** rose about **5.6%** to **7,297.49**, the **Nasdaq Composite** about **6.7%** to **24,129.50** and the **Dow** about **5.5%** to **50,774.94**, based on the prior Friday's closes. CNBC and the WSJ said it was the S&P's best week since April 2025 and the Dow's best since October 2022. Small-company stocks kept pace: the Russell 2000 ETF (IWM) rose about 6.7%, and semiconductor stocks (SMH) about 10%, per Real Investment Advice.",
+            "The week had three moods. On **Monday**, Nvidia rose **31%** after its board reinstated Jensen Huang as CEO, and the S&P had its best day since April 2025. On **Tuesday and Wednesday**, the AI trade wobbled again: Anthropic briefly traded below its $83 IPO price and the Nasdaq fell as much as 4.5% intraday Wednesday before recovering. Then **Friday's** half-day session brought a broad rally, with roughly four of five S&P 500 stocks higher. Anthropic ended the week near **$92**.",
+            "But November is still a loser. According to 24/7 Wall St., the S&P 500 is down **3.73%** for the month, from **7,580.07** on Oct. 30. To beat November 2021 (a 0.83% loss) and avoid its worst November since 2008 (when it fell 7.48%), it needs to gain about **3.0%** on Monday; to finish flat, about **3.9%**. The Nasdaq is down **5.14%** for November and the Dow **1.92%**. 24/7 Wall St. noted the S&P has managed a one-day gain that large only three times in nearly four years.",
+            "Some technical analysts urged caution. Real Investment Advice noted that the S&P 500 still closed about **0.8% below its 200-day moving average** (about 7,354) and almost 4% below its 50-day average. On Nov. 20, the index had closed nearly three standard deviations below its 20-day average, a sign it was deeply *oversold*, meaning it had fallen so far so fast that a bounce was likely."
+          ],
+          "whyItMatters": [
+            "A **moving average** is just the average closing price over a set number of past days, recalculated daily. The 200-day average smooths out roughly ten months of noise, so traders use it as a rough line between an uptrend and a downtrend. When an index is below it, as the S&P is now, many trend-following funds stay cautious. Climbing back above it would be a sign that the rebound is becoming a recovery.",
+            "Why do oversold markets bounce so hard? Selling can feed on itself: falling prices trigger margin calls (demands to repay borrowed money), forced selling by funds that track volatility, and fear. Once those sellers are exhausted, there's no one left to sell, and even modest buying pushes prices up fast. That's what a **relief rally** is. The real test comes after, when the market has to rise on good news rather than on the absence of sellers."
+          ],
+          "whatToWatch": [
+            "- **Mon, Nov. 30:** the last trading day of November, and month-end rebalancing.\n- Whether the S&P 500 can reclaim its 200-day moving average near 7,354.\n- **Tue, Dec. 1 and Thu, Dec. 3:** Jensen Huang before Congress, a test of whether the Nvidia relief lasts."
+          ],
+          "sources": [
+            {
+              "name": "24/7 Wall St.: The S&P 500 needs a huge Monday to avoid its worst November since 2008",
+              "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/"
+            },
+            {
+              "name": "WSJ: Tech stocks jump as investors take a break from AI jitters",
+              "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846"
+            },
+            {
+              "name": "CNBC: Markets live updates, Nov. 27",
+              "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Real Investment Advice: AI bubble burst is the headline, but not in the fundamentals",
+              "url": "https://realinvestmentadvice.com/resources/blog/ai-bubble-burst-is-the-headline-but-not-in-the-fundamentals/"
+            },
+            {
+              "name": "Schaeffer's: Dow snags best week since October 2022",
+              "url": "https://www.schaeffersresearch.com/content/ezines/2026/11/27/dow-snags-best-week-since-october-2022-on-fading-tech-woes"
+            }
+          ]
+        },
+        {
+          "headline": "Americans have more riding on the stock market than ever before",
+          "tags": [
+            "Households",
+            "Stocks",
+            "Economy"
+          ],
+          "takeaway": "Stocks now make up more than 40% of U.S. households' financial assets, a record in data going back to the 1950s, and investors kept buying through November's selloff. That makes the economy more sensitive to what the market does.",
+          "whatHappened": [
+            "Stocks account for **more than 40%** of American households' financial assets, the highest level in records going back to the 1950s, according to Ed Clissold, chief U.S. strategist at **Ned Davis Research**, using Federal Reserve data. The WSJ reported the figure Saturday in a story headlined *Americans Are More Exposed to the Stock Market Than Ever Before*.",
+            "Investors didn't flinch during the downturn. U.S. stock funds have attracted more than **$450 billion** of new money this year, on track for a record, according to EPFR data analyzed by Deutsche Bank. Deutsche Bank strategist Parag Thatte said the selloff had met large inflows into U.S. equity funds, but warned that investors could stop buying if they begin to doubt companies' ability to keep growing profits. JPMorgan's Nikolaos Panigirtzoglou said retail support was crucial to stabilizing the AI trade after hedge funds cut their borrowing in October.",
+            "Ownership has also widened over the decades. In the mid-1980s, fewer than 30% of households owned stocks; according to the Fed's Survey of Consumer Finances, about **56%** do today, directly or through funds and retirement accounts."
+          ],
+          "whyItMatters": [
+            "This is the **wealth effect**: when people's portfolios rise, they feel richer and tend to spend more; when portfolios fall, they cut back. Consumer spending is about two-thirds of the U.S. economy, so the more household wealth sits in stocks, the more a market drop can slow the economy. Capital Economics economists pointed out that declines in the S&P 500 in early 2025 quickly showed up in weaker spending. Ed Yardeni described the risk as a *feedback loop*: falling stocks hurt spending, weaker spending hurts profit forecasts, and weaker forecasts push stocks lower.",
+            "Steady inflows are a cushion. Many of these dollars come from automatic contributions to 401(k) plans and index funds, which buy every paycheck regardless of headlines. That steady buying is one reason selloffs have been met with dip-buying. The risk is that a long, grinding decline could eventually wear down even patient investors."
+          ],
+          "bigPicture": [
+            "Earlier highs in household stock exposure came around the 2000 dot-com peak and in late 2021, and both were followed by bear markets, which is why some strategists treat very high exposure as a warning sign: it suggests there are fewer new buyers left. But exposure can stay high for years, and it isn't a timing tool. Ownership is also uneven. Federal Reserve data has long shown the wealthiest 10% of households own the large majority of stocks, so a market drop hits their spending most."
+          ],
+          "whatToWatch": [
+            "- Weekly fund-flow data from EPFR and the Investment Company Institute: do inflows continue if stocks fall again?\n- **Mon, Nov. 30:** Cyber Monday spending, a read on how confident consumers feel.\n- The Fed's next Financial Accounts release, which updates household balance sheets."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Americans are more exposed to the stock market than ever before",
+              "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac"
+            },
+            {
+              "name": "Futu News: U.S. household equity exposure hits record high (summary of the WSJ report)",
+              "url": "https://news.futunn.com/en/post/1005902172/40-us-household-equity-exposure-hits-record-high-as-investors"
+            },
+            {
+              "name": "WSJ: Pensions trusted by millions of industrial workers make a surprising comeback",
+              "url": "https://www.wsj.com/finance/investing/pensions-trusted-by-millions-of-industrial-workers-make-a-surprising-comeback-9937ea46"
+            }
+          ]
+        },
+        {
+          "headline": "Bonds brace for a Fed hike: yields rise as traders price a near-certain December increase",
+          "tags": [
+            "Fed",
+            "Bonds",
+            "Interest rates"
+          ],
+          "takeaway": "Treasury yields climbed on Friday and futures put the chance of a quarter-point Fed hike on Dec. 9 near 99%. The bigger question now is how many more hikes follow, and next Friday's jobs report is the last big clue.",
+          "whatHappened": [
+            "On Friday, yields on Treasury notes and bonds rose about 8 to 9 basis points (hundredths of a percentage point), while short-term bill yields barely moved. Official Treasury data show the **10-year** at **4.94%** (from 4.85% Wednesday), the **2-year** at **4.69%** and the **30-year** at **5.33%**. For the week, the 10-year was roughly flat, up 2 basis points from 4.92%. The WSJ said yields rose as stocks rallied and the dollar strengthened.",
+            "The Fed's target range for its benchmark **federal funds rate** is **3.75%–4.00%**, after a hike on Sept. 16, its first increase since 2023, and a hold in October. CME's FedWatch tool, which turns prices in the fed funds futures market into probabilities, put the odds of another quarter-point hike on Dec. 9 at about **99%**, per FXStreet. That would lift the range to 4.00%–4.25%.",
+            "Traders are also pricing more: FedWatch showed about a **63.5%** chance of a second hike in January and about **77.5%** odds that the range reaches 4.50%–4.75% by June, FXStreet reported. The trigger is inflation: as we covered Wednesday, the Fed's preferred measure, PCE, ran at **3.8%** in October, with core PCE at **3.3%**, its highest since November 2023.",
+            "Next Friday's **November jobs report** is the last major release before the decision. Economists expect about **90,000** new jobs after October's 165,000, with unemployment at **4.1%**, according to a preview from Real Investment Advice."
+          ],
+          "whyItMatters": [
+            "Why would yields rise on a day stocks rally? Because both moves reflect less fear. In a panic, investors buy Treasuries for safety, pushing their prices up and yields down. When fear fades, they sell those Treasuries to buy riskier assets, and yields rise. Add a central bank that's raising rates, and short-term yields in particular get pulled up.",
+            "The **2-year** yield matters most for Fed watchers because it roughly reflects the average short-term rate investors expect over the next two years. At 4.69%, it's well above today's 3.75%–4.00% range, which tells you the market expects several more hikes. The gap between the 10-year and 2-year yields, about **25 basis points**, is narrow: investors see high rates in the near term but don't expect them to keep rising for a decade.",
+            "A hike that's 99% expected is already in prices, so Dec. 9 will move markets mainly through what the Fed *says*: its new projections for 2027 and any hint from Chair Kevin Warsh about January. In markets, surprises move prices, not events everyone saw coming."
+          ],
+          "whatToWatch": [
+            "- **Tue, Dec. 1:** ISM manufacturing index (expected around 55.0, from 55.5) and JOLTS job openings.\n- **Fri, Dec. 4 · 8:30 a.m. ET:** November jobs report.\n- **Dec. 8–9:** Fed meeting, new projections and Warsh's press conference; **Dec. 10:** November CPI."
+          ],
+          "sources": [
+            {
+              "name": "U.S. Treasury: Daily par yield curve rates, November 2026",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+            },
+            {
+              "name": "CNBC: Treasury yields are higher as investors look ahead to payroll data",
+              "url": "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html"
+            },
+            {
+              "name": "WSJ: Treasury yields gain as U.S. equities rally",
+              "url": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b"
+            },
+            {
+              "name": "FXStreet: Gold and silver rally even as a December Fed hike is all but certain",
+              "url": "https://www.fxstreet.com/analysis/gold-and-silver-rally-even-as-a-december-fed-hike-is-all-but-certain-202611271710"
+            },
+            {
+              "name": "CME Group: FedWatch tool",
+              "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+            }
+          ]
+        },
+        {
+          "headline": "OPEC+ meets Sunday after oil's wild month, with a rollover of output targets expected",
+          "tags": [
+            "Oil",
+            "OPEC+",
+            "Commodities"
+          ],
+          "takeaway": "Brent crude posted its first weekly gain of November as attacks on Gulf energy sites kept supply fears alive. OPEC+ is expected to leave its production targets unchanged for early 2027, so any surprise would come from its longer-term plans.",
+          "whatHappened": [
+            "**Brent crude**, the global benchmark, settled at **$95.44** a barrel on Friday, down 1.2% on the day after touching about **$98**, its highest since Nov. 9. For the week it rose **3.1%**, from $92.57, ending three straight weekly losses, EnergyNow and Reuters-based reports said. U.S. benchmark **WTI** settled at **$83.08**, down 0.9% for the week.",
+            "It has been a volatile stretch. Brent settled near **$118** on Oct. 30, its highest since April, Reuters reported, then fell to **$89.37** on Monday, Nov. 23, its lowest in nearly three months, before attacks on Saudi energy sites claimed by Yemen's Houthis and reports of tankers hitting mines in the Gulf pushed it back up.",
+            "The **OPEC+** group, which includes Saudi Arabia, Russia and other producers, holds a series of online meetings on **Sunday, Nov. 29**. Three sources told Reuters on Friday that the group has agreed in principle to keep its output targets for the **first quarter of 2027** unchanged. Rapidan Energy Group also expects no change, citing uncertainty over how long the Iran war will last.",
+            "There's tension inside the group. Iraq's oil minister said his country is negotiating with OPEC for a higher production ceiling, and Reuters reported earlier, citing ten sources, that the U.S. had encouraged Venezuela and Iraq to consider leaving OPEC."
+          ],
+          "whyItMatters": [
+            "OPEC+ influences prices by setting **quotas**, limits on how much each member pumps. Holding output steady while prices are high lets members collect more revenue per barrel; raising output can win market share but pushes prices down. A quota is only as strong as members' willingness to follow it, which is why Iraq's push for a higher ceiling matters.",
+            "Oil feeds directly into inflation through gasoline, shipping and plastics. With the Fed already raising rates to fight 3.8% inflation, higher oil would make its job harder. That's one reason energy headlines from the Gulf can move bond yields as well as oil prices."
+          ],
+          "whatToWatch": [
+            "- **Sun, Nov. 29:** OPEC+ statement on early-2027 targets and any word on Iraq's quota.\n- Further attacks on Gulf shipping or Saudi infrastructure.\n- Russia's plan, per Deputy Prime Minister Alexander Novak, to finish a review of members' production capacity by year-end."
+          ],
+          "sources": [
+            {
+              "name": "EnergyNow: Oil prices fall Friday as markets await OPEC+ decision",
+              "url": "https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/"
+            },
+            {
+              "name": "WSJ: Oil futures settle lower ahead of OPEC+ policy meeting",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550"
+            },
+            {
+              "name": "Investing.com: Iraq in talks with OPEC for higher oil quota before OPEC+ meeting",
+              "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
+            },
+            {
+              "name": "Hawaii Tribune-Herald: Oil notches first weekly gain in November on supply fears",
+              "url": "https://www.hawaiitribune-herald.com/2026/11/28/nation-world-news/oil-notches-first-weekly-gain-in-november-on-supply-fears/"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "A $35 billion bookkeeping error at Citi, a week-long outage at Allstate, record outflows from bitcoin funds, a precious-metals rebound, and an election in Spain.",
+          "whatHappened": [
+            "- **Citi's $35 billion error claims jobs.** Citigroup removed at least two London managing directors who oversaw regulatory reporting after it undercounted **risk-weighted assets** (the measure regulators use to decide how much capital a bank must hold) by about **$35 billion** at a U.K. unit, roughly 20% of that unit's total, the WSJ reported. Citi injected about **$3 billion** into the unit over the summer. Reuters had reported the error could complicate Citi's effort to escape U.S. regulatory orders imposed in 2020.\n- **Allstate's outage.** The insurer's website and app were disrupted from Monday, Nov. 23, into a fifth day on Friday, leaving some customers unable to file claims, pay bills or request roadside help during holiday travel, the WSJ and other outlets reported. The WSJ said Allstate joins a growing list of companies hit by tech outages.\n- **Bitcoin funds bleed.** U.S. spot bitcoin ETFs are heading for their worst month on record, with net outflows of roughly **$5 billion or more** in November, according to tallies from several crypto data outlets. Bitcoin hovered near **$59,000** on Saturday, around its lowest levels since 2024.\n- **Gold and silver rebound.** Gold futures rose about **3.9%** Friday to roughly **$3,672** an ounce, and silver jumped sharply, as metals that had been sold to raise cash during the selloff recovered, the WSJ reported. Gold had briefly dipped below $3,500 earlier in the week.\n- **Spain votes Sunday.** Prime Minister Pedro Sánchez called an early general election for Nov. 29. Polls point to a coalition of the conservative People's Party and the far-right Vox as the most likely outcome, Reuters reported, which would bring the far right into government for the first time since Franco.\n- **A correction on Huang's schedule.** We previously described Jensen Huang's Dec. 1 appearance as testimony before the House Foreign Affairs Committee. It is a closed-door, transcribed interview before three House panels: Foreign Affairs, Intelligence, and the Select Committee on China. Nvidia's general counsel appears Dec. 2, and Huang testifies publicly before the Senate Banking Committee on Dec. 3.\n- **Credit isn't as relaxed as stocks.** High-yield bond spreads, the extra yield investors demand to lend to riskier companies, widened to **377 basis points** on Nov. 25, the widest of the month, according to ICE BofA data, even as stocks rallied."
+          ],
+          "whyItMatters": [
+            "The Citi story is about **capital**: banks must hold a cushion of their own money against possible losses, sized to how risky their assets are. Undercounting risk means holding too thin a cushion, which is why regulators care so much. Outflows from bitcoin ETFs matter because those funds were a big source of new buying when they launched in 2024; when they turn into sellers, prices lose support. And credit spreads are a useful second opinion on the stock market: when lenders demand more to lend to risky companies even as stocks rise, it suggests bond investors are less convinced the worst is over."
+          ],
+          "whatToWatch": [
+            "- **Sun, Nov. 29:** Spain's election results, and whether Spanish bonds react Monday.\n- **Dec. 1–3:** Huang's House interviews and Senate hearing.\n- Whether bitcoin ETF outflows slow as the month turns."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Citigroup's $35 billion bookkeeping snafu sparks shake-up in upper ranks",
+              "url": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9"
+            },
+            {
+              "name": "Reuters: Citi's $35 billion UK error could complicate exit from U.S. regulatory penalty box",
+              "url": "https://www.reuters.com/legal/government/citis-35-billion-uk-error-could-complicate-exit-us-regulatory-penalty-box-2026-11-23/"
+            },
+            {
+              "name": "WSJ: Allstate joins growing list of companies hit by tech outages",
+              "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488"
+            },
+            {
+              "name": "TalkMarkets: Record bitcoin ETF November outflows",
+              "url": "https://talkmarkets.com/article/record-bitcoin-etf-november-outflows-ahead-of-68-billion"
+            },
+            {
+              "name": "WSJ: Precious metals rally as AI trade revives risk appetite",
+              "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98"
+            },
+            {
+              "name": "Reuters: Spain heads to polls with far right in sight of power",
+              "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/"
+            },
+            {
+              "name": "MS NOW: Lawmakers are lining up to investigate Nvidia and question Jensen Huang",
+              "url": "https://www.ms.now/news/lawmakers-lining-up-investigate-nvidia-jensen-huang"
+            },
+            {
+              "name": "FRED: ICE BofA U.S. high yield option-adjusted spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A hepatitis B 'functional cure', a cholesterol shot's big test, and why approval isn't the finish line",
+      "stories": [
+        {
+          "headline": "China approves GSK's Hibsago, a six-month treatment that can leave hepatitis B undetectable after therapy stops",
+          "tags": [
+            "Approvals",
+            "China",
+            "Infectious disease"
+          ],
+          "takeaway": "China's drug regulator approved GSK's first-in-class hepatitis B drug in a country where about 75 million people live with the disease. It's not a cure for most patients, but for some it offers something current pills don't: the chance to stop treatment.",
+          "whatHappened": [
+            "China's **National Medical Products Administration (NMPA)** approved **Hibsago (bepirovirsen)**, GSK said on **Nov. 26**. It's approved alongside standard antiviral pills, called **nucleos(t)ide analogues (NAs)**, for adults with chronic hepatitis B who don't have liver cirrhosis, have been on NAs for at least six months, and have low levels of the virus's surface protein (**HBsAg** at or below 3,000 IU/mL). The approval came under China's Breakthrough Therapy and Priority Review programs.",
+            "The approval rests on GSK's two **B-Well** phase 3 trials. Pooled results showed a **functional cure** rate of **19%** in patients with HBsAg at or below 3,000 IU/mL and **26%** in those at or below 1,000 IU/mL, GSK said. With standard pills alone, fewer than 1% of patients reach that point after a year. The results were published in the *New England Journal of Medicine*.",
+            "Hibsago was approved earlier in the **U.S.** and **Japan**, pharmaphorum noted, but China is expected to be one of its biggest markets. According to GSK, chronic hepatitis B affects about **75 million** people there, contributed to about **450,000 deaths** in 2023, and underlies almost 85% of China's liver cancers. GSK is launching with **Chia Tai Tianqing**, a unit of Sino Biopharmaceutical that leads China's liver-disease market."
+          ],
+          "whyItMatters": [
+            "**Functional cure** has a specific meaning: the virus's DNA and its surface protein stay undetectable in the blood for at least **24 weeks after stopping all treatment**. The virus isn't fully gone, since hepatitis B hides a copy of its genetic material inside liver cells, but the immune system keeps it in check without medicine. Today's pills suppress the virus well but usually have to be taken for life, so a finite course is a real change.",
+            "Hibsago is an **antisense oligonucleotide (ASO)**: a short, synthetic strand of genetic material designed to stick to the virus's RNA messages and mark them for destruction, so the virus can't make its proteins. Lowering the surface protein may also help the immune system 'wake up' against the virus. It's a cousin of the siRNA drugs in the next story: both silence a target by intercepting RNA instead of blocking a protein.",
+            "For investors, the numbers to focus on are who qualifies and how many respond. A 19% to 26% response rate in a selected group means most patients won't be cured. Sales will depend on how many of China's tens of millions of patients get tested, meet the HBsAg cutoff, and can afford treatment, which is why GSK partnered with a local company that reaches more than 5,000 medical centers."
+          ],
+          "whatToWatch": [
+            "- China pricing and whether Hibsago gets onto the national reimbursement drug list, which sets what public insurance covers.\n- Early uptake in the U.S. and Japan.\n- Whether longer follow-up shows functional cures last for years."
+          ],
+          "sources": [
+            {
+              "name": "GSK press release: Hibsago approved in China",
+              "url": "https://www.gsk.com/en-gb/media/press-releases/hibsago-bepirovirsen-approved-in-china-as-a-first-in-class-functional-cure-for-chronic-hepatitis-b-chb/"
+            },
+            {
+              "name": "pharmaphorum: GSK picks up key Chinese approval for HBV drug Hibsago",
+              "url": "https://pharmaphorum.com/news/gsk-picks-key-chinese-approval-hbv-drug-hibsago"
+            },
+            {
+              "name": "RTTNews: Weekly biotech buzz",
+              "url": "https://www.rttnews.com/3718695/weekly-buzz-rdnt-cogt-win-fda-nod-sny-buys-insm-gsk-dwtx-hit-goals-rcus-halts-phase-3-trial.aspx"
+            }
+          ]
+        },
+        {
+          "headline": "Novartis says its twice-a-year cholesterol shot Leqvio cut heart attacks and strokes, but holds back the numbers",
+          "tags": [
+            "Trial readout",
+            "Cardiology",
+            "RNAi"
+          ],
+          "takeaway": "The ORION-4 trial met its main goal, which Novartis called the first outcomes study of an siRNA therapy in patients with atherosclerotic heart disease. Novartis raised its peak sales forecast to $5 billion, but the size of the benefit won't be public until 2027.",
+          "whatHappened": [
+            "On **Nov. 23**, Novartis said the phase 3 **ORION-4** trial of **Leqvio (inclisiran)** met its primary endpoint, showing a *statistically significant and clinically meaningful* reduction in **major adverse cardiovascular events (MACE)** when added to standard cholesterol-lowering treatment in patients with established **atherosclerotic cardiovascular disease (ASCVD)**, meaning people who have already had a heart attack, stroke or blocked arteries.",
+            "MACE in this trial combined four outcomes: death from coronary heart disease, heart attack, ischemic stroke (caused by a blockage), and urgent procedures to reopen heart arteries. Novartis did **not disclose** the hazard ratio, confidence interval or absolute risk reduction, HCPLive noted. Full results are expected in the **first half of 2027**.",
+            "Leqvio, an injection given by a health professional every six months after two starting doses, had **$1.2 billion** in sales in 2025, Fierce Pharma reported. Days before the readout, Novartis raised its forecast for Leqvio's peak annual sales from **$4 billion to $5 billion**."
+          ],
+          "whyItMatters": [
+            "Leqvio is a **small interfering RNA (siRNA)** drug. It travels to the liver and silences the gene for **PCSK9**, a protein that destroys the liver's receptors for LDL ('bad') cholesterol. With less PCSK9, the liver pulls more LDL out of the blood. Older PCSK9 drugs, the antibodies Repatha and Praluent, need shots every two to four weeks; Leqvio's twice-a-year schedule is its selling point.",
+            "Lowering LDL was enough to get Leqvio approved. But doctors and insurers want proof of the outcome patients actually care about: fewer heart attacks, strokes and deaths. That's what an **outcomes trial** like ORION-4 provides, and it can change prescribing guidelines and coverage. Without it, Leqvio was a cholesterol drug; with it, it's a heart-attack-prevention drug.",
+            "Withholding the numbers is normal for a topline announcement, since companies save details for a medical meeting or journal. But it leaves investors guessing about the most important thing: *how much* risk fell. As our Nov. 26 Biotech concept explained, a 20% relative risk reduction can mean a small absolute benefit. The commercial value depends on that size, and on how it compares with the antibodies' earlier outcome trials."
+          ],
+          "whatToWatch": [
+            "- **First half of 2027:** full ORION-4 data, especially the absolute risk reduction.\n- Label updates: Novartis will likely seek to add cardiovascular-event reduction to Leqvio's approved uses.\n- Merck's progress with its oral PCSK9 drug."
+          ],
+          "sources": [
+            {
+              "name": "Novartis press release: Leqvio reduced cardiovascular event risk in ORION-4",
+              "url": "https://www.novartis.com/news/media-releases/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-first-outcomes-study-sirna-therapy-ascvd"
+            },
+            {
+              "name": "Fierce Pharma: Novartis girds $5B Leqvio sales forecast with early look at phase 3 data",
+              "url": "https://www.fiercepharma.com/pharma/novartis-girds-5b-leqvio-sales-forecast-early-look-cardiovascular-disease-ph-3"
+            },
+            {
+              "name": "HCPLive: Inclisiran reduces cardiovascular events in ORION-4",
+              "url": "https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial"
+            },
+            {
+              "name": "BioPharm International: Novartis' inclisiran cuts cardiovascular events",
+              "url": "https://www.biopharminternational.com/view/novartis-inclisiran-orion-4-cardiovascular-outcomes-sirna"
+            }
+          ]
+        },
+        {
+          "headline": "Approved, then sold: why PolyPid's stock fell after its first FDA approval",
+          "tags": [
+            "FDA",
+            "Small caps",
+            "Commercialization"
+          ],
+          "takeaway": "PolyPid won FDA approval for an antibiotic implant that cut surgical infections by 60%, and its shares fell about 17% that day. The market is asking a commercial question the approval doesn't answer.",
+          "whatHappened": [
+            "The FDA approved **PolyPid's BACFENSSI** (doxycycline hyclate) on **Nov. 24** to reduce surgical site infections in adults, and in children weighing at least 45 kg, who are having certain colorectal surgeries. The product is placed at the surgical site when the wound is closed and releases the antibiotic there for about **30 days**.",
+            "In the phase 3 **SHIELD II** trial of **789** patients, it cut surgical site infections by **60%** compared with standard care alone: **3.8%** of patients versus **9.5%**, per RTTNews. PolyPid expects a U.S. launch in early 2027, and Europe's regulator is reviewing it under its old name, D-PLEX.",
+            "PolyPid shares fell about **17.6%** on Wednesday, Nov. 25, to **$4.57**, extending a four-day slide, Seeking Alpha reported; at one point they were down more than 20%. Seeking Alpha said the company announced the approval *without highlighting the financial implications*."
+          ],
+          "whyItMatters": [
+            "Before approval, a small biotech's stock price reflects the *chance* the drug gets approved. Once it's approved, that uncertainty disappears and the question becomes: how much will it sell, how fast, and can the company afford to launch it? Investors often 'buy the rumor, sell the news', especially when the approval was widely expected and the company hasn't laid out pricing, sales plans or funding.",
+            "Launching a drug is expensive: hiring sales reps, negotiating with hospitals and insurers, building supply. Small companies with one product often need to raise money right after approval, which means selling new shares and **diluting** existing shareholders. Investors who expect that tend to sell first.",
+            "Hospital products face an extra hurdle. Hospitals are often paid a fixed amount per surgery, so a new add-on product has to save money elsewhere, by preventing expensive infections, to be worth buying. That 'per-patient math' is what investors want to see."
+          ],
+          "bigPicture": [
+            "Other approvals this week show the range of what regulators clear. The FDA also cleared **RadNet's** AI tool **Mammo Risk**, which estimates a woman's chance of developing breast cancer over three to five years from routine 3D mammograms, supported by a study of more than 65,000 screenings. And the agency let **Neuralink** start its pivotal **LINK** study of a brain implant for people paralyzed by ALS. Devices and AI tools follow different FDA pathways than drugs, often 'clearance' rather than 'approval', with different evidence requirements."
+          ],
+          "whatToWatch": [
+            "- PolyPid's launch plan, pricing and any financing announcement.\n- The European decision on D-PLEX.\n- How quickly hospitals add BACFENSSI to their approved product lists."
+          ],
+          "sources": [
+            {
+              "name": "Seeking Alpha: PolyPid down despite FDA approval of lead asset",
+              "url": "https://seekingalpha.com/news/4676658-polypid-stock-down-despite-fda-nod-lead-drug"
+            },
+            {
+              "name": "GuruFocus: PolyPid shares drop over 20% following FDA approval",
+              "url": "https://www.gurufocus.com/news/9220810/polypid-pypd-shares-drop-over-20-following-fda-approval-announcement"
+            },
+            {
+              "name": "RTTNews: Weekly biotech buzz (PolyPid, RadNet, Neuralink)",
+              "url": "https://www.rttnews.com/3718695/weekly-buzz-rdnt-cogt-win-fda-nod-sny-buys-insm-gsk-dwtx-hit-goals-rcus-halts-phase-3-trial.aspx"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech's week in review: a $41 billion deal, a costly delay, and a stack of trial results",
+          "tags": [
+            "Weekly review",
+            "Trial readouts",
+            "M&A"
+          ],
+          "takeaway": "The week's biggest biotech stories were about buying time: Sanofi bought growth before a patent cliff, Vertex lost time to an FDA delay, and smaller companies posted early data that will shape their next fundraising.",
+          "whatHappened": [
+            "**The big stories, recapped.** Sanofi agreed early in the week to buy **Insmed** for **$175 a share**, about **$41 billion** in cash, to replace revenue before its top drug Dupixent loses patent protection; it expects to close in the first half of 2027. The FDA extended its review of **Vertex's** kidney drug povetacicept to **Feb. 28, 2027**, and Vertex shares fell about 6% Friday while rival Vera rose. **Amgen** settled a patent fight that lets it launch a copy of Bristol Myers Squibb's Opdivo in October 2028. And Europe finalized its biggest drug-law overhaul in two decades.",
+            "**PMV Pharmaceuticals** reported that its oral drug **rezatapopt** shrank tumors in **48%** of 65 ovarian cancer patients with a specific **TP53 Y220C** mutation, with responses lasting a median **10.4 months**, in the pivotal phase 2 part of its PYNNACLE study. TP53 is the most commonly mutated gene in cancer and has long been considered nearly impossible to drug.",
+            "**Dogwood Therapeutics** said its non-opioid drug **Halneuron** met its main goal in a phase 2b trial in chemotherapy-induced nerve pain: **23.3%** of patients had at least a 50% reduction in pain, versus **9.2%** on placebo. **Almirall** and **Simcere** said their eczema drug SIM0278 met its main goal in phase 2. **Moleculin** reported early, still-*blinded* results in a leukemia trial, which can't show which treatment arm did better.",
+            "On the downside, **Arcus Biosciences** stopped its phase 3 pancreatic cancer trial after an interim review found it would fail, as we reported Tuesday."
+          ],
+          "whyItMatters": [
+            "Notice how different these results are in strength. A **randomized phase 3** trial (Sanofi's Insmed drugs, Novartis' ORION-4) compares a drug against a control group in large numbers and can support approval. A **single-arm** study like PMV's has no control group; it measures response rate, which is meaningful in a cancer with few options but harder to interpret. A **blinded interim** readout like Moleculin's pools everyone together, so it can't tell you if the drug works.",
+            "A 23.3% versus 9.2% result is worth translating: about **14 more patients out of every 100** got major pain relief than on placebo. That's what doctors call the **number needed to treat**: roughly 7 patients treated for one extra success. Placebo responses are often high in pain trials, which is why a control group matters so much there."
+          ],
+          "whatToWatch": [
+            "- **From Dec. 12:** the American Society of Hematology (ASH) annual meeting in New Orleans, the next big venue for blood-cancer data.\n- PMV's plans to file for accelerated approval of rezatapopt.\n- Insmed's shareholder vote and antitrust review."
+          ],
+          "sources": [
+            {
+              "name": "RTTNews: Weekly buzz (Sanofi-Insmed, PMV, Dogwood, Almirall, Moleculin, Arcus)",
+              "url": "https://www.rttnews.com/3718695/weekly-buzz-rdnt-cogt-win-fda-nod-sny-buys-insm-gsk-dwtx-hit-goals-rcus-halts-phase-3-trial.aspx"
+            },
+            {
+              "name": "Reuters: Vertex Pharma falls after FDA extends review of kidney disease drug",
+              "url": "https://www.reuters.com/legal/litigation/vertex-pharma-falls-after-fda-extends-review-kidney-disease-drug-2026-11-27/"
+            },
+            {
+              "name": "Insmed 8-K: Sanofi press release (SEC)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126045364/ef20086426_ex99-1.htm"
+            },
+            {
+              "name": "Fierce Biotech: Arcus halts phase 3 study",
+              "url": "https://www.fiercebiotech.com/biotech/arcus-halts-phase-3-study-cd73-inhibitor-looked-destined-fail"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "The forward P/E ratio: how stocks can get cheaper while profits are forecast to grow",
+      "body": [
+        "The **price-to-earnings ratio (P/E)** answers a simple question: how many dollars are investors paying for each dollar of a company's yearly profit? Divide the share price by **earnings per share (EPS)**, the company's profit divided by its number of shares. A stock at $100 with EPS of $5 has a P/E of 20. You can do the same for a whole index: divide the S&P 500's level by the combined per-share earnings of its companies.",
+        "There are two main versions. A **trailing P/E** uses the last 12 months of actual earnings. A **forward P/E** uses analysts' estimates for the *next* 12 months. Forward P/E looks ahead, which is what investors care about, but it depends on forecasts that can be wrong. When analysts are too optimistic, a 'cheap' forward P/E can be an illusion.",
+        "Here's what makes this fall interesting. According to FactSet, between Sept. 30 and Nov. 19, analysts' estimate of S&P 500 earnings for the next 12 months **rose 4.4%**, while the index **fell 6.2%**. Price down, expected earnings up: so the forward P/E fell. FactSet put it at **17.1** as of Nov. 20, below its **5-year average of 19.8** and **10-year average of 19.1**. Analysts expect earnings to grow about **34%** in 2026 and **16%** in 2027. That's the argument behind headlines like *the AI bubble is in the headlines, not the fundamentals*.",
+        "But a P/E is only as good as its 'E'. If the AI boom slows, profit estimates could be cut, and the P/E would rise even if prices didn't move. Rising interest rates matter too: when safe Treasuries pay almost 5%, investors may reasonably accept a lower P/E for risky stocks. One way to compare is the **earnings yield**, the P/E flipped upside down (E ÷ P). It tells you what percentage of the price the company earns each year, which you can set beside a bond's yield."
+      ],
+      "example": [
+        "**Step 1: back out the earnings.** FactSet's 17.1 forward P/E used an S&P 500 price of **7,175.83**. So expected earnings per 'share' of the index ≈ 7,175.83 ÷ 17.1 ≈ **$420**.",
+        "**Step 2: update for Friday's close.** At **7,297.49**, and assuming that $420 estimate hasn't changed, the forward P/E is about 7,297.49 ÷ 420 ≈ **17.4**.",
+        "**Step 3: what would 'average' look like?** If investors paid the 5-year average of 19.8 times $420, the index would be about **8,310**; at the 10-year average of 19.1, about **8,020**. That gap is why some strategists call stocks cheap.",
+        "**Step 4: stress-test the 'E'.** Suppose analysts cut their estimate by 10%, to about **$378**. At the same 7,297.49 price, the P/E jumps to about **19.3**, right back near its long-run average. The stock didn't get more expensive; the forecast got worse.",
+        "**Step 5: compare with bonds.** The earnings yield at a P/E of 17.4 is 1 ÷ 17.4 ≈ **5.75%**. The 10-year Treasury yields **4.94%**. The difference, about **0.8 percentage point**, is a rough version of the **equity risk premium**, the extra return investors expect for owning risky stocks instead of safe bonds. A thin premium means stocks aren't as cheap relative to bonds as the P/E alone suggests. Valuation tells you how much you're paying, not when prices will turn."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Risk-adjusted NPV (rNPV): how investors price a drug that isn't approved yet",
+      "body": [
+        "A drug in development is worth something today because of the money it *might* make later. Investors put a number on that with **risk-adjusted net present value (rNPV)**. It combines two ideas: the **time value of money** (a dollar received years from now is worth less than a dollar today) and the **probability of success** (most drugs in testing never reach patients).",
+        "**Net present value (NPV)** starts by estimating a drug's future cash flows: sales, minus manufacturing, marketing and remaining development costs. Each year's cash is then **discounted** back to today using a discount rate, often around 8% to 12% for drug companies, that reflects the return investors could earn elsewhere with similar risk. A dollar arriving in five years at a 10% discount rate is worth 1 ÷ 1.1⁵ ≈ 62 cents today.",
+        "The **risk adjustment** multiplies each future cash flow by the chance that the drug survives to earn it. Industry studies suggest that only around one in ten drugs entering phase 1 is eventually approved, while a drug that has finished phase 3 and been filed with the FDA might have roughly an 85% to 90% chance, though the odds vary a lot by disease area. As a drug clears each hurdle, its probability rises and so does its rNPV. That's why biotech stocks jump on good trial results: the same future sales suddenly become more likely.",
+        "rNPV also explains why delays hurt. A delay pushes every future cash flow further out, so each is discounted more. It can also raise doubts: investors may trim their probability of approval or their sales forecast. And competitors keep selling in the meantime, which can shrink the drug's eventual market share. This week, Vertex lost roughly **$7.5 billion to $10 billion** in market value, depending on the measure, on a three-month FDA delay for its kidney drug. The worked example shows why the math of time alone can't explain a drop that big, and what else investors were pricing."
+      ],
+      "example": [
+        "These numbers are **hypothetical**, chosen to show the method, and are not estimates of Vertex's actual drug.",
+        "**Start:** imagine a drug under FDA review whose future cash flows, if approved, are worth **$20 billion** in today's money (its NPV). Investors put its approval chance at **90%**. Its rNPV ≈ 0.90 × $20 billion = **$18 billion**.",
+        "**Effect 1, time:** a three-month delay at a 10% discount rate shrinks the value of those cash flows by about 1 − 1 ÷ 1.1^0.25 ≈ **2.4%**, or about **$0.47 billion** on $20 billion. Small.",
+        "**Effect 2, doubt:** if investors cut the approval chance from 90% to **85%** because the FDA asked for more information, rNPV falls to 0.85 × $19.53 billion ≈ **$16.6 billion**. Combined with the delay, that's a drop of about **$1.4 billion**.",
+        "**Effect 3, a weaker product:** now suppose investors fear the label will require regular blood-test monitoring, making the drug less convenient and cutting expected sales by **20%**. NPV falls to about $15.6 billion, and rNPV to 0.85 × $15.6 billion ≈ **$13.3 billion**: a total drop of about **$4.7 billion** from the starting $18 billion.",
+        "**The lesson:** a short delay by itself costs relatively little. Big selloffs usually mean investors are revising the *probability* and the *size* of future sales, not just the timing. When you see a stock fall more than the calendar math suggests, ask what new doubt the market is pricing."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Sun, Nov. 29",
+      "event": "OPEC+ online meetings on 2027 output policy; Spain's general election",
+      "why": "A rollover of early-2027 targets is expected; Spain's vote could bring the far right into government."
+    },
+    {
+      "when": "Mon, Nov. 30",
+      "event": "Last trading day of November; Cyber Monday",
+      "why": "The S&P 500 needs about a 3% gain to avoid its worst November since 2008. Adobe forecast $15.1 billion in Cyber Monday online spending."
+    },
+    {
+      "when": "Tue, Dec. 1 · 10 a.m. ET",
+      "event": "ISM manufacturing index and JOLTS job openings; Huang's closed-door interviews with three House committees; Marvell earnings",
+      "why": "Factory and labor data feed the Fed's decision; Marvell is an AI-chip bellwether heading into earnings after a rough November."
+    },
+    {
+      "when": "Wed, Dec. 2",
+      "event": "Salesforce earnings; Nvidia's general counsel appears before House panels",
+      "why": "Salesforce is a test of whether AI is lifting software sales."
+    },
+    {
+      "when": "Thu, Dec. 3",
+      "event": "Jensen Huang testifies publicly before the Senate Banking Committee; Snowflake, Kroger and Dollar General earnings",
+      "why": "Huang's answers on China chip sales and governance could move Nvidia and the AI trade."
+    },
+    {
+      "when": "Fri, Dec. 4 · 8:30 a.m. ET",
+      "event": "November jobs report",
+      "why": "Economists expect about 90,000 jobs and 4.1% unemployment; a strong report could raise the odds of a January hike."
+    },
+    {
+      "when": "Dec. 8–9 · Dec. 10",
+      "event": "Fed meeting (FOMC) with new projections; November CPI",
+      "why": "A quarter-point hike to 4.00%–4.25% is about 99% priced in; the guidance for 2027 is what's uncertain."
+    },
+    {
+      "when": "From Dec. 12",
+      "event": "American Society of Hematology (ASH) annual meeting, New Orleans",
+      "why": "The year's biggest meeting for blood-cancer and blood-disorder data."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Moving average",
+      "definition": "The average closing price over a set number of past days (like 50 or 200), recalculated daily to smooth out noise and show the trend."
+    },
+    {
+      "term": "Wealth effect",
+      "definition": "The tendency of people to spend more when their assets, like stocks or homes, rise in value, and less when they fall."
+    },
+    {
+      "term": "Federal funds rate",
+      "definition": "The interest rate banks charge each other for overnight loans; the Fed sets a target range for it to steer borrowing costs across the economy."
+    },
+    {
+      "term": "Fed funds futures",
+      "definition": "Contracts that bet on the future average federal funds rate. CME's FedWatch tool converts their prices into odds of Fed moves."
+    },
+    {
+      "term": "OPEC+",
+      "definition": "The Organization of the Petroleum Exporting Countries plus allies such as Russia; it sets production quotas to influence oil prices."
+    },
+    {
+      "term": "Risk-weighted assets",
+      "definition": "A bank's assets adjusted for how risky they are; regulators use the total to decide how much capital the bank must hold."
+    },
+    {
+      "term": "Credit spread",
+      "definition": "The extra yield investors demand to lend to a company instead of the U.S. government; it widens when lenders get more worried."
+    },
+    {
+      "term": "Forward P/E",
+      "definition": "A stock's or index's price divided by analysts' estimate of earnings per share over the next 12 months."
+    },
+    {
+      "term": "Earnings yield",
+      "definition": "Earnings divided by price, the inverse of the P/E; it shows what percentage of the price a company earns per year."
+    },
+    {
+      "term": "Equity risk premium",
+      "definition": "The extra return investors expect from stocks over safe government bonds, as compensation for taking more risk."
+    },
+    {
+      "term": "Functional cure",
+      "definition": "For hepatitis B, when the virus's DNA and surface protein stay undetectable for at least 24 weeks after all treatment stops."
+    },
+    {
+      "term": "Antisense oligonucleotide (ASO)",
+      "definition": "A short synthetic strand of genetic material that binds to a specific RNA message so the cell destroys it or can't use it."
+    },
+    {
+      "term": "siRNA",
+      "definition": "Small interfering RNA: a drug type that uses the cell's own machinery to silence a specific gene, such as Leqvio silencing PCSK9."
+    },
+    {
+      "term": "MACE",
+      "definition": "Major adverse cardiovascular events: a combined trial endpoint counting outcomes like heart attacks, strokes and cardiovascular deaths."
+    },
+    {
+      "term": "Number needed to treat",
+      "definition": "How many patients must receive a treatment for one extra patient to benefit, compared with the control group."
+    },
+    {
+      "term": "rNPV",
+      "definition": "Risk-adjusted net present value: the value today of a drug's future cash flows, discounted for time and multiplied by the chance of success."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "The month vs. the week",
+      "question": "The S&P 500 rose about 5.6% this week. Why is November still on track to be its worst since 2008?",
+      "choices": [
+        "Because the weekly gain was later revised to a loss",
+        "Because the index fell so much earlier in the month that it is still about 3.7% below its Oct. 30 close",
+        "Because November 2008 was actually a gain",
+        "Because weekly gains don't count toward monthly returns"
+      ],
+      "answer": 1,
+      "explanation": "Monthly performance compares the last close of the month with the last close of the previous month. The S&P 500 is down 3.73% from 7,580.07 on Oct. 30, so even a great week left it in the red. It needs about a 3% gain Monday to beat November 2021's 0.83% loss and avoid the worst November since 2008."
+    },
+    {
+      "topic": "Relief rallies",
+      "question": "Why do markets that are deeply 'oversold' often bounce sharply, even without good news?",
+      "choices": [
+        "Because the Fed is required to buy stocks after big drops",
+        "Because companies must report earnings after a selloff",
+        "Because the VIX automatically resets every week",
+        "Because once forced and panicked sellers are exhausted, even modest buying pushes prices up quickly"
+      ],
+      "answer": 3,
+      "explanation": "Selloffs can feed on themselves through margin calls, forced selling and fear. When those sellers run out, there are few left to sell, so prices can jump on light buying. The harder test comes later, when the market has to rise on genuinely good news."
+    },
+    {
+      "topic": "Household exposure",
+      "question": "Stocks now make up more than 40% of U.S. households' financial assets. Why does that worry some economists?",
+      "choices": [
+        "Because it means households have no retirement savings",
+        "Because stock ownership raises interest rates directly",
+        "Because a falling market can cut consumer spending through the wealth effect, which can weaken profits and push stocks lower",
+        "Because it forces the Fed to buy stocks"
+      ],
+      "answer": 2,
+      "explanation": "When portfolios fall, people feel poorer and tend to spend less. Consumer spending is about two-thirds of the economy, so heavy stock exposure makes the economy more sensitive to market drops. Ed Yardeni described this as a feedback loop between stocks, spending and earnings."
+    },
+    {
+      "topic": "Bonds and stocks",
+      "question": "On Friday, stocks rallied and Treasury yields rose. What best explains both moves happening together?",
+      "choices": [
+        "Investors were less fearful, so they sold safe Treasuries to buy stocks, and a near-certain Fed hike pushed yields up",
+        "The Treasury stopped issuing bonds",
+        "Higher yields always cause stocks to rise",
+        "The Fed raised rates on Friday"
+      ],
+      "answer": 0,
+      "explanation": "When fear fades, investors move from safe assets into risky ones. Selling Treasuries lowers their prices and raises their yields. The expected Dec. 9 hike adds upward pressure, especially on short-term yields. The Fed doesn't decide until Dec. 9."
+    },
+    {
+      "topic": "Reading the 2-year yield",
+      "question": "The 2-year Treasury yields 4.69% while the Fed's target range is 3.75%–4.00%. What does that gap suggest?",
+      "choices": [
+        "The bond market expects the Fed to cut rates soon",
+        "The 2-year yield is set directly by the Fed",
+        "Inflation has fallen below 2%",
+        "The bond market expects short-term rates to rise further over the next two years"
+      ],
+      "answer": 3,
+      "explanation": "The 2-year yield roughly reflects the average short-term rate investors expect over the next two years. Being well above today's range means investors expect several more hikes. Futures agree, with high odds of a December hike and a good chance of one in January."
+    },
+    {
+      "topic": "Forward P/E",
+      "question": "Between Sept. 30 and Nov. 19, the S&P 500 fell 6.2% while forward earnings estimates rose 4.4%. What happened to the forward P/E?",
+      "choices": [
+        "It rose, because prices fell",
+        "It stayed the same, because P/E only changes once a year",
+        "It fell, because the price went down while the expected earnings went up",
+        "It can't be calculated when prices fall"
+      ],
+      "answer": 2,
+      "explanation": "P/E is price divided by earnings. A smaller numerator (price) and a larger denominator (expected earnings) both push the ratio down. FactSet put it at 17.1, below its 5- and 10-year averages. But if earnings estimates are later cut, the P/E would rise again."
+    },
+    {
+      "topic": "Earnings yield",
+      "question": "At a forward P/E of about 17.4, the S&P 500's earnings yield is about 5.75%, and the 10-year Treasury yields 4.94%. What does the small gap between them suggest?",
+      "choices": [
+        "Investors are getting only a modest extra expected return for owning risky stocks instead of safe bonds",
+        "Stocks are guaranteed to beat bonds by 0.8% a year",
+        "Bonds are riskier than stocks",
+        "The P/E ratio is wrong"
+      ],
+      "answer": 0,
+      "explanation": "The earnings yield (E ÷ P) can be compared with bond yields. The roughly 0.8-point difference is a rough measure of the equity risk premium. A thin premium means stocks may not be as cheap relative to bonds as their P/E alone suggests. Nothing about it is guaranteed."
+    },
+    {
+      "topic": "Hepatitis B functional cure",
+      "question": "What does a 'functional cure' of hepatitis B mean in GSK's Hibsago trials?",
+      "choices": [
+        "Every trace of the virus is removed from the body",
+        "Patients take the drug for life but feel better",
+        "The virus's DNA and surface protein stay undetectable for at least 24 weeks after all treatment stops",
+        "Patients no longer need a hepatitis B vaccine"
+      ],
+      "answer": 2,
+      "explanation": "Functional cure means the immune system keeps the virus in check without medicine, measured by undetectable viral DNA and surface protein for at least 24 weeks off treatment. The virus can still hide in liver cells, so it isn't a complete cure. Hibsago achieved this in 19% to 26% of selected patients, versus under 1% with standard pills."
+    },
+    {
+      "topic": "Outcomes trials",
+      "question": "Leqvio was already approved because it lowers LDL cholesterol. Why does the ORION-4 result still matter so much?",
+      "choices": [
+        "Because it proves the drug reduces heart attacks, strokes and related events, which can change guidelines and insurance coverage",
+        "Because it shows the drug no longer needs injections",
+        "Because it was the first trial of any cholesterol drug",
+        "Because it lets Novartis skip FDA review"
+      ],
+      "answer": 0,
+      "explanation": "Lowering a lab number like LDL is a surrogate. Doctors and insurers want proof of outcomes patients care about. ORION-4 showed fewer major cardiovascular events, though Novartis hasn't released how big the reduction was, which will determine how valuable the result is."
+    },
+    {
+      "topic": "rNPV and delays",
+      "question": "In the hypothetical rNPV example, a three-month delay alone cut value by only about $0.47 billion. What does that suggest about Vertex's much larger drop in market value?",
+      "choices": [
+        "The market made a math error",
+        "Delays always cost exactly 2.4% of a company's value",
+        "rNPV ignores the time value of money",
+        "Investors were also lowering their estimates of the chance of approval and of future sales, not just reacting to the timing"
+      ],
+      "answer": 3,
+      "explanation": "Discounting three extra months at about 10% a year costs only about 2.4% of a drug's value. Big selloffs usually reflect new doubt: a lower probability of approval, a less convenient label or more time for rivals. That's why the example's value fell much more once those effects were added."
+    }
+  ],
+  "footer": "Weekend edition. Stock index closes are final for Friday, Nov. 27; Treasury yields are official U.S. Treasury closing figures; Brent and WTI are settlement prices; gold is a futures settlement reported via Reuters-cited data; bitcoin is a Saturday quote. Weekly changes use the prior Friday's closes from our Nov. 22 edition. Bitcoin ETF outflow totals come from crypto data outlets that differ slightly, so we give an approximate figure. Updates: yesterday's board showed early-afternoon quotes; the VIX closed at 23.81 and Brent settled at $95.44 (−1.2%), as shown above. Correction: earlier editions described Jensen Huang's Dec. 1 appearance as testimony before the House Foreign Affairs Committee; it is a closed-door interview before three House committees. Some WSJ, Reuters and STAT articles cited are paywalled; we used their headlines, summaries and freely visible details. The rNPV example uses hypothetical numbers. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}

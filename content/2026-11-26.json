@@ -1,0 +1,455 @@
+{
+  "date": "2026-11-26",
+  "title": "A Thanksgiving breather: Europe picks its next central banker, and leverage shows its teeth",
+  "dek": "U.S. markets are closed, but futures rose and global stocks rallied after Wednesday's comeback; Europe chose Pablo Hernández de Cos to run the ECB, shoppers head into a record online weekend, a star AI hedge fund disclosed a 65% quarterly loss, and an FDA delay for Vertex handed a small rival a head start.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Happy Thanksgiving. The New York Stock Exchange, the Nasdaq and the U.S. bond market are all closed today, so there are no new closing prices to report. That makes today a good day to step back. The market board below shows **Wednesday's closes**, plus the handful of markets that kept trading through the holiday: stock futures, gold, oil and bitcoin. All of them pointed the same way, modestly up, after Wall Street's dramatic recovery from a 1,100-point Dow drop on Wednesday. Asian and European stocks rallied too.",
+    "The news that did happen fits together around one idea: **what happens when borrowed money meets a falling market.** A hedge fund run by Leopold Aschenbrenner, the former OpenAI researcher behind a widely read essay on AI's future, told investors it lost **65%** in the third quarter after borrowing to bet on AI stocks. That's the purest example of **leverage** at work, and it's today's Investing concept. Leverage also explains why last week's selloff and this week's whipsaws were so violent: when borrowers are forced to sell, prices fall faster than the news alone would justify.",
+    "Abroad, European leaders chose **Pablo Hernández de Cos**, the former head of Spain's central bank, to succeed Christine Lagarde as president of the **European Central Bank** next year. He'll take over with euro-area inflation at **4%**, its highest in more than three years. At home, the country's biggest shopping weekend begins: Adobe expects a record **$12.9 billion** of online spending on Black Friday alone, though about half of holiday spending growth reflects higher prices rather than more stuff.",
+    "In biotech, the FDA told Vertex it needs up to three more months to decide on its kidney drug povetacicept, sending Vertex down about 7% after hours and its only direct competitor, Vera Therapeutics, up about 17%. We also cover two approvals that show what strong trial data look like, including Roche's breast cancer pill (with a **correction** to our Nov. 22 edition), and a slide in Bachem, a supplier to the weight-loss drug boom. Our Biotech concept explains how to read the phrase you'll see in every trial result: *a 30% lower risk*."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Wednesday, Nov. 25, with change versus Tuesday. U.S. stock and bond markets are closed Thursday for Thanksgiving; notes show holiday trading in futures, gold, oil and bitcoin as of Thursday morning to midday ET. Approximate figures are marked with ~.",
+    "items": [
+      { "name": "S&P 500", "value": "7,182.78", "change": "−0.25%", "direction": "down", "note": "Futures +~0.7% Thursday (WSJ, MarketWatch). Roughly −5% for November so far" },
+      { "name": "Nasdaq Composite", "value": "23,585.80", "change": "−0.62%", "direction": "down", "note": "Nasdaq-100 futures +~0.65% Thursday morning" },
+      { "name": "Dow Jones", "value": "50,182.95", "change": "+164.25 (+0.33%)", "direction": "up", "note": "Recovered from a 1,100-point drop. Futures +~0.4% Thursday" },
+      { "name": "Russell 2000", "value": "2,704.06", "change": "+0.71%", "direction": "up", "note": "Small caps beat big tech for a second day" },
+      { "name": "VIX (fear gauge)", "value": "~28.3", "change": "+~7.3%", "direction": "flat", "note": "WSJ data show 28.29; CNBC reported 28.34. Above 20 signals unusual stress" },
+      { "name": "10-yr Treasury", "value": "~4.86%", "change": "−~3.5 bp", "direction": "flat", "note": "Wednesday late quote. Bond market closed Thursday; closes early (2 p.m. ET) Friday" },
+      { "name": "Gold (futures)", "value": "~$3,575/oz", "change": "+~1% Thu.", "direction": "up", "note": "WSJ: up 1% to $3,579.90 in holiday trading" },
+      { "name": "Brent crude", "value": "~$95.60/bbl", "change": "+~1% Thu.", "direction": "up", "note": "Third straight gain before Sunday's OPEC+ meeting. U.S. benchmark WTI ~$84.60" },
+      { "name": "Bitcoin", "value": "~$60,600", "change": "+~0.5% to +0.9%", "direction": "up", "note": "Crypto trades through the holiday; still near this month's lows" }
+    ],
+    "summary": [
+      "Read today's board in two layers. The first five tiles are **Wednesday's final numbers**: a small loss for the S&P 500 and Nasdaq that hides an enormous intraday swing, a gain for the Dow and small caps, and a VIX still near 28, meaning options traders expect big daily moves to continue. The last four tiles are markets that **never close for the holiday**, and their message is calm: futures, gold, oil and bitcoin all edged higher.",
+      "Don't over-read holiday futures. Trading volume is light, CME's equity futures stop at 1 p.m. ET today, and Friday's stock session ends at 1 p.m. too. In thin markets a few large orders can move prices more than usual, in either direction. The more important test comes next week, when full trading resumes alongside the November jobs report and Jensen Huang's testimony before Congress."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A quiet holiday after a loud week",
+      "stories": [
+        {
+          "headline": "Wall Street takes a holiday breather as futures rise and global markets rally",
+          "tags": ["Stocks", "Global markets", "AI"],
+          "disclosure": "This story mentions Anthropic's stock. The Daily Compound is written by Claude, an AI model made by Anthropic. We report Anthropic news the same way as any other company's and include skeptical views.",
+          "takeaway": "With U.S. exchanges closed, stock futures rose about 0.7% and markets from Tokyo to Frankfurt rallied, extending Wednesday's late comeback. It's a welcome pause, but the AI-driven volatility of the past two weeks hasn't been resolved.",
+          "whatHappened": [
+            "U.S. stock futures traded higher Thursday morning: contracts tied to the **S&P 500** rose about **0.7%**, the **Nasdaq-100** about **0.65%** and the **Dow** about **0.4%**, per the WSJ. MarketWatch put S&P 500 futures up roughly 50 points. The WSJ said sentiment was also helped by Wednesday's upward revision to third-quarter GDP, to 4.3% growth.",
+            "Overseas markets followed Wall Street's lead. In Asia, Japan's **Nikkei 225** rose **1.14%**, Hong Kong's **Hang Seng** **1.59%**, South Korea's **Kospi** **1.11%** and Australia's ASX 200 **0.82%**, while mainland China's Shanghai Composite slipped 0.2%, according to WSJ data. Investors shrugged off Washington's proposed tariffs on 14 economies. In Europe, Germany's **DAX** climbed about **1.9%** and Britain's **FTSE 100** about **1.5%**, MarketWatch reported. Copper futures in London jumped more than 3%, the WSJ said.",
+            "That relief comes after one of the wildest sessions of the year. On Wednesday the Dow fell more than **1,100 points** before closing **up 164.25** at **50,182.95**, while the S&P 500 finished **−0.25%** at **7,182.78** and the Nasdaq **−0.62%** at **23,585.80**, as we reported yesterday. Anthropic's stock rallied about 12% off its session low to close up about 1%, MarketWatch said. A WSJ headline summed up the mood: Wall Street *can't seem to find its footing* in the new AI trade.",
+            "Trading hours this week are unusual. Stock exchanges are closed Thursday. Equity and interest-rate futures traded until 1 p.m. ET Thursday, per CME Group (via MarketWatch). On Friday, stocks close at **1 p.m. ET** and bond trading ends at **2 p.m.** under a SIFMA recommendation."
+          ],
+          "whyItMatters": [
+            "**Futures** are contracts to buy or sell an index at a set price on a future date. Because they trade nearly around the clock, they're the market's best guess at where stocks will open. But a holiday guess made with light volume is a weak signal. Moves of 0.5% to 1% in futures can vanish within minutes of a real open.",
+            "The global rally matters for a different reason. Last week's selloff started in U.S. AI stocks and spread overseas, hitting chip-heavy markets like South Korea and Taiwan hardest. When Asian and European markets rise *after* a U.S. recovery, it suggests the panic is easing rather than spreading. That's the opposite of **contagion**, the pattern where losses in one market force selling in others.",
+            "Still, nothing fundamental changed overnight. Investors are still weighing three big questions: whether AI spending will earn a return, how many times the Fed will raise rates after a 3.8% PCE inflation reading, and what new tariffs will do to profits. A WSJ analysis this week, headlined *Worse Than the Dot-Com Crash*, laid out what an AI bust could mean for the wider economy. That's a scenario, not a forecast, but it shows how much is riding on a handful of companies."
+          ],
+          "bigPicture": [
+            "Traders love holiday and year-end seasonal patterns, but they are weak guides, especially in a market that has just fallen about 5% in a month. Volatility tends to cluster: big moves follow big moves until something changes the underlying story."
+          ],
+          "whatToWatch": [
+            "- **Friday's half-day session** (closes 1 p.m. ET). Thin volume can exaggerate moves.\n- **Tue, Dec. 1 and Thu, Dec. 3:** Nvidia CEO Jensen Huang appears before House and Senate committees.\n- **Fri, Dec. 4:** November jobs report, the next big input for the Fed's Dec. 8–9 decision."
+          ],
+          "sources": [
+            { "name": "WSJ: U.S. stock futures higher as AI trade steadies for Thanksgiving break", "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-higher-as-ai-trade-steadies-for-thanksgiving-break-8f712d82" },
+            { "name": "WSJ: Asian stocks rise as investors shrug off U.S. tariff plan", "url": "https://www.wsj.com/finance/asian-stocks-rise-as-investors-shrug-off-u-s-tariff-plan-f8daa85b" },
+            { "name": "MarketWatch: Futures point to Black Friday gains", "url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2" },
+            { "name": "MarketWatch: Is the stock market open on Thanksgiving?", "url": "https://www.marketwatch.com/story/is-the-stock-market-open-for-thanksgiving-the-answer-might-surprise-you-e68114d4" },
+            { "name": "WSJ: Wall Street can't seem to find its footing in the new AI trade", "url": "https://www.wsj.com/finance/stocks/wall-street-cant-seem-to-find-its-footing-in-the-chaos-of-the-new-ai-trade-b64564e0" },
+            { "name": "WSJ: Worse than the dot-com crash: what an AI bust could mean", "url": "https://www.wsj.com/economy/worse-than-the-dot-com-crash-what-an-ai-bust-could-mean-for-the-economy-2a0e5ab3" }
+          ]
+        },
+        {
+          "headline": "Europe picks Spain's Pablo Hernández de Cos to run the European Central Bank",
+          "tags": ["Central banks", "Europe", "Inflation"],
+          "takeaway": "Euro-area leaders backed the former Bank of Spain governor to succeed Christine Lagarde in February 2027. He inherits inflation running at twice the ECB's target, and investors are trying to work out whether he'll lean toward fighting inflation or protecting growth.",
+          "whatHappened": [
+            "European leaders confirmed on Thursday that **Pablo Hernández de Cos** will be the next president of the **European Central Bank (ECB)**, the central bank for the countries that use the euro. French President Emmanuel Macron announced the decision on X, France 24 reported, and Lagarde congratulated him publicly. He would be the first Spaniard to lead the ECB, CNN noted.",
+            "De Cos, 55, is a career central banker, per CNBC. He started as a researcher at the Bank of Spain in the 1990s, served as its **governor from 2018 to June 2024**, chaired the **Basel Committee on Banking Supervision**, the global body that writes bank capital rules, from 2019 to 2024, and has been general manager of the **Bank for International Settlements (BIS)**, often called the central bank for central banks, since July 2025. His only rival was **Klaas Knot**, the Dutch central bank chief.",
+            "Lagarde has said she will step down on **Feb. 7, 2027**. The appointment still goes through formal steps, including consultation with the European Parliament and the ECB's Governing Council, though neither can veto it. The euro edged slightly higher against the dollar after the news, the WSJ reported.",
+            "The timing is tricky. Euro-area inflation rose to **4%** in October, its highest in more than three years, CNBC reported, double the ECB's 2% target. Analysts quoted by CNBC described de Cos as *moderately dovish*, meaning more inclined to keep rates low, but also a pragmatist. Union Investment's Christian Kopf said his views *may well be regime-dependent* now that inflation is higher. In 2024, de Cos joked that he was neither hawk nor dove but an *owl* who follows the data."
+          ],
+          "whyItMatters": [
+            "Central bankers are described as **hawks** (prioritize fighting inflation, comfortable raising rates) or **doves** (prioritize jobs and growth, prefer lower rates). Markets care because a central bank's leader shapes expectations for years. If investors think the next ECB president will tolerate inflation, they demand higher long-term bond yields to compensate, and the euro can weaken.",
+            "The choice also matters for Americans. The Fed is expected to *raise* rates in December. If the ECB is slower to tighten, the gap between U.S. and European interest rates widens. Money tends to flow toward higher yields, which can strengthen the dollar against the euro. A stronger dollar makes U.S. exports pricier and cuts the dollar value of American companies' European sales.",
+            "His supervisory background is notable too. Running the Basel Committee means he knows bank capital rules in detail, which matters if a market shock spreads into the banking system. John Orchard of the think tank OMFIF called him a *central banker's central banker* who earned respect from typically hawkish northern Europeans, per CNBC."
+          ],
+          "bigPicture": [
+            "The ECB is younger than most people realize: it began setting rates for the euro in 1999. Its presidents have defined eras. Mario Draghi's 2012 pledge to do *whatever it takes* to save the euro calmed a debt crisis, and Lagarde steered the bank through pandemic stimulus and then the steepest rate hikes in its history. De Cos takes over in a third era, one of higher inflation, energy shocks tied to the U.S.-Iran conflict and trade tensions with Washington."
+          ],
+          "whatToWatch": [
+            "- His first public comments as president-designate on inflation and rates.\n- The European Parliament's hearing, a formality but a chance to hear his views.\n- **Feb. 7, 2027:** Lagarde's planned departure date."
+          ],
+          "sources": [
+            { "name": "CNBC: Pablo Hernández de Cos set to lead the ECB", "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html" },
+            { "name": "AP: Leaders choose Spain's former central bank head", "url": "https://apnews.com/article/ecb-eurozone-pablo-hernandez-de-cos-lagarde-d308b6cfbe6399b131255f2a678b10e4" },
+            { "name": "The Guardian: Hernández de Cos wins race to be next ECB president", "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president" },
+            { "name": "CNN: ECB set to appoint its first Spanish leader", "url": "https://www.cnn.com/2026/11/26/business/ecb-president-pablo-hernandez-de-cos-intl" },
+            { "name": "France 24: De Cos to succeed Lagarde", "url": "https://www.france24.com/en/europe/20261126-spanish-economist-de-cos-succeed-lagarde-head-ecb" },
+            { "name": "WSJ: Euro stays slightly higher after Europe picks new ECB chief", "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-risk-off-sentiment-might-weigh-13bdefa1" }
+          ]
+        },
+        {
+          "headline": "Black Friday weekend begins with record online forecasts, and a catch: half the growth is prices",
+          "tags": ["Consumer", "Retail", "Inflation"],
+          "takeaway": "Adobe expects shoppers to spend a record $12.9 billion online on Black Friday and $15.1 billion on Cyber Monday. But fewer people plan to shop in person this weekend, and forecasters say much of the growth comes from higher prices rather than more purchases.",
+          "whatHappened": [
+            "**Adobe**, which tracks transactions on U.S. retail websites, forecasts **$6.9 billion** of online spending on Thanksgiving Day (+8.5% from last year), **$12.9 billion** on Black Friday (+9.2%) and **$15.1 billion** on Cyber Monday (+6.2%), which would be the first U.S. online day above $15 billion. It expects **$47.5 billion** over the five-day Cyber Week (+7.4%) and **$275.1 billion** for Nov. 1 to Dec. 31 (+6.7%). It forecasts discounts of up to 30% and a record 63% of Thanksgiving's online spending on phones.",
+            "Early data look solid. Shoppers spent **$82.5 billion** online from Nov. 1 to Nov. 22, up **9.1%**, according to Adobe figures reported by the Deseret News. Salesforce expects **$84 billion** of U.S. online sales from Nov. 24 to Nov. 30, up 6%.",
+            "In-person shopping looks softer. The **National Retail Federation (NRF)** expects **182.7 million** people to shop over the Thanksgiving weekend, down slightly from **186.9 million** last year. It found that **82%** of holiday shoppers are taking steps to manage costs, like buying cheaper gifts or buying for fewer people.",
+            "The key caveat comes from the **Mastercard Economics Institute**. It forecasts U.S. retail sales excluding autos and gas will rise **5.5%** from Nov. 1 to Dec. 24, with online up 11% and in-store up 3.6%. But it estimates that **about half** of the spending growth reflects higher prices, driven this year by elevated energy costs and AI-related demand."
+          ],
+          "whyItMatters": [
+            "Consumer spending is roughly two-thirds of the U.S. economy, so the holiday season is a real-time check on its health. Retail stocks such as Walmart, Target and Amazon trade on these numbers, and so do bonds: strong spending keeps pressure on the Fed to raise rates.",
+            "The Mastercard caveat is the most important lesson. Sales numbers are **nominal**: measured in dollars at today's prices. What matters for living standards and for many companies' unit sales is **real** growth, after inflation. If spending rises 5.5% and roughly half of that is price increases, real growth is closer to 2.5% to 3%. Last week's PCE report showed inflation at 3.8%, so a big dollar figure can mask a shopper who is buying the same or fewer items.",
+            "The shift online also changes who wins. Online growth of 11% versus in-store growth of 3.6% favors retailers with strong e-commerce and logistics, and pressures those that depend on foot traffic. Adobe also expects traffic to retail sites referred by AI assistants to rise about 130% this season, a small but fast-growing channel."
+          ],
+          "whatToWatch": [
+            "- **Saturday–Monday:** Adobe and Salesforce publish actual Black Friday and Cyber Monday results.\n- NRF's post-weekend survey of how many people actually shopped.\n- **Mid-December:** November retail sales from the Commerce Department."
+          ],
+          "sources": [
+            { "name": "Adobe: U.S. holiday season to hit record $275.1 billion online", "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record" },
+            { "name": "NRF: 183 million consumers expected to shop Thanksgiving weekend", "url": "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend" },
+            { "name": "Mastercard Economics Institute: 2026 holiday forecast", "url": "https://www.mastercard.com/us/en/news-and-trends/stories/2026/2026-holiday-shopping-forecast.html" },
+            { "name": "Deseret News: Holiday shopping records (Adobe season-to-date data)", "url": "https://deseret.com/business/2026/11/25/holiday-shopping-records-sales-online-in-person-inflation-economy-consumer-sentiment-ai-assistance" },
+            { "name": "Forbes: Black Friday forecasts send mixed signals", "url": "https://www.forbes.com/sites/pamdanziger/2026/11/20/retailers-get-mixed-signals-ahead-of-thanksgiving-holiday-weekend/" }
+          ]
+        },
+        {
+          "headline": "An AI hedge fund lost 65% in one quarter: a lesson in what borrowed money does",
+          "tags": ["Hedge funds", "AI", "Leverage"],
+          "takeaway": "Situational Awareness, the fund run by former OpenAI researcher Leopold Aschenbrenner, told investors it lost 65% in the third quarter after its borrowing-fueled AI bets soured, even though it was still up 88.5% for the year through September.",
+          "whatHappened": [
+            "**Situational Awareness** told investors it lost **65% after fees** in the third quarter, the WSJ reported in an exclusive. The fund nearly went out of business after steep losses over the summer, and it said it has worked to learn from its mistakes. Its strategy relied on **borrowing-fueled bets on artificial intelligence**.",
+            "Remarkably, the WSJ also reported the fund was still **up 88.5% after fees** for the year through September. That means its gains in the first half of 2026 were enormous before the quarter's collapse. (Our Investing concept below works through what those two numbers imply.)",
+            "Aschenbrenner is best known for a 2024 essay series, also called *Situational Awareness*, arguing that very powerful AI was coming within years. He left OpenAI in 2024 and launched the fund to invest on that thesis.",
+            "Other big investors are adjusting too. The WSJ reported that Dan Loeb's Third Point is returning to investing in late-stage private startups after its FTX losses, saying it overhauled its process."
+          ],
+          "whyItMatters": [
+            "This is **leverage** in its rawest form. A fund that borrows to buy multiplies both gains and losses. If it controls $3 of stock for every $1 of its own money, a 20% drop in those stocks wipes out 60% of its capital. That explains how a fund can be up hugely one quarter and down 65% the next.",
+            "Leveraged funds also affect everyone else. When their losses mount, lenders demand more collateral (a **margin call**). If the fund can't pay, it must sell, often the same crowded AI stocks other funds own, pushing prices down further and triggering more margin calls. That chain reaction is one reason the AI selloff in mid-November was so fast.",
+            "There's a broader lesson about conviction. Being right about a long-term trend, even if AI proves as transformative as Aschenbrenner argues, doesn't protect you from going broke along the way if you're leveraged. Markets can move against a correct thesis long enough to force you out."
+          ],
+          "whatToWatch": [
+            "- Whether other AI-focused hedge funds disclose similar losses in year-end letters.\n- Margin debt data from FINRA, a gauge of how much investors have borrowed to buy stocks.\n- Whether redemptions (investors pulling money) force more selling in crowded AI names."
+          ],
+          "sources": [
+            { "name": "WSJ: Situational Awareness tells investors it lost 65% in third quarter", "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797" },
+            { "name": "WSJ: Dan Loeb's hedge fund returns to startup investing", "url": "https://www.wsj.com/finance/investing/dan-loebs-hedge-fund-returns-to-startup-investing-years-after-ftx-loss-46f36108" }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": ["Quick hits"],
+          "takeaway": "Oil rises before an OPEC+ meeting, gold firms, a second Nvidia relationship draws scrutiny, and Huawei is convicted in a U.S. fraud trial.",
+          "whatHappened": [
+            "- **Oil heads into OPEC+ with a three-day rally.** Brent crude traded around **$95.60** a barrel Thursday, up about 1%, after Wednesday's 3.5% jump on a Houthi attack claim against a Saudi refinery. OPEC+ ministers meet online **Sunday, Nov. 29**, and are leaning toward keeping current output quotas into early 2027, Bloomberg and Reuters reported. Iraq is disputing an audit that put its production capacity near 4.9 million barrels a day; it wants about 6 million recognized, because capacity sets future quotas. Brent is still about 19% below its Oct. 30 level of $117.64, per FinanceFeeds.\n- **Gold firms in quiet trading.** Gold futures rose **1%** to **$3,579.90** an ounce, the WSJ reported, though traders see big moves as unlikely before next week's data.\n- **Nvidia's other China-linked relationship.** The WSJ reported that **Jay Puri**, Nvidia's longtime sales chief, who recently stepped aside from running global sales, married **Cenly Chen**, an executive at server maker **Super Micro Computer**, in March after dating for years. Super Micro staff have been accused of smuggling chips into China. Nvidia didn't respond to the WSJ. Separately, a WSJ headline said officials briefed Congress that they found no evidence China orchestrated Jensen Huang's affair.\n- **Huawei convicted.** China's Huawei was convicted of fraud in a U.S. criminal trial, the WSJ's Risk & Compliance Journal reported Wednesday.\n- **Venezuela's debt is bigger than thought.** Venezuela's U.S.-backed interim government disclosed debts of **$237 billion**, the WSJ reported, a figure that underscores the challenges facing the new government.\n- **Bitcoin keeps trading.** Crypto never closes; bitcoin hovered near **$60,600**, still close to this month's lows below $60,000."
+          ],
+          "whyItMatters": [
+            "Oil is the swing factor for inflation. A barrel near $95 keeps gasoline and shipping costs high, which feeds into headline inflation and makes the Fed's job harder. OPEC+ quota decisions matter because the group controls a large share of global supply; a rollover means no new barrels, which supports prices. The Nvidia stories matter because the company's governance is now under heavy scrutiny, and investors penalize stocks when they fear surprises from leadership."
+          ],
+          "whatToWatch": [
+            "- **Sun, Nov. 29:** OPEC+ decision on quotas and capacity baselines.\n- **Dec. 1 and 3:** Congressional questions for Jensen Huang, likely including China exports."
+          ],
+          "sources": [
+            { "name": "Bloomberg: OPEC+ considers sticking with current quotas", "url": "https://www.bloomberg.com/news/articles/2026-11-26/opec-considers-sticking-with-current-quotas" },
+            { "name": "FinanceFeeds: Brent rallies into OPEC+ Sunday", "url": "https://financefeeds.com/brent-crude-oil-price-95-58-thursday-three-day-rally-before-opec-plus-sunday-bull-100-bear-91/" },
+            { "name": "WSJ: Oil mixed amid Middle East attacks, U.S. inventory build", "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-c730426d" },
+            { "name": "WSJ: Gold rises but big moves seen as unlikely", "url": "https://www.wsj.com/finance/commodities-futures/gold-edges-lower-amid-rate-hike-bets-1d4057c0" },
+            { "name": "WSJ: The other Nvidia romance with an executive at a company linked to China", "url": "https://www.wsj.com/finance/stocks/nvidia-china-executive-affair-jay-puri-cenly-chen-a42d733b" },
+            { "name": "WSJ Risk Report: Huawei convicted of fraud", "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-chinas-huawei-convicted-of-fraud-in-u-s-criminal-trial-63fc5211" },
+            { "name": "WSJ: Venezuela reveals $237 billion debt load", "url": "https://www.wsj.com/world/americas/venezuela-reveals-an-eye-popping-debt-load-of-237-billion-16bddcde" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Delays, approvals and the cost of growth",
+      "stories": [
+        {
+          "headline": "FDA delays Vertex's kidney drug by up to three months, and its small rival Vera surges",
+          "tags": ["FDA", "Kidney disease", "Competition"],
+          "takeaway": "The FDA extended its review of Vertex's povetacicept for IgA nephropathy to as late as Feb. 28, 2027. Vertex fell about 7% after hours while Vera Therapeutics, whose competing drug is already on the market, jumped about 17%.",
+          "whatHappened": [
+            "After Wednesday's close, **Vertex Pharmaceuticals** said the FDA had told it on Nov. 24 that its decision on **povetacicept** for **IgA nephropathy (IgAN)** would slip from **Nov. 30, 2026** to **no later than Feb. 28, 2027**. The FDA had sent an information request late in the review; Vertex responded, and the agency classified the response as a **major amendment**, which gives it three more months. Vertex said it is *confident in the data*, but didn't say what the FDA asked for.",
+            "IgAN is an immune disease in which antibody deposits slowly damage the kidneys' filters, and many patients eventually need dialysis. Povetacicept blocks two immune signals, **BAFF and APRIL**, that drive the B cells behind those antibodies. Vertex got the drug through its **$4.9 billion** purchase of Alpine Immune Sciences in 2024.",
+            "In after-hours trading, Vertex fell **6.95%** to about **$525** from **$564.12**, per 24/7 Wall St., a drop of roughly $10 billion in market value. **Vera Therapeutics** rose **16.7%** to **$34.43** from **$29.50**. Vera's drug **Trutakna** works the same way, won **accelerated approval** on July 7, and brought in **$10.3 million** in its first partial quarter, about half of it from pharmacies stocking up. Vera lost $93.7 million in the third quarter and had about $384 million in cash at Sept. 30. After-hours prices can change by Friday's open."
+          ],
+          "whyItMatters": [
+            "In drug launches, **time alone on the market** is valuable. Each month without a competitor lets Vera sign up prescribers, win insurance coverage and build habits that are hard to break later. That's why a three-month delay to a $143 billion company's drug moved a $2 billion company's stock by 17%.",
+            "But the delay doesn't change the core competitive threat. Povetacicept is dosed **every four weeks**, versus weekly for Trutakna. In separate late-stage trials, Trutakna cut **UPCR**, a measure of protein leaking into urine and a marker of kidney damage, by 42% versus placebo, and povetacicept by 49.8%. Because those were different trials with different patients, the numbers **can't be compared directly**; less frequent dosing is the cleaner advantage.",
+            "A major-amendment extension is usually less ominous than it sounds. Vertex's release notes the FDA generally uses this option when new information could resolve open questions *within* the current review, rather than rejecting the application. Still, it adds uncertainty, and Vertex's own risk language says approval may not come by the new date or at all."
+          ],
+          "whatToWatch": [
+            "- **Fri, Nov. 27:** whether after-hours moves hold in the shortened session.\n- **By Feb. 28, 2027:** FDA decision on povetacicept.\n- **Q2 2027:** Vera data on switching patients from weekly to monthly dosing; **mid-2027:** Vera's full-approval decision."
+          ],
+          "sources": [
+            { "name": "Vertex press release: PDUFA extension for povetacicept", "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months" },
+            { "name": "24/7 Wall St.: Vera soars after hours as FDA delays Vertex's rival drug", "url": "https://247wallst.com/investing/2026/11/26/vera-therapeutics-stock-soars-after-hours-as-the-fda-delays-vertexs-rival-kidney-drug/" },
+            { "name": "MedPath: FDA extends povetacicept review", "url": "https://trial.medpath.com/news/fda-extends-povetacicept-review-for-iga-nephropathy-to-february-28-2027-after-major-amendment" }
+          ]
+        },
+        {
+          "headline": "Two approvals worth studying: Roche's breast cancer pill moves earlier, and BridgeBio prices a rare-disease drug near $1 million",
+          "tags": ["FDA", "Oncology", "Rare disease", "Correction"],
+          "takeaway": "The FDA approved Roche's Wilserdly as the first new hormone therapy for early-stage breast cancer in more than 20 years, and BridgeBio's Welgemda for a form of limb-girdle muscular dystrophy at about $983,500 a year. Both are traditional approvals based on outcomes patients feel.",
+          "whatHappened": [
+            "On **Nov. 23**, the FDA approved **Wilserdly (giredestrant)** from Genentech, part of **Roche**, as a stand-alone pill taken after surgery for adults with **ER-positive, HER2-negative** stage I–III breast cancer at intermediate to high risk of coming back. In the **lidERA** trial of more than 4,100 patients, it cut the risk of **invasive disease recurrence or death** by **30%** versus standard hormone therapy such as tamoxifen and aromatase inhibitors (hazard ratio 0.70). At three years, about 92% of patients on Wilserdly were free of invasive cancer versus about 90% on standard therapy, BioPharma Dive reported. Overall survival data aren't mature yet.",
+            "**Correction:** Our Nov. 22 edition said Wilserdly was approved on Nov. 16 for both early-stage and advanced disease. In fact, the Nov. 16 approval covered only **advanced, ESR1-mutated** breast cancer, in combination with everolimus. The early-stage approval described here came on Nov. 23, a week before its Nov. 30 deadline, making Wilserdly the first SERD approved in both settings, per Genentech. We regret the error.",
+            "Also on Nov. 23, the FDA approved **BridgeBio's Welgemda** (BBP-418, a form of the sugar alcohol **ribitol**) for the **2I/R9** type of **limb-girdle muscular dystrophy**, a genetic disease that weakens hip and shoulder muscles. In a phase 3 trial, treated patients showed significant benefits after 12 months on a biochemical marker, a 100-meter timed walk (about **0.27 meters per second** faster than placebo) and a breathing test. BridgeBio set an annual price of **$983,500**.",
+            "Analysts are enthusiastic. Roche says Wilserdly could be its biggest product ever, with at least **9 billion Swiss francs** in potential sales; RBC estimates up to CHF 14 billion versus a consensus near CHF 9.3 billion. For Welgemda, TD Cowen sees peak sales as high as **$1.5 billion** including Europe, and Jefferies called more than $1 billion achievable. BridgeBio has identified about 500 genetically confirmed U.S. patients and estimates 2,000 to 3,000 in total."
+          ],
+          "whyItMatters": [
+            "Moving a cancer drug into **early-stage** disease is how blockbusters are made. About 225,000 U.S. women a year are diagnosed with HR-positive, HER2-negative breast cancer, and Genentech says 90% are diagnosed early, when cure is possible. Early-stage patients may take a pill for years, so the market is far larger than for advanced disease.",
+            "Both drugs won **traditional** approval, the standard path based on outcomes that directly reflect how patients feel, function or survive. Compare that with Vera's Trutakna in the story above, which got **accelerated** approval based on a lab marker (urine protein) and must still prove it protects kidney function. Traditional approvals carry less regulatory risk.",
+            "Welgemda shows rare-disease economics. With only a few thousand possible patients, the price has to be high for the drug to pay back its development cost. At $983,500 a year, roughly 1,000 patients on therapy would generate close to $1 billion in annual revenue. Whether insurers pay that, and how fast BridgeBio can find and diagnose patients, decides how quickly the forecasts come true."
+          ],
+          "whatToWatch": [
+            "- Wilserdly's overall survival data when they mature, and its launch against AstraZeneca and Lilly's competing SERDs.\n- BridgeBio's patient targets: about 100 on therapy by end of 2027 and 300 by end of 2028."
+          ],
+          "sources": [
+            { "name": "Genentech: FDA approves Wilserdly for early-stage breast cancer (Nov. 23)", "url": "https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede" },
+            { "name": "Genentech: FDA approves Wilserdly for ESR1-mutated advanced breast cancer (Nov. 16)", "url": "https://www.gene.com/media/press-releases/15144/2026-11-16/fda-approves-genentechs-wilserdly-girede" },
+            { "name": "FDA: First new hormone therapy for early-stage breast cancer in 20+ years", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years" },
+            { "name": "BioPharma Dive: FDA clears Roche's oral SERD in early-stage breast cancer", "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/" },
+            { "name": "BioPharma Dive: FDA approves BridgeBio muscular dystrophy drug", "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/" }
+          ]
+        },
+        {
+          "headline": "Bachem, a supplier to the weight-loss boom, falls 10% as growth plans disappoint",
+          "tags": ["GLP-1", "Manufacturing", "Europe"],
+          "takeaway": "Shares of the Swiss peptide maker, which supplies both Novo Nordisk and Eli Lilly, dropped about 10% after it outlined higher spending and long-term targets that analysts saw as weaker than expected.",
+          "whatHappened": [
+            "**Bachem Holding** shares fell about **10%** in European trading Thursday, cutting the stock's year-to-date gain to about **12%**, the WSJ reported. The company laid out plans to **boost spending** and new long-term targets. J.P. Morgan said the targets imply **2031 sales and earnings below consensus** expectations.",
+            "Bachem makes **peptides**, short chains of amino acids, for drug companies. Modern weight-loss and diabetes drugs such as Novo's semaglutide (Wegovy, Ozempic) and Lilly's tirzepatide (Zepbound, Mounjaro) are peptides that mimic gut hormones, which has made peptide manufacturing capacity one of the industry's bottlenecks."
+          ],
+          "whyItMatters": [
+            "Bachem is a **picks-and-shovels** play: rather than betting on which drug wins, investors own the supplier that both rivals need. That strategy has a catch. Suppliers must spend heavily on new plants (**capital expenditure**, or capex) years before revenue arrives, and if their customers build capacity in-house or demand shifts toward pills made by chemical synthesis, the payoff can shrink.",
+            "The market's reaction shows how stock prices work: they reflect expectations, not just growth. Bachem may well grow strongly through 2031, but if that growth is slower than what investors had already priced in, the stock falls. It's the same dynamic hitting AI stocks this month, where huge spending plans are being questioned even as revenue rises."
+          ],
+          "whatToWatch": [
+            "- Whether other GLP-1 suppliers and contract manufacturers revise their outlooks.\n- Novo and Lilly's next capacity announcements, and progress on oral GLP-1 pills that may need less peptide capacity."
+          ],
+          "sources": [
+            { "name": "WSJ: Lilly, Novo supplier Bachem hit by share drop after growth plans disappoint", "url": "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa" }
+          ]
+        },
+        {
+          "headline": "Regulatory roundup: the FDA chases missing trial results",
+          "tags": ["FDA", "Transparency", "Clinical trials"],
+          "takeaway": "The FDA sent noncompliance notices to two more drug developers for failing to post clinical trial results publicly, a small but telling sign of its push on transparency.",
+          "whatHappened": [
+            "The FDA issued **noncompliance letters** to **Duchesnay** and **Addex Pharma** in October for failing to submit clinical trial results to **ClinicalTrials.gov**, Fierce Biotech reported Wednesday. Federal law requires sponsors of most trials to report results, whether a study finished or was stopped early. The companies have **30 days** to comply after receiving notice, and the FDA can pursue further enforcement. Fierce counted **11** such letters to drugmakers, foundations and individual investigators since the first in 2021, including one to Mezzion Pharma.",
+            "One letter said results still hadn't been submitted *despite multiple emails* between the company and the agency, according to Fierce. A company named in the letters said it has since addressed the issues."
+          ],
+          "whyItMatters": [
+            "Failed or stopped trials are often the ones that go unreported, and that skews the scientific record: if only positive results get published, drugs look better than they are. Patients who volunteer for trials take real risks partly so that others can learn from the results, positive or negative.",
+            "For investors, ClinicalTrials.gov is one of the few free, public windows into a company's pipeline. Missing results can hide bad news. The small number of letters, 11 in five years, also shows that enforcement has been light compared with the number of overdue results that independent researchers have documented over the years."
+          ],
+          "whatToWatch": [
+            "- Whether the FDA moves from letters to fines, which the law allows but the agency has rarely used.\n- The FDA's broader actions on data integrity after its unusually blunt rejection of Capricor's Duchenne therapy, which it said was compromised by data integrity violations."
+          ],
+          "sources": [
+            { "name": "Fierce Biotech: FDA warns 2 biotechs over lack of trial reporting", "url": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting" },
+            { "name": "BioPharma Dive: FDA again turns back Capricor Duchenne cell therapy", "url": "https://www.biopharmadive.com/news/capricor-fda-duchenne-cell-therapy-deramiocel/875384/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Leverage: why borrowed money turns a bad quarter into a 65% loss",
+      "body": [
+        "**Leverage** means using borrowed money (or financial contracts that act like it) to control more assets than your own capital alone could buy. A homeowner who puts 20% down on a house is leveraged 5-to-1. Hedge funds borrow from brokers, use **margin** accounts, or trade futures and options that give large exposure for a small upfront payment.",
+        "Leverage multiplies returns in both directions. Your **gross exposure** is the value of everything you control; your **equity** is what's left after subtracting what you owe. If you control $3 of assets for every $1 of equity, you're levered 3x: a 10% gain on the assets becomes a 30% gain on your equity, but a 10% loss becomes a 30% loss. The lender gets paid back first, so all the pain lands on your slice.",
+        "Then there's the **margin call**. Lenders require you to keep a minimum cushion of equity. When losses shrink that cushion below the minimum, you must add cash or sell assets, often at the worst moment, in a falling market. Forced selling by many leveraged investors at once pushes prices down further, which triggers more margin calls. That feedback loop is why leveraged markets fall faster than unleveraged ones.",
+        "Finally, losses and gains aren't symmetric. After a 50% loss, you need a **100%** gain just to get back to even, because you're growing from a smaller base. The bigger the loss, the steeper the climb. This is why investors who survive long periods focus on avoiding catastrophic drawdowns rather than maximizing any single year's return."
+      ],
+      "example": [
+        "**Levered vs. unlevered.** Two investors each have **$100**. One buys $100 of AI stocks. The other borrows $200 and buys **$300**. The stocks fall **20%**. The first investor now has $80, a 20% loss. The second's holdings are worth $240; after repaying the $200 loan, equity is **$40**, a **60% loss**. Same stocks, same drop, three times the damage.",
+        "**The margin call.** Suppose the lender requires equity of at least **25%** of the holdings. At $240 of stock and $40 of equity, the ratio is 40 ÷ 240 ≈ **16.7%**, below the minimum. The investor must deposit cash or sell. Selling into a falling market locks in the loss and adds to the selling pressure.",
+        "**The climb back.** After a **65%** loss, $100 becomes $35. To get back to $100, you need 100 ÷ 35 − 1 ≈ **186%**. After a 20% loss you'd need only 25%.",
+        "**Reading Situational Awareness's numbers.** The WSJ reported the fund was **up 88.5%** for the year through September despite losing **65%** in the third quarter. If both figures are right, $100 at the start of the year grew to $188.50 by the end of September, and the third quarter alone multiplied it by 0.35. So at the end of June it must have been worth about 188.50 ÷ 0.35 ≈ **$539**, implying a first-half gain of roughly **+439%**. (This is our arithmetic from the two reported numbers, not a figure the fund disclosed.) Gains that big, followed by a loss that big, are what high leverage looks like."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Hazard ratios and absolute risk: what '30% lower risk' really means",
+      "body": [
+        "Trial results usually headline a **relative** number, like Wilserdly's *30% reduction in the risk of invasive disease recurrence or death*. That comes from a **hazard ratio (HR)**, which compares how often an event (recurrence, progression or death) happens in the treatment group versus the control group over time. An HR of 1.0 means no difference; below 1.0 favors the drug. Wilserdly's HR of **0.70** means that at any point during the trial, patients on the drug had about 70% of the control group's event rate: a 30% relative reduction.",
+        "The HR comes with a **95% confidence interval**, a range of plausible true values. Wilserdly's was **0.57 to 0.87**. Because the whole range is below 1.0, the benefit is statistically significant; if it had crossed 1.0, the result could be due to chance. The **p-value** (0.0014 here) is another way of expressing the same thing.",
+        "A relative reduction doesn't tell you how many patients actually benefit. For that you need the **absolute** difference: the event rate in one group minus the other. In lidERA, about 92% of patients on Wilserdly were free of invasive cancer at three years versus about 90% on standard therapy, an absolute gain of about **2 percentage points** at that time. Both numbers are true; they answer different questions. Relative risk shows how strong the drug's effect is; absolute risk shows how much it changes an individual patient's odds.",
+        "Absolute differences also depend on the time point and on how risky the population is. In early-stage cancer, most patients do well on any therapy at first, so absolute gaps start small and often widen over many years. That's why overall survival and long-term follow-up matter, and why investors watch whether curves keep separating. One more caution: you can't compare HRs or percentage reductions across **different** trials, as with the two kidney drugs above, because the patients and control groups differ."
+      ],
+      "example": [
+        "**From relative to absolute.** Imagine 1,000 patients on standard therapy, of whom **100** (10%) have a recurrence or die within three years. With an HR of 0.70, a similar group on the new drug might have roughly **70** events (7%). The relative reduction is 30%; the absolute reduction is **3 percentage points** (10% − 7%). Using lidERA's reported three-year rates (about 10% vs. 8% with an event), the absolute gap is about 2 points. (These are simplified illustrations; a hazard ratio summarizes rates over the whole trial, so it doesn't convert exactly into a single time point.)",
+        "**Number needed to treat (NNT).** NNT = 1 ÷ absolute risk reduction. With a 2-point reduction: 1 ÷ 0.02 = **50**. About 50 patients would need treatment for three years to prevent one recurrence or death in that period. With a 3-point reduction, NNT ≈ 33. Lower is better. NNT helps doctors, insurers and patients weigh benefit against cost and side effects.",
+        "**Why the market still cares.** A modest-sounding absolute gain can support huge sales when the patient population is large and treatment lasts years. With roughly 225,000 U.S. diagnoses a year in this breast cancer subtype, even a fraction of eligible patients on a daily pill for several years adds up to the multibillion-franc forecasts analysts are making."
+      ]
+    }
+  ],
+  "weekAhead": [
+    { "when": "Fri, Nov 27 · 1 p.m. ET", "event": "Shortened stock session (bonds close 2 p.m.); Black Friday", "why": "First trading after the holiday; thin volume can exaggerate moves. Retail traffic and online sales data start arriving." },
+    { "when": "Sun, Nov 29", "event": "OPEC+ ministers meet online", "why": "Expected to roll over current quotas; capacity disputes (Iraq, Kazakhstan) shape 2027 baselines and oil prices." },
+    { "when": "Mon, Nov 30", "event": "Cyber Monday; month-end", "why": "Adobe forecasts a record $15.1 billion online. Month-end rebalancing by funds can move prices after November's ~5% S&P drop." },
+    { "when": "Tue, Dec 1 · 10 a.m.", "event": "JOLTS job openings (October); Jensen Huang testifies before House Foreign Affairs", "why": "Labor demand data for the Fed, and Nvidia's governance and China exports under congressional scrutiny." },
+    { "when": "Thu, Dec 3", "event": "Jensen Huang appears before the Senate Banking Committee", "why": "Second day of testimony; any surprises could move Nvidia and the broader AI trade." },
+    { "when": "Fri, Dec 4 · 8:30 a.m.", "event": "November jobs report", "why": "October added 165,000 jobs with 4.1% unemployment; a strong report would reinforce expectations for a December rate hike." },
+    { "when": "Dec 8–9 · Dec 10", "event": "Fed meeting (FOMC) with new projections; November CPI", "why": "Markets expect a rate hike after hot PCE inflation; CPI arrives the day after the decision." },
+    { "when": "Feb 7 · Feb 28, 2027", "event": "Lagarde's planned exit from the ECB; FDA's new deadline for Vertex's povetacicept", "why": "De Cos takes over a high-inflation euro area; Vera's head start on the market ends if povetacicept is approved." }
+  ],
+  "glossary": [
+    { "term": "Futures", "definition": "Contracts to buy or sell an asset, like a stock index, at a set price on a future date. They trade nearly around the clock and signal where markets may open." },
+    { "term": "Contagion", "definition": "When losses in one market or asset spread to others, often because investors must sell what they can to cover losses elsewhere." },
+    { "term": "European Central Bank (ECB)", "definition": "The central bank that sets interest rates for the countries using the euro. It targets 2% inflation." },
+    { "term": "Hawk / dove", "definition": "A hawk prioritizes fighting inflation and favors higher rates; a dove prioritizes jobs and growth and favors lower rates." },
+    { "term": "Bank for International Settlements (BIS)", "definition": "A Basel-based institution owned by central banks that serves as a bank and research hub for them; often called the central bank for central banks." },
+    { "term": "Nominal vs. real", "definition": "Nominal figures are in today's dollars; real figures remove inflation to show changes in actual quantities or purchasing power." },
+    { "term": "Leverage", "definition": "Using borrowed money or derivatives to control more assets than your own capital, which multiplies both gains and losses." },
+    { "term": "Margin call", "definition": "A lender's demand for more cash or collateral when losses shrink a borrower's equity below a required minimum; often forces selling." },
+    { "term": "Drawdown", "definition": "The decline from an investment's peak value to a later low, usually expressed as a percentage." },
+    { "term": "OPEC+", "definition": "The Organization of the Petroleum Exporting Countries plus allies such as Russia, which coordinate oil production quotas." },
+    { "term": "PDUFA date", "definition": "The FDA's target date to decide on a drug application, set under the Prescription Drug User Fee Act." },
+    { "term": "Major amendment", "definition": "Significant new information submitted during an FDA review; the agency can extend its deadline by three months to review it." },
+    { "term": "IgA nephropathy (IgAN)", "definition": "An immune kidney disease in which IgA antibody deposits damage the kidneys' filters, sometimes leading to kidney failure." },
+    { "term": "UPCR", "definition": "Urine protein-to-creatinine ratio, a measure of protein leaking into urine; used as a marker of kidney damage in trials." },
+    { "term": "Traditional vs. accelerated approval", "definition": "Traditional approval rests on direct clinical benefit; accelerated approval rests on a surrogate marker and requires a confirmatory trial." },
+    { "term": "SERD", "definition": "Selective estrogen receptor degrader: a drug that blocks and breaks down the estrogen receptor that fuels many breast cancers." },
+    { "term": "Hazard ratio (HR)", "definition": "The ratio of event rates (such as recurrence or death) between treatment and control groups over time. Below 1.0 favors the treatment." },
+    { "term": "Absolute risk reduction / NNT", "definition": "The percentage-point difference in event rates between groups; the number needed to treat (NNT) is 1 divided by it." },
+    { "term": "Peptide", "definition": "A short chain of amino acids. GLP-1 weight-loss drugs like semaglutide and tirzepatide are peptides." },
+    { "term": "Capex", "definition": "Capital expenditure: money a company spends on long-lived assets like factories and equipment." }
+  ],
+  "quiz": [
+    {
+      "topic": "Holiday futures",
+      "question": "Why should investors be cautious about reading too much into Thursday's 0.7% rise in S&P 500 futures?",
+      "choices": [
+        "Futures can't trade on holidays, so the figure is an estimate",
+        "Holiday trading volume is light, so a few orders can move prices and the gain may not hold at the next real open",
+        "Futures always move in the opposite direction from the cash index",
+        "The S&P 500 is calculated differently on holidays"
+      ],
+      "answer": 1,
+      "explanation": "Futures do trade on Thanksgiving morning, but with few participants. In thin markets, prices can move more than usual on small orders, so holiday moves are weak signals of where stocks will trade once full volume returns."
+    },
+    {
+      "topic": "ECB leadership",
+      "question": "Who did European leaders choose to succeed Christine Lagarde as ECB president?",
+      "choices": [
+        "Klaas Knot of the Netherlands",
+        "Mario Draghi of Italy",
+        "Pablo Hernández de Cos of Spain",
+        "Christian Kopf of Germany"
+      ],
+      "answer": 2,
+      "explanation": "Pablo Hernández de Cos, former Bank of Spain governor and current BIS general manager, won the backing of euro-area leaders. Klaas Knot was his only rival. Lagarde plans to leave on Feb. 7, 2027."
+    },
+    {
+      "topic": "Rate gaps and currencies",
+      "question": "If the Fed raises rates in December while the ECB is slower to tighten, what would you generally expect to happen to the dollar versus the euro?",
+      "choices": [
+        "The dollar tends to strengthen, because money flows toward higher U.S. yields",
+        "The dollar tends to weaken, because higher rates hurt the U.S. economy",
+        "Nothing, because interest rates don't affect currencies",
+        "The euro and dollar must move together by law"
+      ],
+      "answer": 0,
+      "explanation": "Investors are drawn to higher interest rates. A wider gap in favor of U.S. rates tends to increase demand for dollar assets, which strengthens the dollar. Other forces, like growth and risk appetite, can override this."
+    },
+    {
+      "topic": "Nominal vs. real",
+      "question": "Mastercard forecasts holiday retail sales up 5.5%, with about half of the growth from higher prices. What does that imply?",
+      "choices": [
+        "Shoppers are buying about 11% more items than last year",
+        "Real (inflation-adjusted) spending growth is closer to roughly 2.5%–3%",
+        "Prices are falling, so real growth is higher than 5.5%",
+        "Online sales are shrinking"
+      ],
+      "answer": 1,
+      "explanation": "The 5.5% is a nominal figure. If roughly half of it reflects price increases, the growth in actual quantities purchased is closer to 2.5%–3%. That's why economists focus on real spending."
+    },
+    {
+      "topic": "Leverage",
+      "question": "An investor uses $100 of their own money plus a $200 loan to buy $300 of stock. The stock falls 20%. What happens to the investor's equity?",
+      "choices": [
+        "It falls 20%, to $80",
+        "It falls about 33%, to $67",
+        "It falls 60%, to $40",
+        "It is unchanged because the lender absorbs the loss"
+      ],
+      "answer": 2,
+      "explanation": "The holdings drop to $240. After repaying the $200 loan, $40 is left: a 60% loss. At 3x leverage, a 20% drop in the assets becomes a 60% drop in equity, because the lender is repaid first."
+    },
+    {
+      "topic": "Recovery math",
+      "question": "After a 65% loss, roughly what gain is needed to get back to the starting value?",
+      "choices": [
+        "65%",
+        "100%",
+        "About 186%",
+        "About 35%"
+      ],
+      "answer": 2,
+      "explanation": "$100 falls to $35. To return to $100 you need 100 ÷ 35 − 1 ≈ 186%. Losses and gains aren't symmetric, which is why avoiding large drawdowns matters so much."
+    },
+    {
+      "topic": "Competitive timing",
+      "question": "Why did Vera Therapeutics' stock jump about 17% after the FDA delayed Vertex's povetacicept?",
+      "choices": [
+        "The FDA rejected povetacicept permanently",
+        "Vera agreed to be acquired by Vertex",
+        "More time as the only drug of its kind on the market lets Vera win prescribers and insurance coverage before a monthly competitor arrives",
+        "Vera's drug was shown to be better than povetacicept in a head-to-head trial"
+      ],
+      "answer": 2,
+      "explanation": "The delay extends Vera's head start with Trutakna. The FDA didn't reject povetacicept, and there's no head-to-head trial; cross-trial comparisons of UPCR reductions aren't reliable."
+    },
+    {
+      "topic": "Approval types",
+      "question": "How does Wilserdly's and Welgemda's traditional approval differ from Trutakna's accelerated approval?",
+      "choices": [
+        "Traditional approvals are only for rare diseases",
+        "Traditional approval is based on direct clinical benefit; accelerated approval relies on a surrogate marker and requires a confirmatory trial",
+        "Accelerated approval means the drug skipped clinical trials",
+        "There is no difference; the terms are interchangeable"
+      ],
+      "answer": 1,
+      "explanation": "Wilserdly showed fewer recurrences and deaths, and Welgemda better walking and breathing. Trutakna's approval rests on reduced urine protein, a surrogate, so it must still confirm it protects kidney function."
+    },
+    {
+      "topic": "Hazard ratios",
+      "question": "A trial reports a hazard ratio of 0.70 with a 95% confidence interval of 0.57–0.87. What can you conclude?",
+      "choices": [
+        "The drug increases risk by 70%",
+        "The drug cuts the relative risk of the event by about 30%, and since the interval is entirely below 1.0, the result is statistically significant",
+        "The result is not significant because 0.70 is less than 1.0",
+        "70% of patients were cured"
+      ],
+      "answer": 1,
+      "explanation": "An HR below 1.0 favors the treatment; 0.70 means about a 30% lower event rate. The confidence interval doesn't cross 1.0, so chance is an unlikely explanation."
+    },
+    {
+      "topic": "Number needed to treat",
+      "question": "If a drug reduces the three-year risk of recurrence from 10% to 8%, what is the number needed to treat (NNT)?",
+      "choices": [
+        "2",
+        "20",
+        "50",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "The absolute risk reduction is 2 percentage points (0.02). NNT = 1 ÷ 0.02 = 50: about 50 patients treated for three years to prevent one event in that period."
+    }
+  ],
+  "footer": "Thanksgiving edition. U.S. stock and bond markets are closed today; the market board shows Wednesday's closes, with holiday trading in futures, gold, oil and bitcoin as of Thursday morning to midday ET. After-hours stock moves for Vertex and Vera may change by Friday's open. Some WSJ, Bloomberg and MarketWatch articles cited are paywalled; we used their headlines, summaries and freely visible details. Correction: our Nov. 22 edition misstated the scope of Wilserdly's Nov. 16 approval; see the Roche story above. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}

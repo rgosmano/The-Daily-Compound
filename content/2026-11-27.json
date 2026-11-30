@@ -1,0 +1,509 @@
+{
+  "date": "2026-11-27",
+  "title": "Wall Street's best week in years, with a bond market that isn't celebrating",
+  "dek": "Stocks finished a holiday week with their biggest gains since 2022 and 2025, but Treasury yields rose, a December rate hike is nearly certain, and the drug industry is busy rewriting the rules on how long a medicine stays protected from cheaper copies.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Four trading days, three very different moods, one big result. The week began with Jensen Huang's return to Nvidia and the best day for stocks since April 2025, wobbled through Tuesday and Wednesday's AI selloff, and ended Friday with a broad rally in a short, 1 p.m. session. By the close, the **Dow** had gained about **5.5%** for the week, its best since October 2022, the **S&P 500** about **5.6%**, its best since April 2025, and the **Nasdaq** about **6.7%**, its best since April. Exactly one week ago we wrote about *the week the AI trade broke*. This week, at least, it mended.",
+    "Don't read too much into that, though, and the bond market shows why. While stocks rallied Friday, the **10-year Treasury yield rose** to about **4.93%**, and futures put the odds of a Federal Reserve rate **hike** on Dec. 9 at around 99%. Rising yields mean falling bond prices, and how *much* a bond's price falls when yields rise depends on one number: **duration**. That's today's Investing concept, with a worked example using Friday's move. It also explains why higher rates pressure growth stocks: their value, like a long bond's, depends on cash that arrives far in the future.",
+    "Abroad, China's government told its state-backed investors, the so-called *national team*, to do more to support stocks, and its chip index posted its biggest one-day jump on record. At home, shoppers spent a record **$7.1 billion** online on Thanksgiving Day, according to Adobe, and a record goods trade deficit showed how much AI hardware the U.S. is importing.",
+    "In biotech, the common thread is **exclusivity**: how long a company gets to sell a drug without cheaper competition. Vertex lost about 6% as a three-month FDA delay handed more time to its rival Vera. Amgen settled a patent fight that lets it launch a copy of Bristol Myers Squibb's $11-billion-a-year cancer drug Opdivo in October 2028. And Europe finalized its biggest drug-law overhaul in two decades, trimming the standard protection for new medicines. Our Biotech concept explains **biosimilars**, the copies of biologic drugs that turn those dates into billions of dollars."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Nov. 27 (stocks closed early at 1 p.m. ET), with change versus Wednesday, Nov. 25; markets were closed Thursday for Thanksgiving. Bonds traded until 2 p.m. and oil, gold and bitcoin trade nearly around the clock, so those tiles are quotes from about 1 p.m. ET. Approximate figures are marked with ~.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.49",
+        "change": "+1.60%",
+        "direction": "up",
+        "note": "+~5.6% for the week, best since April 2025 (CNBC). Still down for November"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,129.50",
+        "change": "+2.31%",
+        "direction": "up",
+        "note": "+~6.7% for the week, its best since April (WSJ)"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,774.94",
+        "change": "+591.99 (+1.18%)",
+        "direction": "up",
+        "note": "+~5.5% for the week, best since October 2022"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "~2,750",
+        "change": "+~1.7%",
+        "direction": "up",
+        "note": "Small caps joined in; WSJ data showed 2,750.30 at the close"
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "~24",
+        "change": "−~15% vs. Wed.",
+        "direction": "flat",
+        "note": "WSJ showed 24.15, CNBC 23.81 near the close. Down about a third from 35.89 a week ago"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "~4.93%",
+        "change": "+~7 bp",
+        "direction": "flat",
+        "note": "WSJ data at 1:10 p.m. showed 4.939%; Reuters had 4.90% (+5 bp) earlier. Roughly flat for the week"
+      },
+      {
+        "name": "Gold (futures)",
+        "value": "~$3,650–3,680/oz",
+        "change": "+~3–4%",
+        "direction": "up",
+        "note": "CNBC: $3,628 (+2.6%) late morning; WSJ data: $3,680 (+4.1%) near 1 p.m. Still down ~7% in November"
+      },
+      {
+        "name": "Brent crude",
+        "value": "~$94–95/bbl",
+        "change": "−~2% Fri.",
+        "direction": "down",
+        "note": "Touched ~$98 early, then faded (Reuters, CNBC). U.S. WTI ~$83. First weekly gain in four"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$59,900",
+        "change": "−~1.4%",
+        "direction": "down",
+        "note": "Didn't join the rally; still near its lowest levels in about two years"
+      }
+    ],
+    "summary": [
+      "The board has a clear split. **Stocks** rose across the board, and the VIX, which measures how big a move options traders expect in the S&P 500 over the next 30 days, fell back to about 24 from nearly 36 a week ago. That's still above the long-run norm near 20, so traders are calmer, not calm. **Bonds** went the other way: as investors sold safe Treasuries to buy stocks, the 10-year yield climbed. And **bitcoin**, which often trades like a high-risk tech stock, slipped even as tech rallied, a reminder that crypto has its own problems right now.",
+      "Two caveats. First, Friday's session lasted only three and a half hours, and holiday volume is light, so moves can be exaggerated. Second, a great week doesn't erase a bad month: Reuters noted the Nasdaq was still down about 6% for November going into Friday, and Monday is the last trading day of the month. Gold's and silver's rebound came after a steep November slide, which is why the percentage jumps look so large."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A rally, a rate hike and record imports",
+      "stories": [
+        {
+          "headline": "Stocks close out their best week in years in a short Black Friday session",
+          "tags": ["Stocks", "AI", "Weekly review"],
+          "disclosure": "This story mentions Anthropic's stock. The Daily Compound is written by Claude, an AI model made by Anthropic. We report Anthropic news the same way as any other company's and include skeptical views.",
+          "takeaway": "A broad rally on Friday capped a week in which the Dow, S&P 500 and Nasdaq all gained more than 5%. Analysts warn that nothing fundamental has been settled, and the month as a whole is still a loss.",
+          "whatHappened": [
+            "In a session that ended at 1 p.m. ET, the **Dow** rose **591.99 points (1.18%)** to **50,774.94**, the **S&P 500** gained **1.6%** to **7,297.49** and the **Nasdaq Composite** jumped **2.31%** to **24,129.50**, according to CNBC and the WSJ. The gains were broad: in late morning, about four of every five stocks in the S&P 500 were higher, the AP reported, and MarketWatch said the bounce spread beyond technology.",
+            "Tech still led. CNBC reported that **Meta** rose more than 3%, **Amazon** about 4% on Black Friday demand, and **Broadcom** almost 4%. **Anthropic** jumped about **11%** to **$91.88**, now about 11% above its **$83** IPO price after briefly trading below it earlier this week. **Nvidia**, despite a Bloomberg report that its restricted Blackwell chips were found at a Shanghai data center tied to Chinese firm Megaspeed, ended up **0.8%** at **$150.49**.",
+            "For the week, the gains were the biggest in years. Using last Friday's closes, the S&P 500 rose about **5.6%** (best since April 2025), the Dow about **5.5%** (best since October 2022) and the Nasdaq about **6.7%** (best since April), per CNBC and the WSJ. The week's swings were wild: Nvidia jumped **31%** on Monday when Huang was reinstated, and the Nasdaq-100 traded roughly 20% below its October record at Wednesday's low, Reuters said, before recovering.",
+            "Not everyone is convinced. Scotiabank analysts said there was no clear catalyst for the turn in mood, leaving them *somewhat skeptical about the longevity* of the shift. AMP's chief economist Shane Oliver told Reuters the risk of a deeper correction in the next six months *remains high*. On the other side, Ben Fulton of WEBs Investments told CNBC that most AI fears are overblown except for worries about debt financing."
+          ],
+          "whyItMatters": [
+            "**Breadth** is the share of stocks taking part in a move, and it's one of the best checks on whether a rally is healthy. When an index rises because five giant companies rise, the gain is fragile. When 80% of stocks rise, it means buyers are spread across industries. Friday's breadth was strong, which is a good sign. But breadth on one short holiday session, with light volume, is a weak signal.",
+            "Why can stocks swing 5% in a week when nothing about the economy changed that much? Because prices reflect expectations about the future, and those expectations shifted quickly: Huang's return reduced fear of a leadership crisis at the world's most important AI company, and the panic selling of the prior week had pushed many prices below what investors thought they were worth. When sellers run out, even modest buying moves prices a lot.",
+            "Some strategists argue the market's real problem isn't AI at all but **interest rates**. CNBC noted that some analysts blame recent weakness on the prospect of Fed rate hikes. Higher rates make future profits worth less today, and that hits fast-growing tech companies hardest. That's the link to today's Investing concept on duration."
+          ],
+          "bigPicture": [
+            "Big weekly gains often happen *during* bear markets and corrections, not just at the start of bull markets, because volatility clusters in both directions. The S&P 500's best weeks of the 2008 financial crisis came in the middle of the decline. A single great week tells you sentiment has improved; it takes weeks of follow-through to tell you the trend has changed."
+          ],
+          "whatToWatch": [
+            "- **Mon, Nov. 30:** last trading day of November; month-end fund rebalancing can move prices.\n- **Tue, Dec. 1 and Thu, Dec. 3:** Jensen Huang testifies before House and Senate committees.\n- **Next week:** Amazon's re:Invent cloud conference, where Evercore ISI analysts are watching for a possible Amazon frontier AI model."
+          ],
+          "sources": [
+            { "name": "CNBC: Dow rallies nearly 600 points to close out best week since 2022", "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
+            { "name": "WSJ: Tech stocks jump as investors take a break from AI jitters", "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846" },
+            { "name": "AP: Stocks rise and keep Wall Street on track to close out an erratic week with big gains", "url": "https://apnews.com/article/stock-markets-tariffs-ai-profits-energy-c7ef10c1dbc5fa09668bd4fe0729c613" },
+            { "name": "MarketWatch: Dow clinches best week since 2022 (live coverage)", "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-thanksgiving-holiday-shortened-black-friday-trading" },
+            { "name": "Reuters: Global markets rally as end of bruising month approaches", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" },
+            { "name": "WSJ: Trump can't rescue the stock market. Here's what can.", "url": "https://www.wsj.com/finance/stocks/trump-cant-rescue-the-stock-market-heres-what-can-1b97a560" }
+          ]
+        },
+        {
+          "headline": "Bonds don't buy the cheer: yields rise as a December rate hike looks all but certain",
+          "tags": ["Bonds", "Fed", "Economy"],
+          "takeaway": "The 10-year Treasury yield rose to about 4.9% Friday as investors moved money from safe bonds into stocks. Futures imply a roughly 99% chance the Fed raises rates on Dec. 9, and the Fed's own survey says inflation isn't improving.",
+          "whatHappened": [
+            "The **10-year Treasury yield** rose about **5 basis points** to **4.90%** on Friday morning, Reuters reported, and WSJ market data showed it near **4.94%** shortly after 1 p.m. That left it roughly **flat for the week** after a sharp drop the week before. (A basis point is one-hundredth of a percentage point, so 5 bp is 0.05 points.) Bond trading closed early, at 2 p.m. ET.",
+            "Rate expectations barely moved. Futures imply about a **99% chance** the Fed will raise its benchmark rate at its **Dec. 8–9** meeting, Reuters said, though bets on a larger half-point hike have faded. That follows Wednesday's data showing October's **core PCE inflation** at **3.3%** from a year earlier and third-quarter growth revised up to a **4.3%** annual rate. The Fed's **Beige Book**, a survey of business contacts across its 12 districts published Wednesday, said businesses expect costs and prices to keep rising in the coming months, MarketWatch reported.",
+            "President Trump called the GDP revision, up from an initial 3.4%, a *record setting error* that should be investigated, suggesting the earlier, weaker number may have affected the midterm elections, CNBC reported. CNBC characterized the claim as false; revisions are a routine part of how GDP is measured as more complete data arrive.",
+            "Friday also brought a **record goods trade deficit**. The gap between what the U.S. imports and exports widened **10.7%** to **$149.5 billion** in October, Reuters reported, as imports jumped **6.1%** to a record **$365.3 billion**, driven by the AI buildout. Imports of capital goods soared **8.5%** in the month and were **80%** higher than a year earlier. Goldman Sachs trimmed its fourth-quarter growth estimate by 0.2 point to **2.2%**. Meanwhile the dollar was heading for a third monthly gain, at its highest since March 2025, Reuters said."
+          ],
+          "whyItMatters": [
+            "Bond yields and stock prices usually *both* react to fear, in opposite directions. In last week's selloff, investors fled to Treasuries, pushing their prices up and yields down. Friday reversed that: money left bonds for stocks, so bond prices fell and yields rose. That's why a good day for stocks can be a bad day for bondholders.",
+            "A Fed hike would be the opposite of what most investors expected at the start of the year. Higher short-term rates raise borrowing costs for everything from credit cards to data-center loans. As Schroders' chief economist David Rees told Reuters, if growth and inflation stay firm, markets *could soon begin pricing a more hawkish Fed*, meaning more hikes, which could restart the cycle of selling.",
+            "The trade deficit matters for GDP math. In the GDP formula, imports are *subtracted*, because they're spending on things made abroad. So when companies import billions of dollars of servers and chips, the investment shows up as a plus and the imports as a minus. That's why AI spending can look smaller in U.S. growth figures than the headlines suggest, and why Goldman cut its estimate."
+          ],
+          "whatToWatch": [
+            "- **Tue, Dec. 1:** JOLTS job openings for October.\n- **Fri, Dec. 4:** November jobs report.\n- **Dec. 8–9:** Fed decision and new projections; **Dec. 10:** November CPI inflation."
+          ],
+          "sources": [
+            { "name": "Reuters: Global markets rally as end of bruising month approaches", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" },
+            { "name": "MarketWatch: The Fed says inflation hasn't gotten any better ahead of its December vote", "url": "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33" },
+            { "name": "Reuters: US goods trade deficit deteriorates further as AI lifts imports to record", "url": "https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/" },
+            { "name": "CNBC: Trump calls for probe into third-quarter GDP revision", "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html" },
+            { "name": "WSJ: Week ahead for FX, bonds: key labor data in focus ahead of Fed decision", "url": "https://www.wsj.com/finance/investing/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision-52cad754" }
+          ]
+        },
+        {
+          "headline": "China calls in its 'national team,' and Asian chip stocks have a record day",
+          "tags": ["China", "Global markets", "Semiconductors"],
+          "takeaway": "After Chinese stocks hit their lowest level since June 2025, Beijing promised more market support, and the CSI 300 rose more than 4% while a Chinese chip index jumped about 17.5%, its biggest one-day gain ever.",
+          "whatHappened": [
+            "China's cabinet rolled out more support for its stock market on Friday, calling for a bigger role for state-backed **\"national team\"** investors, Reuters reported. A rare state-media readout of the government meeting came out during the trading day, CNBC said. The **CSI 300** index of large Chinese companies, which had hit its lowest since June 2025 a day earlier, rose about **4.2%**, its best day in more than two years.",
+            "Chip stocks led. The **CSI Semiconductor** index of 40 chip companies climbed about **17.5%** (CNBC cited 17.6% from Wind Information and 17.4% from LSEG), its biggest single-day gain on record. The STAR Market's tech-heavy index rose about 14%, led by chipmakers such as SMIC, Cambricon and memory maker CXMT.",
+            "Elsewhere in Asia, South Korea's **Kospi** rose **4.34%** and its small-cap Kosdaq **8.13%**, while Japan's **Nikkei 225** gained **2.11%**, CNBC reported. In Europe, the **Stoxx 600** was heading for a weekly gain of about 2.7%, its best since late May. Separately, China said industrial profits grew **20.1%** in October from a year earlier, with electronics makers' profits doubling over the first ten months on AI-related demand for memory chips.",
+            "November has been rough in Asia. Before Friday, monthly declines ranged from about **14%** for the Kospi to **9%** for the Nikkei, Reuters said, since chip-heavy markets were hit hardest by the AI selloff."
+          ],
+          "whyItMatters": [
+            "The **national team** is a group of state-controlled funds and financial firms that buy shares when Beijing wants to calm the market. It's a form of government intervention that most Western markets don't use directly. It can stop panics, but critics argue it distorts prices and discourages ordinary investors from judging companies on their merits, because they learn to bet on the government instead.",
+            "Why did *chip* stocks jump the most? Two forces stacked up: they had fallen furthest in the AI selloff, so they had the most room to rebound, and China has made building its own semiconductor industry a national priority, so investors expect state support to favor them. When a beaten-down sector gets a policy tailwind, the move can be violent."
+          ],
+          "whatToWatch": [
+            "- Whether China's support holds up next week or fades like past rescue rallies.\n- U.S. export-control enforcement after the Bloomberg report on Nvidia Blackwell chips in Shanghai."
+          ],
+          "sources": [
+            { "name": "Reuters: Global markets rally as end of bruising month approaches", "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" },
+            { "name": "CNBC: Markets live updates (China semiconductor index, Asia closes, Europe)", "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
+            { "name": "WSJ: Chinese shares lifted as Beijing signals more market support", "url": "https://www.wsj.com/finance/stocks/chinese-shares-lifted-as-beijing-signals-more-market-support-3a1d1468" },
+            { "name": "WSJ: Asian markets rise as AI sentiment stabilizes", "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d" }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": ["Quick hits"],
+          "disclosure": "One item mentions Anthropic, a possible competitor to an Amazon AI model. The Daily Compound is written by Claude, an AI model made by Anthropic.",
+          "takeaway": "Record online shopping on Thanksgiving, a tobacco megadeal in the works, a Saudi refinery attack and a precious-metals rebound.",
+          "whatHappened": [
+            "- **Record Thanksgiving online spending.** U.S. shoppers spent **$7.1 billion** online on Thanksgiving Day, up **10.4%** from last year and above Adobe's $6.9 billion forecast, 24/7 Wall St. reported, citing Adobe Analytics. Adobe expects **$12.9 billion** on Black Friday and **$15.1 billion** on Cyber Monday. As we noted yesterday, part of that growth reflects higher prices, not just more stuff. Amazon shares rose about 4% even as some Amazon workers planned strikes for Friday and Cyber Monday, CNBC reported.\n- **Altria eyes Imperial Brands.** Marlboro's U.S. maker **Altria** confirmed it is considering an all-cash offer for British cigarette maker **Imperial Brands** and is talking with a third party about buying part of Imperial's business. Bloomberg reported Japan Tobacco is that possible partner; Japan Tobacco said it doesn't comment on speculation. Imperial said it hasn't received an offer, and its shares rose about 13% Thursday. Under U.K. takeover rules, Altria must make a firm offer or walk away by **Dec. 24**. Altria fell nearly 2% before the open.\n- **Oil swings on Middle East attacks.** Saudi Arabia said its **Jazan refinery** was attacked, killing at least one worker, after Yemen's Houthis claimed a strike on Ras Tanura earlier in the week, CNBC reported. Brent touched about **$98** a barrel before slipping to around **$94–95**. It's set for its first weekly gain in four but is still down roughly 19% for November.\n- **Gold and silver bounce.** Silver futures jumped about **8%** to above $43 an ounce and gold about 3% by midday, CNBC said, recovering part of a steep November drop as the dollar eased from a 22-month high. The WSJ said metals that had been sold to raise cash in the selloff were recovering.\n- **Amazon's AI ambitions.** Evercore ISI analysts are watching for Amazon to unveil its own frontier AI model at next week's re:Invent conference, one that could compete with models from Anthropic and OpenAI, CNBC reported.\n- **Europe's inflation cools a bit.** Spain's inflation fell to **4.1%** in November from 4.9%, and France's to **2.9%** from 3.4%, CNBC reported. France's third-quarter GDP was revised to a 0.2% contraction, and S&P Global Ratings was due to review France's credit rating Friday."
+          ],
+          "whyItMatters": [
+            "A cash takeover offer forces a buyer to borrow or spend reserves, so investors often punish the acquirer's stock, as with Altria's premarket dip, while the target's stock jumps toward the expected offer price. Retail spending matters because consumer spending is about two-thirds of the U.S. economy, and strong holiday sales support the Fed's view that the economy is running hot. And oil remains the wild card for inflation: every attack on Gulf energy infrastructure adds a risk premium to the price of a barrel."
+          ],
+          "whatToWatch": [
+            "- **Sun, Nov. 29:** OPEC+ meets online on output policy for 2027; Spain holds a general election.\n- **Mon, Nov. 30:** Cyber Monday sales.\n- **By Dec. 24:** Altria's deadline to bid for Imperial Brands or walk away."
+          ],
+          "sources": [
+            { "name": "24/7 Wall St.: Americans set to spend a record $47.5 billion in 5 days (Adobe data)", "url": "https://247wallst.com/investing/2026/11/27/americans-are-set-to-spend-a-record-47-5-billion-in-5-days-affirm-and-klarna-could-be-the-biggest-winners/" },
+            { "name": "Altria: Response to media speculation on possible offer for Imperial Brands", "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Response-to-Media-Speculation-on-Possible-Offer-for-Imperial-Brands-plc/default.aspx" },
+            { "name": "CNBC: Markets live updates (oil, metals, Amazon, Europe)", "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
+            { "name": "WSJ: Precious metals rally as AI trade revives risk appetite", "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98" },
+            { "name": "WSJ: Oil futures mixed in shortened U.S. trading day", "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "The fight over how long a drug stays protected",
+      "stories": [
+        {
+          "headline": "Vertex shares slide about 6% as investors digest the FDA's delay, and Vera keeps its gains",
+          "tags": ["FDA", "Kidney disease", "Competition"],
+          "takeaway": "In Friday's first full trading since the FDA pushed its povetacicept decision to Feb. 28, 2027, Vertex fell roughly 6% and rival Vera Therapeutics rose about 14% to 16%. One analyst linked the delay to a citizen petition asking for safety monitoring on the drug's label.",
+          "whatHappened": [
+            "**Vertex Pharmaceuticals** shares slipped about **6%** on Friday, Reuters reported, and were among the S&P 500's worst performers early in the session, Investor's Business Daily said; at one point they were down more than 8%. As we reported yesterday, the FDA extended its review of **povetacicept** for the kidney disease **IgA nephropathy** by up to three months, to **Feb. 28, 2027**, after classifying Vertex's answer to an information request as a *major amendment*.",
+            "**Vera Therapeutics**, whose competing drug **Trutakna** is already on the market, rose about **14%** in morning trading, Reuters said; Seeking Alpha showed it up about 16% near $34. Otsuka's **Voyxact** is also approved for the disease, Reuters noted, so Vertex will be at least the third company in this class of treatments.",
+            "Analysts offered a possible reason. Leerink Partners' David Risinger said he assumes the FDA is taking extra time because of a recent **citizen petition**, a formal request anyone can file asking the FDA to act, from an unnamed party that asked for label monitoring requirements. He said he hopes any required blood monitoring would be infrequent. Citi's Geoffrey Meacham said the stock faces near-term pressure as expectations reset but doesn't see the investment case changing. Wells Fargo called the selloff a possible overreaction, per The Fly, and BMO had expected a bigger 15% to 20% drop."
+          ],
+          "whyItMatters": [
+            "A label requirement like regular blood tests can matter as much as the approval itself. Doctors and patients prefer drugs that are simple to use, and Vertex's main selling point is convenience: a shot every four weeks versus weekly for Trutakna. If povetacicept comes with frequent monitoring, some of that advantage disappears.",
+            "The market's reaction also shows how investors value time. Vertex's drop wiped out roughly **$8 billion to $10 billion** in market value on a delay of three months, more than the drug would likely earn in that period. That's because the delay raises uncertainty: investors now assign a slightly higher chance that something goes wrong, and they discount the drug's future sales by that risk."
+          ],
+          "whatToWatch": [
+            "- **By Feb. 28, 2027:** FDA decision on povetacicept, and whether the label includes monitoring.\n- **2027:** Vera's decision on full approval for Trutakna, and its data on monthly dosing."
+          ],
+          "sources": [
+            { "name": "Reuters: Vertex Pharma falls after FDA extends review of kidney disease drug", "url": "https://www.reuters.com/legal/litigation/vertex-pharma-falls-after-fda-extends-review-kidney-disease-drug-2026-11-27/" },
+            { "name": "Investor's Business Daily: Vertex plunges on FDA delay. It could have been worse.", "url": "https://www.investors.com/news/vertex-pharmaceuticals-stock-fda-delay-povetacicept/" },
+            { "name": "Seeking Alpha: Vertex falls on 'disappointing' FDA delay; Vera rises", "url": "https://seekingalpha.com/news/4677048-vertex-stock-falls-fda-delays-drug-review" },
+            { "name": "TipRanks/The Fly: Vertex selloff may be overreaction, says Wells Fargo", "url": "https://www.tipranks.com/news/the-fly/vertex-selloff-on-fda-delay-may-be-overreaction-says-wells-fargo-thefly-news" },
+            { "name": "Vertex press release: PDUFA extension for povetacicept", "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months" }
+          ]
+        },
+        {
+          "headline": "Amgen's settlement sets an October 2028 date for the first copy of Bristol Myers' Opdivo",
+          "tags": ["Biosimilars", "Patents", "Oncology"],
+          "takeaway": "Amgen and Bristol Myers Squibb settled their U.S. patent fight over Amgen's biosimilar of the cancer drug Opdivo. Amgen can launch on Oct. 1, 2028, if the FDA approves it, putting a firm date on one of the biggest patent cliffs in pharma.",
+          "whatHappened": [
+            "On **Nov. 24**, **Amgen** said it had settled U.S. patent litigation with **Bristol Myers Squibb** and its Japanese partner **Ono Pharmaceutical** over **ABP 206**, Amgen's proposed **biosimilar** to **Opdivo (nivolumab)**. Opdivo is an immunotherapy: an antibody that blocks a protein called **PD-1**, which cancer cells exploit to hide from the immune system. Under the deal, Amgen will launch ABP 206 in the U.S. on **Oct. 1, 2028**, subject to FDA approval, before patents that BMS could otherwise have asserted expire. The FDA has accepted Amgen's application, and BioSpace reported a decision is expected by the end of this year.",
+            "Analysts at BMO Capital Markets expect Opdivo to bring in **$11.6 billion** in 2028, then see revenue falling **22%** in 2029 as copies arrive and reaching **$3.7 billion** by 2031, BioSpace reported. Sandoz and the partners Intas and Xbrane are developing their own Opdivo biosimilars. Opdivo and the blood thinner Eliquis together made up about half of BMS's 2025 revenue.",
+            "The settlement is the first for the PD-1 drug class, BioSpace noted. The biggest one, Merck's **Keytruda**, the world's top-selling drug, hasn't announced a biosimilar settlement yet. BMS also said this week that its CFO David Elkins is leaving for Coca-Cola, to be replaced by Kevin Dillon. BMO read the settlement and management changes as possible preparation for a large acquisition."
+          ],
+          "whyItMatters": [
+            "Patent settlements are how most biosimilar launch dates actually get set. Litigation is expensive and uncertain for both sides: the brand risks losing its patents entirely, and the challenger risks being blocked for years. A settlement trades that risk for certainty. For investors, a fixed date turns a fuzzy risk into something they can put in a spreadsheet, which is why these deals often move stocks less than you'd expect: they reduce uncertainty more than they change the average outcome.",
+            "This is also a sequel to our Nov. 24 concept on **patent cliffs**. Big drugmakers buy companies to replace revenue before it disappears, as Sanofi did this week with its $41 billion deal for Insmed. A 68% drop in Opdivo revenue between 2028 and 2031, if BMO is right, is the kind of gap that pushes a company toward deals."
+          ],
+          "whatToWatch": [
+            "- **By end of 2026:** FDA decision on Amgen's ABP 206 application.\n- **Late 2026–2027:** BMS readouts for its blood thinner milvexian, which BMO calls make-or-break.\n- Any biosimilar settlement announcement for Merck's Keytruda."
+          ],
+          "sources": [
+            { "name": "Amgen: Amgen secures pathway for U.S. launch of biosimilar to Opdivo", "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement" },
+            { "name": "BioSpace: Opdivo biosimilar settlement sets BMS up for make-or-break moment", "url": "https://www.biospace.com/business/buckle-up-opdivo-biosimilar-settlement-sets-bms-up-for-make-or-break-moment" },
+            { "name": "Life Sciences IP Review: Opdivo biosimilar launch set for 2028", "url": "https://www.lifesciencesipreview.com/biotech/opdivo-biosimilar-launch-set-for-2028-as-amgen-resolves-lawsuit-with-bms" }
+          ]
+        },
+        {
+          "headline": "Europe finalizes its biggest drug-law overhaul in two decades, trimming protection for new medicines",
+          "tags": ["Policy", "Europe", "Exclusivity"],
+          "takeaway": "The European Parliament gave final approval to a reform that sets baseline protection for new drugs at eight years of data protection plus one year of market protection, with extensions up to 11 years, and adds a tradable reward for new antibiotics.",
+          "whatHappened": [
+            "On **Wednesday, Nov. 25**, the European Parliament gave final approval to the reform of the EU's pharmaceutical laws, a package of a regulation and a directive agreed with EU governments last year. It was formally *deemed adopted* in the plenary session. Parliament also adopted the related **Critical Medicines Act**, aimed at drug shortages, by **592 votes to 35**, with 30 abstentions.",
+            "The core change is how long a new medicine is protected from copies. New drugs get **eight years of data protection**, during which rivals can't rely on the original company's trial data, plus **one year of market protection**, during which generics and biosimilars can't be sold. That's down from two years of market protection under the old rules. Companies can earn extra time if they meet certain conditions, to a maximum of **11 years** in total. Orphan drugs for rare diseases see market exclusivity reduced from **10 years to 9**, according to PharmaSource.",
+            "To fight antibiotic resistance, a company that develops a new **priority antimicrobial** can earn a **transferable exclusivity voucher** worth one extra year of data protection, which it can use on *another* drug or sell to another company. Generic makers will also be allowed to prepare certain steps toward launch during the original drug's market protection period. Industry group EFPIA welcomed the retention of eight years of data protection but said Europe's competitiveness challenge remains, and Denmark's industry group Lif said the reform was conceived *in a different era*, before China's investment push and U.S. pricing pressure."
+          ],
+          "whyItMatters": [
+            "Exclusivity is the economic engine of drug development. A company spends a decade and often more than $1 billion to bring a drug to market, then earns most of its return during the years before copies arrive. Shortening protection lowers prices sooner for patients and health systems, but it also lowers the expected return on research, which can shift where companies invest. That's the tension in Lif's comment.",
+            "The antibiotic voucher is a clever answer to a real problem. New antibiotics are needed, but they're supposed to be used sparingly to slow resistance, so they rarely make money. A voucher lets the company capture value elsewhere: one extra year of protection on a blockbuster can be worth hundreds of millions of dollars, which can justify building the antibiotic in the first place."
+          ],
+          "whatToWatch": [
+            "- Publication in the EU's Official Journal and the dates the new rules start applying (the Parliament said application dates are in its background documents).\n- EMA's ongoing consultation on which antimicrobials will qualify for vouchers."
+          ],
+          "sources": [
+            { "name": "European Parliament: New rules for the EU's pharmaceutical sector", "url": "https://www.europarl.europa.eu/news/en/press-room/20261119IPR48970/" },
+            { "name": "European Pharmaceutical Review: Regulatory roundup, Nov. 23–27", "url": "https://www.europeanpharmaceuticalreview.com/news/the-epr-regulatory-roundup-23-27-november-2026/2137126.article" },
+            { "name": "PharmaSource: EU pharma package explained", "url": "https://pharmasource.global/content/regulation/eu-pharma-package-shortage-plans-shorter-exclusivity-and-what-changes/" },
+            { "name": "Nordic Life Science: Mixed verdict from Lif on EU pharma reform", "url": "https://nordiclifescience.org/eu-pharma-reform-clears-parliament/" },
+            { "name": "Becaris: European Parliament adopts EU pharma package", "url": "https://becarispublishing.com/digital-content/blog-post/european-parliament-adopts-eu-pharma-package-focus-turns-implementation-and-patient" },
+            { "name": "MedWatch: EU adopts long-awaited pharma package as industry warns Europe risks losing ground", "url": "https://medwatch.com/News/Pharma___Biotech/article19873670.ece" }
+          ]
+        },
+        {
+          "headline": "Regulatory and launch roundup: a Gaucher approval, a Wegovy pill for Sweden, and new labels for fast-tracked drugs",
+          "tags": ["FDA", "Approvals", "Obesity"],
+          "takeaway": "Sanofi won FDA approval for the first oral drug aimed at the brain symptoms of a rare genetic disease, Novo Nordisk set a Christmas Eve launch for its Wegovy pill in Sweden, and the FDA is putting accelerated-approval information into patient labels.",
+          "whatHappened": [
+            "- **Sanofi's Infilbray.** The FDA approved **Infilbray (venglustat)** on **Nov. 18** for the neurological symptoms of **Type 3 Gaucher disease** in adults and children weighing at least 15 kg, Sanofi said. Gaucher disease is an inherited disorder in which a fatty substance builds up in organs; in Type 3 it also affects the brain. Venglustat is a pill that reduces production of that substance and, unlike existing enzyme infusions, crosses the **blood-brain barrier**. Sanofi said a phase 3 trial showed it was statistically superior to the standard infusion, imiglucerase, on several neurological measures.\n- **Wegovy pill heads to Sweden.** Novo Nordisk will start selling its oral version of the obesity drug Wegovy in Swedish pharmacies on **Christmas Eve**, MedWatch reported, citing a Novo-commissioned survey that only 5% of untreated Swedes with obesity or overweight have been offered medication.\n- **Accelerated approval on the label.** The FDA is introducing information about **accelerated approval** into patient labeling, European Pharmaceutical Review reported, so patients can see when a drug was approved on an early marker and still has to confirm its benefit. Vera's Trutakna, in the Vertex story above, is one such drug."
+          ],
+          "whyItMatters": [
+            "The brain is protected by a tight barrier that keeps most large molecules, including enzyme therapies, out. That's why existing Gaucher treatments help the body but not the brain. A small-molecule pill that crosses the barrier addresses a need no other drug meets, which is the kind of advantage that supports a high rare-disease price.",
+            "The labeling change matters for how patients and doctors weigh risk. An accelerated approval is based on a **surrogate endpoint**, a lab measure expected to predict real benefit, and confirmatory trials sometimes fail. Putting that on the label makes the uncertainty visible."
+          ],
+          "whatToWatch": [
+            "- **Dec. 24:** Wegovy pill launch in Sweden, an early test of demand for oral GLP-1 drugs in Europe.\n- Sanofi's Infilbray launch pricing and uptake."
+          ],
+          "sources": [
+            { "name": "TipRanks: Sanofi announces U.S. Infilbray and EU VaxRabeo approvals", "url": "https://www.tipranks.com/news/company-announcements/sanofi-announces-u-s-infilbray-and-eu-vaxrabeo-approvals" },
+            { "name": "MedWatch: Novo Nordisk to launch Wegovy pill in Swedish pharmacies on Christmas Eve", "url": "https://medwatch.com/News/Pharma___Biotech/article19876300.ece" },
+            { "name": "European Pharmaceutical Review: Regulatory roundup, Nov. 23–27", "url": "https://www.europeanpharmaceuticalreview.com/news/the-epr-regulatory-roundup-23-27-november-2026/2137126.article" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Duration: why some bonds fall much more than others when yields rise",
+      "body": [
+        "A bond is a loan you make to a borrower, such as the U.S. government, in return for fixed interest payments (the **coupon**) and your money back at the end (the **maturity**). Once a bond is issued, its payments never change. So when market interest rates rise, an old bond paying the old, lower rate becomes less attractive, and its price has to fall until its effective return, its **yield**, matches what new bonds pay. That's why bond prices and yields always move in opposite directions.",
+        "But not all bonds fall by the same amount. **Duration** measures how sensitive a bond's price is to a change in yields. The handy rule: **% change in price ≈ −duration × change in yield**. A bond with a duration of 8 loses about 8% of its value if yields rise 1 percentage point, and gains about 8% if they fall 1 point.",
+        "What makes duration bigger? Two things. **Longer maturity**: the further away your money comes back, the more a change in rates matters, because the change compounds over more years. And **lower coupons**: if most of your payment arrives at the end rather than along the way, you're more exposed. A 30-year bond has roughly twice the duration of a 10-year bond, and a 2-year note has very little.",
+        "Duration is the reason bond funds lost so much money in 2022, when the Fed raised rates fast: long-term bond funds with durations near 15 to 20 lost far more than short-term funds. The same logic applies to stocks. A fast-growing tech company whose profits are mostly expected years from now behaves like a long-duration asset: when rates rise, the present value of those far-off profits shrinks the most. That's why Fed hike fears hit growth stocks hardest."
+      ],
+      "example": [
+        "Say you own **$10,000** of a newly issued 10-year Treasury note paying a 4.9% coupon, so it trades at face value. Its duration is about **7.8**.",
+        "On Friday, the 10-year yield rose about **7 basis points** (0.07 percentage point). Price change ≈ −7.8 × 0.07% ≈ **−0.55%**, so your note is worth about **$9,945**, a loss of about **$55** in one morning.",
+        "Compare a **2-year note** (duration about 1.9): −1.9 × 0.07% ≈ −0.13%, a loss of only about **$13** on $10,000. A **30-year bond** with duration near 15.5 would lose about −15.5 × 0.07% ≈ **−1.1%**, roughly **$110**.",
+        "Now a bigger move. If the 10-year yield rose a full **1 percentage point**, to 5.9%, the rule predicts a loss of about 7.8%. The exact calculation gives about **7.5%**, or **$750**. The rule slightly overstates the loss for big moves because of **convexity**: as yields rise, a bond's price falls at a slowing rate. For small moves like Friday's, duration alone is accurate enough.",
+        "The takeaway: if you think rates will keep rising, short-duration bonds protect you; if you think rates will fall, long-duration bonds gain the most. Neither is a sure bet, which is why many investors hold a mix."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Biosimilars: why copies of biologic drugs take longer, cost more and still erase billions",
+      "body": [
+        "Most medicines fall into two families. **Small-molecule drugs**, like aspirin or most pills, are simple chemicals that can be copied exactly. A copy is called a **generic**, and when generics arrive, the brand usually loses most of its sales within a year. **Biologics**, like Opdivo, Keytruda or insulin, are large proteins made by living cells. They're so complex that no one can make an identical copy. Instead, competitors make a **biosimilar**: a version shown to be *highly similar* to the original with no meaningful difference in safety or effectiveness.",
+        "Because biosimilars are harder to make, they take years and often $100 million or more to develop, compared with a few million dollars for a typical generic. That means fewer competitors and smaller discounts, so biologic sales usually erode more gradually than a pill's. Doctors and insurers also have to be persuaded to switch, especially for cancer drugs given in clinics.",
+        "Two clocks decide when a biosimilar can launch. The first is **regulatory exclusivity**, protection the law grants regardless of patents. In the U.S., a new biologic gets **12 years** from its first approval before a biosimilar can be approved. In the EU, under the reform approved this week, new drugs generally get eight years of data protection plus one year of market protection, extendable to 11. The second clock is **patents**, which can cover the molecule, how it's made and how it's used, and which often run past exclusivity. Opdivo was first approved in the U.S. in December 2014, so its 12-year period runs out around the end of 2026; after that, patents are what stand in the way.",
+        "In practice, most launch dates are set by **settlements** like Amgen's with BMS. The brand agrees not to sue after a certain date, and the challenger agrees to wait. Regulators watch these deals closely, because a settlement that delays competition in exchange for a payment to the challenger can violate antitrust law."
+      ],
+      "example": [
+        "Use BMO's forecast for Opdivo from the Amgen story: **$11.6 billion** in 2028, a **22%** drop in 2029, and **$3.7 billion** by 2031.",
+        "First-year loss: 22% of $11.6 billion is about **$2.6 billion**, leaving roughly **$9.0 billion** in 2029. Total decline by 2031: ($11.6 − $3.7) ÷ $11.6 ≈ **68%** in three years.",
+        "Now compare a hypothetical pill with the same $11.6 billion in sales. Generic pills often take **80% to 90%** of the brand's volume within the first year. An 85% first-year loss would leave only about **$1.7 billion**, versus about $9 billion for Opdivo under BMO's forecast. That gap is the biosimilar difference: slower erosion, but still a steep decline over a few years.",
+        "Why the settlement date matters: if the launch had been one year later, BMS would keep roughly the $2.6 billion first-year loss, plus the later-year differences, in its pocket. That's why companies fight so hard over patents, and why a single date can be worth billions of dollars."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Sun, Nov. 29",
+      "event": "OPEC+ online meeting; Spain's general election",
+      "why": "OPEC+ is expected to discuss output policy for 2027 with Brent near $95. Spain's vote comes as its inflation cools to 4.1%."
+    },
+    {
+      "when": "Mon, Nov. 30",
+      "event": "Cyber Monday; last trading day of November",
+      "why": "Adobe forecasts a record $15.1 billion online. Month-end rebalancing can move prices after a volatile month."
+    },
+    {
+      "when": "Tue, Dec. 1 · 10 a.m.",
+      "event": "JOLTS job openings (October); Jensen Huang testifies before the House Foreign Affairs Committee",
+      "why": "A read on labor demand before the Fed meets, and congressional questions on Nvidia's China exports after this week's Blackwell report."
+    },
+    {
+      "when": "Next week",
+      "event": "Amazon Web Services' re:Invent conference",
+      "why": "Analysts are watching for an Amazon frontier AI model and updates on its Trainium chips and AI profitability."
+    },
+    {
+      "when": "Thu, Dec. 3",
+      "event": "Jensen Huang appears before the Senate Banking Committee",
+      "why": "Second day of testimony; surprises could move Nvidia and the AI trade again."
+    },
+    {
+      "when": "Fri, Dec. 4 · 8:30 a.m.",
+      "event": "November jobs report",
+      "why": "The last big labor-market reading before the Fed decision; a strong report would cement a hike."
+    },
+    {
+      "when": "Dec. 8–9 · Dec. 10",
+      "event": "Fed meeting (FOMC) with new projections; November CPI",
+      "why": "Futures price a ~99% chance of a rate hike. The new projections will show how many more hikes officials expect."
+    },
+    {
+      "when": "By Dec. 24 · By end of 2026",
+      "event": "Altria's U.K. takeover deadline for Imperial Brands; FDA decision on Amgen's Opdivo biosimilar",
+      "why": "Altria must bid or walk away. An approval for ABP 206 would lock in the Oct. 2028 launch path."
+    }
+  ],
+  "glossary": [
+    { "term": "Breadth", "definition": "How many stocks take part in a market move. A rally where most stocks rise is considered healthier than one driven by a few giants." },
+    { "term": "Basis point (bp)", "definition": "One-hundredth of a percentage point. A yield moving from 4.86% to 4.93% has risen 7 basis points." },
+    { "term": "Duration", "definition": "A measure of how much a bond's price changes when interest rates change. Price change ≈ −duration × change in yield." },
+    { "term": "Convexity", "definition": "The curve in the price-yield relationship that makes duration slightly overstate losses (and understate gains) for large rate moves." },
+    { "term": "Coupon", "definition": "The fixed interest payment a bond makes, usually stated as an annual percentage of its face value." },
+    { "term": "Beige Book", "definition": "A Federal Reserve report, published eight times a year, summarizing what businesses across its 12 districts say about economic conditions." },
+    { "term": "Goods trade deficit", "definition": "The amount by which a country's imports of physical goods exceed its exports. Imports are subtracted when calculating GDP." },
+    { "term": "National team", "definition": "China's group of state-backed funds and financial firms that buy stocks to support the market when Beijing wants to calm a selloff." },
+    { "term": "VIX", "definition": "An index of the S&P 500 move that options traders expect over the next 30 days, often called Wall Street's fear gauge. Readings above 20 signal elevated stress." },
+    { "term": "Citizen petition", "definition": "A formal request that anyone, including a competitor, can file asking the FDA to take or refrain from an action, such as adding safety requirements to a drug's label." },
+    { "term": "Major amendment", "definition": "A substantial addition to a pending drug application that lets the FDA extend its review deadline, usually by three months." },
+    { "term": "Biologic", "definition": "A large, complex medicine made in living cells, such as an antibody. Examples include Opdivo and Keytruda." },
+    { "term": "Biosimilar", "definition": "A version of a biologic shown to be highly similar to the original, with no meaningful difference in safety or effectiveness. The biologic counterpart of a generic." },
+    { "term": "PD-1 inhibitor", "definition": "An immunotherapy antibody that blocks PD-1, a protein tumors exploit to switch off immune cells, helping the immune system attack cancer." },
+    { "term": "Regulatory data protection", "definition": "A period after approval during which competitors can't rely on the original company's clinical trial data to win approval for a copy." },
+    { "term": "Market protection", "definition": "In the EU, a further period during which approved generics or biosimilars still can't be sold." },
+    { "term": "Transferable exclusivity voucher", "definition": "An EU reward for developing a priority antibiotic: one extra year of data protection that can be used on another drug or sold to another company." },
+    { "term": "Blood-brain barrier", "definition": "A tight layer of cells that keeps most large molecules in the blood from entering the brain, which limits many drugs." }
+  ],
+  "quiz": [
+    {
+      "topic": "Weekly market move",
+      "question": "Which description of the week ended Nov. 27 is correct?",
+      "choices": [
+        "The S&P 500 rose about 1.6% for the week, its best since 2008",
+        "The Dow had its best week since October 2022, and the S&P 500 its best since April 2025",
+        "The Nasdaq fell for the week while the Dow rose",
+        "All three indexes finished November with gains"
+      ],
+      "answer": 1,
+      "explanation": "The Dow gained about 5.5% (best since October 2022), the S&P 500 about 5.6% (best since April 2025) and the Nasdaq about 6.7%. The 1.6% figure was the S&P 500's gain on Friday alone, and November as a whole was still a losing month going into its last day."
+    },
+    {
+      "topic": "Breadth",
+      "question": "Why did analysts point to Friday's breadth, with about four of five S&P 500 stocks rising?",
+      "choices": [
+        "Because breadth measures how much trading volume there was",
+        "Because a rally spread across many stocks is sturdier than one driven by a few giants",
+        "Because breadth guarantees the rally will continue next week",
+        "Because breadth only matters on half-day sessions"
+      ],
+      "answer": 1,
+      "explanation": "Breadth tells you how many stocks are taking part. Broad participation suggests buying across industries, which is healthier than a rally carried by a handful of huge companies. It doesn't guarantee anything, especially on a light-volume holiday session."
+    },
+    {
+      "topic": "Bonds and stocks",
+      "question": "On Friday stocks rallied while the 10-year Treasury yield rose. What best explains that combination?",
+      "choices": [
+        "Investors sold safe Treasuries to buy stocks, pushing bond prices down and yields up",
+        "The Fed cut rates during the session",
+        "Rising yields always cause stocks to rise",
+        "Treasury yields and prices move in the same direction"
+      ],
+      "answer": 0,
+      "explanation": "In last week's selloff, money fled into Treasuries. Friday reversed that flow. Selling bonds lowers their prices, and because bond prices and yields move in opposite directions, yields rose. The Fed didn't act; markets expect a hike, not a cut."
+    },
+    {
+      "topic": "Duration math",
+      "question": "A bond fund has a duration of 6. If yields rise by 0.5 percentage point, roughly how much does its value change?",
+      "choices": ["+3%", "−0.5%", "−3%", "−6%"],
+      "answer": 2,
+      "explanation": "Use the rule: price change ≈ −duration × change in yield = −6 × 0.5% = −3%. A rise in yields lowers bond prices, and a higher duration means a bigger loss."
+    },
+    {
+      "topic": "Duration and stocks",
+      "question": "Why do fast-growing tech stocks tend to fall more than other stocks when interest rates are expected to rise?",
+      "choices": [
+        "Tech companies pay higher dividends than other companies",
+        "Higher rates directly raise tech companies' taxes",
+        "Much of their value depends on profits far in the future, which lose the most present value when rates rise, like a long-duration bond",
+        "Tech stocks have shorter duration than bonds"
+      ],
+      "answer": 2,
+      "explanation": "Discounting future cash at a higher rate shrinks distant cash flows the most. A company whose profits are mostly expected years from now behaves like a long-duration bond, so it's the most sensitive to rate expectations."
+    },
+    {
+      "topic": "Trade deficit and GDP",
+      "question": "October's record goods trade deficit was driven by AI-related imports. Why did Goldman Sachs trim its fourth-quarter GDP estimate?",
+      "choices": [
+        "Imports are subtracted in the GDP calculation, so a surge in imports weighs on measured growth",
+        "Imports are added to GDP, so the forecast should have risen",
+        "The trade deficit raises interest rates automatically",
+        "GDP only counts exports"
+      ],
+      "answer": 0,
+      "explanation": "GDP counts spending on goods made in the U.S. Imported servers and chips show up as investment spending, but the import is subtracted, so a jump in imports drags on measured growth. Goldman cut its estimate by 0.2 point to 2.2%."
+    },
+    {
+      "topic": "Vertex",
+      "question": "According to Leerink's David Risinger, what might explain the FDA's extra time to review Vertex's povetacicept?",
+      "choices": [
+        "A failed phase 3 trial",
+        "A citizen petition asking for label monitoring requirements",
+        "A manufacturing plant shutdown",
+        "A government shutdown at the FDA"
+      ],
+      "answer": 1,
+      "explanation": "Risinger said he assumes the FDA is scrutinizing data after a citizen petition from an unnamed party requested monitoring requirements on the label. That matters because frequent blood tests could undercut the drug's convenience advantage over Vera's Trutakna."
+    },
+    {
+      "topic": "Biosimilars",
+      "question": "Why do biologic drugs like Opdivo usually lose sales more slowly than pills when copies arrive?",
+      "choices": [
+        "Biosimilars are banned in the U.S.",
+        "Biologics have no patents",
+        "Biosimilars are harder and costlier to develop, so there are fewer competitors and smaller discounts, and doctors must be persuaded to switch",
+        "Biosimilars must be sold at a higher price than the brand"
+      ],
+      "answer": 2,
+      "explanation": "A biologic can't be copied exactly, so biosimilars take years and often $100 million or more to develop. Fewer rivals and smaller discounts mean slower erosion than for generic pills, but BMO still expects Opdivo revenue to fall about 68% between 2028 and 2031."
+    },
+    {
+      "topic": "EU pharma reform",
+      "question": "Under the EU reform approved Nov. 25, what is the baseline regulatory protection for a new medicine?",
+      "choices": [
+        "Eight years of data protection plus one year of market protection, extendable to a maximum of 11 years",
+        "Twelve years of exclusivity, the same as for U.S. biologics",
+        "Twenty years from the patent filing date",
+        "Ten years of market protection with no extensions"
+      ],
+      "answer": 0,
+      "explanation": "The reform keeps eight years of data protection but cuts market protection to one year from two, with conditional extensions up to 11 years total. The 12-year figure is the U.S. rule for biologics; 20 years is the standard patent term, which is separate."
+    },
+    {
+      "topic": "Antibiotic vouchers",
+      "question": "What problem is the EU's transferable exclusivity voucher designed to solve?",
+      "choices": [
+        "Drug shortages caused by factory problems",
+        "New antibiotics rarely make money because they're used sparingly, so the voucher lets developers earn value on another drug or by selling it",
+        "Biosimilars being too expensive",
+        "Slow FDA reviews"
+      ],
+      "answer": 1,
+      "explanation": "To slow resistance, new antibiotics are held in reserve, which limits sales. The voucher grants one extra year of data protection that can be applied to a different, more profitable drug, or sold to another company, making antibiotic research worth the investment."
+    }
+  ],
+  "footer": "Black Friday edition. U.S. stocks closed at 1 p.m. ET and bonds at 2 p.m.; Treasury, VIX, gold, oil and bitcoin figures on the board are quotes from around 1 p.m. ET and may differ slightly from final settlements. Sources reported slightly different VIX and gold figures, so we show ranges. Vertex's and Vera's moves are as reported during the session; final closing changes weren't available at publication. Some WSJ, MarketWatch, Bloomberg and MedWatch articles cited are paywalled; we used their headlines, summaries and freely visible details. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}

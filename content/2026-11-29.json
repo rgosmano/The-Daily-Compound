@@ -1,0 +1,727 @@
+{
+  "date": "2026-11-29",
+  "title": "Sunday's tests: OPEC+ stalls, Spain swings right, and a Trump-linked stablecoin slips",
+  "dek": "OPEC+ kept oil output flat but couldn't settle its fight over who can pump how much, Spain's conservatives won the most votes but need the far right to govern, a stablecoin briefly broke its $1 promise, shoppers set an online Black Friday record, and in biotech, investors are learning that biology is harder than code.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Welcome to the Sunday edition. U.S. markets were closed, but the weekend was busy. Three things happened that matter for Monday, the last trading day of November. **OPEC+** met online and left its oil production targets unchanged for early 2027, but it couldn't agree on how to measure how much each member is *able* to produce, so the hard decisions moved to June. **Spain** voted in a snap election, and exit polls showed the conservative People's Party (PP) winning the most votes but needing the far-right **Vox** party to reach a majority. And in crypto, **World Liberty Financial**, the Trump family's flagship crypto venture, saw its WLFI token lose more than half its value in a day while its **USD1** stablecoin briefly fell to 94 cents. A stablecoin is supposed to be worth exactly $1.",
+    "Here's what ties these together: each one is a test of a promise. OPEC+ promises to manage supply, but members are fighting over their quotas. Spain's next government will promise voters and bond investors very different things. And a stablecoin promises a dollar that you can always get back. When a promise looks shaky, prices move to reflect the doubt. That's also the lens for our **Investing concept**: how the Federal Reserve actually *makes* a rate hike happen. Futures put the odds of a quarter-point hike on Dec. 9 near 99%. But the Fed doesn't set your mortgage rate or your savings yield. It sets a target and uses a few tools to steer one overnight rate into that range. Everything else follows from there.",
+    "Shoppers, meanwhile, kept spending. Adobe says Americans spent a record **$13.1 billion** online on Black Friday, up **11.1%** from last year and above its own forecast. Cyber Monday is expected to be bigger still. As we noted on Thursday, part of that growth is higher prices rather than more stuff, so the headline number flatters the real picture.",
+    "In biotech, the theme is evidence. The WSJ's Heard on the Street column argues that biology is beating the investors pouring billions into AI-designed drugs. No AI-designed drug has yet won FDA approval, even as Alphabet's Isomorphic Labs raised **$5 billion** this month. Europe's drug regulator published a study of **1.6 million** patients showing that obesity has overtaken diabetes as a main reason people start GLP-1 drugs. And December's FDA calendar is filling up. Our **Biotech concept** looks at **real-world evidence**: what you can learn from patient records and external comparisons, and why it can't simply replace a randomized trial."
+  ],
+  "marketPulse": {
+    "asOf": "Final closing levels from Friday, Nov. 27 (stocks closed early at 1 p.m. ET; bonds at 2 p.m.), with change versus Wednesday, Nov. 25. Markets were closed for the weekend, so these are unchanged from Saturday's board. Treasury yields are official U.S. Treasury closing figures. Bitcoin, which trades around the clock, is a Sunday quote. Approximate figures are marked with ~.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.49",
+        "change": "+1.60%",
+        "direction": "up",
+        "note": "+~5.6% for the week; still −3.73% for November going into Monday, the month's last trading day"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,129.50",
+        "change": "+2.31%",
+        "direction": "up",
+        "note": "+~6.7% for the week, its best since April; −5.14% for November"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,774.94",
+        "change": "+591.99 (+1.18%)",
+        "direction": "up",
+        "note": "+~5.5% for the week, best since October 2022; −1.92% for November"
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "23.81",
+        "change": "−11.2%",
+        "direction": "flat",
+        "note": "Down ~34% in a week but still above 20, a level that signals unusual stress"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.94%",
+        "change": "+9 bp",
+        "direction": "flat",
+        "note": "Up from 4.85% Wednesday; rising yields mean falling bond prices"
+      },
+      {
+        "name": "2-yr Treasury",
+        "value": "4.69%",
+        "change": "+8 bp",
+        "direction": "flat",
+        "note": "The maturity most tied to expected Fed moves; it already sits above the Fed's 3.75%–4.00% range"
+      },
+      {
+        "name": "Gold (Feb. futures)",
+        "value": "~$3,670/oz",
+        "change": "+~3.9%",
+        "direction": "up",
+        "note": "Reuters-cited settlement data: $3,671.90; still down for November"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$95.44/bbl",
+        "change": "−1.2%",
+        "direction": "down",
+        "note": "+3.1% for the week. U.S. WTI: $83.08. OPEC+ left output targets unchanged Sunday"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$58,500–59,500",
+        "change": "−~1% vs. Sat.",
+        "direction": "down",
+        "note": "Crypto.news had $59,486 early Sunday; CoinDesk later showed ~$58,458. Down ~27% over 30 days"
+      }
+    ],
+    "summary": [
+      "Nothing on this board has changed since Friday except bitcoin, so use today to think about **what Monday has to do**. The S&P 500 is down 3.73% for November. To finish the month flat it needs a gain of about 3.9% (1 ÷ 0.9627 ≈ 1.039), and to avoid its worst November since 2008 it needs roughly 3%, according to 24/7 Wall St. One-day gains that large are rare, so the more likely story is that November goes into the books as a bad month that ended with a sharp rebound.",
+      "The two Treasury tiles tell you why the Fed matters so much right now. The **2-year yield at 4.69%** is well above the Fed's current **3.75%–4.00%** target range. That's the bond market saying it expects the Fed to keep raising rates: an investor won't lock money up for two years at 4.69% if they think overnight rates will soon fall. Our Investing concept explains the plumbing behind that range. And watch **bitcoin**, which slipped below $59,000 on Sunday after the World Liberty turmoil and a record month of withdrawals from bitcoin funds."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A weekend of tests: oil's referee, Spain's voters, crypto's dollar promise and the holiday shopper",
+      "stories": [
+        {
+          "headline": "OPEC+ keeps oil output flat, but its fight over who can pump how much drags into 2027",
+          "tags": [
+            "Oil",
+            "OPEC+",
+            "Commodities"
+          ],
+          "takeaway": "OPEC+ left its production targets unchanged for the first quarter of 2027, as expected. But it failed to settle a dispute over a first-ever review of members' production capacity, pushing the decisions that shape next year's quotas to June.",
+          "whatHappened": [
+            "**OPEC+**, the alliance of the Organization of the Petroleum Exporting Countries and partners such as Russia, held a series of online meetings on **Sunday, Nov. 29**. As delegates had told Reuters on Friday, the group agreed to keep its output targets for the **first three months of 2027** unchanged, CNBC and Reuters reported.",
+            "The bigger agenda item stalled. OPEC+ had commissioned its **first-ever assessment of each member's maximum production capacity**, meant to set fairer quotas for 2027. Reuters reported that the group failed to agree on key issues after **Iraq held up the capacity assessment**. Iraq and Kazakhstan have both said the figures they were given are too low, CNBC reported. According to The National, the review has been extended to the **end of March**, with the findings to be discussed at the group's next ministerial meeting in **June**. Bloomberg's headline summed it up: OPEC+ delayed decisions on both output and capacity.",
+            "A separate layer of **2 million barrels a day** of cuts agreed in 2022 stays in place through the end of the year, The National reported. The group's statement voiced concern about attacks on energy infrastructure and said shipping and insurance costs are running at *unprecedented levels of more than one third of the commodity value*.",
+            "The production numbers show how far reality has drifted from the targets. By The National's tally, crude output rose by **2.04 million barrels a day** in October to **41.23 million**, still about 97% of February's level, before the U.S.-Iran war began on Feb. 28. Saudi Arabia pumped about **9.19 million** barrels a day by outside estimates, well below its target of roughly **10.5 million**, though the kingdom told the group it pumped 10.56 million. Iraq produced **4.49 million**, slightly *above* its target of about 4.43 million.",
+            "Brent crude settled at **$95.44** on Friday and U.S. benchmark WTI at **$83.08**. Rystad Energy, cited by CNBC, expects a global surplus of about **5 million barrels a day** next year, roughly 5% of world demand, even if Gulf supplies only partly recover."
+          ],
+          "whyItMatters": [
+            "Think of OPEC+ as a club that tries to control the price of oil by limiting how much each member pumps. Every member is tempted to cheat: if everyone else holds back and you pump extra, you sell more barrels at a high price. Quotas only work if members accept them as fair, and that's why the capacity review matters. A country whose quota is based on a low capacity estimate feels shortchanged. Iraq has warned it might leave OPEC if its quota isn't raised.",
+            "Today's market has two opposite pressures. In the short run, war damage and shipping risk keep oil expensive: insurance and freight costs alone add up to more than a third of the value of a cargo, according to the group. In the longer run, forecasters like Rystad see a large **surplus** once Gulf supply returns, while U.S. producers keep gaining market share. A divided OPEC+ is less able to defend prices when that surplus arrives.",
+            "For the Fed, oil is part of the inflation picture. Brent near $95 keeps gasoline and transportation costs high at a time when the Fed is about to raise rates to fight inflation of about 3.8%. Sunday's outcome changes little in the near term, which is why markets expected it."
+          ],
+          "bigPicture": [
+            "OPEC+ spent much of 2025 and 2026 *raising* output: The National notes the group finished unwinding **1.65 million barrels a day** of voluntary 2023 cuts in September. Capacity fights are an old story in OPEC. Quotas are a share of a shrinking or growing pie, and the baseline sets everyone's share for years, so members fight hardest over the baseline."
+          ],
+          "whatToWatch": [
+            "- **Monday:** how Brent and WTI trade when futures reopen Sunday evening.\n- **End of March:** the extended deadline for the capacity review.\n- **June:** the next OPEC+ ministerial meeting, where 2027 baselines could finally be set.\n- Any move by Iraq or Kazakhstan to pump beyond their targets, a sign of fraying discipline."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+              "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+            },
+            {
+              "name": "CNBC: OPEC+ set to keep oil output unchanged as Iran war persists",
+              "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+            },
+            {
+              "name": "The National: OPEC+ set to hold output steady as capacity audit row delays 2027 quotas",
+              "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+            },
+            {
+              "name": "Bloomberg: OPEC+ delays decisions on output, capacity at key meeting",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-continue-consultations-to-decide-output-levels"
+            }
+          ]
+        },
+        {
+          "headline": "Spain's conservatives win the most votes but need the far right to govern, exit polls show",
+          "tags": [
+            "Europe",
+            "Politics",
+            "Bonds"
+          ],
+          "takeaway": "Exit polls from Spain's snap election showed the People's Party finishing first with about 32% of the vote and the far-right Vox roughly 16%, putting the two parties together near or above the 176 seats needed for a majority. Official results were only starting to arrive as this edition went to press.",
+          "whatHappened": [
+            "Spaniards voted on **Sunday, Nov. 29**, in an early general election called by Socialist Prime Minister **Pedro Sánchez** after parliament rejected his government's decrees on Spain's housing crisis, CNN and the BBC reported. Sánchez has led Spain for eight years.",
+            "An exit poll for public broadcaster RTVE estimated the conservative **People's Party (PP)**, led by **Alberto Núñez Feijóo**, at **32.2%** of the vote, Sánchez's **Socialists (PSOE)** at **28.8%**, **Vox** at **16.2%** and the hard-left Broad Front at under 6%, CNN reported. A separate RTVE survey based on about 19,500 interviews projected **131 to 136 seats** for the PP and **44 to 48** for Vox, a combined **175 to 184** in the 350-seat lower house, where **176** is a majority. The Socialists were projected at **119 to 124** seats. Other polls released at the close varied: a Sigma Dos poll for RTVE and regional broadcasters reportedly gave the PP **129 to 134** seats, while SocioMétrica, for the newspaper El Español, projected **137** for the PP and **53** for Vox, or about **190** combined, Demócrata reported. All of them put the right near or above a majority.",
+            "Turnout was unusually high. CNN reported that turnout two hours before polls closed was the highest since Spain's return to democracy nearly 50 years ago, and Reuters cited interior ministry data showing **68%** at 6 p.m. local time. Sánchez had said turnout of 75% or more would favor the left.",
+            "Vox won **33 seats** in 2023. If it joins a PP-led government, it would be the first time a far-right party has held power in Spain since the Franco dictatorship, CNN and the BBC noted. **Note:** these are exit-poll and survey projections. Official results were expected from about 3 p.m. ET Sunday and weren't available when we finished this edition, so the final seat count may differ."
+          ],
+          "whyItMatters": [
+            "Spain is the **fourth-largest economy** in the European Union, the BBC noted, so investors care who runs it. The place to watch is the bond market. Investors track the **spread** between Spain's 10-year government bond yield and Germany's, which is the eurozone's benchmark safe asset. A wider spread means investors want more extra yield to lend to Spain, usually because they see more risk. Coalition talks that drag on, or a government that promises big tax cuts without saying how it will pay for them, could widen the spread. A stable majority with a clear budget plan could narrow it.",
+            "Banks are a second channel. Reuters published a chart showing that Spanish bank stocks have outperformed their European peers. A change in government could change how banks are taxed and regulated, and those stocks will react first.",
+            "Markets usually care less about a government's ideology than about whether it can pass a budget. A narrow majority that depends on a junior partner with very different priorities can make every vote a negotiation. Investors put a price on that kind of uncertainty."
+          ],
+          "bigPicture": [
+            "The PP also won the most seats in July 2023 but couldn't form a government, even with Vox's support, which let Sánchez stay in power with backing from smaller parties. That history is why the exact seat count matters so much: a few seats either way decide whether the right can govern alone or the deal-making starts again. The vote comes as Europe tilts right; the BBC noted that Sánchez had made Spain a left-leaning outlier and had clashed with President Trump over defense spending, immigration and the Iran war."
+          ],
+          "whatToWatch": [
+            "- **Sunday night:** official seat totals, and whether PP plus Vox clears 176 without help from regional parties.\n- **Monday:** Spanish bond yields and bank stocks in early European trading.\n- **Coming weeks:** coalition talks between the PP and Vox, and the investiture vote in parliament that formally picks a prime minister."
+          ],
+          "sources": [
+            {
+              "name": "CNN: Conservatives win Spain's election but need far right to govern, survey shows",
+              "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+            },
+            {
+              "name": "Reuters: Spain election live",
+              "url": "https://www.reuters.com/live/spain-election-live-turnout-high-far-right-could-win-role-government-2026-11-29/"
+            },
+            {
+              "name": "BBC: Polls close in mainland Spain as conservatives seek to oust Sánchez",
+              "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+            },
+            {
+              "name": "The Guardian: Spanish general election 2026 live results",
+              "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+            },
+            {
+              "name": "Demócrata: SocioMétrica's poll at the close gives 137 seats to the PP, 115 to the PSOE and 53 to Vox",
+              "url": "https://www.democrata.es/en/center-of-surveys-and-electoral-polls/general-elections/sociometrica-s-poll-at-the-close-of-the-polls-gives-137-seats-to-the-pp-115-to-the-psoe-and-53-to-vox/"
+            }
+          ]
+        },
+        {
+          "headline": "A Trump-linked crypto token halves in a day, and its stablecoin briefly breaks the $1 promise",
+          "tags": [
+            "Crypto",
+            "Stablecoins",
+            "Risk"
+          ],
+          "takeaway": "World Liberty Financial's WLFI token crashed more than 50% to a record low, and its USD1 stablecoin dipped as low as 94 cents before traders redeemed it back toward $1. Bitcoin slipped below $59,000 as U.S. bitcoin funds posted a record month of withdrawals.",
+          "whatHappened": [
+            "**World Liberty Financial**, the crypto venture founded by President Trump and his family before the 2024 election, had what the WSJ called a tumultuous weekend. Within 24 hours, its **WLFI** token fell more than **50%** to a record low, according to data provider CoinGecko cited by the WSJ. WLFI is a **governance token**: holders get a say in how the project is run, but it isn't backed by any assets.",
+            "Reports trace the drop to late Friday, when WLFI fell nearly **40% in 15 minutes** on heavy selling on the exchange **Binance**, wiping out more than **$15 million** of leveraged bets, Stocktwits reported via Yahoo Finance. WLFI hit a low of about **$0.0158** and traded near **$0.017** on Saturday. World Liberty blamed Binance's automatic closing of futures positions; Binance said it was reviewing trading and execution data, Seeking Alpha reported.",
+            "The project's **USD1** stablecoin, a token meant to always be worth $1, fell to about **$0.94** against another stablecoin on Binance before recovering to near **$0.998** late Saturday. Part of the recovery came from traders buying USD1 below $1 and **redeeming** it for $1 each through its issuer, BitGo; on-chain tracker Lookonchain reported that trading firm Jump Crypto redeemed about **43 million** USD1 in roughly an hour.",
+            "Attention also turned to a **$75 million loan** World Liberty took out in April on Dolomite, a crypto lending platform, by pledging about **5 billion** of its own WLFI tokens as collateral. World Liberty said it sold some ether, paid down debt and moved collateral to lower the price at which the loan could be forcibly sold, and said no WLFI tokens were sold. Tron founder Justin Sun, a past World Liberty investor, accused the project of insider dealing and called for exchanges to delist its tokens. Those are his allegations; World Liberty has denied involvement in the selloff.",
+            "The wider crypto market was weak too. Bitcoin traded around **$58,500 to $59,500** on Sunday, down about **27%** over 30 days. U.S. spot bitcoin ETFs lost a record **$5.78 billion** in November through Friday, beating June's $4.51 billion, according to Farside Investors data cited by crypto.news."
+          ],
+          "whyItMatters": [
+            "A stablecoin is a promise: one token can always be exchanged for one dollar, because the issuer holds a dollar's worth of cash or short-term Treasury bills for every token. When the market price dips below $1, it's a test of that promise. If traders believe the reserves are real, they buy the cheap tokens and redeem them for a full dollar, pocketing the difference and pushing the price back up. That **arbitrage** is exactly what happened with USD1. A stablecoin that recovers quickly through redemptions passes the test. A stablecoin that can't be redeemed fails it.",
+            "The WLFI loan shows a classic danger: borrowing against your own stock or token. If the token falls, the collateral is worth less, the lender can force a sale, and that selling pushes the price down further. That's the feedback loop we covered in Thursday's concept on leverage, and it's why World Liberty rushed to add collateral.",
+            "Why should a stock investor care? Bitcoin funds were a big source of new buying when they launched in 2024. A record month of outflows means those funds became sellers. And because crypto trades on weekends, it's often the first place nervous investors show their mood before stock markets open on Monday."
+          ],
+          "whatToWatch": [
+            "- Whether USD1 holds at $1 through the week, and any new disclosures about its reserves.\n- Binance's review of the Friday trading and any exchange delisting decisions.\n- Monday's bitcoin ETF flows: a return to inflows would end an eight-session outflow streak."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: World Liberty crypto token crashes 50% in fresh blow to Trump venture",
+              "url": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0"
+            },
+            {
+              "name": "Yahoo Finance (Stocktwits): WLFI crashes 52%, USD1 loses dollar peg",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-libertys-wlfi-033726674.html"
+            },
+            {
+              "name": "Seeking Alpha: World Liberty blames Binance after crypto coin loses half its value",
+              "url": "https://seekingalpha.com/news/4677134-trump-backed-world-liberty-blames-binance-after-crypto-coin-loses-half-its-value"
+            },
+            {
+              "name": "Crypto.news: Bitcoin price falls below $59K as WLFI crashes",
+              "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"
+            },
+            {
+              "name": "CEO Economy: U.S. bitcoin ETFs lose a record $5.78 billion in November",
+              "url": "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak"
+            }
+          ]
+        },
+        {
+          "headline": "Shoppers set an online Black Friday record of $13.1 billion. Now comes Cyber Monday",
+          "tags": [
+            "Consumer",
+            "Retail",
+            "Economy"
+          ],
+          "takeaway": "Adobe says U.S. shoppers spent a record $13.1 billion online on Black Friday, up 11.1% from last year and above its $12.9 billion forecast. It expects $15.1 billion on Cyber Monday, but the figures aren't adjusted for inflation.",
+          "whatHappened": [
+            "U.S. online spending on **Black Friday, Nov. 27**, reached **$13.1 billion**, up **11.1%** from a year earlier, according to Adobe Analytics data reported by Reuters, Fox Business and Forbes. That topped Adobe's forecast of about **$12.9 billion**. Shoppers bought toys, AI-powered gadgets, electronics and game consoles, and stocked up on essentials, Reuters reported.",
+            "**Thanksgiving Day** brought a record **$7.1 billion** online, up **10.4%**. Adobe expects **$6.1 billion** on Saturday, **$6.4 billion** on Sunday and **$15.1 billion** on **Cyber Monday** (up 6.2%), for about **$47.5 billion** across the five-day stretch, up **7.4%** from 2025, Forbes reported. **Buy now, pay later** services, which split a purchase into installments, are expected to account for about **$1.09 billion** of Cyber Monday spending, up 5.3%.",
+            "Online spending from **Nov. 1 to 22** totaled **$82.5 billion**, up 9.1%, running ahead of Adobe's full-season forecast of **$275.1 billion** (up 6.7%), Reuters reported, citing the AP."
+          ],
+          "whyItMatters": [
+            "Consumer spending is about two-thirds of the U.S. economy, so the holiday season is a real-time check on household health. The record is good news on its face, especially after a November selloff that hit the stock portfolios many families now depend on.",
+            "But read the number carefully. Adobe's figures are in **nominal** dollars, meaning they aren't adjusted for inflation. With overall inflation running near 3.8%, a rough rule of thumb is that real growth is the nominal figure minus inflation. That puts Black Friday's 'real' gain closer to **7%** than 11%. Online prices don't move exactly like the overall price level, so treat that as an estimate. As we noted on Thursday, forecasters said much of this season's growth comes from higher prices rather than more purchases.",
+            "There's also a shift in *where* people shop. Online spending is growing much faster than in-store spending, which matters for which retailers win. Rising use of buy now, pay later can also be a sign that some shoppers are stretching their budgets."
+          ],
+          "whatToWatch": [
+            "- **Monday:** Adobe's Cyber Monday tally versus its $15.1 billion forecast.\n- **Early December:** store-traffic data and retailer commentary on discounting and profit margins.\n- **Dec. 10:** November CPI, which will show how much of the spending growth was price."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance (Reuters): U.S. Black Friday online spend rises 11% to a new high of $13.1 billion",
+              "url": "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html"
+            },
+            {
+              "name": "Fox Business: Americans pour $13.1B into Black Friday online shopping",
+              "url": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations"
+            },
+            {
+              "name": "Forbes: Black Friday isn't dead, but definitely different",
+              "url": "https://www.forbes.com/sites/joanverdon/2026/11/28/black-friday-isnt-dead-but-definitely-different-as-ai-and-online-grow/"
+            },
+            {
+              "name": "Adobe: Holiday shopping report",
+              "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "The AI trade has spread into gold and bonds, Dubai's stocks erase their wartime losses, Australia keeps some gas at home, U.S. natural gas slips, and a union pension's comeback shows who benefits from a stock rally.",
+          "whatHappened": [
+            "- **Everything is an AI trade now.** In a Sunday column, the WSJ's James Mackintosh argued that the artificial-intelligence trade has spread to gold, bonds and even consumer staples like toothpaste makers, through its effect on the economy and on how investors behave. One example from this week: gold sold off with stocks and then rebounded with them, as investors who needed cash sold whatever they could.\n- **Dubai erases its war losses.** Dubai's benchmark stock index climbed above its Feb. 27 close, the last trading day before the U.S.-Iran war began, after rising nearly **14%** in November, led by banks and property shares, the WSJ reported.\n- **Australia keeps gas at home.** Australia will require liquefied natural gas exporters to reserve up to **a fifth** of their shipments for the domestic market to bring down power bills, the WSJ reported. It's a reminder that energy exporters can choose to put local prices ahead of exports when supplies are tight.\n- **U.S. natural gas slips.** Nymex natural gas futures for January fell **4.5%** to **$3.491** per million British thermal units on Friday, their first day as the front-month contract, on a milder weather outlook, the WSJ reported.\n- **A pension's comeback.** An ironworkers' union retirement plan is now fully funded, largely thanks to the stock market's yearslong rally, the WSJ reported. It's the flip side of Saturday's story about household exposure: pensions that hold lots of stocks gain the most when markets rise and are hit hardest when they fall.\n- **A warning on long-term-care insurance.** The WSJ reported that many insurers underestimated how long people would live and need care, leading to steep premium increases for policyholders. It's a lesson in how long-dated promises depend on assumptions about the distant future."
+          ],
+          "whyItMatters": [
+            "The common thread is **correlation**: how much different assets move together. When one theme like AI dominates, assets that normally move independently start moving as a group, and diversification works less well than you'd expect. That's especially true in a selloff, when investors sell what they can rather than what they want to. Australia's gas rule is a different kind of lesson: governments can change the rules of a market when local prices become a political problem, which is a risk investors in commodity exporters have to price."
+          ],
+          "whatToWatch": [
+            "- Whether gold and stocks keep moving together this week.\n- Natural gas prices as winter weather forecasts change."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Gold, bonds, toothpaste — everything is an AI trade now",
+              "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6"
+            },
+            {
+              "name": "WSJ: Dubai's benchmark stock index erases wartime losses",
+              "url": "https://www.wsj.com/finance/stocks/dubais-benchmark-stock-index-erases-wartime-losses-as-banks-property-shares-rise-8b5a7a52"
+            },
+            {
+              "name": "WSJ: Australia orders LNG exporters to reserve some gas",
+              "url": "https://www.wsj.com/finance/commodities-futures/australia-orders-lng-exporters-reserve-some-gas-to-plug-shortages-at-home-72d6fe9b"
+            },
+            {
+              "name": "WSJ: U.S. natural gas futures fall on milder near-term weather outlook",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621"
+            },
+            {
+              "name": "WSJ: Pensions trusted by millions of industrial workers make a surprising comeback",
+              "url": "https://www.wsj.com/finance/investing/pensions-trusted-by-millions-of-industrial-workers-make-a-surprising-comeback-9937ea46"
+            },
+            {
+              "name": "WSJ: Long-term-care insurance promised them peace of mind",
+              "url": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Hype versus biology, a real-world look at GLP-1s, and a busy December at the FDA",
+      "stories": [
+        {
+          "headline": "Biology is humbling the investors betting billions on AI-designed drugs",
+          "tags": [
+            "AI",
+            "Drug discovery",
+            "Venture capital"
+          ],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. Anthropic is an AI company whose leaders have spoken publicly about AI's potential in medicine, so we have an interest in how this debate turns out. We've tried to present the skeptical case fairly.",
+          "takeaway": "A WSJ Heard on the Street column argues that drug discovery is proving harder for AI than famous unsolved math problems. No AI-designed drug has yet won FDA approval, even as Alphabet's Isomorphic Labs raised $5 billion this month without having tested a single medicine in people.",
+          "whatHappened": [
+            "In a Sunday **Heard on the Street** column, the WSJ's David Wainer argued that hopes built on the tech industry's recent history, that more powerful AI models will crack problems once thought unsolvable, are running into the messiness of biology. The column notes that **no drug designed by artificial intelligence has won FDA clearance**, and that pharma leaders point to biology as the obstacle. The full article is paywalled; we've relied on its headline, summary and freely visible details.",
+            "The money keeps coming anyway. On **Nov. 17**, **Isomorphic Labs**, the drug-discovery company spun out of Google DeepMind in 2021, raised **$5 billion** in a Series C round co-led by **Greenoaks** and **Sequoia Capital**, Reuters reported. It was Isomorphic's second multibillion-dollar raise in six months, after **$2.1 billion** earlier this year, Fierce Biotech reported. Isomorphic didn't disclose a valuation; Bloomberg had reported it was seeking about **$50 billion**.",
+            "Isomorphic's programs are still **preclinical**, meaning they haven't been tested in humans. Fierce Biotech reported the company is building clinical development infrastructure but hasn't disclosed detailed preclinical data beyond calling the results positive. It has partnerships with **Eli Lilly** and **Novartis**, announced in 2024, with a combined potential value of about **$3 billion** including milestone payments."
+          ],
+          "whyItMatters": [
+            "AI has made real progress on parts of drug discovery, like predicting the 3D shape of proteins and designing molecules that stick tightly to a target. But a molecule that binds well in a computer model still has to clear every hurdle that sinks ordinary drugs. It has to reach the right tissue in the body, avoid toxic side effects, and, hardest of all, actually change the course of a disease. The last step depends on whether scientists picked the right **target** in the first place, and that's a biology question, not a chemistry one. Most drugs that fail in late-stage trials fail because they don't work well enough or aren't safe enough, not because the molecule was badly designed.",
+            "For investors, the key idea is that you can't skip the clinical trials. Even if AI finds candidates faster, each one still needs years of human testing. A **$50 billion** valuation for a company with no drugs in human trials is a bet that AI will meaningfully raise the *success rate* in trials, not just speed up the early lab work. That hasn't been proven yet. The skeptics' case is that the expensive, slow part of drug development is learning how biology responds, and models trained on limited biological data can't fully predict that. The optimists' case is that better early choices compound: if AI helps pick better targets and molecules, more drugs might survive later testing."
+          ],
+          "bigPicture": [
+            "This isn't the first wave of computer-driven drug design. Computational chemistry and **high-throughput screening** (robotically testing huge libraries of compounds) each promised to transform the industry, and each became a useful tool rather than a revolution. The real test for the AI wave will be human data: whether AI-designed drugs succeed in phase 2 and phase 3 trials at higher rates than traditional ones."
+          ],
+          "whatToWatch": [
+            "- When Isomorphic moves its first candidate into human trials.\n- Phase 2 results from AI-first biotechs: the stage where most drugs fail.\n- Whether big drugmakers expand or quietly shrink their AI partnerships."
+          ],
+          "sources": [
+            {
+              "name": "WSJ Heard on the Street: Biology is outsmarting investors betting billions on AI drugs",
+              "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8"
+            },
+            {
+              "name": "Reuters: AI drug developer Isomorphic raises $5 billion in Series C round",
+              "url": "https://www.reuters.com/legal/litigation/ai-drug-developer-isomorphic-raises-5-billion-series-c-round-2026-11-17/"
+            },
+            {
+              "name": "Fierce Biotech: Isomorphic Labs raises $5B series C months after $2.1B round",
+              "url": "https://www.fiercebiotech.com/biotech/isomorphic-labs-raises-5b-series-c-months-after-21b-round"
+            },
+            {
+              "name": "TechCrunch: Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
+              "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/"
+            }
+          ]
+        },
+        {
+          "headline": "Europe's regulator finds obesity has overtaken diabetes as a main reason people start GLP-1 drugs",
+          "tags": [
+            "GLP-1",
+            "Obesity",
+            "Real-world evidence"
+          ],
+          "takeaway": "A study funded by the European Medicines Agency, covering about 1.6 million new GLP-1 users in 12 health databases across 10 countries, found that obesity became the most common recorded reason for starting treatment in several populations from 2022 onward.",
+          "whatHappened": [
+            "On **Nov. 27**, the **European Medicines Agency (EMA)** published results from a study by **DARWIN EU**, its network for analyzing real-world health data. It identified about **1.6 million** people who started a GLP-1 medicine between **2015 and 2025**, using **12 healthcare databases** in **10 European countries**, the EMA said.",
+            "The study found a **significant increase** in GLP-1 use, with **obesity** becoming the most common recorded reason for starting treatment in several of the countries studied from 2022. A summary by BariatricPal said obesity overtook diabetes as the top recorded reason in **5 of the 12** databases. The median age of new users ranged from **52 to 63**. Use of **semaglutide** (the active ingredient in Novo Nordisk's Ozempic and Wegovy) and **dulaglutide** (Eli Lilly's Trulicity) rose, while older drugs like exenatide fell, the EMA said.",
+            "GLP-1 drugs mimic a gut hormone that helps control blood sugar and appetite. They were first approved for **type 2 diabetes**; versions approved for weight loss came later. The EMA also noted it has had to manage **shortages** caused by soaring demand and limited manufacturing capacity."
+          ],
+          "whyItMatters": [
+            "This is a market-size story. Diabetes was the original market for GLP-1s. Obesity is much bigger, because far more people live with obesity than with type 2 diabetes. Seeing obesity become the leading reason for starting treatment in real-world records, not just in company forecasts, supports the case that the obesity market is real and growing outside the U.S.",
+            "It's also a pricing and access story. In many European countries, public health systems pay for diabetes drugs but limit coverage of weight-loss drugs. When more people start a GLP-1 for obesity, more of that spending shifts to patients paying out of pocket or to systems deciding whether to expand coverage. That affects how much Novo Nordisk and Eli Lilly can charge in Europe, and why both are pushing cheaper pills like the Wegovy tablet Novo is launching in Sweden on Christmas Eve.",
+            "Finally, it shows what **real-world evidence** is good for: describing how drugs are actually used across millions of people, which no trial can do. Our Biotech concept today explains the limits of that kind of data."
+          ],
+          "whatToWatch": [
+            "- European coverage decisions for obesity drugs, country by country.\n- Novo Nordisk's Wegovy pill launch in Sweden on Dec. 24.\n- Any EMA follow-up on misuse and counterfeit GLP-1 products."
+          ],
+          "sources": [
+            {
+              "name": "EMA: GLP-1 medicines (DARWIN EU studies)",
+              "url": "https://www.ema.europa.eu/en/human-regulatory-overview/glp-1-medicines"
+            },
+            {
+              "name": "The Pharma Letter: Obesity now main reason for starting GLP-1 drugs in several European populations",
+              "url": "https://www.thepharmaletter.com/pharma-news/obesity-now-main-reason-for-starting-glp-1-drugs-in-several-european-populations-study-shows"
+            },
+            {
+              "name": "BariatricPal: EMA study shows obesity overtook diabetes in 5 of 12 European databases",
+              "url": "https://www.bariatricpal.com/news/medications/ema-darwin-glp1-use-europe-obesity-shift-study/"
+            }
+          ]
+        },
+        {
+          "headline": "December's FDA calendar: a CAR-T for myeloma, a blood-pressure pill and a cluster of holiday deadlines",
+          "tags": [
+            "FDA",
+            "PDUFA",
+            "Catalysts"
+          ],
+          "takeaway": "At least seven FDA decisions have company-disclosed dates in December, from Vanda's skin-disease drug on Dec. 12 to Cogent's second indication on Dec. 30. Several fall on weekends or around the holidays, when the agency sometimes acts early.",
+          "whatHappened": [
+            "A **PDUFA date** is the target date by which the FDA aims to finish reviewing a drug application. It's named after the Prescription Drug User Fee Act, the law under which drugmakers pay fees to fund faster reviews. Catalyst tracker BiopharmIQ listed **10 FDA decisions** expected in December, **seven** with dates disclosed by the companies.",
+            "The dated decisions, according to BiopharmIQ and company statements: **Dec. 12**, Vanda Pharmaceuticals' **imsidolimab** for **generalized pustular psoriasis (GPP)**, a rare and severe skin disease (Vanda confirmed the date at the Jefferies healthcare conference and targets a 2027 launch if approved); **Dec. 17**, Corcept's **relacorilant** for **Cushing's syndrome**, caused by too much of the stress hormone cortisol; **Dec. 22**, Mineralys' **lorundrostat** for **hypertension**; **Dec. 23**, Gilead's **anito-cel**, a CAR-T cell therapy for multiple myeloma in patients who've tried at least four earlier treatments (Gilead disclosed the date on its October earnings call); **Dec. 27**, Praxis Precision Medicines' **relutrigine** for rare childhood epilepsies, and a Viatris meloxicam product for acute pain after surgery; and **Dec. 30**, Cogent's **bezuclastinib** for nonadvanced systemic mastocytosis, a disorder of immune cells called mast cells.",
+            "Three more have no exact date yet: a decision on **Roche's Gazyva** for lupus, expected in December, and two **Alvotech** biosimilars expected in the fourth quarter, BiopharmIQ said. The **American Society of Hematology (ASH)** annual meeting, the year's biggest gathering for blood-cancer data, runs **Dec. 12 to 15**."
+          ],
+          "whyItMatters": [
+            "For a small or mid-sized biotech with one or two products, a PDUFA date is a **binary event**: approval can send the stock up sharply, and a **complete response letter** (the FDA's formal rejection, which lists what the company must fix) can cut it in half. Options traders often price big moves ahead of these dates. For larger companies like Gilead, a single decision matters less to the stock, but anito-cel would compete in a crowded myeloma market where convenience and side effects will decide market share.",
+            "Dates aren't guarantees. Last week we covered the FDA's three-month delay of Vertex's kidney drug, and this year has seen several delays as the agency asked for more data. When a deadline lands on a weekend, the FDA often announces on the Friday before. And Mineralys' lorundrostat stands out because it targets one of the most common diseases there is. Hypertension drugs are cheap generics, so a new one has to show it works where older drugs fail."
+          ],
+          "whatToWatch": [
+            "- **Dec. 11–12:** Vanda's decision may come the Friday before its Saturday deadline.\n- **Dec. 12–15:** ASH abstracts and presentations, including Gilead's myeloma data ahead of its Dec. 23 decision.\n- **Late December:** a cluster of decisions just before the holidays."
+          ],
+          "sources": [
+            {
+              "name": "BiopharmIQ: December PDUFA calendar",
+              "url": "https://x.com/BiopharmIQ/status/2125707925260038643"
+            },
+            {
+              "name": "Investing.com: Vanda Pharmaceuticals at Jefferies conference",
+              "url": "https://www.investing.com/news/transcripts/vanda-pharmaceuticals-at-jefferies-conference-launch-plans-and-growth-bets-93CH-5039298"
+            },
+            {
+              "name": "AllSci: Gilead Q3 2026 earnings, anito-cel decision approaches",
+              "url": "https://allsci.com/news/biotech/gilead-guidance-raises-full-year-by-usd-900m-as/"
+            },
+            {
+              "name": "Tickeron: Praxis Precision Medicines as late-stage catalysts draw near",
+              "url": "https://tickeron.com/blogs/praxis-precision-medicines-prax-holds-near-285-93-as-late-stage-catalysts-draw-near-24801/"
+            },
+            {
+              "name": "Stock Titan: Gilead Sciences overview (ASH dates)",
+              "url": "https://www.stocktitan.net/overview/GILD/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "How the Fed actually raises rates: the target range and the tools that enforce it",
+      "body": [
+        "When people say *the Fed raised rates*, they mean the Federal Reserve's policy committee, the **FOMC**, moved its target for one specific number: the **federal funds rate**. That's the interest rate banks charge each other to borrow overnight. Since 2008 the Fed has set a **target range** a quarter of a percentage point wide, currently **3.75% to 4.00%**. Futures put the chance of a hike to **4.00%–4.25%** on Dec. 9 near 99%.",
+        "Here's the key thing to understand: the Fed doesn't order banks to charge a certain rate. It sets a few rates that it controls directly, and they pull the market rate into the range. The two most important are what the Fed **pays** on money parked with it. **Interest on reserve balances (IORB)** is what the Fed pays banks on the cash, called **reserves**, that they keep in their Fed accounts. No bank will lend to another bank overnight for less than it can earn risk-free at the Fed, so IORB acts like a floor under what banks will accept. The **overnight reverse repurchase (ON RRP) facility** does a similar job for money-market funds and other lenders that can't earn IORB: they can lend cash to the Fed overnight at a set rate, usually the bottom of the target range. That puts a floor under the rest of the market too.",
+        "There's also a ceiling. The **discount rate** is what the Fed charges banks to borrow directly from it, and it's usually set at the top of the range. A bank that can borrow from the Fed at that rate has little reason to pay much more to another bank. Floor plus ceiling keeps the federal funds rate inside the range. When the FOMC hikes, it raises all of these administered rates by the same amount on the same day, and the market rate moves up with them.",
+        "From there, the change spreads. Banks' **prime rate**, the base for many credit cards and small-business loans, has long been set at the top of the fed funds range plus 3 percentage points. Savings accounts and money-market funds slowly start paying more. Longer-term rates like the 10-year Treasury yield and mortgage rates don't follow mechanically; they reflect where investors expect short-term rates to *average* over many years. That's why the 2-year yield has already moved above the Fed's range: the market is pricing the hike, and more after it, before it happens. The other big tool, the size of the Fed's balance sheet (buying or letting bonds roll off), works on longer-term rates and is a separate decision."
+      ],
+      "example": [
+        "**Step 1: the floor for banks.** Suppose a bank holds **$10 billion** in reserves at the Fed. For illustration, assume IORB is **3.90%**, inside today's 3.75%–4.00% range. The bank earns $10 billion × 3.90% ≈ **$390 million** a year, risk-free. If another bank offered to borrow overnight at 3.80%, why lend? That's the floor at work.",
+        "**Step 2: the hike.** If the Fed raises the range by **0.25 point** to 4.00%–4.25%, it raises IORB by the same amount, to **4.15%** in our example. The bank now earns $10 billion × 4.15% ≈ **$415 million**, or **$25 million** more a year. It will now insist on at least about 4.15% to lend to anyone else, and overnight market rates rise to match.",
+        "**Step 3: the prime rate.** Today's range tops out at 4.00%, so by the usual convention prime is 4.00% + 3 = **7.00%**. After the hike it becomes 4.25% + 3 = **7.25%**.",
+        "**Step 4: your credit card.** Card rates are usually prime plus a margin. A card at prime + 13 points goes from **20.00%** to **20.25%**. On a $5,000 balance carried all year, that's $5,000 × 0.25% = about **$12.50** more in interest. Small for one hike, but a series of hikes adds up quickly.",
+        "**Step 5: your savings.** A money-market fund that invests in overnight loans and Treasury bills might go from paying about **3.9%** to about **4.1%** within weeks. On $10,000, that's roughly **$20** more a year. Rates paid to savers usually rise more slowly than rates charged to borrowers, which is one way banks make money when the Fed hikes."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Real-world evidence and external controls: what patient records can tell you, and what they can't",
+      "body": [
+        "The gold standard for testing a drug is the **randomized controlled trial (RCT)**. Patients are assigned by chance, like a coin flip, to get either the drug or a comparison (a placebo or standard treatment). Because chance decides who gets what, the two groups should be alike in every way except the treatment, both in things we can measure (age, weight, how sick they are) and in things we can't. So if the drug group does better, the drug is the most likely reason.",
+        "**Real-world data (RWD)** is health information collected outside trials: electronic health records, insurance claims, pharmacy records and disease registries. **Real-world evidence (RWE)** is what you learn from analyzing it. The EMA's GLP-1 study is a good example: 1.6 million patients across 12 databases is far more than any trial could enroll. RWE is excellent for questions like *who is using this drug, for what, and how often*. It's also used to watch for rare side effects that trials are too small to catch.",
+        "The big weakness is **confounding**: a hidden factor that affects both who gets a treatment and how they do. Doctors don't prescribe at random. They may give a new drug to patients who are healthier, wealthier or more likely to follow instructions, and those patients would have done better anyway. This is called **confounding by indication** or selection bias. Statistical methods can adjust for confounders you've measured, but not for the ones you haven't.",
+        "Sometimes a trial with a placebo group isn't practical or ethical, especially for rare, fatal childhood diseases where few patients exist. Then regulators may accept an **external control**: comparing treated patients with similar untreated patients from past records or natural-history studies. Earlier this month the FDA approved Beren Therapeutics' **Lembaz** for a severe form of Niemann-Pick disease type C based on an externally controlled analysis of **36** treated patients, which found a **55%** lower risk of death than matched controls, NeurologyLive reported. External controls can be convincing when the effect is large and the disease's course is well known. They're weaker when the effect is modest, because then a hidden difference between the groups could explain the whole result."
+      ],
+      "example": [
+        "These numbers are **hypothetical**, chosen to show how confounding works.",
+        "**The setup:** a health database tracks 20,000 adults with prediabetes for three years. **10,000** started a GLP-1 drug and **10,000** didn't. Among users, **600** developed type 2 diabetes (**6%**). Among non-users, **1,200** did (**12%**). The naive conclusion is that the drug cut the risk in half: 6% ÷ 12% = a relative risk of **0.5**.",
+        "**The hidden factor:** suppose the people who started the drug were more often in a structured diet-and-exercise program, which on its own lowers diabetes risk. Say **60%** of users were in such a program but only **20%** of non-users were.",
+        "**Splitting the groups:** imagine that within each group, the real numbers look like this. Program participants: 4% of users and 6% of non-users developed diabetes. Non-participants: 9% of users and 13.5% of non-users. Check the totals. Users: 0.6 × 4% + 0.4 × 9% = 2.4% + 3.6% = **6%**. Non-users: 0.2 × 6% + 0.8 × 13.5% = 1.2% + 10.8% = **12%**. They match the overall numbers.",
+        "**The real effect:** within each matched group, the drug lowers risk by a third (4% vs. 6%, and 9% vs. 13.5%), a relative risk of about **0.67**, not 0.5. Part of the apparent benefit came from *who* chose the drug, not the drug itself.",
+        "**The lesson:** adjusting for the program fixes this particular bias, but only because we measured it. If the difference were something unrecorded, like motivation, no adjustment could catch it. That's why regulators still want randomized trials for most drugs, and why big real-world studies are best for describing how drugs are used rather than proving how well they work."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Sun, Nov. 29 · evening",
+      "event": "Spain's official election results; U.S. stock and oil futures reopen",
+      "why": "Whether PP plus Vox clears 176 seats; first market reaction to OPEC+ and the crypto turmoil."
+    },
+    {
+      "when": "Mon, Nov. 30",
+      "event": "Last trading day of November; Cyber Monday",
+      "why": "The S&P 500 needs about a 3% gain to avoid its worst November since 2008. Adobe forecasts $15.1 billion in online spending."
+    },
+    {
+      "when": "Tue, Dec. 1 · 10 a.m. ET",
+      "event": "ISM manufacturing index and JOLTS job openings; Jensen Huang's closed-door interviews with three House committees; Marvell earnings",
+      "why": "Factory and labor data feed the Fed's decision; Marvell is an AI-chip bellwether."
+    },
+    {
+      "when": "Wed, Dec. 2 · Thu, Dec. 3",
+      "event": "Salesforce earnings (Wed); Huang testifies publicly before the Senate Banking Committee, plus Snowflake, Kroger and Dollar General earnings (Thu)",
+      "why": "Tests of whether AI is lifting software sales and how lawmakers treat Nvidia."
+    },
+    {
+      "when": "Fri, Dec. 4 · 8:30 a.m. ET",
+      "event": "November jobs report",
+      "why": "The last big data point before the Fed meets; a strong report could raise the odds of more hikes in 2027."
+    },
+    {
+      "when": "Dec. 8–9 · Dec. 10",
+      "event": "Fed meeting (FOMC) with new projections; November CPI",
+      "why": "A quarter-point hike to 4.00%–4.25% is about 99% priced in; the guidance for 2027 is the open question."
+    },
+    {
+      "when": "Dec. 12 · Dec. 12–15",
+      "event": "FDA deadline for Vanda's imsidolimab; ASH annual meeting",
+      "why": "The first of seven dated December FDA decisions, and the year's biggest blood-cancer meeting."
+    },
+    {
+      "when": "Dec. 17–30",
+      "event": "FDA decisions for Corcept, Mineralys, Gilead (Dec. 23), Praxis, Viatris and Cogent",
+      "why": "A cluster of holiday-season deadlines; the FDA sometimes acts early on weekend dates."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "OPEC+",
+      "definition": "An alliance of oil-producing countries, OPEC plus partners like Russia, that sets production limits for its members to influence oil prices."
+    },
+    {
+      "term": "Quota (production target)",
+      "definition": "The maximum amount of oil a member country agrees to produce each day under an OPEC+ deal."
+    },
+    {
+      "term": "Production capacity",
+      "definition": "The most oil a country can pump if it runs all its fields flat out. OPEC+ uses it to argue over fair quotas."
+    },
+    {
+      "term": "Bond spread",
+      "definition": "The difference in yield between two bonds, such as Spain's and Germany's 10-year bonds. A wider spread means investors see more risk."
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "A crypto token designed to keep a fixed value, usually $1, backed by reserves of cash or short-term government debt."
+    },
+    {
+      "term": "Peg",
+      "definition": "A fixed value that an asset is designed to hold, like a stablecoin's $1. Losing the peg means trading away from that value."
+    },
+    {
+      "term": "Redemption",
+      "definition": "Exchanging a stablecoin with its issuer for the underlying dollar. The ability to redeem is what keeps the price near $1."
+    },
+    {
+      "term": "Arbitrage",
+      "definition": "Profiting from a price gap by buying something cheap in one place and selling or redeeming it at a higher value elsewhere, which tends to close the gap."
+    },
+    {
+      "term": "Governance token",
+      "definition": "A crypto token that gives holders voting rights over a project. It isn't backed by assets, so its price can swing widely."
+    },
+    {
+      "term": "Nominal vs. real",
+      "definition": "Nominal figures are in current dollars; real figures are adjusted for inflation to show changes in actual quantity."
+    },
+    {
+      "term": "Federal funds rate",
+      "definition": "The interest rate banks charge each other for overnight loans. The Fed sets a target range for it."
+    },
+    {
+      "term": "Interest on reserve balances (IORB)",
+      "definition": "The rate the Fed pays banks on money they keep in their Fed accounts. It acts as a floor under overnight lending rates."
+    },
+    {
+      "term": "Discount rate",
+      "definition": "The rate the Fed charges banks that borrow directly from it, usually set at the top of the target range."
+    },
+    {
+      "term": "Prime rate",
+      "definition": "A base lending rate banks use for many credit cards and loans, conventionally the top of the fed funds range plus 3 points."
+    },
+    {
+      "term": "Preclinical",
+      "definition": "The stage of drug development before testing in humans, using lab and animal studies."
+    },
+    {
+      "term": "PDUFA date",
+      "definition": "The FDA's target date to finish reviewing a drug application, set under the Prescription Drug User Fee Act."
+    },
+    {
+      "term": "Real-world evidence (RWE)",
+      "definition": "Findings from health data collected outside clinical trials, such as medical records, insurance claims and registries."
+    },
+    {
+      "term": "Confounding",
+      "definition": "When a hidden factor affects both who gets a treatment and their outcome, creating a misleading link between the two."
+    },
+    {
+      "term": "External control",
+      "definition": "A comparison group drawn from outside a trial, such as past patients' records, used when a placebo group isn't practical."
+    },
+    {
+      "term": "Randomized controlled trial (RCT)",
+      "definition": "A study in which chance decides who gets the treatment, so the groups differ only in the treatment itself."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "OPEC+",
+      "question": "OPEC+ left its early-2027 output targets unchanged on Sunday. What key issue did it fail to settle?",
+      "choices": [
+        "A review of each member's maximum production capacity, which will shape future quotas",
+        "Whether to admit the United States as a member",
+        "Whether to price oil in euros instead of dollars",
+        "How to end the 2 million barrel-a-day cuts immediately"
+      ],
+      "answer": 0,
+      "explanation": "The group had commissioned its first-ever capacity assessment to set fairer 2027 quotas, but Iraq held it up and Iraq and Kazakhstan say their figures are too low. The review was extended to the end of March, with findings to be discussed in June."
+    },
+    {
+      "topic": "Cartel discipline",
+      "question": "Why does a fight over capacity estimates threaten OPEC+'s ability to support prices?",
+      "choices": [
+        "Because capacity estimates determine the price of oil directly",
+        "Because quotas only hold if members see them as fair; a member that feels shortchanged is more tempted to overproduce or leave",
+        "Because higher capacity always means lower demand",
+        "Because the U.S. Federal Reserve sets OPEC+ quotas"
+      ],
+      "answer": 1,
+      "explanation": "Each member gains by pumping extra while others hold back. Quotas based on capacity numbers a member rejects weaken its willingness to comply. Iraq has even warned it might leave OPEC. A divided group is less able to defend prices when a surplus arrives."
+    },
+    {
+      "topic": "Spain and bonds",
+      "question": "Which market measure is the best gauge of how investors judge the risk of Spain's next government?",
+      "choices": [
+        "The price of Brent crude",
+        "The U.S. 2-year Treasury yield",
+        "The VIX",
+        "The spread between Spain's and Germany's 10-year government bond yields"
+      ],
+      "answer": 3,
+      "explanation": "Germany's bonds are the eurozone's benchmark safe asset. The extra yield investors demand to hold Spanish bonds instead shows how much risk they see. Long coalition talks or unfunded promises could widen it."
+    },
+    {
+      "topic": "Stablecoins",
+      "question": "USD1 fell to about 94 cents, then recovered toward $1 as traders redeemed tokens with the issuer. Why does redemption push the price back up?",
+      "choices": [
+        "Because redeeming destroys the issuer's reserves",
+        "Because Binance sets the price by law",
+        "Because traders can buy below $1 and redeem for a full $1, and that buying lifts the market price",
+        "Because redemptions automatically raise interest rates"
+      ],
+      "answer": 2,
+      "explanation": "That's arbitrage. If the reserves are real, buying at 94 cents and redeeming for $1 is a near-riskless profit, so traders do it until the gap closes. A stablecoin that can be redeemed quickly passes the test; one that can't, fails."
+    },
+    {
+      "topic": "Borrowing against your own token",
+      "question": "Why is borrowing against your own token, as World Liberty did with WLFI, especially risky?",
+      "choices": [
+        "Because a falling token price shrinks the collateral, can trigger forced sales, and those sales push the price down further",
+        "Because loans in crypto never have to be repaid",
+        "Because tokens always rise after a loan",
+        "Because the loan is guaranteed by the Federal Reserve"
+      ],
+      "answer": 0,
+      "explanation": "It's a feedback loop. The collateral and the thing under pressure are the same asset, so a price drop raises the risk of liquidation, which adds selling pressure. World Liberty said it sold ether and paid down debt to push its liquidation price lower."
+    },
+    {
+      "topic": "Black Friday",
+      "question": "Adobe says Black Friday online spending rose 11.1% to $13.1 billion. With inflation near 3.8%, what's a reasonable rough estimate of the 'real' growth?",
+      "choices": [
+        "About 15%",
+        "About 11%",
+        "About 7%",
+        "About 0%"
+      ],
+      "answer": 2,
+      "explanation": "Adobe's figures are nominal. A rough rule of thumb is real growth ≈ nominal growth − inflation: 11.1% − 3.8% ≈ 7%. Online prices don't track overall inflation exactly, so it's only an estimate, but it shows the headline overstates growth in actual purchases."
+    },
+    {
+      "topic": "Fed plumbing",
+      "question": "How does interest on reserve balances (IORB) help the Fed keep the federal funds rate in its target range?",
+      "choices": [
+        "It's the maximum rate banks are legally allowed to charge",
+        "Banks won't lend to each other overnight for less than they can earn risk-free at the Fed, so it acts as a floor",
+        "It sets the 30-year mortgage rate",
+        "It's the rate the Fed charges on credit cards"
+      ],
+      "answer": 1,
+      "explanation": "IORB is what the Fed pays banks on their reserves. Lending to another bank for less would make no sense, so it props up overnight rates. The ON RRP facility does the same for money funds, and the discount rate acts as a ceiling."
+    },
+    {
+      "topic": "Prime rate",
+      "question": "If the Fed raises its range from 3.75%–4.00% to 4.00%–4.25%, what happens to the prime rate under the usual convention?",
+      "choices": [
+        "It falls to 6.75%",
+        "It stays at 7.00%",
+        "It rises to 8.00%",
+        "It rises to 7.25%"
+      ],
+      "answer": 3,
+      "explanation": "Prime is conventionally the top of the fed funds range plus 3 points. It goes from 4.00% + 3 = 7.00% to 4.25% + 3 = 7.25%, and credit cards priced off prime rise by the same 0.25 point."
+    },
+    {
+      "topic": "AI drugs",
+      "question": "According to the WSJ column, why hasn't AI yet transformed drug development, despite billions in funding?",
+      "choices": [
+        "Because the FDA bans drugs designed with computers",
+        "Because no AI company has raised money",
+        "Because biology is the bottleneck: a well-designed molecule still has to prove it is safe and works in human trials, where most drugs fail",
+        "Because AI can't design molecules at all"
+      ],
+      "answer": 2,
+      "explanation": "No AI-designed drug has won FDA approval yet. AI can help design molecules that bind a target, but whether the target matters for the disease, and whether the drug is safe in people, can only be learned through slow, expensive trials. Isomorphic Labs, for example, has yet to test a medicine in humans."
+    },
+    {
+      "topic": "Real-world evidence",
+      "question": "A database study finds GLP-1 users developed diabetes half as often as non-users. What's the main reason to be cautious about concluding the drug cut risk by half?",
+      "choices": [
+        "Confounding: the people who chose the drug may differ in ways, like joining a diet program, that lower their risk anyway",
+        "Database studies always overstate the number of patients",
+        "GLP-1 drugs aren't used for diabetes",
+        "Randomized trials always find bigger effects"
+      ],
+      "answer": 0,
+      "explanation": "Treatment isn't assigned by chance in the real world. In our example, users were more often in a diet-and-exercise program; after accounting for it, the drug's real effect was a one-third reduction, not one-half. Unmeasured differences can't be adjusted for, which is why randomized trials remain the standard."
+    }
+  ],
+  "footer": "Sunday edition. Stock index closes are final for Friday, Nov. 27; Treasury yields are official U.S. Treasury closing figures; Brent and WTI are settlement prices; gold is a futures settlement reported via Reuters-cited data. Bitcoin is a Sunday quote; sources differed by about $1,000 over the day, so we give a range. Spain's results are exit-poll and survey projections as of about 3 p.m. ET Sunday; official seat counts were not available when we finished and may differ. World Liberty token prices come from crypto data providers cited by the WSJ and Yahoo Finance and moved quickly. The Black Friday 'real growth' figure is our rough estimate, not an Adobe number. December FDA dates come from company statements and a catalyst tracker; the FDA can act early or late. The Fed IORB figure and both concept examples use hypothetical numbers to illustrate the mechanics. Some WSJ, Reuters and Bloomberg articles cited are paywalled; we used their headlines, summaries and freely visible details. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}
