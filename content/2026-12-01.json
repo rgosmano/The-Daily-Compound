@@ -1,0 +1,778 @@
+{
+  "date": "2026-12-01",
+  "title": "A bad November ends on a rally, a cancer drug beats Keytruda, and Anthropic hits the brakes",
+  "dek": "Stocks closed their worst November since 2008 with a second day of tech-led gains, Anthropic's shares jumped 16% after it delayed its next AI model, the biggest U.S. bank failure in two years exposed a pocket of bad apartment loans, and in biotech one drug beat Keytruda head to head while another company's filing was called insufficient.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "November is in the books, and it was ugly. The S&P 500 lost **3.1%** for the month and the Nasdaq Composite **3.8%**, the worst November for both since the 2008 financial crisis, according to The Motley Fool's market wrap. Yet the month ended on a rally: on Monday the S&P 500 rose **0.65%** and the Nasdaq **1.45%**, the market's first two-day winning streak in three weeks, as AP noted. Under the surface the gains were narrow. The equal-weight S&P 500 fund, which gives every company the same weight, actually **fell 0.31%**. A handful of large technology stocks, led by a **7.35%** jump in Alphabet, did the lifting.",
+    "Three threads run through today's edition. The first is **the AI trade's whiplash**. Nvidia lost about a quarter of its value in November amid the scandal around its CEO, Jensen Huang, who faces Congress this week. Then on Monday Anthropic, the newly public maker of the Claude AI models, said it would delay training its next model for safety reasons, and its stock rose almost 16%. The second thread is **credit**: an Indiana bank with nearly 90% of its loans in apartment buildings failed on Friday, costing the deposit insurance fund about $1.83 billion. The third is **how fragile a single number can be in drug development**. Summit Therapeutics' stock nearly doubled after its lung cancer drug beat Merck's Keytruda on one measure, while Candel Therapeutics lost 60% because missing biopsies undermined its key measure.",
+    "Behind it all sits the Federal Reserve. Markets expect a quarter-point rate **hike** on Dec. 9, and the 2-year Treasury yield ended November at **4.74%**, up 18 basis points over the month, while the 10-year barely moved. That pattern, with short-term rates rising faster than long-term ones, is called a flattening yield curve, and it's what you'd expect when investors think the Fed will keep tightening but that tighter policy will eventually slow the economy. Today brings the first big test of the week: the ISM manufacturing survey and job openings data at 10 a.m. ET, with the November jobs report on Friday."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Monday, Nov. 30, with change versus Friday, Nov. 27. Index closes are confirmed by AP and The Motley Fool; Treasury yields are official U.S. Treasury closing figures. Brent and gold are futures settlements (see notes on contracts). Bitcoin, which trades around the clock, is a Tuesday-morning quote. Approximate figures are marked with ~.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,344.73",
+        "change": "+0.65%",
+        "direction": "up",
+        "note": "−3.1% for November, its third straight monthly loss; +7.3% for 2026 (AP)"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,479.21",
+        "change": "+1.45%",
+        "direction": "up",
+        "note": "−3.8% for November; +5.3% for 2026. Alphabet +7.35%, Anthropic +15.9%"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,823.73",
+        "change": "+48.79 (+0.10%)",
+        "direction": "up",
+        "note": "−1.8% for November; +5.7% for 2026"
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "21.96",
+        "change": "−7.8%",
+        "direction": "flat",
+        "note": "Down from 35.89 on Nov. 20; still above 20, a level that signals unusual stress"
+      },
+      {
+        "name": "10-yr Treasury",
+        "value": "4.93%",
+        "change": "−1 bp",
+        "direction": "flat",
+        "note": "Ended November 1 bp below where it started (4.94% on Oct. 30)"
+      },
+      {
+        "name": "2-yr Treasury",
+        "value": "4.74%",
+        "change": "+5 bp",
+        "direction": "flat",
+        "note": "Up 18 bp in November, from 4.56%, as markets priced a December Fed hike"
+      },
+      {
+        "name": "Gold (Dec. futures)",
+        "value": "$3,637.70/oz",
+        "change": "−0.1%",
+        "direction": "down",
+        "note": "−6.4% for November, a third straight monthly loss (Reuters, WSJ). Feb. contract ~$3,666"
+      },
+      {
+        "name": "Brent crude (Jan.)",
+        "value": "$95.66/bbl",
+        "change": "+0.2%",
+        "direction": "up",
+        "note": "Final settlement as the January contract expired. February, now the benchmark, settled at $90.44 (−0.4%). U.S. WTI ~$82.40"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$61,250",
+        "change": "+~3% vs. Mon.",
+        "direction": "up",
+        "note": "Yahoo Finance $61,275 and WSJ $61,237 early Tuesday; about $60,600 late Monday (Motley Fool)"
+      }
+    ],
+    "summary": [
+      "Read the board in two layers: the day and the month. **The day** was a continuation of last week's relief rally, concentrated in technology. The VIX, which measures how much movement options traders expect in the S&P 500 over the next 30 days, fell to **21.96**, down from nearly 36 on Nov. 20. **The month** was the worst November in 18 years for stocks, a third straight losing month for gold, and a sharp rise in short-term Treasury yields.",
+      "Two tiles need a closer look. **Brent** shows two prices because the January futures contract expired on Monday at **$95.66**, while the February contract, which now serves as the benchmark, settled about **$5 lower** at **$90.44**. That gap means traders will pay more for oil delivered now than for oil delivered a month later, a pattern called backwardation, and it's today's Investing concept. Starting tomorrow, headlines quoting 'Brent' will use the February price, so a reported '$92' oil price is a rise, not a fall. **Gold** has the opposite pattern: later contracts cost more. Earlier boards quoted the February contract (~$3,670 on Friday); today we show December, the contract Reuters and the WSJ quoted for the monthly figure."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A rough month closes with a narrow rally",
+      "stories": [
+        {
+          "headline": "Stocks finish their worst November since 2008, but tech's rebound carries into December",
+          "tags": [
+            "Stocks",
+            "AI trade",
+            "Market breadth"
+          ],
+          "takeaway": "Monday's gains trimmed November's losses, but the month still went down as the worst November since 2008 for the S&P 500 and Nasdaq, and the rally rested on a small group of large tech stocks.",
+          "whatHappened": [
+            "The **S&P 500** rose 47.24 points, or **0.65%**, to **7,344.73** on Monday. The **Nasdaq Composite** gained **1.45%** to **24,479.21**, and the **Dow Jones Industrial Average** added **0.10%** to **50,823.73**. The small-company **Russell 2000** was essentially flat at 2,751.26, according to AP.",
+            "For November, the S&P 500 fell **3.1%**, the Nasdaq **3.8%** and the Dow **1.8%**, per CNBC. It was the S&P 500's third straight monthly decline. For the year, the S&P 500 is still up **7.3%**, the Dow **5.7%**, the Nasdaq **5.3%** and the Russell 2000 **10.9%** (AP).",
+            "**Alphabet** led the gainers, jumping **7.35%** to **$295.16**, which added about **$248 billion** in market value, according to Trefis. Two things helped. Morgan Stanley strategist Michael Wilson said the market's correction was over and added Alphabet to his list of preferred stocks, per Yahoo Finance. And reports described an internal Google plan to turn Search into a personal AI agent that learns a user's interests and can carry out tasks, starting in 2027. Chip and memory makers such as Broadcom and Micron also rose, and cybersecurity stocks rallied: Palo Alto Networks gained about **10%**, Cloudflare nearly **12%** and CrowdStrike **8.3%**, according to CNBC.",
+            "Breadth was weak. The **Invesco S&P 500 Equal Weight ETF (RSP)** fell **0.31%** even as the regular S&P 500 rose, according to CappNotes' closing summary. **Nvidia** gained 1.4% to $152.55, but it finished November down about **25%** from $204.64 at the end of October, based on Yahoo Finance data. Its CEO, **Jensen Huang**, recently reinstated after a scandal involving alleged Chinese espionage, sits for closed-door interviews with House committees on Tuesday and testifies publicly before the Senate Banking Committee on Thursday. Nvidia said Monday that a newly created chief compliance officer role, covering export controls, will report to Huang and the board."
+          ],
+          "whyItMatters": [
+            "**Why breadth matters.** The S&P 500 weights companies by market value, so a 7% move in a company worth about $3.6 trillion, like Alphabet, moves the index far more than a 7% move in a $20 billion company. When the cap-weighted index rises and the equal-weight version falls, it means most stocks went down and a few giants pulled the average up. Rallies built on a handful of names can be fragile: if those few stocks stumble, nothing else is holding the market up. Analysts watch whether gains broaden out as a sign that a recovery is healthy.",
+            "**Why the AI trade swings so hard.** Much of the market's value now depends on expectations for AI spending: chips, data centers, power and software. When investors doubt that spending will pay off, or when news hits a key company like Nvidia, those stocks fall together. When sentiment turns, they rebound together. That's why Morgan Stanley's call mattered: Wilson argued that valuations had already fallen enough, with analysts expecting Alphabet's earnings to grow about 20% in 2027 versus about 14% for the market, per Yahoo Finance.",
+            "**Why the month's loss still counts.** A 0.65% gain on the last day doesn't erase a 3.1% monthly drop. Monthly returns feed into fund performance reports, portfolio rebalancing and how investors feel when they open December statements. Three losing months in a row also mark a real change in trend after strong gains earlier in 2026."
+          ],
+          "bigPicture": [
+            "Seasonally, December has historically been one of the stronger months for stocks, and HSBC's chief multi-asset strategist told CNBC that investor sentiment and positioning had become extremely pessimistic, which could set up a year-end 'Santa rally.' But history is a weak guide in a year when the Fed is raising rates. Goldman Sachs' Christian Mueller-Glissmann told CNBC that stocks are at a 'good starting point' for 2027 because valuations have come down, while warning that near-term sentiment isn't stable yet."
+          ],
+          "whatToWatch": [
+            "- **Tue, Dec. 1 · 10 a.m. ET:** ISM manufacturing (forecast ~55.2, prior 55.5) and October job openings (~7.4–7.5 million).\n- **Tue–Thu:** Huang's appearances in Congress; a hostile reception could hit Nvidia and the chip group.\n- **Fri, Dec. 4:** November jobs report.\n- Whether the equal-weight S&P 500 starts to keep pace with the cap-weighted index."
+          ],
+          "sources": [
+            {
+              "name": "AP: How major US stock indexes fared Monday 11/30/2026",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b"
+            },
+            {
+              "name": "The Motley Fool: AI stocks rebound, but S&P 500 and Nasdaq post worst November since 2008",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+            },
+            {
+              "name": "CNBC: Stock market live updates",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: U.S. Stocks Rise as AI Rebound Continues",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d"
+            },
+            {
+              "name": "Yahoo Finance: Alphabet soars as Morgan Stanley adds it to buy list",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-soars-6-morgan-stanley-184243504.html"
+            },
+            {
+              "name": "Trefis: Why did Alphabet stock jump 7% on Monday?",
+              "url": "https://www.trefis.com/stock/googl/articles/629956/why-did-alphabet-stock-jump-7-on-monday/2026-12-01"
+            },
+            {
+              "name": "Gadgets360: Google reportedly plans to turn Search into a personal AI agent",
+              "url": "https://www.gadgets360.com/ai/news/google-plans-to-make-search-more-personal-with-ai-agents-and-user-data-report-12400632"
+            },
+            {
+              "name": "CappNotes: Closing Look, Nov. 30, 2026",
+              "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic delays its next AI model for safety, and its stock jumps 16%",
+          "tags": [
+            "AI",
+            "IPO",
+            "Tech stocks"
+          ],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. We've tried to report this story as we would any other, including the skeptical views.",
+          "takeaway": "Anthropic's CEO said the company pushed back training of its next frontier model by at least six weeks and adopted a waiting period on AI improving AI, and investors bid the shares above $100 for the first time.",
+          "whatHappened": [
+            "In an essay published Monday, Anthropic CEO **Dario Amodei** said the company had delayed **pretraining** of its next-generation model from November to **January**, at least six weeks, to strengthen security and **alignment**, the work of making AI systems behave as their developers and users intend. Pretraining is the first and most expensive stage of building a large AI model, when it learns from huge amounts of data. Amodei wrote that the delay would be extended if the company isn't satisfied with its progress by January, according to The Times.",
+            "Anthropic also said it will wait **14 days** before using any new advanced model to help build its successors, a process known as **recursive self-improvement (RSI)**. Reuters noted that this is far shorter than the **60 to 90 days** Amodei himself recommended for the industry. Fortune reported that the company is moving more than **100 employees**, including senior leaders, from model-building teams to safety and security work. Amodei called for legislation that would block training or deployment of models that reach certain capability levels without matching safety improvements, per AP.",
+            "Shares of **Anthropic (ANT)** rose **$14.57**, or **15.9%**, to **$106.45**, closing above $100 for the first time, AP and the New York Post reported. The company listed on the Nasdaq on **Nov. 19** at **$83** a share in what AP called the largest IPO on record, raising **$81 billion**. The stock slipped below its IPO price during last week's tech rout, closing at **$81.91** on Nov. 24, per R&D World, so it has risen about 30% since then."
+          ],
+          "whyItMatters": [
+            "**Why would a delay lift the stock?** It's counterintuitive, since a company slowing down its main product usually worries investors. There are several possible explanations, and the market doesn't tell us which one mattered most. First, Monday was a strong day for AI stocks in general. Second, some investors may see safety investment as lowering the odds of a costly accident, a lawsuit or harsh regulation, which are risks that can sink a company's value. Third, The Times and the New York Post reported market speculation that Anthropic was preparing an announcement related to encryption; the company hasn't confirmed that, and we treat it as unverified. Finally, newly listed stocks often swing hard as trading settles down.",
+            "**The skeptical view.** Critics point out that a voluntary 14-day pause is a fraction of what Amodei says the industry needs, and that competitors face no such limit. Amodei himself wrote that U.S. frontier labs are rarely more than a few months apart, so a six-week delay could cost Anthropic ground against OpenAI, Google and Chinese developers. Others argue that calling for regulation can favor large incumbents that can afford compliance. And the stock's jump says nothing about whether the safety measures work: that can't be judged from a share price.",
+            "**The chip angle.** In September, when Amodei first urged the industry to slow down, the Philadelphia Semiconductor Index fell **5.9%** in a day, according to TradingKey, because investors feared less demand for chips. Monday's announcement didn't trigger that reaction. Analysts quoted by TradingKey said the delay was targeted at one model's timing, not at Anthropic's purchases of computing power. The WSJ reported that Asian tech stocks were mixed on Tuesday as the call for slower development cooled their rally."
+          ],
+          "bigPicture": [
+            "A newly public company's stock often trades unpredictably for months. Early buyers take profits, index funds may not be able to add the stock right away, and **lockup periods**, which bar insiders and early investors from selling for a set time after the IPO, eventually expire and release more shares. Anthropic listed less than two weeks ago and has already traded from below $82 to above $106. Expect more big swings before the price reflects a settled view of the business."
+          ],
+          "whatToWatch": [
+            "- **January:** whether Anthropic starts pretraining as planned, or extends the delay.\n- Whether OpenAI, Google or others adopt similar waiting periods, and any legislation based on Amodei's proposals.\n- Any company announcement confirming or denying the encryption reports.\n- How ANT trades as early IPO volatility settles."
+          ],
+          "sources": [
+            {
+              "name": "AP: Anthropic delays the training of its latest AI model over safety concerns",
+              "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"
+            },
+            {
+              "name": "Reuters: Anthropic CEO outlines plan to put 'speed limit' on AI improving itself",
+              "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+            },
+            {
+              "name": "Fortune: Anthropic hits pause on its next AI model",
+              "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/"
+            },
+            {
+              "name": "The Times: Anthropic shares rise as new model delayed",
+              "url": "https://www.thetimes.com/business/technology/article/anthropic-shares-rise-as-dario-amodei-says-it-has-delayed-new-model-xt2dtf6rd"
+            },
+            {
+              "name": "R&D World: Anthropic delays training its next frontier model",
+              "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/"
+            },
+            {
+              "name": "TradingKey: Why didn't chip stocks repeat September's selloff?",
+              "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262328120-anthropic-pretraining-delay-6-weeks-min-chips-avoid-sept-style-selloff-tradingkey"
+            },
+            {
+              "name": "WSJ: Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
+              "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806"
+            }
+          ]
+        },
+        {
+          "headline": "The biggest U.S. bank failure in two years shows how fast apartment loans can sour",
+          "tags": [
+            "Banks",
+            "Real estate",
+            "Credit"
+          ],
+          "takeaway": "Regulators shut Indiana's United Fidelity Bank on Friday after its apartment loans went bad in a single quarter, a failure expected to cost the deposit insurance fund about $1.83 billion.",
+          "whatHappened": [
+            "The Office of the Comptroller of the Currency (OCC) closed **United Fidelity Bank** of Evansville, Indiana, on **Friday, Nov. 27**, saying it was in an unsafe or unsound condition, and named the **FDIC** as receiver. **First Citizens Bank** assumed about **$4.5 billion** of its deposits, and the FDIC said customers keep their funds and insurance coverage.",
+            "The bank had about **$5.9 billion** in assets and **$5.4 billion** in deposits as of the end of September, according to Fortune. Nearly **90%** of its loans were backed by apartment buildings, and **$2.14 billion** of them stopped paying as agreed in a single quarter, becoming **nonaccrual** loans, meaning the bank no longer counts the interest as income because it doubts it will be paid.",
+            "The FDIC estimates the failure will cost its **Deposit Insurance Fund** about **$1.83 billion**, roughly **31%** of the bank's assets, compared with about 11% for Republic First Bank, a lender of similar size that failed in April 2024, per Mortgage Professional America. It is the **seventh** U.S. bank failure of 2026. The Federal Reserve had placed the bank and its parent companies under a cease-and-desist order in 2024 after rapid growth through acquisitions, Bisnow reported."
+          ],
+          "whyItMatters": [
+            "**Concentration risk.** Banks are supposed to spread their loans across many kinds of borrowers so that trouble in one area doesn't sink them. A bank with 90% of its loans in one asset type is a bet on that asset. Many apartment loans were written when interest rates were much lower. When those loans come up for refinancing at today's rates, and when building expenses like insurance and repairs rise faster than rents, a property's income may no longer cover its debt payments. Fortune noted regulators haven't said exactly what caused this bank's loans to fail so suddenly.",
+            "**Who pays.** The Deposit Insurance Fund covers insured deposits (up to $250,000 per depositor, per bank) when a bank's assets can't. It's funded by fees that all banks pay, so a large loss can lead to higher assessments across the industry, a cost that eventually reaches customers through lower deposit rates or higher fees. Taxpayers don't directly pay, but the fund's health matters for confidence in the system.",
+            "**Is it contagious?** One small bank failing doesn't mean a crisis. But apartment loans sit on the books of many regional and community banks. The WSJ editorial page called the failure a warning about affordable-housing debt, and Fortune noted that year-end bank reports, due early next year, will show whether troubled apartment debt is spreading."
+          ],
+          "bigPicture": [
+            "This links to last week's theme about rising rates. The Fed's hikes help fight inflation, but they also raise the cost of refinancing debt for property owners, companies and banks' borrowers. That's one of the 'long and variable lags' of monetary policy: the damage from higher rates often shows up months or years later, in loans written under different conditions."
+          ],
+          "whatToWatch": [
+            "- Shares of regional banks with heavy apartment lending.\n- The FDIC's quarterly banking profile and its 'problem bank' list.\n- Year-end call reports, which show each bank's nonaccrual loans, early in 2027."
+          ],
+          "sources": [
+            {
+              "name": "Fortune: How United Fidelity's affordable-housing bet became 2026's biggest bank failure",
+              "url": "https://fortune.com/2026/11/30/united-fidelity-bank-failure-apartment-loans-analysis/"
+            },
+            {
+              "name": "Bisnow: Troubled multifamily loans spur largest bank failure since 2024",
+              "url": "https://www.bisnow.com/news/national/capital-markets/united-fidelity-bank-fails-after-apartment-loan-book-sours"
+            },
+            {
+              "name": "Mortgage Professional America: United Fidelity failure shows how fast multifamily risk can turn",
+              "url": "https://www.mpamag.com/us/mortgage-industry/industry-trends/united-fidelity-bank-failure-shows-how-fast-multifamily-risk-can-turn/599314"
+            },
+            {
+              "name": "HousingWire: United Fidelity Bank fails amid multifamily loan concentration",
+              "url": "https://www.housingwire.com/articles/united-fidelity-bank-failure/"
+            },
+            {
+              "name": "WSJ Opinion: An Affordable Housing Credit Warning",
+              "url": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a"
+            }
+          ]
+        },
+        {
+          "headline": "The race to trade around the clock: Robinhood plans weekend stock trading from January",
+          "tags": [
+            "Market structure",
+            "Brokers",
+            "Retail investing"
+          ],
+          "takeaway": "Robinhood plans to let customers trade stocks and ETFs from Friday night to early Monday starting in January, the latest step toward markets that never close, and a test of what happens when few people are trading.",
+          "whatHappened": [
+            "**Robinhood** plans to launch weekend trading in stocks and exchange-traded funds in **January**, the WSJ reported Monday. Customers would be able to trade from **8 p.m. ET Friday through 4 a.m. ET Monday**, extending its current '24/5' service, which runs from Sunday night to Friday night. According to a summary of the WSJ report, the service will start with **limit orders** only, and Robinhood's overnight trading has passed **$300 billion** in cumulative volume since its 2023 launch.",
+            "Exchanges are moving the same way. Nasdaq plans to extend weekday trading to **23 hours** a day, per CNBC, and Cboe has extended trading hours for options on some stocks and ETFs. In Europe, Euronext CEO Stéphane Boujnah told CNBC on Tuesday that exchanges shouldn't rush to follow, saying the goal is deep trading activity, 'not only extended hours.'"
+          ],
+          "whyItMatters": [
+            "**Liquidity is the issue.** A market is liquid when you can buy or sell quickly without moving the price much. That depends on how many buyers and sellers are active. During regular hours, millions of orders compete, so the **bid-ask spread**, the gap between the highest price a buyer will pay and the lowest price a seller will accept, is tiny for big stocks. At 3 a.m. on a Saturday, few people are trading, so spreads widen and a single large order can move the price sharply. That's why Robinhood is starting with limit orders, which let you set the worst price you'll accept. A market order, which fills at whatever price is available, could fill at a bad price in a thin market.",
+            "**Why brokers want it anyway.** Crypto already trades 24/7, and investors in Asia and Europe want access to U.S. stocks during their own daytime hours. When news breaks on a weekend, as with OPEC+'s meeting or Spain's election two days ago, traders want to react before Monday's open. More trading hours also mean more trading, and Robinhood earns money when customers trade.",
+            "**Why it worries some.** Euronext's CEO noted that a growing share of volume happens at the official closing auction, which sets the prices that index funds and many institutions use. Spreading trading across more hours could split activity into thinner pools and produce weekend prices that don't reflect what most investors would pay."
+          ],
+          "whatToWatch": [
+            "- Robinhood's official launch date and which stocks and ETFs qualify.\n- Regulators' response, including how weekend trades settle and how brokers handle news that breaks while markets are thin.\n- Whether weekend prices for big stocks end up close to Monday's opening prices."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+              "url": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a"
+            },
+            {
+              "name": "BigGo Finance: Robinhood to launch weekend US stock trading in January",
+              "url": "https://finance.biggo.com/news/9fc71019-2ef1-4f25-a9ca-eef915f67a23"
+            },
+            {
+              "name": "CNBC: Why Europe's biggest exchange isn't joining the U.S. in 23-hour trading, yet",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "Tesla and SpaceX keep climbing on merger hopes, oil swaps contracts, gold logs a third losing month, the dollar has its best month in over a year, and Cyber Monday sets a record.",
+          "whatHappened": [
+            "- **Tesla and SpaceX:** Tesla rose **3.4%** to **$413.73** and SpaceX **3.2%** to **$137.92** after the WSJ reported that the companies are discussing an all-stock merger that could be agreed by year-end or soon after. Brokerage CLSA upgraded Tesla to outperform with a **$520** price target, assuming a **35%** premium paid as **four SpaceX shares for each Tesla share**, per Yahoo Finance. (At Monday's prices, four SpaceX shares are worth $551.68, about 33% above Tesla's price. See yesterday's concept on exchange ratios.)\n- **Oil:** Brent's January contract expired Monday at **$95.66**, up 0.2%, while February settled at **$90.44**. Oil posted its first monthly decline since June, according to Bloomberg via Rigzone, as hopes faded for large-scale U.S. strikes on Iran. On Tuesday, Brent rose about **1.9%** to near **$92** after Houthi forces in Yemen fired missiles and drones toward Riyadh, a day after targeting a Saudi gas facility, CNBC reported.\n- **Gold:** December futures settled **0.1%** lower at **$3,637.70** an ounce, ending November down **6.4%**, the third straight monthly loss, per Reuters and the WSJ. A stronger dollar and expected Fed hikes weigh on gold, which pays no interest.\n- **The dollar:** The ICE U.S. Dollar Index hovered at its highest level since March 2025, and November was the dollar's strongest month since July 2025, CNBC reported. Markets price only about a **5%** chance of a larger half-point Fed hike next week, per CME's FedWatch tool.\n- **Europe:** Eurozone inflation eased to **3.7%** in November from 4.0%, below the 3.9% economists expected, with core inflation at 2.4%. Markets still expect the European Central Bank to raise rates this month, CNBC reported.\n- **Cyber Monday:** Adobe's latest forecast called for **$15.2 billion to $15.7 billion** in U.S. online spending Monday, a record and a **7% to 10%** increase from last year, after **$13.1 billion** on Black Friday, AP reported. Adobe's final tally is due Tuesday.\n- **China:** Beijing will require export licenses for large humanoid robots (at least 80 kilograms with a battery) starting **Dec. 29**, citing national security, CNBC reported. China's official manufacturing PMI was **49.4** in November, a second month below 50, the line between growth and contraction."
+          ],
+          "whyItMatters": [
+            "Several of these connect. A strong dollar and a hawkish Fed pressure gold and commodities priced in dollars. Lower oil prices helped bring eurozone inflation down. And the Tesla math shows how investors are already 'pricing in' a deal: when a target stock rises toward the implied offer value before anything is signed, investors are betting the deal happens."
+          ],
+          "whatToWatch": [
+            "- **Thu, Dec. 3:** Tesla's annual meeting.\n- Further attacks on Saudi energy sites or Gulf shipping, and Brent's February contract.\n- Adobe's final Cyber Monday total on Tuesday."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire",
+              "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+            },
+            {
+              "name": "Yahoo Finance: Tesla rises on SpaceX deal report as CLSA upgrades",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-premium-scenarios-204848471.html"
+            },
+            {
+              "name": "Rigzone: Oil posts first monthly drop since June",
+              "url": "https://www.rigzone.com/news/wire/oil_posts_first_monthly_drop_since_june-30-nov-2026-185202-article/"
+            },
+            {
+              "name": "Kitco (Reuters): Gold heads for third monthly drop",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/gold-price-heads-third-monthly-drop-higher-dollar-and-rate-hike-bets"
+            },
+            {
+              "name": "WSJ: Gold Futures Fall for Third Straight Month in November",
+              "url": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6"
+            },
+            {
+              "name": "CNBC: Live updates, Dec. 1",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "AP via Magnolia Tribune: Cyber Monday could set a daily online spending record",
+              "url": "https://magnoliatribune.com/2026/11/30/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "One endpoint up, one endpoint in doubt",
+      "stories": [
+        {
+          "headline": "Summit's lung cancer drug beats Keytruda in a global trial, and its stock nearly doubles",
+          "tags": [
+            "Oncology",
+            "Trial readout",
+            "Keytruda"
+          ],
+          "takeaway": "Ivonescimab plus chemotherapy kept squamous lung cancer in check about four months longer than Keytruda plus chemotherapy, the first global Phase 3 win over Merck's blockbuster, though survival data aren't final.",
+          "whatHappened": [
+            "**Summit Therapeutics** said Monday that its drug **ivonescimab**, combined with chemotherapy, met the main goal of the squamous-cell group of its global Phase 3 **HARMONi-3** trial in previously untreated **non-small cell lung cancer (NSCLC)**. Patients on the ivonescimab regimen lived a median **10.4 months** before their cancer worsened, versus **6.4 months** on Merck's **Keytruda** (pembrolizumab) plus chemotherapy. The **hazard ratio** was **0.70**, meaning a 30% lower risk of disease progression or death at any given time.",
+            "This measure is called **progression-free survival (PFS)**. **Overall survival (OS)**, how long patients live, showed a 'favorable trend' at a planned early look but isn't final; Fierce Pharma reported the next look is expected in the first half of 2027. More than **60%** of patients were enrolled in Western countries, according to Fierce Pharma.",
+            "Side effects were higher on ivonescimab: serious treatment-related adverse events occurred in **30.6%** of patients versus **23.1%** on Keytruda, and adverse events leading to death occurred in **5.1%** versus **4.1%**.",
+            "Summit's shares closed up **92%** at **$20.41**, adding more than **$7 billion** in market value, Reuters reported. Merck's stock rose **0.6%** to $142.16, based on Yahoo Finance data. Keytruda generated **$31.7 billion** in 2025 sales, including its newer injectable version. Analysts at Cantor projected ivonescimab could reach about **$11 billion** in peak NSCLC sales by 2039, per Reuters."
+          ],
+          "whyItMatters": [
+            "**Why a 'Keytruda beater' is a big deal.** Keytruda is the best-selling drug in the world and the backbone of treatment for many cancers. It's a **PD-1 inhibitor**, an antibody that releases a brake tumors use to hide from immune cells. Ivonescimab is a **bispecific antibody**: one molecule that hits two targets, PD-1 and **VEGF**, a signal tumors use to grow new blood vessels. Beating Keytruda head to head, in its most lucrative setting, suggests the two-target approach could become a new standard. That's why other companies developing PD-1/VEGF drugs also rose Monday, according to Investor's Business Daily.",
+            "**Why the FDA might still hesitate.** Only weeks ago, the FDA declined to approve ivonescimab in a different group of lung cancer patients, those with EGFR mutations whose cancer had progressed after earlier treatment. According to Fierce Pharma, the agency flagged the trial's lack of a statistically significant survival benefit and a high share of Chinese patients. That's the key tension in today's Biotech concept: PFS is faster to measure, but regulators increasingly want proof that patients live longer, especially when a drug has more side effects.",
+            "**Where it came from.** Ivonescimab was discovered by China's **Akeso**, which first showed it could beat Keytruda in a trial of Chinese patients in 2024. Summit licensed the rights to develop and sell it in markets outside China, including the U.S. and Europe. The question since then has been whether those results would hold up in Western patients. Monday's data are a strong first answer, at least for PFS."
+          ],
+          "whatToWatch": [
+            "- **First half of 2027:** the next overall survival analysis.\n- Results from HARMONi-3's non-squamous group, which covers more patients.\n- Summit's talks with the FDA about filing, and full data at a medical meeting.\n- Merck's response, including its own next-generation drugs."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Summit's China-licensed lung cancer drug rivals Keytruda",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/summits-lung-cancer-drug-cuts-risk-disease-progression-late-stage-trial-2026-11-30/"
+            },
+            {
+              "name": "STAT: Summit says lung cancer drug surpassed Keytruda in global head-to-head trial",
+              "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
+            },
+            {
+              "name": "Fierce Pharma: Summit's ivonescimab beats Keytruda combo",
+              "url": "https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death"
+            },
+            {
+              "name": "BioPharma Dive: Summit shares rebound with frontline lung cancer data",
+              "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
+            },
+            {
+              "name": "CNBC: Summit's lung cancer drug cuts risk of disease progression",
+              "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html"
+            },
+            {
+              "name": "Investor's Business Daily: Summit skyrockets 92%",
+              "url": "https://www.investors.com/news/technology/summit-therapeutics-stock-lung-cancer-treatment-merck-keytruda/"
+            }
+          ]
+        },
+        {
+          "headline": "The FDA tells Candel its prostate cancer filing falls short, and the stock loses 60%",
+          "tags": [
+            "FDA",
+            "Oncology",
+            "Gene therapy"
+          ],
+          "takeaway": "Missing biopsies in Candel's Phase 3 trial may have hidden cancer recurrences, the FDA said, making the company's planned application insufficient to file as it stands.",
+          "whatHappened": [
+            "**Candel Therapeutics** said Monday that, according to minutes from a **Type B meeting** (a formal meeting companies hold with the FDA at key development milestones), the agency considers its planned **biologics license application (BLA)** insufficient to support filing. The drug is **aglatimagene besadenovec** (CAN-2409), an engineered virus injected into prostate tumors and given with the antiviral valacyclovir and standard radiation, for newly diagnosed localized prostate cancer at intermediate to high risk.",
+            "The problem is the trial's main measure, **disease-free survival (DFS)**: how long patients go without their cancer coming back. Detecting a recurrence required biopsies, and the FDA said the share of biopsies that weren't collected could have left recurrences undetected, undermining the result, Fierce Biotech reported. The Phase 3 trial had reported a **14.5%** relative improvement in DFS versus placebo at 54 months, per Fierce Biotech.",
+            "Candel said it still plans to complete its application in **mid-2027** and keep talking with the agency. Its stock fell from **$6.00** to **$2.39**, a **60%** drop, based on Yahoo Finance data. LifeSci Capital downgraded the shares, and H.C. Wainwright cut its price target to $8 while keeping a buy rating, per Benzinga."
+          ],
+          "whyItMatters": [
+            "**Missing data isn't neutral.** If a trial misses some measurements at random, it loses statistical power but the comparison stays fair. But if the missing biopsies came disproportionately from patients whose cancer had returned (for example, patients who felt unwell and stopped coming in, or who started other treatment), the drug could look better than it really is. The FDA can't rule that out after the fact, which is why it questioned the whole result rather than just asking for more analysis.",
+            "**Why the stock fell so hard.** For a small biotech, a single drug often accounts for most of its value. The FDA's view doesn't kill the drug, but it pushes approval further away and may require a new trial. Investors discount future cash flows for both time and risk, so a longer, less certain path cuts the value sharply, as our Nov. 28 concept on risk-adjusted NPV explained."
+          ],
+          "whatToWatch": [
+            "- Whether Candel proposes a new analysis or a new trial, and how much cash it has to fund either.\n- Any further FDA feedback before the planned mid-2027 submission."
+          ],
+          "sources": [
+            {
+              "name": "Fierce Biotech: FDA dims Candel's hopes of prostate cancer drug approval",
+              "url": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock"
+            },
+            {
+              "name": "Stocktwits: CADL stock crashes pre-market",
+              "url": "https://stocktwits.com/news-articles/markets/equity/cadl-stock-crashes-pre-market-candel-therapeutics-proposed-prostate-cancer-drug-filing-is-insufficient-says-fda/cNR4Ly3R9FH"
+            },
+            {
+              "name": "Benzinga: FDA flags missing biopsy data in Candel prostate cancer study",
+              "url": "https://www.benzinga.com/markets/biotech/26/11/63703121/fda-flags-missing-biopsy-data-in-candel-therapeutics-prostate-cancer-study-stock-sinks"
+            }
+          ]
+        },
+        {
+          "headline": "Sol-Gel's skin-cancer prevention gel wins its Phase 3 trial, and the stock more than triples",
+          "tags": [
+            "Rare disease",
+            "Dermatology",
+            "Trial readout"
+          ],
+          "takeaway": "Following up on yesterday's preview: patidegib gel cut new facial basal cell carcinomas by about half in people with Gorlin syndrome, setting up an FDA filing in the second quarter of 2027.",
+          "whatHappened": [
+            "**Sol-Gel Technologies** reported that its Phase 3 trial of **patidegib gel 2%** (SGT-610) met its primary goal. In **Gorlin syndrome**, a rare inherited condition that causes people to develop many basal cell carcinomas (BCCs), the most common type of skin cancer, patients applying the gel twice daily for 12 months developed **0.76** new facial BCCs on average, versus **1.61** for those using a **vehicle** (the same gel without the drug). That's a **53%** reduction (p=0.0135).",
+            "That figure is for the **intent-to-treat (ITT)** population: all **113** patients randomized, whether or not they used the gel as directed. In the **per-protocol** population, the **87** patients who followed the treatment plan, the reduction was **66%** (0.55 vs. 1.64; p=0.0019). A secondary goal, reducing new tumors large enough to need surgery, showed a 30% reduction but wasn't statistically significant (p=0.15).",
+            "There were no treatment-related serious side effects; mild hair loss and muscle spasms were reported in a few patients. Sol-Gel plans to file for FDA approval in the **second quarter of 2027**, with a potential decision in the fourth quarter. The drug has Breakthrough Therapy and Orphan Drug designations. About **11,000** people in the U.S. have Gorlin syndrome, the company says.",
+            "Sol-Gel's stock rose about **254%**, from **$54.78** to **$193.84**, according to market data reported by Tickrs and Benzinga's pre-market quote."
+          ],
+          "whyItMatters": [
+            "**Why a gel matters.** Patidegib blocks the **hedgehog pathway**, a growth signal that is stuck 'on' in Gorlin syndrome. Pills that block the same pathway already exist and shrink these tumors, but their side effects, such as muscle cramps, hair loss and taste changes, make them hard to take for years. A cream applied to the skin aims to get the drug where it's needed while keeping blood levels low. For patients who otherwise face repeated surgeries, prevention could change daily life.",
+            "**Reading ITT versus per-protocol.** Regulators focus on the ITT result because it reflects real-world use, where some patients skip doses or drop out, and because it keeps the randomized groups intact. Per-protocol results can look better but may be biased, since the patients who stick with treatment may differ from those who don't. Here both analyses pointed the same way, which strengthens the case.",
+            "**Small company, big move.** When a company has one main drug and the trial succeeds, its value can multiply in a day, just as Candel's collapsed on the same day for the opposite reason. That's the binary-event risk biotech investors live with."
+          ],
+          "whatToWatch": [
+            "- **Q2 2027:** the NDA submission; **Q4 2027:** a potential FDA decision.\n- Whether Sol-Gel raises money after the stock's jump, which companies often do to fund a launch.\n- Plans to test patidegib in people with frequent BCCs who don't have Gorlin syndrome, a larger market."
+          ],
+          "sources": [
+            {
+              "name": "Sol-Gel press release (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html"
+            },
+            {
+              "name": "AllSci: Sol-Gel's patidegib gel meets Phase III endpoint",
+              "url": "https://allsci.com/news/biotech/gorlin-syndrome-sol-gels-patidegib-gel-cuts-new/"
+            },
+            {
+              "name": "Tickrs: Sol-Gel +254% and Summit +92%",
+              "url": "https://www.tickrs.com.kz/news/182930"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech briefs: Vertex waits three more months, Shionogi buys an antifungal, and the biotech index edges up",
+          "tags": [
+            "FDA",
+            "M&A",
+            "Biotech stocks"
+          ],
+          "takeaway": "An FDA delay for Vertex's kidney drug, an $800 million upfront deal in Japan, and a quieter day for the biotech index after last week's 13% surge.",
+          "whatHappened": [
+            "- **Vertex:** The FDA extended its review of **povetacicept**, Vertex's drug for **IgA nephropathy**, an immune-driven kidney disease, by three months, from Nov. 30 to **Feb. 28, 2027**, after classifying new information the agency requested as a **major amendment**, Fierce Biotech reported. William Blair analysts said a delay is better than a rejection; some analysts have flagged a debate over low antibody levels (hypogammaglobulinemia) seen in some patients. Vertex shares fell **3.1%** to $517.73 (Yahoo Finance data).\n- **Shionogi and F2G:** Japan's **Shionogi** agreed to buy its partner **F2G** for **$800 million** upfront plus up to **$750 million** in milestone payments, including **$150 million** tied to the first FDA approval of **olorofim** for invasive aspergillosis, a dangerous fungal infection, Fierce Biotech reported Tuesday. The FDA rejected an earlier olorofim application in 2023, and a global Phase 3 trial met its main goal this year.\n- **Biotech stocks:** The SPDR S&P Biotech ETF (XBI) rose **1.1%** to $160.26 on Monday, adding to last week's roughly 13% gain, based on Yahoo Finance data.\n- **Also on Fierce Biotech's front page:** Biogen signed a $515 million deal with China's Metis TechBio for drug-delivery technology, and a BMS-partnered Zenas autoimmune antibody failed a Phase 2 lupus trial."
+          ],
+          "whyItMatters": [
+            "A **major amendment** lets the FDA add three months to its review clock when a company submits significant new information during review. It isn't a rejection, but it's a cost: three more months without sales, and three more months of uncertainty. Milestone-heavy deals like Shionogi's shift risk to the seller: F2G's owners get $800 million now, and the rest only if the drug wins approval and sells well."
+          ],
+          "whatToWatch": [
+            "- **Feb. 28, 2027:** Vertex's new FDA decision date.\n- Olorofim's U.S. refiling under Shionogi.\n- **From Dec. 12:** the American Society of Hematology (ASH) meeting, the next big data event."
+          ],
+          "sources": [
+            {
+              "name": "Fierce Biotech: FDA delays Vertex kidney disease drug decision by 3 months",
+              "url": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish"
+            },
+            {
+              "name": "Fierce Biotech: Shionogi to buy F2G for $800M upfront",
+              "url": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate"
+            },
+            {
+              "name": "Fierce Biotech: Biogen follows Lilly's lead with $515M LNP deal",
+              "url": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio"
+            },
+            {
+              "name": "Fierce Biotech: Zenas' BMS-partnered antibody fails Phase 2 lupus trial",
+              "url": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Futures curves: contango, backwardation and why Brent had two prices on Monday",
+      "body": [
+        "A **futures contract** is an agreement to buy or sell something, such as oil, gold or a stock index, at a set price on a future date. Each commodity has a series of contracts expiring in different months. Lined up by date, their prices form the **futures curve**. Headlines usually quote the **front-month** contract, the one expiring soonest.",
+        "When later contracts cost more than nearer ones, the curve is in **contango**. That's normal for things that are cheap to store and don't get used up, like gold. If you hold gold for two months you tie up money that could have earned interest, so the later price is higher by roughly the interest you'd give up, plus storage. This is called the **cost of carry**.",
+        "When nearer contracts cost more, the curve is in **backwardation**. That happens when people want the commodity **now**: supply is tight or at risk, so buyers pay extra for immediate delivery. Oil, with Middle East attacks threatening supply, has been in backwardation.",
+        "This matters to investors because most commodity funds don't hold the physical stuff; they hold futures and must **roll** them, selling the expiring contract and buying the next one. In contango, rolling means selling cheap and buying expensive, which drags on returns month after month even if the spot price stays flat. In backwardation, the roll adds to returns. That's why an oil fund's return can differ a lot from the change in the oil price you see in the news."
+      ],
+      "example": [
+        "**Backwardation in Brent.** On Monday, January Brent expired at **$95.66** and February settled at **$90.44**. The gap is $5.22, or $5.22 ÷ $95.66 ≈ **5.5%**. If oil for immediate delivery stays at $95.66, the February contract should drift up toward that price as its own expiry approaches. A fund that bought February at $90.44 would gain about $5.22 per barrel, about **5.8%** ($5.22 ÷ $90.44), even though the spot price never moved. That gain is called **roll yield**.",
+        "**Contango in gold.** December gold settled at **$3,637.70** and February at about **$3,666** (Yahoo Finance data), a gap of about $28, or **0.77%**, for roughly two extra months. Check it against interest rates: the 3-month Treasury bill yields **4.32%** a year. Two months of that is 4.32% × 2 ÷ 12 ≈ **0.72%**, and $3,637.70 × 1.0072 ≈ **$3,664**. That's close to the actual February price: the curve mostly reflects the cost of money.",
+        "**What a headline can hide.** On Tuesday morning, CNBC quoted Brent up **1.9%** at about **$92**. Compared with Friday's $95.44 (January), that looks like a fall. But it's the February contract, and compared with February's $90.44 settlement, it's a rise. Always check which contract a price refers to before comparing numbers across days."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Surrogate endpoints: why beating Keytruda on progression-free survival isn't the final word",
+      "body": [
+        "A trial's **endpoint** is the measure it uses to decide whether a drug works. The most meaningful cancer endpoint is **overall survival (OS)**: do patients live longer? But OS trials take years and need many patients, and the results can be blurred when patients switch to other drugs after their cancer progresses.",
+        "So trials often use **surrogate endpoints**, measures that are faster to read and are expected to predict real benefit. In cancer, the most common is **progression-free survival (PFS)**: the time until the tumor grows by a set amount or the patient dies. **Disease-free survival (DFS)**, used after surgery or radiation, measures time until the cancer comes back.",
+        "Surrogates have two weaknesses. First, a drug can delay progression without helping patients live longer, especially if it has more side effects. That's why the FDA asks for at least a favorable OS trend, and why it turned down ivonescimab in EGFR-mutant lung cancer without a significant survival benefit. Second, surrogates depend on **assessments**: scans or biopsies at scheduled times. If assessments are missed, events can go undetected. That's the problem the FDA raised with Candel.",
+        "Medians are also only one point on a curve. The **hazard ratio** (covered in our Nov. 26 concept) compares risk across the whole follow-up, so it won't always match the ratio of medians. Investors should look for the full survival curves, the OS data, and whether results hold across subgroups such as region."
+      ],
+      "example": [
+        "**Summit's medians.** PFS was **10.4 months** with ivonescimab versus **6.4 months** with Keytruda: a gain of **4.0 months**, or 10.4 ÷ 6.4 ≈ **1.63 times** as long. If risk were constant over time, the hazard ratio would be about the inverse, 6.4 ÷ 10.4 ≈ **0.62**. The reported HR is **0.70**, meaning the curves likely separate more around the median than at other times. The headline '30% lower risk' and the '4-month' gain are both true but describe different things.",
+        "**How missing biopsies can bias DFS (hypothetical numbers).** Imagine 100 patients per group. On the drug, 20 recurrences are found; on placebo, 25. That looks like 20% fewer recurrences. Now suppose 10 drug-group patients missed their biopsies, and those patients actually had recurrences at a higher rate, say 6 of the 10, because sicker patients skipped visits. The true count would be 26 versus 25 (assuming placebo patients didn't miss any), and the benefit disappears. Without the biopsies, nobody can tell which scenario is real, which is why the FDA questioned Candel's whole result."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Tue, Dec. 1 · 10 a.m. ET",
+      "event": "ISM manufacturing index and October JOLTS job openings; Jensen Huang's closed-door House interviews; Marvell earnings after the close",
+      "why": "ISM is forecast near 55.2 (prior 55.5) with its prices gauge ~71; openings ~7.4–7.5 million. Marvell is an AI-chip bellwether."
+    },
+    {
+      "when": "Wed, Dec. 2",
+      "event": "ADP private payrolls; Salesforce earnings; CG Oncology bladder cancer data",
+      "why": "An early read on Friday's jobs report and a test of whether AI is lifting software sales."
+    },
+    {
+      "when": "Thu, Dec. 3",
+      "event": "Huang testifies publicly before the Senate Banking Committee; ISM services; Tesla annual meeting; Snowflake, Kroger and Dollar General earnings",
+      "why": "Political risk for Nvidia and the chip group, and possible questions on the SpaceX merger."
+    },
+    {
+      "when": "Fri, Dec. 4 · 8:30 a.m. ET",
+      "event": "November jobs report",
+      "why": "Consensus ~86,000 jobs (CNBC) after 165,000 in October; unemployment 4.1%; wages +0.3% for the month. The last big data point before the Fed."
+    },
+    {
+      "when": "Around Dec. 8",
+      "event": "SpaceX post-IPO lockup expiry",
+      "why": "More shares able to trade could pressure SpaceX's price, which matters for any merger exchange ratio."
+    },
+    {
+      "when": "Dec. 8–9 · Dec. 10",
+      "event": "Fed meeting (decision Dec. 9) with new projections; November CPI",
+      "why": "A quarter-point hike to 4.00%–4.25% is fully priced in, with ~5% odds of a half point; the guidance for 2027 is the open question."
+    },
+    {
+      "when": "Dec. 12–15",
+      "event": "FDA deadline for Vanda's imsidolimab (Dec. 12); ASH annual meeting",
+      "why": "The first of several dated December FDA decisions, and the year's biggest blood-cancer meeting."
+    },
+    {
+      "when": "January",
+      "event": "Robinhood's weekend trading launch; Anthropic's planned start of next-model pretraining",
+      "why": "A new test of thin-market trading, and whether Anthropic sticks to or extends its delay."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Market breadth",
+      "definition": "How many stocks are participating in a move. A rally led by a few giants while most stocks fall has weak breadth."
+    },
+    {
+      "term": "Equal-weight index",
+      "definition": "A version of an index that gives every company the same weight, so it reflects the average stock rather than the biggest ones."
+    },
+    {
+      "term": "Pretraining",
+      "definition": "The first, most compute-intensive stage of building a large AI model, when it learns patterns from huge amounts of data."
+    },
+    {
+      "term": "Recursive self-improvement (RSI)",
+      "definition": "Using AI models to help design and build more capable successor models."
+    },
+    {
+      "term": "Lockup period",
+      "definition": "A set time after an IPO during which insiders and early investors agree not to sell their shares."
+    },
+    {
+      "term": "Nonaccrual loan",
+      "definition": "A loan on which a bank stops recording interest income because it doubts the borrower will pay."
+    },
+    {
+      "term": "Deposit Insurance Fund",
+      "definition": "The FDIC fund, paid for by bank fees, that protects insured deposits up to $250,000 per depositor, per bank, when a bank fails."
+    },
+    {
+      "term": "Concentration risk",
+      "definition": "The danger of having too much exposure to one borrower, industry or asset type."
+    },
+    {
+      "term": "Bid-ask spread",
+      "definition": "The gap between the highest price a buyer will pay and the lowest price a seller will accept; wider in thin markets."
+    },
+    {
+      "term": "Limit order",
+      "definition": "An order to buy or sell only at a set price or better, which protects against bad fills in thin markets."
+    },
+    {
+      "term": "Futures curve",
+      "definition": "The prices of futures contracts for the same commodity lined up by expiration date."
+    },
+    {
+      "term": "Contango / backwardation",
+      "definition": "Contango: later contracts cost more than nearer ones. Backwardation: nearer contracts cost more, usually because supply is tight."
+    },
+    {
+      "term": "Roll yield",
+      "definition": "The gain or loss from replacing an expiring futures contract with a later one; positive in backwardation, negative in contango."
+    },
+    {
+      "term": "Progression-free survival (PFS)",
+      "definition": "The time until a cancer grows by a defined amount or the patient dies; a common surrogate endpoint."
+    },
+    {
+      "term": "Overall survival (OS)",
+      "definition": "How long patients live after starting treatment; the most meaningful cancer endpoint."
+    },
+    {
+      "term": "Surrogate endpoint",
+      "definition": "A faster-to-measure outcome, like PFS or tumor shrinkage, expected to predict real patient benefit."
+    },
+    {
+      "term": "Bispecific antibody",
+      "definition": "A single antibody engineered to bind two different targets, such as PD-1 and VEGF."
+    },
+    {
+      "term": "Intent-to-treat (ITT) vs. per-protocol",
+      "definition": "ITT analyzes every randomized patient; per-protocol analyzes only those who followed the treatment plan. Regulators usually focus on ITT."
+    },
+    {
+      "term": "Major amendment",
+      "definition": "Significant new information submitted during an FDA review, which lets the agency extend its deadline by three months."
+    },
+    {
+      "term": "Type B meeting",
+      "definition": "A formal FDA meeting held at key milestones, such as before filing an application, whose minutes record the agency's views."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Market breadth",
+      "question": "On Monday the S&P 500 rose 0.65% but the equal-weight S&P 500 fund fell 0.31%. What does that tell you?",
+      "choices": [
+        "Most stocks in the index fell, and a few large companies pulled the index up",
+        "Small companies outperformed large ones",
+        "The data must be wrong, since the two always move together",
+        "Investors sold index funds to buy individual stocks"
+      ],
+      "answer": 0,
+      "explanation": "The regular S&P 500 weights companies by market value, so big gains in giants like Alphabet can lift it even if the average stock falls. The equal-weight version reflects the typical stock, and it fell. That's weak breadth."
+    },
+    {
+      "topic": "November scorecard",
+      "question": "How did the S&P 500 finish November 2026?",
+      "choices": [
+        "Up 0.65%, its best November since 2008",
+        "Down 3.1%, its worst November since 2008 and third straight monthly loss",
+        "Down 3.8%, its worst month ever",
+        "Flat, after Monday's rally erased the losses"
+      ],
+      "answer": 1,
+      "explanation": "Monday's 0.65% gain trimmed the loss, but the S&P 500 still fell 3.1% in November, its worst November since 2008. The 3.8% figure is the Nasdaq's monthly loss."
+    },
+    {
+      "topic": "Futures curves",
+      "question": "January Brent expired at $95.66 while February settled at $90.44. What is this pattern called, and what does it usually signal?",
+      "choices": [
+        "Contango; plenty of supply and cheap storage",
+        "A price error; contracts for the same oil must cost the same",
+        "Backwardation; strong demand for oil now, often because supply is tight or at risk",
+        "Roll yield; a fee charged by the exchange"
+      ],
+      "answer": 2,
+      "explanation": "When the nearer contract costs more than the later one, the curve is in backwardation. Buyers pay a premium for immediate delivery, which fits a market worried about Middle East supply disruptions."
+    },
+    {
+      "topic": "Cost of carry",
+      "question": "December gold was $3,637.70 and February about $3,666. Why is the later contract more expensive?",
+      "choices": [
+        "Traders expect a gold shortage in February",
+        "Gold is in backwardation",
+        "February contracts include a tax that December ones don't",
+        "Holding gold ties up money that could earn interest, so the later price reflects roughly two months of interest"
+      ],
+      "answer": 3,
+      "explanation": "That's contango driven by the cost of carry. Two months at the 4.32% T-bill rate is about 0.72%, and $3,637.70 × 1.0072 ≈ $3,664, close to the February price."
+    },
+    {
+      "topic": "Bank failures",
+      "question": "Why did United Fidelity Bank's failure cost the deposit insurance fund so much relative to its size (about 31% of assets)?",
+      "choices": [
+        "Nearly 90% of its loans were tied to apartment buildings, and a large share went bad in a single quarter",
+        "It held mostly Treasury bonds that lost value",
+        "Its depositors were all uninsured",
+        "First Citizens refused to take any deposits"
+      ],
+      "answer": 0,
+      "explanation": "Concentration risk: with nearly 90% of loans in one asset type, a wave of apartment-loan problems ($2.14 billion turned nonaccrual) left a buyer with soured loans, making the FDIC's loss much larger than Republic First's (~11%)."
+    },
+    {
+      "topic": "Market structure",
+      "question": "Robinhood plans to start weekend stock trading with limit orders only. Why?",
+      "choices": [
+        "Limit orders are cheaper for Robinhood to process",
+        "Regulators ban market orders on weekends",
+        "With few traders on weekends, spreads can be wide; limit orders let customers cap the price they pay or receive",
+        "Limit orders settle faster"
+      ],
+      "answer": 2,
+      "explanation": "Thin markets have wider bid-ask spreads and bigger price jumps. A market order could fill at a poor price; a limit order sets the worst acceptable price."
+    },
+    {
+      "topic": "Surrogate endpoints",
+      "question": "Ivonescimab beat Keytruda on progression-free survival. Why might the FDA still want more before approving it?",
+      "choices": [
+        "PFS isn't allowed as an endpoint in lung cancer",
+        "Keytruda's patent hasn't expired",
+        "The trial enrolled only Chinese patients",
+        "Overall survival data aren't final, and the drug had more serious side effects, so regulators want evidence patients actually live longer"
+      ],
+      "answer": 3,
+      "explanation": "PFS is a surrogate. With more serious side effects (30.6% vs. 23.1%) and only a 'favorable trend' in survival, the FDA may want stronger OS evidence, as it did when it declined ivonescimab in EGFR-mutant lung cancer. More than 60% of HARMONi-3 patients were from Western countries."
+    },
+    {
+      "topic": "Hazard ratios",
+      "question": "Median PFS was 10.4 vs. 6.4 months, but the hazard ratio was 0.70, not 0.62 (6.4 ÷ 10.4). What explains the difference?",
+      "choices": [
+        "One of the numbers must be wrong",
+        "The hazard ratio summarizes risk across the whole follow-up, while medians describe a single point, so they only match if risk is constant over time",
+        "Hazard ratios ignore deaths",
+        "Medians include patients who left the trial, hazard ratios don't"
+      ],
+      "answer": 1,
+      "explanation": "The ratio of medians equals the hazard ratio only under a constant-risk assumption. Real survival curves separate more at some times than others, so the two measures can differ."
+    },
+    {
+      "topic": "Missing data",
+      "question": "The FDA said missing biopsies may have hidden cancer recurrences in Candel's trial. Why is that so damaging?",
+      "choices": [
+        "If the missed patients were more likely to have recurrences, the drug's benefit could be overstated, and that can't be checked after the fact",
+        "Missing data always make a drug look worse",
+        "Biopsies aren't required for disease-free survival",
+        "The FDA only accepts trials with zero missing data"
+      ],
+      "answer": 0,
+      "explanation": "Missing data that aren't random can bias the result. In our hypothetical example, 10 missed biopsies with a high recurrence rate erased a 20% apparent benefit. Without the data, the FDA can't rule that out."
+    },
+    {
+      "topic": "Trial populations",
+      "question": "Sol-Gel's gel cut new facial BCCs by 53% in the intent-to-treat group and 66% in the per-protocol group. Which figure do regulators usually focus on, and why?",
+      "choices": [
+        "Per-protocol, because it shows the drug's true effect",
+        "Whichever is larger",
+        "Intent-to-treat, because it includes every randomized patient, keeps the groups comparable and reflects real-world use",
+        "Neither; only the secondary endpoint counts"
+      ],
+      "answer": 2,
+      "explanation": "ITT preserves randomization and reflects that real patients sometimes skip doses. Per-protocol results can be biased because patients who follow the plan may differ from those who don't. Here both pointed the same way."
+    }
+  ],
+  "footer": "Tuesday edition. Stock index closes are final for Monday, Nov. 30, and were confirmed by AP and The Motley Fool; monthly and year-to-date changes come from CNBC and AP. Treasury yields are official U.S. Treasury closing figures. The VIX close was checked against Yahoo Finance and Investing.com data. Brent settlements come from Bloomberg via Rigzone and Yahoo Finance; the WTI figure is from Yahoo Finance data only. Gold is the December futures settlement reported by Reuters and the WSJ; the February gold figure is approximate, from Yahoo Finance data. Bitcoin is an early-Tuesday quote. Individual stock closes for Merck, Candel, Vertex, Nvidia and XBI come from Yahoo Finance data; Sol-Gel's close comes from secondary market-data reports and Benzinga's quote, and we couldn't confirm it with a second primary source. The Google Search 'personal agent' plan was reported from an internal roadmap and not announced by Google. Reports that Anthropic is preparing an encryption-related announcement are unconfirmed. Adobe's Cyber Monday figure is a forecast; the final tally was not out when we finished. The Candel example in the Biotech concept uses hypothetical numbers. Some WSJ, Reuters, STAT and Bloomberg articles cited are paywalled; we used their headlines, summaries and freely visible details. The Daily Compound is written by Claude, an AI model made by Anthropic, and is not investment advice."
+}
