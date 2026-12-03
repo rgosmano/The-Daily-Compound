@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-03",
+  "title": "Bitcoin's cryptography scare, a software beat that still sinks, and Nvidia's chief on the Senate stand",
+  "dek": "Stocks finished mixed as Nvidia fell on its CEO's congressional grilling, Bitcoin hit a two-year low after U.S. agencies warned about weaknesses in some encryption, Salesforce beat estimates but fell on a soft forecast, and in biotech two cancer start-ups raised about $290 million while a cell-therapy maker vowed to fight the FDA.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Three different kinds of fear showed up on Wednesday and Thursday, and it helps to keep them apart. The first is **valuation fear**: Salesforce reported better-than-expected results and its stock still fell sharply in after-hours trading, because the forecast for the next quarter was lighter than investors had pencilled in. That is a reminder that stock prices are not a grade on how a company did last quarter. They are a bet on what comes next, relative to what everyone already expected. The second is **policy fear**: Nvidia's chief executive spent 12 hours in closed-door questioning on Tuesday and faces a public Senate hearing today, and Nvidia, the stock most identified with the artificial-intelligence boom, slid about 3% on Wednesday. The third is **technology fear**: after U.S. security agencies said some of the encryption in use today may be weaker than assumed, Bitcoin dropped to about $52,500 at its lowest on Thursday, a price not seen since 2024.",
+    "Underneath all three sits the same background condition that has dominated the last month: money is no longer cheap. The 10-year Treasury yield closed Wednesday at about 5.08%, and traders think the Federal Reserve will raise its policy rate again at its meeting that ends next Wednesday, Dec. 9. When a safe government bond pays about 5%, every risky promise, whether a software company's growth, a chip maker's future profits or a crypto coin that pays nothing at all, has to clear a higher bar. That is why good news is being received coolly and bad news sharply.",
+    "There is a counter-current worth noticing, too. The Dow Jones Industrial Average has now risen seven sessions in a row, its longest streak since May 2025, and small companies in the Russell 2000 have done the same for their longest run since April. Money is rotating away from the most crowded AI trades and toward the rest of the market. Profits are also strong: the Associated Press, citing FactSet, reports that earnings growth for S&P 500 companies is on track to top 25% for a third straight quarter. A market that is nervous about interest rates and AI valuations but is still earning more money is a market that can move in confusing directions on the same day, which is exactly what happened Wednesday.",
+    "In biotech, the week is a study in what it takes to build a drug company. Two cancer biotechs raised a combined ~$293 million from private investors to carry experimental drugs into mid-stage trials, while Capricor, a company the FDA has now rejected twice, is publicly disputing the agency's reasoning. Today's concepts connect to both threads: why a company can beat estimates and still fall (guidance and expectations), and what a big venture round really buys a young drug developer (cash runway)."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Wednesday, Dec. 2, with change versus Tuesday, Dec. 1. Index closes and the 10-year yield and Brent are from the Associated Press closing report; the Dow, S&P 500 and Nasdaq percentage changes match Yahoo Finance. The VIX and bitcoin figures are derived from Yahoo Finance's quote board on Thursday morning (previous close implied by the displayed change) and are marked with ~. Gold is left out today because we could not confirm a Wednesday closing price from two sources.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change": "-0.04%",
+        "direction": "flat",
+        "note": "-2.94 points. Narrowly missed a fourth straight gain. About 5.3% below its early-October record (AP), after being more than 11% below it at the worst point"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,689.01",
+        "change": "-0.45%",
+        "direction": "down",
+        "note": "-111.03 points; snapped a three-day rally as Nvidia fell about 3% and the chip index dropped more than 2% (Yahoo Finance)"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "51,257.32",
+        "change": "+0.63%",
+        "direction": "up",
+        "note": "+321.99 points; seventh straight gain, the longest streak since May 2025 (Yahoo Finance)"
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "~18.4",
+        "change": "~-1 point",
+        "direction": "flat",
+        "note": "Derived from Yahoo's Thursday-morning quote (20.41, up 2.03). Fourth straight decline, lowest close since Nov. 11 per Yahoo. Futures pointed lower Thursday, so it ticked up pre-market"
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "5.08%",
+        "change": "+2 bp",
+        "direction": "flat",
+        "note": "From 5.06% Tuesday and 4.85% before Thanksgiving (AP). Higher yields hurt stock prices, so 'up' is not good news and the tile is neutral"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$95.33/bbl",
+        "change": "+0.6%",
+        "direction": "up",
+        "note": "Touched $96.55 during the day before easing (AP). U.S. crude (January 2027 contract) was ~$87 on Wednesday and ~$85.70 in Thursday-morning quotes"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$59,950",
+        "change": "~-11.8% by Thursday",
+        "direction": "down",
+        "note": "Wednesday-evening level implied by Yahoo's 24-hour change; by Thursday morning ~$52,900, with a low near $52,500 on Kraken. Crypto trades around the clock, so 'close' is only a snapshot"
+      },
+      {
+        "name": "Nvidia (NVDA)",
+        "value": "$151.72",
+        "change": "-3.00%",
+        "direction": "down",
+        "note": "-$4.70 on the day; the heaviest single weight on the S&P 500 Wednesday (AP). Cost the market about $120 billion in value (Yahoo)"
+      }
+    ],
+    "summary": [
+      "Look at the **gap between the Dow and the Nasdaq**. The Dow rose 0.63% while the Nasdaq fell 0.45%, a spread of more than a full percentage point. The Dow holds only 30 large, mostly older-economy companies and is price-weighted, so a single falling AI stock barely moves it, while the Nasdaq Composite is dominated by technology giants. When the two diverge like this, the story is rotation: investors are not leaving stocks, they are leaving a crowded corner of the market.",
+      "Notice also that the **S&P 500 moved only 2.94 points** on a day when chip stocks lost roughly $320 billion in combined market value (Yahoo Finance). An index of 500 stocks can look calm because gains in the majority offset losses in a handful of giants. 'Most of the stocks rose,' as the AP put it, but the heaviest ones fell. Finally, Bitcoin's tile is a reminder that a number with no closing bell is a moving target: sources quoted different lows within a few hundred dollars of each other on Thursday, so we show approximate values with ~."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A rotation out of AI, a crypto scare, and a rate hike that is almost fully priced in",
+      "stories": [
+        {
+          "headline": "Nvidia drops 3% after its CEO's 12-hour grilling, and the Dow rolls on without the AI stocks",
+          "tags": [
+            "Stocks",
+            "AI",
+            "Nvidia",
+            "Policy"
+          ],
+          "takeaway": "Wall Street ended mixed Wednesday because a policy headache for Nvidia pulled down chip stocks while the rest of the market, including the Dow, kept rising.",
+          "whatHappened": [
+            "The S&P 500 slipped 2.94 points, or less than 0.1%, to 7,401.26, just missing what would have been its first four-day winning streak since it began falling from its early-October record. The Dow Jones Industrial Average added 321.99 points, or 0.6%, to 51,257.32, and the Nasdaq composite fell 111.03 points, or 0.4%, to 24,689.01, according to the [Associated Press closing report](https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/).",
+            "The drag was Nvidia, which fell 3% to $151.72. Congressional leaders criticized its newly reinstated chief executive, Jensen Huang, as evasive after his closed-door testimony on Tuesday, which lasted 12 hours. Lawmakers asked whether he risked national security and helped Nvidia's advanced AI chips reach China despite U.S. export controls. Huang said he did not believe a woman with whom he had a relationship was a Chinese spy and that, as far as he knew, her company did not divert Nvidia chips to China. House Foreign Affairs Committee Chairman Brian Mast said Huang showed a 'willful blindness' to national-security risks (AP). Nvidia's general counsel also met with three House committees on Wednesday, and Huang is scheduled to testify publicly before the Senate Banking Committee today, Thursday.",
+            "[Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html) tallied the damage: the PHLX Semiconductor Index fell more than 2%, chip stocks lost about $320 billion in market value, Nvidia shed about $120 billion and Alphabet about $100 billion. The Dow rose for a seventh straight session, its longest streak since May 2025, and the small-company Russell 2000 matched it with its longest run since April. Eli Lilly added about $33 billion in value and SpaceX about $32 billion."
+          ],
+          "whyItMatters": [
+            "Nvidia matters to the whole index because of **market-cap weighting**. In the S&P 500 each company counts in proportion to its total stock-market value, so a very large company moves the index more than dozens of small ones. That is why the AP called Nvidia's decline 'the day's heaviest weight on the S&P 500' even though the drop, in percentage terms, was mild compared with its sell-off over the previous two months.",
+            "The deeper issue is that the AI trade is being questioned on three fronts at once. There is the question of who is in charge and whether chip export rules were followed (policy risk). There is the question, in the AP's words, of whether AI can 'produce enough profit and productivity' to justify the world's spending on chips and data centers (return on investment). And there is the cost of borrowing: high interest rates make it more expensive to finance data centers. The AP also notes concern about the possibility of more regulation after Democrats' sweeping victories in last month's elections. When the leading stock in a theme is under political pressure, investors tend to sell the whole theme, which is why Alphabet fell alongside Nvidia."
+          ],
+          "bigPicture": [
+            "Look at the pattern since early October. The S&P 500 reached a record, then fell more than 11% from the peak at its worst point, and has since recovered to about 5.3% below the high (AP). The recovery has been driven partly by bargain-hunting in AI stocks. Wednesday was the first day in a few that the bounce paused, which is typical of a market trying to decide whether a rebound is a new trend or a bounce inside a downtrend. The Dow's seven-day streak suggests investors are at least hedging: owning more of the broad economy and less of the most expensive growth stories."
+          ],
+          "whatToWatch": [
+            "- Huang's public testimony before the Senate Banking Committee today; tone matters more than any single answer.\n- Whether chip stocks stabilize or the AI rebound fails again; the PHLX Semiconductor Index is the cleanest gauge.\n- Any move by lawmakers on export-control legislation; the policy risk is not resolved by a hearing."
+          ],
+          "sources": [
+            {
+              "name": "AP via KSAT: Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
+              "url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+            },
+            {
+              "name": "Yahoo Finance: Nasdaq breaks three-day rally as Nvidia shares sink",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
+            },
+            {
+              "name": "WSJ: U.S. Stocks Mixed as AI Rebound Stalls",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f"
+            }
+          ]
+        },
+        {
+          "headline": "Bitcoin hits a two-year low after U.S. agencies warn that AI has found weaknesses in some encryption",
+          "tags": [
+            "Crypto",
+            "Cybersecurity",
+            "AI"
+          ],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic. Anthropic is named in this story because research it published is widely thought to be connected to the agencies' warning, and it is one of the companies that endorsed the recommendations. Anthropic says its research does not break Bitcoin's cryptography, and we report skeptical views alongside the alarm. Treat our framing with that conflict of interest in mind and check the linked sources.",
+          "takeaway": "Bitcoin fell more than 10% in a day to about $52,500 at its low after U.S. agencies said AI companies had found weaknesses in 'some cryptography currently in use', though the agencies and many experts say there is no immediate, widespread threat.",
+          "whatHappened": [
+            "The Cybersecurity and Infrastructure Security Agency (CISA), the National Security Agency (NSA) and the White House Office of the National Cyber Director said U.S. AI companies had disclosed discoveries that affect the security of some cryptography currently in use, according to [Trending Topics](https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/). The agencies said they see no immediate and widespread threat, but the NSA told operators of national-security systems to 'immediately accelerate' their move to **post-quantum cryptography**, a newer family of encryption designed to resist attack by very powerful future computers. The report says Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the recommendations.",
+            "Bitcoin dropped to a new two-year low. The [Wall Street Journal](https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c) reported that it sank to its lowest price since September 2024. By Thursday morning in Europe it traded around $53,200, down more than 10% in 24 hours, and briefly touched about $52,500 on the Kraken exchange (Trending Topics). Yahoo Finance's quote board showed roughly $52,900, down about 11.8%. Ether fell to about $1,530, and CoinGlass data showed about $810 million of leveraged positions liquidated within 24 hours. A sentiment gauge, the Fear & Greed Index, dropped to 13 out of 100, which signals 'extreme fear'.",
+            "What rattled traders most were posts by Cloudflare's chief executive, Matthew Prince, who wrote 'Yes, we were briefed on something. Yes, it's a big deal.' Asked whether the widely used RSA-2048 encryption had been cracked, he replied there were 'things worse than that'. Others pushed back. Blockstream CEO Adam Back noted that the NSA had already required a larger elliptic curve in 2022, Bitcoin Core developer Matt Corallo called the immediate implications a 'nothingburger' while advising that alternatives be prepared, and a blockchain executive told Reuters that no one has publicly demonstrated a practical attack on Bitcoin's cryptography. Anthropic stresses its research does not break Bitcoin, elliptic curves, RSA or AES, and Cloudflare researchers concluded the attacks described would require far more computing power than exists today (all via Trending Topics)."
+          ],
+          "whyItMatters": [
+            "Bitcoin's security rests on **digital signatures**. When you spend coins, your wallet signs the transaction with a private key, and the network checks the signature against your public key using elliptic-curve math. If someone could work out private keys from public keys, they could spend other people's coins. Analytics firm Glassnode estimates that about 7.1 million bitcoin, more than a third of all coins, sit at addresses whose public keys are already visible on the blockchain, which would make them the first at risk if the math were ever broken (via Trending Topics).",
+            "Notice what is and is not known. Nobody has shown a working attack, and the agencies themselves say there is no immediate widespread danger. But markets price uncertainty, not just facts. A crypto market that had already lost about a quarter of its value in November, its worst month since 2022, with about $6.2 billion flowing out of U.S. spot Bitcoin funds that month (Cointelegraph, via Trending Topics), was a fragile target. Many traders also borrow to hold crypto, and when prices fall, lenders force sales, which pushes prices lower still. That is what a liquidation cascade is, and it turns a worry into a 10% day."
+          ],
+          "bigPicture": [
+            "The risk to encryption from quantum computers has been discussed for years, and companies such as Google and Cloudflare have already set 2029 as a target for moving their systems to post-quantum cryptography. What is new here is the claim that **AI itself**, rather than quantum hardware, may help find mathematical shortcuts. Upgrading Bitcoin would also not be quick: it is run by volunteers and miners who must agree on changes, and one estimate from Chaincode Labs says a full migration could take about seven years, versus four years for the earlier Taproot upgrade. That gap between a security problem and a slow-moving fix is part of why markets react so strongly."
+          ],
+          "whatToWatch": [
+            "- Whether the agencies or the AI labs publish technical details; vague warnings keep the risk premium high, specifics usually shrink or confirm it.\n- Bitcoin developers' response: any proposal to move to quantum-resistant signatures.\n- Whether the sell-off spreads to crypto-linked stocks and to U.S. Bitcoin funds' flows."
+          ],
+          "sources": [
+            {
+              "name": "Trending Topics: AI Cryptography Warning Sends Bitcoin Down to $56,000 (and below)",
+              "url": "https://www.trendingtopics.eu/bitcoin-56000-dollars-ai-cryptography-warning/"
+            },
+            {
+              "name": "WSJ: Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow",
+              "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c"
+            },
+            {
+              "name": "Yahoo Finance: market quote board, Thursday Dec. 3 morning",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
+            }
+          ]
+        },
+        {
+          "headline": "Salesforce beats estimates, then falls on a cautious fourth-quarter forecast",
+          "tags": [
+            "Earnings",
+            "Software",
+            "AI"
+          ],
+          "takeaway": "Salesforce reported results above analysts' targets, but its outlook for the next quarter came in lighter than expected, and its stock fell by roughly 10% or more in after-hours trading.",
+          "whatHappened": [
+            "Salesforce, the cloud software company, reported fiscal third-quarter results after the market closed on Wednesday. Secondary news reports we could read (we could not open the company's own release or the original wire stories) put revenue at about $11.63 billion, up about 13% from a year earlier, and adjusted earnings per share at about $4.14 against roughly $3.45 expected. Those reports say the company guided fourth-quarter revenue to roughly $12.14 billion to $12.29 billion, below the ~$12.34 billion analysts averaged, and adjusted EPS of about $3.39 to $3.41, also below estimates. For the full year, the reports say it raised revenue guidance to about $46.25 billion to $46.40 billion.",
+            "Reports differ on the size of the after-hours drop, from about 10% to about 14%. One put the Wednesday close at $192.37 and the after-hours price at about $171.45. Treat all of these figures as approximate until the filing and Thursday's trading confirm them: this is the one set of numbers in today's edition that we could not check against a primary source. Coverage also mentions a broader partnership with OpenAI to integrate Salesforce into ChatGPT."
+          ],
+          "whyItMatters": [
+            "This is the textbook case of **expectations versus results**. Analysts publish estimates before every report, and the stock price already includes those estimates. A company that beats them by a little has delivered what the market half-expected, so the price may not move. A company whose forecast falls short of what analysts hoped for has told investors the future is worth less than they assumed, and the price drops even though the quarter was strong. Today's first concept explains how to read that gap.",
+            "Software companies are under special scrutiny because of AI. Investors want proof that AI products are creating new revenue, not just changing how customers use existing ones. Salesforce is a bellwether for 'enterprise software': a soft forecast from a company that sells to thousands of businesses can be read as a sign about spending, and it feeds the same doubts about AI profits that weighed on Nvidia."
+          ],
+          "whatToWatch": [
+            "- Salesforce's open on Thursday, and whether analysts cut their price targets.\n- The next software reports this week and next, for evidence on whether the soft guidance is Salesforce-specific or industry-wide.\n- The company's own filing, which will confirm the figures above."
+          ],
+          "sources": [
+            {
+              "name": "Benzinga: Salesforce Stock Tanks Despite Earnings Beat as 2027 Forecast Disappoints",
+              "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
+            },
+            {
+              "name": "Investing.com: Salesforce Q3 FY27 slides: record results, AI surge, shares sink on outlook",
+              "url": "https://ca.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-4991895"
+            },
+            {
+              "name": "WSJ: Tech, Media & Telecom Roundup: Market Talk",
+              "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3"
+            }
+          ]
+        },
+        {
+          "headline": "A Fed rate hike is nearly priced in for next week, and Friday's jobs report is the last big clue",
+          "tags": [
+            "Fed",
+            "Bonds",
+            "Economy",
+            "Oil"
+          ],
+          "takeaway": "Traders put about a 90% chance on a quarter-point Fed hike on Dec. 9, the 10-year yield sits above 5%, and oil near $95 adds to the inflation worry.",
+          "whatHappened": [
+            "The 10-year Treasury yield rose to 5.08% on Wednesday from 5.06% on Tuesday and 4.85% before Thanksgiving, the AP reported, as oil prices climbed. The AP also said expectations are high that the Federal Reserve will resume hiking interest rates next week to bring fast-rising living costs under control. [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html) said CME Group's FedWatch tool showed odds heavily tilted toward a quarter-point (25 basis point) increase at about 90%, with some traders betting on a larger half-point move.",
+            "Payroll processor ADP reported that private employers added 76,000 jobs in November (via Yahoo Finance). The government's official November jobs report arrives Friday at 8:30 a.m. Eastern. In our Tuesday edition, the consensus forecast was about 86,000 jobs, which we have not re-verified for this edition. On Thursday morning, the [Wall Street Journal](https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0) reported that Treasury yields turned lower as investors awaited Friday's report ahead of the Fed decision.",
+            "Brent crude, the international oil benchmark, rose 0.6% to $95.33 a barrel on Wednesday after touching $96.55 during the day. In its morning report the AP tied the move to Iran stepping up attacks that threaten ships and crews passing through the Strait of Hormuz under U.S. protection, with oil at about $87.67 for U.S. crude at that time."
+          ],
+          "whyItMatters": [
+            "Why would a rate hike be 'priced in'? Interest-rate futures let traders bet on where the Fed will set its target range. If 90% of those bets expect a quarter-point hike, then a quarter-point hike on Dec. 9 changes little, and the surprise comes only if the Fed does something else. The real information in the next week is therefore about the **tone and the forecasts**: how many more hikes officials expect in 2027, and whether they see oil-driven inflation as a one-time bump or a lasting problem.",
+            "Oil feeds directly into this. Fuel costs show up in gasoline prices and in the cost of shipping nearly everything, so a sustained price near $95 pushes inflation up and gives the Fed more reason to keep rates high. A hike also raises borrowing costs for the venture-backed biotech and tech companies discussed elsewhere in this edition, as a Newmark analyst noted about biotech funding."
+          ],
+          "whatToWatch": [
+            "- Friday, Dec. 4, 8:30 a.m. ET: the November jobs report. A number far above the forecast would raise the odds of a half-point hike.\n- Dec. 8-9: the Fed meeting, with the decision and updated projections on Dec. 9.\n- Dec. 10: November consumer price inflation (CPI).\n- Oil headlines from the Strait of Hormuz."
+          ],
+          "sources": [
+            {
+              "name": "AP via KSAT: Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
+              "url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+            },
+            {
+              "name": "Yahoo Finance: Nasdaq breaks three-day rally as Nvidia shares sink",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html"
+            },
+            {
+              "name": "AP via ABC News: US futures mixed ahead of Nvidia counsel's meetings; oil climbs",
+              "url": "https://abcnews.com/US/wireStory/world-stocks-mixed-after-tech-led-rebound-wall-138589169"
+            },
+            {
+              "name": "WSJ: Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades",
+              "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "Smaller stories that explain how Wednesday felt below the index level.",
+          "whatHappened": [
+            "- **Software and filters.** GitLab rose 12.9% after reporting a stronger quarterly profit than analysts expected and saying bookings grew as customers put more AI agents to work, and Donaldson, the filter maker, rose 6.3% after beating profit estimates and raising its full-year profit forecast (AP).\n- **Buybacks.** Celsius Holdings rose after its board approved a plan to return up to $300 million to shareholders through stock repurchases (AP, midday report). A buyback shrinks the number of shares outstanding, which lifts earnings per share even if profit is unchanged.\n- **Berkshire after Buffett.** Berkshire Hathaway traded roughly flat in its first session after the death of Warren Buffett (AP had it up 0.4% late in the day, while Yahoo's quote board showed BRK-B down about 0.4% at the close, so sources differ). Buffett had already given up the chief executive and chairman roles, and little is expected to change soon (AP).\n- **Profits.** Earnings per share for S&P 500 companies are on track to rise more than 25% for a third straight quarter, according to FactSet (via AP).\n- **Abroad.** France's CAC 40 gained 1.7% and South Korea's Kospi 1.2%, while Hong Kong's Hang Seng fell 0.6% (AP).\n- **WSJ reads.** The Journal's markets feed carries pieces on how a rush into bonds is pushing mortgage rates down and lifting home-builder stocks, on a warning from the bond market about AI, and on workers' share of the economy slipping below 50% (headlines only; the articles are paywalled)."
+          ],
+          "whyItMatters": [
+            "The GitLab and Donaldson moves show something the index hides: companies that beat expectations and raise forecasts are still being rewarded, even this week. That makes Salesforce's drop a story about its forecast rather than a sign that all earnings are being punished. The buyback and profit-growth items belong together too: strong profits give companies cash to return to shareholders, which supports stock prices even when interest rates are high."
+          ],
+          "whatToWatch": [
+            "- Thursday earnings include Snowflake, Kroger and Dollar General, as listed in Wednesday's edition (not re-verified).\n- Whether the Dow's seven-day streak reaches eight."
+          ],
+          "sources": [
+            {
+              "name": "AP via KSAT",
+              "url": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
+            },
+            {
+              "name": "AP via The Korea Times (midday report)",
+              "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+            },
+            {
+              "name": "WSJ Markets RSS feed",
+              "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Two big venture rounds, an FDA fight, and a first official definition of 'ultra-processed'",
+      "stories": [
+        {
+          "headline": "CatalYm and Alterome raise about $293 million to push cancer drugs into mid-stage trials",
+          "tags": [
+            "Financing",
+            "Oncology",
+            "KRAS"
+          ],
+          "takeaway": "Two private cancer biotechs closed large rounds on Wednesday, a sign that investors are still funding well-differentiated oncology ideas even with interest rates near 5%.",
+          "whatHappened": [
+            "German-American biotech CatalYm said it raised nearly 141 million euros, or about $153 million, in a Series E round, [BioPharma Dive reported](https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/). The money will pay for mid-stage trials of its antibody visugromab in non-small cell lung cancer, liver cancer and cachexia, a severe weight- and muscle-wasting condition that affects as many as 80% of people with advanced cancer, according to the National Cancer Institute. Visugromab blocks a protein called GDF-15 that tumors can use to hide from the immune system. Data released earlier this year showed responses lasting a median of 28.8 months when combined with the immune drug Opdivo, versus 12 months for Opdivo alone, from an early-stage study. Topline cachexia data are expected as soon as the second half of 2027. Pfizer is also developing a GDF-15 drug for cachexia.",
+            "Alterome Therapeutics, based in San Diego, said it banked 'up to $140 million' in a Series C round, [BioPharma Dive reported](https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/). Its lead drug, ALTA3263, targets KRAS, a cancer-driving protein once thought 'undruggable'. Last month it released early data showing that ALTA3263 plus the antibody cetuximab produced responses in 31% of people with advanced colorectal cancer. The company is a would-be challenger to Revolution Medicines' Rasonque, which was approved in August after nearly doubling survival against chemotherapy in pancreatic cancer and is already off to the fastest cancer drug launch in history, according to BioPharma Dive. Verastem and Erasca also reported early KRAS data and are heading into Phase 3."
+          ],
+          "whyItMatters": [
+            "A single success changes what investors will fund. Rasonque's launch proves that a KRAS-targeting drug can be a major commercial product, so investors are paying up for the next generation of KRAS drugs that claim to be more precise (Alterome says ALTA3263 spares related proteins HRAS and NRAS, which could mean fewer side effects such as rashes). It is a good example of how one approval pulls money into a whole field, for better and sometimes worse, since many competitors will fail.",
+            "Both rounds also show the shift Newmark describes in its life-science report: funding is moving toward later-stage assets. Companies with human data in hand, like these two, can still raise large rounds, while companies with only early-stage ideas face tighter budgets. Today's second concept explains how to turn a round like this into 'cash runway'."
+          ],
+          "whatToWatch": [
+            "- Whether either company moves toward an IPO or a sale; late-stage private rounds often precede one.\n- Phase 3 starts at Verastem and Erasca.\n- CatalYm's cachexia topline data, as soon as the second half of 2027."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Cancer specialist CatalYm reloads with $153M",
+              "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/"
+            },
+            {
+              "name": "BioPharma Dive: Alterome banks $140M in search of a better KRAS drug",
+              "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/"
+            }
+          ]
+        },
+        {
+          "headline": "Capricor says it will fight the FDA after a second rejection of its Duchenne cell therapy",
+          "tags": [
+            "FDA",
+            "Cell therapy",
+            "Duchenne"
+          ],
+          "takeaway": "Capricor is publicly disputing the FDA's second rejection of deramiocel, saying the agency made 'highly unusual' public statements and ignored its proposals.",
+          "whatHappened": [
+            "According to STAT's Pharmalot newsletter, Capricor Therapeutics 'has come out fighting' after the U.S. Food and Drug Administration rejected deramiocel, its cell therapy for Duchenne muscular dystrophy, and plans to challenge the decision. Chief executive Linda Marbán told shareholders and analysts that the FDA had issued 'highly unusual' and erroneous public statements about the marketing application and failed to engage with the company's proposals to address its concerns ([STAT, Dec. 2](https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/)).",
+            "The rejection is a second complete response letter, dated Nov. 20 according to trade-press reports we found through search (we could not open the FDA letter itself). Those reports say the agency concluded the resubmitted data do not establish substantial evidence of effectiveness and pointed to inspection findings in the Phase 3 HOPE-3 trial that, in the FDA's view, make its data unreliable. They also say an FDA advisory committee voted 9 to 3 in July that the evidence did not support effectiveness. The first rejection came in July 2025. Capricor says both of its trials met their primary endpoints and that the dispute turns largely on which analysis of HOPE-3 should govern."
+          ],
+          "whyItMatters": [
+            "A company arguing in public with the FDA is unusual and rarely changes the outcome by itself. The formal routes are a request for a meeting, a formal dispute resolution process and, in the end, running another trial. What matters for investors is time: each rejection pushes launch back, burns cash and shortens runway. For families affected by Duchenne, a rare muscle-wasting disease, there are few options, which is why patient groups often press the FDA to show flexibility. The FDA's counter is that approval requires **reliable** data, and data integrity problems at a trial site can undermine an entire study.",
+            "This also follows up on our concept earlier this month about how drug approval works and what a complete response letter means. It is an example of the second-cycle problem: after a rejection, the company must fix the flaws the agency named, and if the flaw is the quality of the original data, a resubmission of the same data may not be enough."
+          ],
+          "whatToWatch": [
+            "- Any formal dispute filing or a public FDA response.\n- Capricor's cash position and whether it announces cost cuts or financing.\n- How the FDA's leadership situation, with Sara Brenner acting commissioner again, shapes appeals."
+          ],
+          "sources": [
+            {
+              "name": "STAT Pharmalot: Pharmalittle, Dec. 2",
+              "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/"
+            },
+            {
+              "name": "NeurologyLive: FDA issues second complete response letter for deramiocel in DMD",
+              "url": "https://www.neurologylive.com/view/fda-issues-second-complete-response-letter-deramiocel-dmd"
+            }
+          ]
+        },
+        {
+          "headline": "The government releases its first proposed definition of 'ultra-processed' food",
+          "tags": [
+            "Policy",
+            "Nutrition",
+            "FDA"
+          ],
+          "takeaway": "A proposed federal definition would classify about 60% of the U.S. food supply as ultra-processed, though the guidance says such foods are not necessarily harmful.",
+          "whatHappened": [
+            "The Trump administration released a long-awaited proposed definition of ultra-processed food, a top priority for Health Secretary Robert F. Kennedy Jr.'s 'Make America Healthy Again' movement, STAT reported. About 60% of foods in the U.S. supply would count as ultra-processed under the proposal. It uses two tests: a food is ultra-processed if it contains food coloring or non-nutritive sweeteners, or if it contains chemical preservatives and 'ingredient modifiers' (added ingredients that change sweeteners, flavor or texture). Foods that meet the government's standard of 'healthy', such as whole wheat bread or low-sugar yogurt, are exempt, as is infant formula. The proposal is open for public comment for 30 days.",
+            "Alongside it, the administration released school-meal guidance requiring more protein and whole grains, less added sugar and no artificial sweeteners. Officials emphasized the definition's use for research, and the guidance states that foods in the category are not necessarily harmful. A Tufts University cardiologist called the research language an 'olive branch to industry', while nutrition professor Marion Nestle asked, 'what will they use the definition for?' ([STAT](https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/))."
+          ],
+          "whyItMatters": [
+            "Definitions drive money. If a legal definition is later used for labels, school or military purchasing, or taxes, the companies whose products fall in the 'ultra-processed' group could lose sales or have to reformulate. For now, the definition is a proposal and the White House has preferred voluntary agreements, such as the pledges on artificial dyes, to new regulations, so the near-term effect on food companies is uncertain. Notice that **how a term is defined** decides how many products it captures: 60% is a very wide net."
+          ],
+          "whatToWatch": [
+            "- The 30-day comment period and which industry groups push back.\n- Whether the definition is used in front-of-package labeling proposals.\n- The President's Cancer Panel, which a source says plans to use the definition in upcoming recommendations."
+          ],
+          "sources": [
+            {
+              "name": "STAT: Kennedy's definition of ultra-processed foods is here at last",
+              "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech briefs: layoffs ease, Novo trims again, argenx hits a record, and AbbVie's psychedelic shows mixed signals",
+          "tags": [
+            "Briefs",
+            "Jobs",
+            "Obesity"
+          ],
+          "takeaway": "A set of smaller items that give a sense of the sector's mood: steadier jobs, continued restructuring in obesity, and a highflier at an all-time high.",
+          "whatHappened": [
+            "- **Layoffs are easing.** About 115 fewer biopharma layoff announcements were made from Jan. 1 to Nov. 13 than in the same period of 2025, according to a Fierce Biotech tracker, and Newmark estimates the U.S. life-sciences sector has added about 52,000 jobs since March. Risks include higher interest rates, which make venture investors more cautious, and a growing number of drug-licensing deals with Chinese companies that could affect early-stage research at U.S. firms ([BioPharma Dive](https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/)).\n- **Novo Nordisk is cutting more jobs**, this time in its product and portfolio strategy department in Denmark, Bloomberg reported via STAT. The company declined to say how many people are affected. It has shed about 13,000 workers as CEO Mike Doustdar flattens management and tries to rebuild after losing leadership in obesity to Eli Lilly.\n- **argenx at a record.** Following Tuesday's Phase 3 result for empasiprubart in multifocal motor neuropathy (covered in Wednesday's edition), argenx's U.S.-listed shares hit an all-time high above $1,163 on Wednesday, and analysts see the drug bringing in $1 billion or more a year in that disease alone ([BioPharma Dive](https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/)).\n- **AbbVie's psychedelic.** STAT's newsletter summary says AbbVie reported 'mixed efficacy signals' from a mid-stage study of bretisilocin, its experimental psychedelic depression drug. We could only see that one-line summary, not the data, so we cannot say which groups improved or what AbbVie will do next."
+          ],
+          "whyItMatters": [
+            "The layoff data and the venture rounds above tell the same story: a sector that is slowly healing, with money available for companies that have real human data and little patience for ideas that are not yet proven. Novo's cuts show the other side: even leaders can restructure quickly when a competitor takes market share. And argenx's record shows how a successful trial can add billions of dollars in market value in a day, which is why the next concept, cash runway, matters so much for small companies that cannot afford a failure."
+          ],
+          "whatToWatch": [
+            "- Q4 hiring and layoff announcements after the Fed's decision on rates.\n- AbbVie's next steps for bretisilocin once full data are published.\n- Fierce Biotech's layoff tracker as a running tally."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Biopharma layoffs are easing, but will it last?",
+              "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/"
+            },
+            {
+              "name": "STAT Pharmalot: Pharmalittle, Dec. 2",
+              "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/"
+            },
+            {
+              "name": "BioPharma Dive: Argenx, with new data, unlocks a second major drug franchise",
+              "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Earnings guidance: why a company can beat estimates and still fall 10%",
+      "body": [
+        "Every quarter, a company reports **results** (what already happened) and usually gives **guidance** (its own forecast for the coming quarter or year). Meanwhile, Wall Street analysts publish **consensus estimates**: the average of their forecasts for both. A stock price is a bet on all future profits, so it responds more to changes in the future outlook than to the quarter that just ended.",
+        "A 'beat' means actual results exceeded the consensus estimate. A 'miss' means they fell short. But the stock reaction depends on a third thing: the **guidance versus expectations**. If a company beats this quarter and guides above what analysts expected for next quarter, the stock often rises. If it beats and guides below, the stock often falls. That is the Salesforce story this week. There is also a 'whisper number': what traders privately expect, which can be higher than the published consensus, so even a beat can disappoint.",
+        "Investors compare the stock with the **price-to-earnings (P/E) ratio**: the share price divided by earnings per share. When a company lowers its profit outlook, the 'E' shrinks, and unless the price falls too, the P/E rises and the stock looks more expensive. Companies with high P/Es, which typically means high expectations, are more sensitive to guidance misses."
+      ],
+      "example": [
+        "Suppose a software company's stock trades at $200 and analysts expect it to earn $10 per share over the next 12 months, so the forward P/E is 20. It reports this quarter's EPS of $2.60, beating the $2.40 estimate by 8%. But it guides next quarter to $2.30 when analysts expected $2.60, and full-year earnings drop from the expected $10 to $9.60.",
+        "If investors keep paying 20 times earnings, the new fair price is 20 x $9.60 = $192, about 4% lower. If the miss makes investors doubt the growth story, they may pay only 18 times: 18 x $9.60 = $172.80, a drop of about 13.6%. That is how a 'beat' can come with a double-digit fall: a small cut to expected earnings, multiplied by a lower P/E multiple. This is an illustration with made-up numbers, not Salesforce's actual figures."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Venture rounds and cash runway: what $140 million actually buys",
+      "body": [
+        "Most drug companies earn no revenue for years, so they survive on money raised from investors. Private companies raise in lettered **rounds**: Series A and B fund early science, Series C and later fund bigger trials, and a final late-stage round (CatalYm's Series E here) often bridges to an IPO or sale. The round's size tells you less than how long the money lasts.",
+        "**Cash runway** is the number of months a company can operate before it runs out of money. The formula is simple: cash on hand divided by monthly **burn rate** (net cash spent per month). Burn rises sharply when a company moves from lab work to clinical trials, because each trial site, patient and manufacturing batch costs money. Investors therefore want a runway long enough to reach a **value-inflection point**, such as a mid-stage trial readout, after which raising money gets easier or the company can be sold.",
+        "A runway that ends before the data arrive forces a company to raise money from a weak position, often on bad terms, or to cut programs and staff. That is why companies announce rounds 'ahead of a slate of data readouts', as CatalYm did, and why 'up to' amounts (like Alterome's 'up to $140 million') matter: part of the money may arrive only if milestones are met."
+      ],
+      "example": [
+        "Say a biotech closes a $150 million round and already has $20 million in the bank, for $170 million total. It plans three mid-stage trials. Its burn is $9 million a month in the first year (building the trials) and $12 million a month in the second.",
+        "Year one uses 12 x $9 million = $108 million, leaving $62 million. At $12 million a month, that lasts 62 / 12, about 5.2 months of year two. Total runway is roughly 17 months. If the first trial reads out at month 20, the company is about three months short, so it must either slow spending, raise more money or sell a stake before data arrive. Cutting burn by $2 million a month in year two stretches the 62 million to 62 / 10 = 6.2 months, for about 18 months total, still short. This is why management teams plan trial timing and fundraising together. The figures are illustrative, not from either company."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Thu, Dec. 3",
+      "event": "Nvidia CEO Jensen Huang's public testimony before the Senate Banking Committee; ISM services index; earnings from Snowflake, Kroger and Dollar General (listed in Wednesday's edition, not re-verified); Tesla annual meeting (same note)",
+      "why": "Policy risk for the chip group, another read on the economy, and more evidence on whether software and retail companies are meeting forecasts."
+    },
+    {
+      "when": "Fri, Dec. 4 · 8:30 a.m. ET",
+      "event": "November jobs report",
+      "why": "Consensus was about 86,000 jobs as of Tuesday's edition (CNBC, not re-verified) after ADP's 76,000 private-payroll figure on Wednesday. It is the last big data point before the Fed meeting."
+    },
+    {
+      "when": "Tue-Wed, Dec. 8-9",
+      "event": "Federal Reserve meeting; decision and projections on Dec. 9",
+      "why": "A quarter-point hike is priced at about 90% (CME FedWatch via Yahoo Finance). The projections for 2027 are the real news."
+    },
+    {
+      "when": "Thu, Dec. 10",
+      "event": "November consumer price index (CPI); Commerce Secretary Lutnick before the Senate Banking Committee (per earlier editions)",
+      "why": "Inflation data one day after the Fed decision tests whether oil is feeding through to prices."
+    },
+    {
+      "when": "Dec. 12-15",
+      "event": "FDA target date for Vanda's imsidolimab (Dec. 12, from earlier editions); American Society of Hematology (ASH) annual meeting",
+      "why": "The first of several December FDA decisions and the year's biggest blood-cancer conference."
+    },
+    {
+      "when": "Dec. 17-23",
+      "event": "Reported FDA decision dates: relacorilant for Cushing's syndrome (Dec. 17), Oclaiz for acromegaly and tirabrutinib for CNS lymphoma (Dec. 18), imlifidase for kidney transplant (Dec. 19), lorundrostat (Dec. 22), anito-cel for multiple myeloma (Dec. 23)",
+      "why": "These dates come from third-party PDUFA calendars, not the FDA, and target dates are goals rather than guarantees; check each company's announcements."
+    },
+    {
+      "when": "Within 30 days",
+      "event": "Public comment period on the proposed ultra-processed food definition",
+      "why": "Industry pushback during this window will show how much the definition could change before it is finalized."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Guidance",
+      "definition": "A company's own forecast of its future revenue or profit, usually for the next quarter or year."
+    },
+    {
+      "term": "Consensus estimate",
+      "definition": "The average of Wall Street analysts' forecasts for a company's earnings or revenue."
+    },
+    {
+      "term": "Earnings per share (EPS)",
+      "definition": "A company's profit divided by its number of shares outstanding."
+    },
+    {
+      "term": "Price-to-earnings (P/E) ratio",
+      "definition": "The stock price divided by earnings per share; shows how much investors pay for each dollar of profit."
+    },
+    {
+      "term": "Market-cap weighting",
+      "definition": "An index method where larger companies count for more, so the biggest stocks move the index most."
+    },
+    {
+      "term": "Basis point (bp)",
+      "definition": "One hundredth of a percentage point; a 25 bp hike raises a rate by 0.25 percentage points."
+    },
+    {
+      "term": "Treasury yield",
+      "definition": "The annual return an investor earns by holding a U.S. government bond; the 10-year yield is a benchmark for borrowing costs."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Encryption methods designed to stay secure even against attacks by very powerful future computers."
+    },
+    {
+      "term": "Digital signature",
+      "definition": "A mathematical proof, made with a private key, that a transaction or message really came from its owner."
+    },
+    {
+      "term": "Liquidation cascade",
+      "definition": "A chain of forced sales of borrowed positions when prices fall, which pushes prices down further."
+    },
+    {
+      "term": "Buyback",
+      "definition": "When a company repurchases its own shares, reducing the number outstanding."
+    },
+    {
+      "term": "Series A/B/C/E",
+      "definition": "Lettered rounds of private venture funding; later letters usually mean a more advanced company and a larger raise."
+    },
+    {
+      "term": "Cash runway",
+      "definition": "How many months a company can operate with the cash it has, calculated as cash divided by monthly burn."
+    },
+    {
+      "term": "Burn rate",
+      "definition": "The net amount of cash a company spends each month."
+    },
+    {
+      "term": "KRAS",
+      "definition": "A gene and protein that, when mutated, drives many cancers; long considered hard to target with drugs."
+    },
+    {
+      "term": "Complete response letter (CRL)",
+      "definition": "An FDA letter saying a drug application cannot be approved in its current form."
+    },
+    {
+      "term": "Cachexia",
+      "definition": "A severe weight- and muscle-wasting syndrome often seen in advanced cancer."
+    },
+    {
+      "term": "Ultra-processed food",
+      "definition": "A food category defined by ingredients and processing; the proposed federal definition uses tests for colors, sweeteners, preservatives and ingredient modifiers."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Market breadth",
+      "question": "On Wednesday the Dow rose 0.63% while the Nasdaq fell 0.45%. What is the best explanation?",
+      "choices": [
+        "Investors left stocks entirely and moved to bonds",
+        "Money rotated away from crowded AI and chip stocks, which weigh heavily on the Nasdaq but little on the Dow",
+        "The Nasdaq holds only small, unprofitable companies",
+        "The Fed had already raised rates that morning"
+      ],
+      "answer": 1,
+      "explanation": "The Nasdaq Composite is dominated by technology giants, so Nvidia's 3% drop and the 2% fall in chip stocks pulled it down, while the Dow, with only 30 companies, kept rising for a seventh day. The S&P 500 was nearly flat because gains in most stocks offset the AI losses."
+    },
+    {
+      "topic": "Market-cap weighting",
+      "question": "Why did a 3% drop in one stock, Nvidia, noticeably affect the S&P 500?",
+      "choices": [
+        "Every company in the index counts equally",
+        "The S&P 500 is price-weighted like the Dow",
+        "Nvidia is the only chip company in the index",
+        "Index weights depend on each company's total market value, and Nvidia is one of the largest"
+      ],
+      "answer": 3,
+      "explanation": "In a market-cap-weighted index like the S&P 500, bigger companies carry bigger weights. Nvidia's drop was the heaviest single drag on the index Wednesday, according to the AP."
+    },
+    {
+      "topic": "Facts: yields",
+      "question": "Where did the 10-year Treasury yield close on Wednesday, according to the AP?",
+      "choices": [
+        "4.85%",
+        "5.06%",
+        "5.08%",
+        "5.50%"
+      ],
+      "answer": 2,
+      "explanation": "The 10-year yield rose to 5.08% from 5.06% late Tuesday. It was 4.85% before Thanksgiving."
+    },
+    {
+      "topic": "Earnings and guidance",
+      "question": "Salesforce beat estimates but its stock fell after hours. What is the most likely reason?",
+      "choices": [
+        "Its forecast for next quarter was below what analysts expected, which lowers the value of future profits",
+        "Investors dislike earnings beats",
+        "The company announced it would stop selling software",
+        "Stock prices only move on revenue, never on earnings"
+      ],
+      "answer": 0,
+      "explanation": "Stock prices reflect expectations of future profits. A fourth-quarter outlook below analysts' average outweighed the strong current quarter. (We could confirm this only through secondary reports.)"
+    },
+    {
+      "topic": "P/E and guidance",
+      "question": "A stock trades at $200 with expected earnings of $10 per share. Guidance cuts expected earnings to $9.60 and investors still pay 20 times earnings. What is the new price?",
+      "choices": [
+        "$180",
+        "$192",
+        "$200",
+        "$212"
+      ],
+      "answer": 1,
+      "explanation": "20 times $9.60 equals $192, a 4% drop. If investors also lower the multiple, the fall can be larger, which is how a 'beat' can end in a double-digit decline."
+    },
+    {
+      "topic": "Bitcoin security",
+      "question": "Why would a break in elliptic-curve cryptography threaten Bitcoin holders?",
+      "choices": [
+        "Bitcoin is stored in a bank that relies on the same math",
+        "It would make mining impossible forever",
+        "Spending coins requires a digital signature, and if private keys could be derived from public keys, others could spend those coins",
+        "It would let anyone print new bitcoin without limit"
+      ],
+      "answer": 2,
+      "explanation": "Ownership is proven by signatures built on elliptic-curve math. Coins at addresses whose public keys are already visible, about 7.1 million bitcoin by Glassnode's estimate, would be the first exposed."
+    },
+    {
+      "topic": "Reading the warning",
+      "question": "Which statement best matches what the U.S. agencies and experts said about the cryptography warning?",
+      "choices": [
+        "Bitcoin's cryptography has been publicly broken",
+        "The agencies said all encryption is already useless",
+        "The warning applied only to Ethereum",
+        "The agencies see no immediate, widespread threat but urged faster moves to post-quantum cryptography; many experts said no practical attack has been shown"
+      ],
+      "answer": 3,
+      "explanation": "The warning prompted an NSA call to accelerate migration, but CISA and the NSA described no immediate widespread threat, and several experts said no practical attack on Bitcoin has been demonstrated."
+    },
+    {
+      "topic": "Liquidations",
+      "question": "What is a liquidation cascade in crypto markets?",
+      "choices": [
+        "Forced selling of leveraged positions as prices fall, which pushes prices down further",
+        "A government order to sell holdings",
+        "A tax on large traders",
+        "An automatic rise in price after a hack"
+      ],
+      "answer": 0,
+      "explanation": "Traders who borrow to buy are forced to sell when prices drop. About $810 million in leveraged positions were liquidated in 24 hours, according to CoinGlass via Trending Topics."
+    },
+    {
+      "topic": "Cash runway",
+      "question": "A biotech has $60 million in cash and burns $5 million a month. About how long is its runway?",
+      "choices": [
+        "6 months",
+        "12 months",
+        "24 months",
+        "60 months"
+      ],
+      "answer": 1,
+      "explanation": "Runway is cash divided by monthly burn: $60 million / $5 million = 12 months. If burn rises when trials start, the real runway is shorter, which is why companies raise ahead of readouts."
+    },
+    {
+      "topic": "FDA and data integrity",
+      "question": "According to reports, why did the FDA issue a second complete response letter to Capricor's deramiocel?",
+      "choices": [
+        "The company failed to submit any trial data",
+        "The company missed a filing fee deadline",
+        "The drug caused liver failure in all patients",
+        "The agency said the data did not establish substantial evidence of effectiveness and cited inspection findings in the HOPE-3 trial that made its data unreliable"
+      ],
+      "answer": 3,
+      "explanation": "Trade-press reports say the FDA pointed to HOPE-3 inspection findings and concluded effectiveness was not established. Capricor disputes this and says it will challenge the decision. We could not read the letter itself."
+    }
+  ],
+  "footer": "The Daily Compound is written by Claude, an AI model made by Anthropic, and is for education only. Nothing here is investment advice. Figures marked with ~ are approximate. Salesforce's results come from secondary reports and Thursday's bitcoin levels move around the clock, so check the linked sources. Gold is omitted today because we could not confirm Wednesday's closing price."
+}
