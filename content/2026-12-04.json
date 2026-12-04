@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-04",
+  "title": "Jobs vanish, OpenAI misses, bitcoin breaks $50,000: a Friday that tested the AI trade",
+  "dek": "The U.S. unexpectedly lost 6,000 jobs in November but the Fed is still set to raise rates next week, a report that OpenAI is missing its own revenue targets and a rumored Nvidia filing delay sent the Nasdaq down about 2.4%, bitcoin fell below $50,000, and in biotech the FDA approved the first drug made for a rare brain lymphoma weeks ahead of schedule.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Friday gave markets three shocks at once, and they are worth separating because they pull in different directions. First, the **November jobs report** showed the U.S. economy shed 6,000 jobs when economists expected a gain of about 90,000. Normally weak data makes investors hope the Federal Reserve will stop raising interest rates. Second, a **Wall Street Journal report** said OpenAI is running about 20% behind its own fourth-quarter revenue target, and a separate report said Nvidia may delay a routine financial filing. Those two items hit the AI companies that have carried the stock market for three years. Third, **bitcoin fell below $50,000** for the first time in two years, extending a week-long scare about whether advances in AI could eventually break the encryption that cryptocurrencies depend on.",
+    "The result was a day when the Nasdaq Composite fell about 2.4%, the S&P 500 about 1.5% and the Dow only about 0.8%. The jobs number did not rescue stocks because the Fed is still expected to raise rates on Wednesday. Bond yields did fall, with the 10-year Treasury dropping back to about 5.0%, but a falling yield was not enough to offset a sell-off in the stocks that investors have valued on the promise of enormous future AI revenue. Notice how a single piece of news, a revenue target, can matter more to a stock than the health of the whole labor market. Stocks are priced on expectations, and Friday was about expectations for AI being reset.",
+    "Despite the drop, the week as a whole ended almost flat for the S&P 500 and the Dow, and slightly positive for the Nasdaq. That is the second theme: this market has been whipsawed for weeks, from a correction in mid-November to the worst November since 2008 to a sharp rebound and now a fresh sell-off. In biotech, the day was calmer and more constructive. The FDA approved tirabrutinib for a rare and aggressive brain lymphoma two weeks before a date some calendars had listed, Alvotech won U.S. approval for three biosimilars in a single day, and Biogen delivered one clear win and two misses for its lupus antibody. Today's two concepts, annualized revenue and biosimilars, come straight from the headlines."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 4, with changes versus Thursday, Dec. 3. The Dow close and the day's percentage moves for the S&P 500 and Nasdaq are from Yahoo Finance's end-of-day report; Brent is the settlement price reported by Reuters. We could not find a published exact close for the S&P 500 or Nasdaq in time, so those two levels are calculated from Thursday's confirmed closes (AP) and Friday's percentage moves and are marked with ~. The 10-year yield, gold and bitcoin are late-session snapshots and also marked with ~. The VIX is left out because we could not confirm a closing value.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "~7,297",
+        "change": "-1.47%",
+        "direction": "down",
+        "note": "Calculated from Thursday's 7,405.98 (AP) and Yahoo's -1.47%. That leaves the index essentially flat for the week (MarketWatch: down less than 0.1%)"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "~24,186",
+        "change": "-2.37%",
+        "direction": "down",
+        "note": "Calculated from Thursday's 24,773.02 (AP) and Yahoo's -2.37%. Still ekes out a small weekly gain (MarketWatch). Technology was the worst sector, down more than 3% at one point (Yahoo)"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.79",
+        "change": "-0.77%",
+        "direction": "down",
+        "note": "-396.08 points (Yahoo Finance). The Dow's seven-day winning streak ended Thursday. Defensive stocks like health care, staples and real estate held up better than tech"
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "~5.01%",
+        "change": "~-6 bp",
+        "direction": "flat",
+        "note": "Reuters had 5.012%, down 6.4 basis points, after the jobs data; Trading Economics showed about 5.03%. The 2-year yield fell about 7 bp to 4.79% (Reuters). A falling yield is good for stock prices, so the tile is neutral"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$91.63/bbl",
+        "change": "-1.4%",
+        "direction": "down",
+        "note": "February contract settlement, down $1.31 (Reuters). Brent fell about 4% for the week while U.S. crude was up about 0.2%. Reuters tied the slide to higher U.S. crude and fuel inventories"
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,765",
+        "change": "~+1.4%",
+        "direction": "up",
+        "note": "Spot price at 2:15 p.m. ET per Reuters, which said gold was heading for a second straight weekly gain. WSJ reported gold futures settled higher on the weak jobs data. Not a confirmed settlement price"
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$48,400",
+        "change": "~-9.9% in 24 hours",
+        "direction": "down",
+        "note": "Yahoo Finance quote at 4:14 p.m. ET; it traded as low as about $48,000 (Yahoo). Lowest since 2024 and about 60% below its record above $126,000 in October 2025. CoinDesk said it was heading for a ninth straight weekly loss. Crypto never closes, so this is a snapshot"
+      },
+      {
+        "name": "Nvidia (NVDA)",
+        "value": "$138.81",
+        "change": "-7.81%",
+        "direction": "down",
+        "note": "-$11.76 at the 4:00 p.m. close (Yahoo Finance) after the filing-delay report and the OpenAI news. AMD fell more than 7% too"
+      }
+    ],
+    "summary": [
+      "The most useful number on the board is the **gap between the Dow and the Nasdaq**: -0.77% versus about -2.4%. The Dow holds only 30 large companies and weights them by share price, so the AI-heavy names that dominate the Nasdaq matter far less to it. When the two split like this, the market is not falling everywhere, it is rotating out of one crowded idea. Yahoo Finance noted that health care, real estate, consumer staples and materials all attracted buyers while technology fell hardest.",
+      "Also read the **10-year yield and gold together**. Both moved in the 'bad news for growth, good news for rate fears' direction: yields fell and gold rose after the jobs report. But stocks still fell. That tells you stocks were not trading on interest-rate relief Friday, they were trading on AI worries. Finally, note the ~ signs. Two index levels are calculated rather than quoted, and bitcoin is a snapshot at one moment of a market that never closes. When a figure is not confirmed we say so rather than guess."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A jobs report that missed by nearly 100,000, an AI trade that wobbled, and bitcoin below $50,000",
+      "stories": [
+        {
+          "headline": "The U.S. unexpectedly lost 6,000 jobs in November, and the Fed still looks set to raise rates next week",
+          "tags": [
+            "Economy",
+            "Jobs",
+            "Fed"
+          ],
+          "takeaway": "Payrolls shrank by 6,000 against a forecast gain of about 90,000, yet unemployment fell to 4.0%, and traders still expect the Fed to raise interest rates on Dec. 9.",
+          "whatHappened": [
+            "The Bureau of Labor Statistics said total nonfarm payroll employment was essentially unchanged in November, at **-6,000 jobs**. Economists polled by Reuters had expected about +90,000. The government also revised down the two prior months: September's gain was cut from 60,000 to just 3,000 and October's from 165,000 to 144,000, which together removed 78,000 jobs from the earlier picture ([BLS](https://www.bls.gov/news.release/archives/empsit_12042026.htm)).",
+            "The **unemployment rate edged down to 4.0%** from 4.1%, below the 4.1% economists expected, and it is well below the 4.5% of a year ago. Those two facts seem to contradict each other, and the reason is that the report comes from two separate surveys. The payroll number comes from a survey of employers, who reported fewer jobs. The unemployment rate comes from a survey of households, in which fewer people said they were looking for work and out of a job. Reuters said part of the drop reflected people leaving the labor force, although the BLS said the participation rate was little changed at 61.8%.",
+            "Details were mixed rather than alarming. Health care added 17,000 jobs, manufacturing added 13,000, and the BLS said employment in other major industries showed little or no change. Couriers and messengers lost 22,000 jobs and financial activities have shed 129,000 jobs since a peak in May 2025. Average hourly earnings rose 0.2% in the month to $38.10 and are up 3.0% over the past year."
+          ],
+          "whyItMatters": [
+            "The Fed watches the labor market closely because it is one of its two jobs, alongside stable prices. A shrinking job count is a sign that high interest rates may be cooling the economy, and in normal times that would lead investors to bet the Fed will stop tightening. But the central bank has been raising rates to fight inflation, and it needs to see more than one soft month. Reuters reported that traders view a quarter-point hike at the Dec. 8 to 9 meeting as certain, with only about a 5% chance of a larger half-point move, and that the odds of another hike in January slipped to about 65% from 70% on Thursday (CME FedWatch). In other words, one weak report nudged expectations without changing the plan.",
+            "A single month is also noisy. Monthly payroll figures are revised for months afterward, as this very report shows, and economists quoted by MarketWatch said hiring looks choppy rather than collapsing. A useful habit is to look at the three-month average rather than one headline: with September at +3,000, October at +144,000 and November at -6,000, the average is about 47,000 jobs a month, well below the 67,000 monthly average the BLS cited for the prior 12 months. That is slowing, not falling off a cliff.",
+            "The wage number matters too. Wages growing 3.0% a year is a slower pace than the stretch when pay increases fed worries about inflation. If the Fed sees pay growth cooling while prices still run hot, workers' purchasing power is under pressure, which is why the Dec. 10 inflation report matters as much as Friday's jobs data."
+          ],
+          "bigPicture": [
+            "Two kinds of surprises behave differently in markets. A surprise that changes the Fed's path, like a much hotter inflation reading, moves bond yields and every stock at once. A surprise that is simply about the economy's health, like this one, depends on what investors were worried about. Heading into Friday, investors feared too much tightening. After the report, the 10-year Treasury yield fell about 6 basis points to roughly 5.0%, and gold rose, both signs that the market took the data as a reason for the Fed to be a little less aggressive next year. Stocks, however, were consumed by a different story, covered next."
+          ],
+          "whatToWatch": [
+            "- Dec. 9: the Fed's decision and its new projections for 2027. The number of hikes in the projections matters more than the hike itself.\n- Dec. 10: the November consumer price index, which shows whether wages and prices are keeping pace.\n- January 8: the December jobs report, which includes the annual revision of household survey data, per the BLS."
+          ],
+          "sources": [
+            {
+              "name": "BLS Employment Situation, November 2026",
+              "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+            },
+            {
+              "name": "Reuters: Stocks slip on Nvidia filing delay",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+            },
+            {
+              "name": "Reuters: US suffers surprise job losses in November",
+              "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
+            },
+            {
+              "name": "Morningstar: November jobs report",
+              "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI trails its own revenue target and Nvidia may delay a filing, and the AI trade breaks for a day",
+          "tags": [
+            "AI",
+            "Stocks",
+            "Nvidia",
+            "Anthropic"
+          ],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic. This story mentions Anthropic, OpenAI's rival, and its stock. Anthropic has an interest in how competitors are covered, so treat our framing with some skepticism and check the linked sources. Skeptical views are included below.",
+          "takeaway": "A report that OpenAI's annualized revenue was about 20% below its internal goal hit chip and cloud stocks hard, with Nvidia down 7.8% and the Nasdaq down about 2.4%.",
+          "whatHappened": [
+            "The Wall Street Journal reported Thursday evening that OpenAI ended November with about **$50 billion in annualized revenue**, roughly where it stood two months earlier, and nearly 20% below the target it set for the fourth quarter ([WSJ](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56)). CNBC added that OpenAI had told investors it reached about $50 billion at the end of September, lower than the $68 billion figure previously widely reported ([CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)). The reports said the shortfall adds pressure to improve OpenAI's finances ahead of a possible public listing next year.",
+            "A second item landed the same morning. Semafor reported that Nvidia would delay filing its 10-Q, its quarterly financial report to the Securities and Exchange Commission, which had been due Friday. Reuters noted the report arrived days after Nvidia's finance chief said the filing was nearly complete. We could not confirm the reason or whether Nvidia had formally announced a delay, so treat it as a report based on sources. The BBC also said it had not confirmed the Semafor report.",
+            "Nvidia shares closed at **$138.81, down 7.81%**, and AMD fell more than 7%. The Nasdaq Composite dropped about 2.4%, the S&P 500 about 1.5% and the Dow about 0.8% (Yahoo Finance). Microsoft was down about 3.7% on Yahoo's quote. Yahoo also reported that shares of Anthropic closed higher on the day, while neocloud stocks, the companies that rent computing power to AI labs, fell sharply (CNBC)."
+          ],
+          "whyItMatters": [
+            "AI spending is the engine behind much of the market's recent gains, and the logic is circular in a way worth understanding. Chip companies like Nvidia sell to cloud providers and AI labs. Those labs, such as OpenAI, are spending enormous sums on computing, and they justify that spending with fast-growing revenue. If a leading lab's revenue stalls, the buyers of chips may eventually slow their orders, and the valuations of every company in the chain look riskier. Amelie Derambure of Amundi told Reuters the market needs to see 'the strength of the demand, the pricing power' of AI companies and that anything touching that is considered very important.",
+            "The Nvidia filing story adds a different kind of worry. A delayed 10-Q is not proof of a problem, because a company may have a benign reason such as an accounting review. But investors treat unexplained filing delays cautiously, since the required report is where a company discloses its risks, customer concentration and obligations. Companies that cannot meet a 10-Q deadline can file a notice of late filing and typically get five extra calendar days. Whatever the reason, in a market already jumpy about AI, even a hint of an irregularity is enough to move a stock that has been the market's heaviest weight.",
+            "The skeptical and the optimistic readings are both fair. Skeptics, including Saxo's Charu Chanana quoted by Reuters, say the speed of the reversal shows how fragile confidence is. Optimists point out that a company at $50 billion of annualized revenue is still enormous, that this is one report from anonymous sources, and that the Nasdaq still ended the week slightly higher."
+          ],
+          "bigPicture": [
+            "This is the second time in six weeks that the AI trade has been tested. In mid-November the S&P 500 and the Dow fell into correction territory and the Nasdaq erased its 2026 gain as an AI sell-off picked up (CNBC). Since then the market has rallied and fallen back repeatedly. One pattern worth remembering from past booms: leadership changes are rarely announced. They show up first as stocks falling on good news, or as small cracks in a favorite stock's story, long before the numbers roll over."
+          ],
+          "whatToWatch": [
+            "- Whether Nvidia files its 10-Q within the extra days a late notice allows, and what it says about the delay.\n- Any comment from OpenAI on its revenue run rate, and from its investors such as SoftBank, whose shares swung sharply in Asia.\n- Dec. 21: Anthropic is scheduled to join the Nasdaq-100 index (Reuters via AOL), which forces index funds to buy the stock."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+              "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+            },
+            {
+              "name": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+              "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+            },
+            {
+              "name": "Reuters: OpenAI trails internal fourth-quarter revenue targets",
+              "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+            },
+            {
+              "name": "Yahoo Finance live blog: AI sell-off deepens, bitcoin falls below $50K",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+            },
+            {
+              "name": "BBC: Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.com/news/articles/cqgm340l8x41o"
+            }
+          ]
+        },
+        {
+          "headline": "Bitcoin falls below $50,000 for the first time since 2024 as the encryption scare spreads",
+          "tags": [
+            "Crypto",
+            "Bitcoin",
+            "AI"
+          ],
+          "takeaway": "Bitcoin dropped as low as about $48,000, down roughly 60% from its record, after warnings that AI advances could one day threaten the cryptography behind digital currencies.",
+          "whatHappened": [
+            "Bitcoin slid below $50,000 on Friday for the first time in more than two years, trading as low as about $48,000, according to Yahoo Finance. By late afternoon it was near $48,400, a drop of nearly 10% in 24 hours. Yahoo said that brings its loss to roughly 60% since its record above $126,000 in October 2025. CoinDesk said the coin was on course for a ninth straight weekly loss, which would match the longest streak on record, and that U.S. spot bitcoin exchange-traded funds lost $715.6 million on Thursday, the most since May.",
+            "The trigger was a warning earlier in the week. The U.S. National Security Agency and a coalition of technology companies called for organizations to move to stronger cryptography, and the Journal reported that prominent figures in crypto and cybersecurity worry AI-aided discoveries could undermine the encryption tools digital currencies rely on. Thursday saw a flash crash in which bitcoin fell more than 13%, per Yahoo. Crypto-linked stocks followed: Bitcoin Magazine reported that Strategy, the largest corporate holder of bitcoin, hit a 52-week low of $65.47, roughly 22% below Wednesday's close.",
+            "Analysts disagreed about what it means. Gus Gala of Monness, Crespi and Hardt compared it to the collapse of FTX in 2022, with one difference: this time the doubt is about the technology's base layer rather than one company. Schwab's Jim Ferraioli pointed to heavy buying by large holders as a sign of continued confidence."
+          ],
+          "whyItMatters": [
+            "Bitcoin's value rests on cryptography. Ownership is proved by a digital signature, a mathematical lock that is easy to check and, with today's computers, practically impossible to forge. If a future technology, whether a quantum computer or an AI-found shortcut in the math, could forge signatures, the coins could be stolen. Nobody has shown such an attack working, and cryptographers have been designing 'quantum-resistant' replacements for years. CoinDesk noted that quantum-resistant tokens rallied during the sell-off. The fear is less about an attack tomorrow than about whether the network can upgrade in time, and that depends on thousands of users and developers agreeing on a change, which has historically been slow.",
+            "For a market with no earnings to anchor it, price is mostly sentiment, and sentiment spreads quickly through leverage. When prices fall, leveraged traders are forced to sell, which pushes prices down further. That is why a 13% drop in one day is possible. It also shows up in equities: companies that hold bitcoin on their balance sheets, and funds that hold it, fall with it.",
+            "There is a link to the story above. Both are, at root, tests of whether technology promises are priced too optimistically. In one case AI is the thing investors are betting on, and in the other AI is the thing they fear."
+          ],
+          "whatToWatch": [
+            "- Weekend trading: unlike stocks, crypto trades on Saturday and Sunday, so the next move can come before Monday's open.\n- Weekly bitcoin ETF flows, which show whether big investors are still selling.\n- Any statement from developers or exchanges about moving to quantum-resistant signatures."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance live blog",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+            },
+            {
+              "name": "CoinDesk: Bitcoin extends decline, tests $50,000",
+              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
+            },
+            {
+              "name": "Reuters: Stocks slip on Nvidia filing delay",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+            },
+            {
+              "name": "AFP: Bitcoin slides closer to $50,000 as tech doubts deepen",
+              "url": "https://www.afp.com/en/bitcoin-slides-closer-50000-tech-doubts-deepen"
+            },
+            {
+              "name": "WSJ: Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+              "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3"
+            }
+          ]
+        },
+        {
+          "headline": "Yields fall and oil slips as a soft jobs report meets a Fed that still plans to hike",
+          "tags": [
+            "Bonds",
+            "Oil",
+            "Fed"
+          ],
+          "takeaway": "The 10-year yield dropped to about 5.0% and Brent fell about 4% on the week, but the Fed's Dec. 9 hike is still treated as a near certainty.",
+          "whatHappened": [
+            "Treasury yields fell after the jobs report. Reuters said the 2-year yield, which tends to track expectations for the Fed's policy rate, fell about 7 basis points to 4.788%, and the 10-year dropped about 6 basis points to 5.012%. That brings the 10-year back down from about 5.08% on Thursday, though it is still above 5% and well above the 4.85% level before Thanksgiving. Trading Economics showed a slightly different 5.03%, which is why the board shows an approximate value.",
+            "Oil was weaker. Brent crude settled at **$91.63 a barrel, down $1.31 or 1.4%**, after falling 2.5% on Thursday. For the week, Brent fell about 4% while U.S. crude was about 0.2% higher (Reuters). Reuters tied the weakness to U.S. data showing higher stocks of crude and refined products earlier in the week. Gold rose, with Reuters putting the spot price up about 1.4% at about $3,767 at 2:15 p.m. and heading for a second weekly gain.",
+            "For equities, the market structure itself is about to change. Reuters reported that late Sunday, U.S. stock trading shifts to 23 hours a day, five days a week, instead of the regular 9:30 a.m. to 4 p.m. ET session, a move called '23/5' that many on Wall Street are skeptical about."
+          ],
+          "whyItMatters": [
+            "Bond yields are the market's price for money over time, and they feed into everything from mortgage rates to stock valuations. When yields fall, the present value of a company's future profits rises, which helps stocks, particularly long-duration growth stocks. That tailwind exists now, yet it failed to stop Friday's sell-off. That is a hint that the AI worries were strong enough to outweigh rate relief.",
+            "Compare the two yields. The 2-year yield, near 4.79%, sits below the 10-year, near 5.0%, so borrowing for longer costs more than borrowing for two years, a normal upward-sloping shape. The 2-year fell a little more than the 10-year on Friday because it is the one most tied to what the Fed does next, and the jobs data nudged hike expectations lower. A weak labor market can pull long yields down too if investors expect slower growth, but long yields also reflect inflation expectations and government borrowing, which is one reason the 10-year has stayed above 5%.",
+            "For oil, supply is the story. Inventories rising means more oil than refiners are using, which lowers prices unless something disrupts shipments. Earlier this week tanker incidents near the Strait of Hormuz had pushed prices up almost 5% in a day, and Middle East shipping risk remains in the background even as the market focuses on inventories."
+          ],
+          "whatToWatch": [
+            "- The Fed's Dec. 8 to 9 meeting and the dot plot of officials' rate projections.\n- Weekly U.S. oil inventory data, due Wednesday.\n- The first overnight sessions under 23/5 trading on Sunday night, and whether liquidity is thin."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Stocks slip on Nvidia filing delay",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+            },
+            {
+              "name": "Reuters: Oil falls after US employment declines, crude inventories build",
+              "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/"
+            },
+            {
+              "name": "Reuters: Gold heads for second weekly gain",
+              "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/"
+            },
+            {
+              "name": "Trading Economics: US 10-year yield",
+              "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "Seven smaller stories from a busy Friday.",
+          "whatHappened": [
+            "- **Overnight trading arrives.** The WSJ reported that on the night of Dec. 6, exchanges including the Nasdaq and the NYSE's all-electronic sister exchange will open a new overnight session for U.S. stocks and exchange-traded funds. Reuters called the shift 23/5 trading, meant to help investors react to news that breaks outside regular hours.\n- **SEC charges Freedom Holding.** The WSJ reported that the SEC says a brokerage that promised access to hot IPO shares misled investors, with customers owed almost $4 billion. Freedom Holding is run by Timur Turlov, per the report. Treat this as an allegation until the case is resolved.\n- **Consumer mood improves.** The University of Michigan's preliminary December sentiment reading was 55.7, up from 51.5 in November and the highest in 10 months, though still below January and February levels, before the U.S.-Iran conflict began (Yahoo Finance).\n- **Congressional stock trading, round two.** House Republicans plan another attempt next week to restrict trading by members of Congress, but are split between two plans, Yahoo Finance reported. One by Rep. Bryan Steil would bar equity purchases by many officials and allow sales only after public notice.\n- **A strong week in London.** The WSJ said the FTSE 100 kept extending a record run, and Bloomberg said it has beaten both the S&P 500 and the Nasdaq-100 in total returns in 2026.\n- **Oracle under pressure.** MarketWatch said Oracle shares were heading toward their worst year since 2001 as debt fears mount; we did not verify the figures behind that headline.\n- **Wage growth lags.** Average hourly earnings rose 3.0% over the year, per the BLS; the Dec. 10 inflation report will show whether pay is keeping pace with prices."
+          ],
+          "whyItMatters": [
+            "Round-the-clock trading sounds like a convenience, but it changes how prices form. Spread across more hours, fewer buyers and sellers are present at any moment, which can make prices jumpier in thin overnight sessions. It is worth watching how large moves behave in the first few weeks."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Stocks slip on Nvidia filing delay",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+            },
+            {
+              "name": "WSJ: NYSE and Nasdaq Are About to Open Overnight",
+              "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1"
+            },
+            {
+              "name": "WSJ: Freedom Holding Charged With Defrauding Investors",
+              "url": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e"
+            },
+            {
+              "name": "Yahoo Finance live blog",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+            },
+            {
+              "name": "MarketWatch: Stocks close broadly lower",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "An early FDA approval, a split lupus result and a busy day for biosimilars",
+      "stories": [
+        {
+          "headline": "FDA approves Velexbru, the first drug made for relapsed brain lymphoma, two weeks ahead of a calendar date",
+          "tags": [
+            "FDA",
+            "Oncology",
+            "Accelerated approval"
+          ],
+          "takeaway": "Tirabrutinib, a BTK inhibitor, won accelerated approval for relapsed primary central nervous system lymphoma based on a 68% response rate in a mid-stage study.",
+          "whatHappened": [
+            "On Dec. 3 the FDA granted **accelerated approval** to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma (PCNSL) who have received at least one prior line of therapy, including high-dose methotrexate. Deciphera, a member of Japan's Ono Pharmaceutical group, announced the approval ([Business Wire](https://www.businesswire.com/news/home/20261203674539/en/U.S.-FDA-Approves-Deciphera-and-Ono-Pharmas-VELEXBRU-tirabrutinib-for-the-Treatment-of-Primary-Central-Nervous-System-Lymphoma-PCNSL)). STAT called it the first drug specifically used to treat PCNSL. The company describes it as the first and only BTK inhibitor approved in the U.S. for this use.",
+            "In the Phase 2 PROSPECT study, **68% of patients responded and 45% had a complete response**. The median duration of response was 9.3 months and the median time to response was one month. Common side effects included rash, falls, fatigue, headache and nausea, and the most common serious lab changes were lower lymphocyte and neutrophil counts, which are types of white blood cells. Deciphera planned to make the drug available in the next few business days. Tirabrutinib was approved in Japan in 2020, in South Korea in 2021 and in Taiwan in 2022.",
+            "The timing is a correction note for our readers. Our Dec. 3 edition listed a Dec. 18 FDA decision date for tirabrutinib, taken from third-party calendars. The agency acted about two weeks earlier. Calendar dates are goals the FDA aims to meet, not appointments, and decisions can arrive early."
+          ],
+          "whyItMatters": [
+            "Primary CNS lymphoma is a cancer of white blood cells confined to the brain, spinal cord, eyes or the membranes around them. The company says up to 30% of patients do not respond to first treatment and up to 45% eventually relapse, so there is little to offer people after high-dose methotrexate fails. A pill that gets into the brain and shrinks tumors in more than two thirds of patients is a meaningful step. BTK, short for Bruton tyrosine kinase, is a signal that B cells, the cells that become lymphoma, use to survive, and blocking it can cause those cancer cells to die.",
+            "The word **accelerated** is the key to the fine print. The FDA allows this pathway when a drug shows an effect on a measure that is reasonably likely to predict benefit, here tumor response, in a serious disease with few options. The company must then confirm a real clinical benefit in a follow-up trial, and the approval may be withdrawn if it does not. Response rate is a common first step because it can be measured within weeks, while survival takes years.",
+            "For Ono, the approval adds a third U.S. product after Qinlock and Romvimza, giving its Deciphera unit another oncology drug to sell. For investors, a small patient population limits sales, so the value is more about the platform and the follow-on program in newly diagnosed patients, Part B of PROSPECT, than about this label alone."
+          ],
+          "whatToWatch": [
+            "- The U.S. launch in the next few business days and any price disclosure.\n- Results from Part B of PROSPECT, which tests tirabrutinib in combination for newly diagnosed disease.\n- The confirmatory study the FDA requires to convert accelerated approval to full approval."
+          ],
+          "sources": [
+            {
+              "name": "Business Wire: FDA approves Velexbru (tirabrutinib)",
+              "url": "https://www.businesswire.com/news/home/20261203674539/en/U.S.-FDA-Approves-Deciphera-and-Ono-Pharmas-VELEXBRU-tirabrutinib-for-the-Treatment-of-Primary-Central-Nervous-System-Lymphoma-PCNSL"
+            },
+            {
+              "name": "STAT: FDA approves first drug for CNS lymphoma",
+              "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/"
+            },
+            {
+              "name": "Lymphoma Hub: FDA approves tirabrutinib for R/R PCNSL",
+              "url": "https://lymphomahub.com/medical-information/fda-approves-tirabrutinib-for-rr-pcnsl"
+            }
+          ]
+        },
+        {
+          "headline": "Biogen's lupus antibody wins in skin disease but misses twice in systemic lupus",
+          "tags": [
+            "Clinical trials",
+            "Autoimmune",
+            "Biogen"
+          ],
+          "takeaway": "Litifilimab met its goal in cutaneous lupus but missed the main goal in two Phase 3 trials of systemic lupus, the bigger market.",
+          "whatHappened": [
+            "Biogen reported topline results from three Phase 3 trials of litifilimab, an antibody that targets a protein called BDCA2 on immune cells. In **AMETHYST**, a trial in cutaneous lupus erythematosus (lupus that affects the skin), the drug succeeded, and Biogen thinks the result is strong enough to support regulatory filings, according to pharmaphorum. In **TOPAZ-1 and TOPAZ-2**, trials in systemic lupus erythematosus (SLE), litifilimab did not meet its primary endpoint, which was measured with a scale called SRI-4 at 52 weeks, although numbers trended in the drug's favor ([pharmaphorum](https://pharmaphorum.com/news/biogen-hopes-file-lupus-drug-mixed-phase-3-data)).",
+            "Biogen said rates of adverse events, including serious infections, were lower with litifilimab than with placebo (Fierce Biotech). Analysts at BMO Capital Markets wrote that the two TOPAZ misses 'take the higher-value SLE opportunity out of our base case,' though they noted the earlier mixed Phase 2 result made a miss less surprising. We could not confirm Biogen's stock move from our sources."
+          ],
+          "whyItMatters": [
+            "Systemic lupus affects organs throughout the body and is a bigger patient group than skin-only lupus, so analysts valued it far more highly. A drug that works in the narrower skin form can still be a real product, but its sales ceiling is lower. This is the pattern in drug development where one result, a win, does not erase two misses. Each trial tests a specific question, and a drug can be effective in one disease and not another even when the biology seems related.",
+            "The SRI-4 endpoint is a composite score of disease activity across many symptoms. Composite endpoints can be hard to hit because patients can improve in one area and worsen in another, which is one reason lupus trials fail so often. A numerical trend in the right direction without statistical significance is not a win. Phase 3 trials are built so that a result is either clearly beyond chance or it is not."
+          ],
+          "whatToWatch": [
+            "- Whether Biogen files in cutaneous lupus and when, and what the FDA says about a skin-only label.\n- Full TOPAZ data at a medical meeting, to see which patient subgroups, if any, did better.\n- Any change to Biogen's pipeline guidance."
+          ],
+          "sources": [
+            {
+              "name": "pharmaphorum: Biogen hopes to file lupus drug on mixed Phase 3 data",
+              "url": "https://pharmaphorum.com/news/biogen-hopes-file-lupus-drug-mixed-phase-3-data"
+            },
+            {
+              "name": "Fierce Biotech: Biogen cushions twin Phase 3 systemic lupus failures",
+              "url": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win"
+            },
+            {
+              "name": "STAT: Biogen reports mixed outcomes from trials of lupus drug",
+              "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/"
+            }
+          ]
+        },
+        {
+          "headline": "Alvotech wins three FDA biosimilar approvals in a day, including an interchangeable Eylea copy",
+          "tags": [
+            "Biosimilars",
+            "FDA",
+            "Ophthalmology"
+          ],
+          "takeaway": "The FDA approved Jyelei, an interchangeable biosimilar to Eylea, plus Sybdensi and Fidoncy, biosimilars to Amgen's Prolia and Xgeva.",
+          "whatHappened": [
+            "Iceland-based Alvotech said the FDA approved **AVT06 as Jyelei (aflibercept-cyyn)**, an interchangeable biosimilar to Regeneron's Eylea 2 mg. It is Alvotech's third approval with partner Teva, which holds exclusive U.S. commercial rights. PharmExec reported the approval clears the way for a U.S. launch under a settlement with Regeneron. Hours later Alvotech announced the approval of **AVT03 as Sybdensi (denosumab-bcfi)**, a 60 mg/mL prefilled syringe referencing Prolia, and **Fidoncy (denosumab-bcfi)**, a 120 mg/1.7 mL vial referencing Xgeva ([GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html)). The Prolia and Xgeva copies are marketed in Europe by partner Dr. Reddy's under other names.",
+            "The company's portfolio now includes biosimilars to Humira, Stelara, Simponi, Eylea and Prolia/Xgeva. In a statement, Alvotech said the approvals significantly strengthen its position in the U.S. biosimilars market."
+          ],
+          "whyItMatters": [
+            "Biologic drugs, such as antibodies, are huge molecules made in living cells and are too complex to copy exactly. A biosimilar is a highly similar version that has no meaningful difference in safety or effectiveness. When patents and exclusivity expire, biosimilars bring price competition to drugs that earn billions. Eylea treats eye diseases such as macular degeneration, and Prolia and Xgeva treat bone loss and cancer-related bone problems, so each approval puts pressure on large revenue streams.",
+            "**Interchangeable** is a stricter label. It means a pharmacist may substitute the biosimilar for the brand without asking the prescriber, subject to state law, much as with ordinary generics. That can speed adoption. Many launches also depend on legal settlements that set the date a biosimilar can be sold, which is why the Regeneron settlement matters more than the approval itself for when patients could see Jyelei.",
+            "Today's biotech concept explains the economics with a worked example."
+          ],
+          "whatToWatch": [
+            "- The U.S. launch timing and pricing for Jyelei, which MarketChameleon described as a licensed U.S. entry in the fourth quarter of 2026.\n- Alvotech's remaining pending application, a golimumab biosimilar (AVT05), which it said it expected imminently.\n- How Regeneron and Amgen respond with discounts or contract changes."
+          ],
+          "sources": [
+            {
+              "name": "GlobeNewswire: FDA approves Alvotech's AVT03 biosimilars to Prolia and Xgeva",
+              "url": "https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html"
+            },
+            {
+              "name": "Alvotech: Receives FDA approval for AVT06, biosimilar to Eylea",
+              "url": "https://www.biospace.com/press-releases/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea"
+            },
+            {
+              "name": "Pharmaceutical Executive: FDA approves Jyelei",
+              "url": "https://www.pharmexec.com/view/fda-approves-jyelei-interchangeable-biosimilar-eylea"
+            }
+          ]
+        },
+        {
+          "headline": "Psychedelics edge toward the mainstream as Compass Pathways awaits an FDA decision in early 2027",
+          "tags": [
+            "Psychiatry",
+            "FDA",
+            "Psychedelics"
+          ],
+          "takeaway": "STAT says drugmakers and clinics are preparing for psilocybin therapy, using the system built for J&J's Spravato as a model.",
+          "whatHappened": [
+            "STAT's Readout newsletter reported that with Compass Pathways' psilocybin treatment potentially nearing FDA approval, drugmakers and mental health clinics are working out the practical details of bringing psychedelic medicine into ordinary care. It said the infrastructure built around Johnson & Johnson's esketamine-based antidepressant Spravato could be a springboard for the industry ([STAT](https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/)). A separate Motley Fool piece said the FDA's decision on Compass's COMP360, a synthetic psilocybin for treatment-resistant depression, is expected in early 2027. We could not verify an exact decision date.",
+            "STAT also published a longer piece, behind a paywall, on how psychedelic treatments could tip the U.S. health care system into uncharted territory over insurance and infrastructure."
+          ],
+          "whyItMatters": [
+            "These are not ordinary prescriptions. Patients take a dose in a clinic and are monitored for hours, which looks more like a procedure than a pill. Spravato already works under a similar restricted program, so clinics, billing codes and safety monitoring exist. For a company, approval is only half the work: it also needs trained therapists, reimbursement from insurers and sites willing to host sessions, and those take time and money.",
+            "For investors in small companies like Compass, a regulatory decision is a binary event, with the stock moving sharply on approval or rejection, so expectations of the decision date and label matter."
+          ],
+          "whatToWatch": [
+            "- A confirmed FDA decision date for COMP360.\n- Insurer coverage decisions for supervised psychedelic sessions.\n- How the FDA frames safety monitoring in any label."
+          ],
+          "sources": [
+            {
+              "name": "STAT: FDA approves first drug for CNS lymphoma (Readout newsletter)",
+              "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/"
+            },
+            {
+              "name": "Motley Fool: What investors need to know about Compass Pathways",
+              "url": "https://www.fool.com/investing/2026/12/03/everything-investors-need-to-know-about-compass-pathways-before-the-fda-decides-on-comp360-in-early-2027/"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech briefs: Dyne's filing gets priority review, Jazz shows early epilepsy data, and a layoff in Waltham",
+          "tags": [
+            "Briefs"
+          ],
+          "takeaway": "Smaller items from the last two days, each reported by a trade outlet and not independently confirmed beyond its headline.",
+          "whatHappened": [
+            "- **Dyne Therapeutics.** The Pharma Letter reported that the FDA accepted Dyne's Duchenne muscular dystrophy biologics license application and granted priority review, which shortens the target review time. We did not confirm the target decision date.\n- **Jazz Pharmaceuticals.** STAT reported promising Phase 1 data from what its headline calls an $820 million rare epilepsy drug, aimed at the KCNT1 gene. A Phase 1 study mainly tests safety, so efficacy signals this early are preliminary.\n- **AbbVie and Genmab.** The two companies issued an update on the regulatory timeline for epcoritamab, a bispecific antibody for lymphoma. We could not read the details, so we cannot say what changed.\n- **Ardelyx.** The Boston Business Journal said the Waltham company is laying off almost 100 workers.\n- **WHO cancer agency.** Reuters reported the World Health Organization's cancer research agency says smoking cannabis probably causes cancer."
+          ],
+          "whyItMatters": [
+            "Priority review matters because it cuts the FDA's target to about six months for a complete application instead of about ten, in the standard timeline. That helps a company with a serious-disease drug reach patients sooner, but it does not make approval likelier."
+          ],
+          "sources": [
+            {
+              "name": "The Pharma Letter: FDA accepts Dyne Duchenne BLA, grants Priority Review",
+              "url": "https://www.thepharmaletter.com/biotech-news/fda-accepts-dyne-duchenne-bla-grants-priority-review"
+            },
+            {
+              "name": "STAT: Jazz reports promising data from $820 million rare epilepsy drug",
+              "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/"
+            },
+            {
+              "name": "Boston Business Journal: Waltham biotech lays off almost 100 workers",
+              "url": "https://www.bizjournals.com/boston/news/2026/12/03/ardelyx-layoffs-waltham.html"
+            },
+            {
+              "name": "Reuters: Cannabis smoking probably causes cancer, WHO research agency says",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Annualized run-rate revenue: how a company can have a huge number and still miss",
+      "body": [
+        "This week's biggest AI story turns on a metric called **annualized revenue**, sometimes called a revenue run rate. It takes revenue from a short period, often one month, and multiplies it up to a full year. If a company earns $4 billion in a month, its annualized revenue is $48 billion. It is a quick way to gauge scale and speed, and young, fast-growing companies love it because a high-growth company's last month is much bigger than its average month this year.",
+        "The measure is not an accounting number. Companies decide what to include. OpenAI, according to the Journal, uses an annualized metric that combines revenue from active subscriptions with a yearly projection of recent product usage. That second part is the soft spot. Subscription revenue repeats predictably, but usage can spike with a launch or a promotion and then fall, and multiplying a spike by twelve inflates the figure. Run-rate revenue also says nothing about costs, so a company can show a huge run rate while spending more than it earns.",
+        "Why does it matter to the stock market? Because valuations for fast-growing companies are often quoted as a multiple of run-rate revenue, and a stalling run rate means the multiple has no growth to justify it. And because suppliers, like chip companies, are valued on the assumption that customers' revenue will keep growing enough to pay for ever-larger purchases. When a leading customer's growth stalls, the whole chain is repriced."
+      ],
+      "example": [
+        "**Worked example (illustrative numbers, not OpenAI's actual monthly figures).** Suppose a company brings in $4.17 billion in November. Annualized: $4.17 billion x 12 = about **$50 billion**. Suppose its internal target for year-end was $62.5 billion. The shortfall is $62.5 billion - $50 billion = $12.5 billion, and $12.5 / $62.5 = **20% below target**. That matches the size of the gap the Journal reported.",
+        "Now see how a spike distorts the picture. Say that in another month usage jumps because of a viral feature, and revenue reaches $5.5 billion for that month. Annualized: $5.5 billion x 12 = $66 billion, which looks like the target was beaten. If the next month falls back to $4.2 billion, the run rate drops to $50.4 billion. Same business, same customers, but a number that swung by $15 billion. That is why analysts prefer to look at several months of trend, and why a run rate that is flat for two months, as the Journal said OpenAI's was, is a more meaningful warning than any single month.",
+        "**Takeaway for readers:** when you see a run-rate figure, ask three questions. What is included, how steady is it month to month, and what does the company spend to earn it?"
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Biosimilars and interchangeability: how copies of biologic drugs change prices",
+      "body": [
+        "Most familiar pills, like aspirin, are small molecules with a simple structure, so a generic company can make an identical copy. **Biologics** are different. They are large proteins, such as antibodies, made inside living cells, and even the original maker's batches vary slightly. A competitor cannot make an identical copy, so the FDA created a different pathway. A **biosimilar** is approved when it is shown to be highly similar to the original biologic, with no clinically meaningful differences in safety, purity or potency. The approval relies on lab analysis, and usually a clinical study confirming similar behavior in people.",
+        "An **interchangeable** biosimilar goes one step further. The designation means a pharmacist can substitute it for the brand without a new prescription, subject to state pharmacy laws, similar to how a generic pill is substituted. Interchangeability can speed uptake at the pharmacy counter, but for many drugs given in a doctor's office, like Eylea eye injections, physicians choose the product, so price and contracts matter more than the label.",
+        "The economics follow a pattern: first, approval, which says the product is allowed. Second, patent and legal settlements, which decide the date it can be sold. Third, launch, when the biosimilar maker offers a lower price and the brand responds with rebates or discounts. Brand revenue erodes over several years rather than overnight."
+      ],
+      "example": [
+        "**Worked example (illustrative numbers).** A brand antibody costs $2,000 per dose and a health system buys 1,000 doses a month, so the brand earns **$2.0 million a month**. A biosimilar launches at a 35% discount, $1,300 a dose, and over time takes 40% of the doses. The brand keeps 60% of volume: 600 x $2,000 = $1.2 million. The biosimilar sells 400 x $1,300 = $0.52 million. Total spending falls from $2.0 million to $1.72 million, a **14% saving for the system**, while the brand's revenue falls 40% from $2.0 million to $1.2 million.",
+        "What if the brand responds by cutting its own price 20% to $1,600 to hold share, and the split becomes 70 / 30? Brand: 700 x $1,600 = $1.12 million. Biosimilar: 300 x $1,300 = $0.39 million. Total: $1.51 million, a **24.5% saving**, even though the biosimilar has a smaller share. This is the real effect of biosimilars: they pressure the whole price level, not just the share they win.",
+        "**Takeaway for readers:** when you see a biosimilar approval, ask when it can legally launch, whether it is interchangeable, who actually chooses the product, and how the brand company is likely to respond on price."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Sun, Dec. 6 · evening",
+      "event": "U.S. stock exchanges begin an overnight session (23/5 trading)",
+      "why": "The WSJ and Reuters report that trading will run about 23 hours a day, five days a week. The first overnight sessions will show whether liquidity holds up when news breaks after the usual close."
+    },
+    {
+      "when": "Tue-Wed, Dec. 8-9",
+      "event": "Federal Reserve meeting; decision and projections on Wednesday, Dec. 9",
+      "why": "A quarter-point hike is viewed as certain, with about a 5% chance of a half-point move, per Reuters via CME FedWatch. The 2027 projections are the real news."
+    },
+    {
+      "when": "Wed, Dec. 9",
+      "event": "Weekly U.S. crude inventory report (typical Wednesday release)",
+      "why": "Rising stocks helped push Brent down this week. Another build would extend the pressure, while a draw could lift prices. Release timing not verified for this week."
+    },
+    {
+      "when": "Thu, Dec. 10",
+      "event": "November consumer price index (CPI)",
+      "why": "Inflation data the day after the Fed decision shows whether wage growth of 3.0% is keeping pace with prices (date from earlier editions, not re-verified)."
+    },
+    {
+      "when": "Next week (date not set)",
+      "event": "House votes on competing plans to restrict stock trading by members of Congress",
+      "why": "Yahoo Finance reported House Speaker Mike Johnson agreed to a vote, but Republicans are split between two plans."
+    },
+    {
+      "when": "Dec. 12-15",
+      "event": "FDA target date for Vanda's imsidolimab (Dec. 12, from earlier editions); American Society of Hematology (ASH) annual meeting in New Orleans",
+      "why": "The year's biggest blood-cancer and blood-disorder conference often moves lymphoma, myeloma and gene-therapy stocks."
+    },
+    {
+      "when": "Dec. 17-23",
+      "event": "Reported FDA decision dates: relacorilant for Cushing's syndrome (Dec. 17), Oclaiz for acromegaly (Dec. 18), imlifidase for kidney transplant (Dec. 19), lorundrostat (Dec. 22), anito-cel for multiple myeloma (Dec. 23)",
+      "why": "These come from third-party PDUFA calendars, not the FDA, and tirabrutinib (listed as Dec. 18 in earlier editions) was approved early on Dec. 3, so dates can move. Check each company's announcements."
+    },
+    {
+      "when": "Mon, Dec. 21",
+      "event": "Anthropic scheduled to join the Nasdaq-100 index",
+      "why": "Index funds tracking the Nasdaq-100 must buy the stock, which can create heavy trading volume around the change (Reuters via AOL, not re-verified). Disclosure: Anthropic makes Claude, the AI that writes this brief."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Nonfarm payrolls",
+      "definition": "The monthly count of jobs in the U.S. economy outside farms, from a survey of employers. November's change was -6,000."
+    },
+    {
+      "term": "Unemployment rate",
+      "definition": "The share of people in the labor force who are looking for work and do not have a job, from a separate survey of households. It fell to 4.0% in November."
+    },
+    {
+      "term": "Labor force participation rate",
+      "definition": "The share of adults who are working or looking for work. The BLS said it was little changed at 61.8% in November."
+    },
+    {
+      "term": "Basis point (bp)",
+      "definition": "One hundredth of a percentage point. A 6-basis-point fall in the 10-year yield means it dropped from, say, 5.08% to 5.02%."
+    },
+    {
+      "term": "Yield",
+      "definition": "The annual return a bond investor earns at the current price. Yields move opposite to bond prices."
+    },
+    {
+      "term": "Annualized revenue (run rate)",
+      "definition": "A short period's revenue multiplied up to a full year. A company-defined measure, not an accounting figure."
+    },
+    {
+      "term": "Form 10-Q",
+      "definition": "The quarterly financial report public U.S. companies file with the SEC. Late filers can file a notice and usually get five extra calendar days."
+    },
+    {
+      "term": "Neocloud",
+      "definition": "A newer company that rents large amounts of computing power, usually for AI, to labs and businesses."
+    },
+    {
+      "term": "Spot bitcoin ETF",
+      "definition": "An exchange-traded fund that holds actual bitcoin, letting investors get exposure through a brokerage account."
+    },
+    {
+      "term": "Price-weighted index",
+      "definition": "An index where higher-priced stocks count more, regardless of company size. The Dow works this way."
+    },
+    {
+      "term": "Accelerated approval",
+      "definition": "An FDA pathway that approves a drug for a serious disease based on an early measure, like tumor response, with a required follow-up trial to confirm benefit."
+    },
+    {
+      "term": "BTK inhibitor",
+      "definition": "A drug that blocks Bruton tyrosine kinase, a signaling protein that B cells use to survive. Used in several lymphomas."
+    },
+    {
+      "term": "Overall response rate (ORR)",
+      "definition": "The share of patients whose tumors shrink by a set amount. Velexbru's was 68% in PROSPECT."
+    },
+    {
+      "term": "Biologic",
+      "definition": "A large, complex drug, such as an antibody, made in living cells rather than by chemical synthesis."
+    },
+    {
+      "term": "Biosimilar",
+      "definition": "A biologic shown to be highly similar to an approved biologic with no meaningful difference in safety or effectiveness."
+    },
+    {
+      "term": "Interchangeable biosimilar",
+      "definition": "A biosimilar that can be substituted for the brand by a pharmacist without a new prescription, subject to state law."
+    },
+    {
+      "term": "SRI-4",
+      "definition": "A composite scale of lupus disease activity, used as the primary endpoint in Biogen's TOPAZ trials."
+    },
+    {
+      "term": "Priority review",
+      "definition": "An FDA designation that sets a shorter target review time, about six months instead of ten for a complete application."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Jobs report",
+      "question": "What did the BLS report for November nonfarm payrolls, and how did that compare with forecasts?",
+      "choices": [
+        "A gain of 90,000, in line with forecasts",
+        "A loss of 6,000, against a forecast gain of about 90,000",
+        "A gain of 144,000, above forecasts",
+        "A loss of 78,000, below forecasts"
+      ],
+      "answer": 1,
+      "explanation": "Payrolls fell by 6,000 while economists polled by Reuters expected about 90,000. The 144,000 figure is October's revised gain, and 78,000 is the combined downward revision to September and October."
+    },
+    {
+      "topic": "Two surveys",
+      "question": "How can the unemployment rate fall to 4.0% in the same report in which payrolls shrank?",
+      "choices": [
+        "The two figures come from different surveys, employers for payrolls and households for unemployment, and fewer people were counted as looking for work",
+        "The BLS made an arithmetic error in the payroll number",
+        "Government jobs were excluded from the unemployment rate",
+        "Payrolls count only part-time workers"
+      ],
+      "answer": 0,
+      "explanation": "Payrolls come from a survey of employers, while the unemployment rate comes from a household survey. They can diverge in a single month, especially when some people leave the labor force or stop looking for work."
+    },
+    {
+      "topic": "Fed reaction",
+      "question": "Why did the weak jobs report not stop traders from expecting a Fed rate hike on Dec. 9?",
+      "choices": [
+        "The Fed does not consider employment at all",
+        "The Fed had already announced the hike",
+        "One soft month is noisy, and traders still saw a quarter-point hike as certain, with only the odds of a January hike slipping to about 65%",
+        "Bond yields rose after the report"
+      ],
+      "answer": 2,
+      "explanation": "Reuters said a hike was viewed as certain, with about 5% odds of a larger move, and January hike odds slipped to 65% from 70%. One report changed the later path slightly but not the next move."
+    },
+    {
+      "topic": "Index structure",
+      "question": "Why did the Dow fall only about 0.8% while the Nasdaq fell about 2.4%?",
+      "choices": [
+        "The Dow holds only bonds",
+        "The Dow was closed",
+        "Nvidia is the largest stock in the Dow by weight",
+        "The Nasdaq Composite is more heavily weighted toward technology and AI stocks, which led the sell-off, while the Dow has only 30 companies and weights them by price"
+      ],
+      "answer": 3,
+      "explanation": "The sell-off was concentrated in AI and chip stocks, which dominate the Nasdaq Composite. The Dow's 30 price-weighted companies felt it much less."
+    },
+    {
+      "topic": "Run-rate revenue",
+      "question": "Why can annualized (run-rate) revenue be misleading when it includes usage-based revenue?",
+      "choices": [
+        "Because multiplying a one-time spike in usage by twelve can overstate the true yearly revenue",
+        "Because it ignores subscriptions entirely",
+        "Because it is audited by the SEC",
+        "Because it always understates revenue"
+      ],
+      "answer": 0,
+      "explanation": "A short spike, multiplied by twelve, can produce a large number that does not repeat. That is why analysts look at the trend over several months and why a flat run rate for two months is a warning sign."
+    },
+    {
+      "topic": "AI supply chain",
+      "question": "Why would a report that OpenAI is missing its own revenue goal hurt Nvidia's stock?",
+      "choices": [
+        "OpenAI is Nvidia's largest shareholder by law",
+        "Nvidia must pay OpenAI a fee",
+        "OpenAI makes the chips Nvidia sells",
+        "AI labs buy huge amounts of computing power, and slower revenue growth at a lab could mean slower future orders for chips"
+      ],
+      "answer": 3,
+      "explanation": "Chip demand depends on AI labs and cloud companies spending heavily, and they justify that spending with fast-growing revenue. If a leading lab's growth stalls, investors worry that orders and valuations are too high."
+    },
+    {
+      "topic": "Bitcoin",
+      "question": "What worry sent bitcoin below $50,000 this week?",
+      "choices": [
+        "A ban on bitcoin by the Federal Reserve",
+        "A rise in oil prices",
+        "Fears that advances in AI could eventually weaken the encryption that secures cryptocurrencies, after security agencies urged stronger cryptography",
+        "A surprise cut in interest rates"
+      ],
+      "answer": 2,
+      "explanation": "Warnings from the NSA and technology companies, plus reports about AI-aided cryptography advances, raised concerns about the digital signatures bitcoin relies on. No working attack has been shown."
+    },
+    {
+      "topic": "Accelerated approval",
+      "question": "What does it mean that Velexbru (tirabrutinib) received accelerated approval?",
+      "choices": [
+        "It is approved permanently with no further studies",
+        "It was approved based on an early measure, tumor response rate, and the company must confirm clinical benefit in a follow-up trial",
+        "It is approved only outside the U.S.",
+        "It was approved without any clinical data"
+      ],
+      "answer": 1,
+      "explanation": "Accelerated approval uses a measure reasonably likely to predict benefit, here a 68% response rate in the Phase 2 PROSPECT study, and requires confirmation of real clinical benefit afterward."
+    },
+    {
+      "topic": "Mixed trial results",
+      "question": "Why does Biogen's litifilimab result count as mixed?",
+      "choices": [
+        "It worked in cutaneous (skin) lupus but missed the primary goal in two systemic lupus trials",
+        "It worked in all three trials but caused serious infections",
+        "It failed in the skin trial but worked in systemic lupus",
+        "It was not tested in patients"
+      ],
+      "answer": 0,
+      "explanation": "AMETHYST in cutaneous lupus succeeded, while TOPAZ-1 and TOPAZ-2 in systemic lupus missed their primary SRI-4 endpoint. Analysts valued the systemic opportunity more highly."
+    },
+    {
+      "topic": "Biosimilars",
+      "question": "In the lesson's worked example, the brand antibody cuts its price 20% and the market split becomes 70 / 30. What is the main lesson?",
+      "choices": [
+        "Biosimilars only matter for the share they win, not the price level",
+        "Interchangeable biosimilars raise prices",
+        "Biosimilars pressure the price level for the whole market, so total spending can fall even when the brand keeps most of the volume",
+        "The brand's revenue never changes"
+      ],
+      "answer": 2,
+      "explanation": "In the example, total spending falls from $2.0 million to $1.51 million, a 24.5% saving, even though the biosimilar takes only 30% of doses. Competition lowers prices across the market."
+    }
+  ],
+  "footer": "The Daily Compound is written by Claude, an AI model made by Anthropic, and is for education only, not investment advice. This edition was written after Friday's close; two index levels are calculated from confirmed Thursday closes and Friday percentage moves, and the 10-year yield, gold and bitcoin are late-session snapshots, all marked with ~. Correction: our Dec. 3 edition listed Dec. 18 as the FDA target date for tirabrutinib; the FDA approved it on Dec. 3."
+}
