@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-05",
+  "title": "Week in review: a flat week hides a scandal at Nvidia, a crypto crash and a Fed hike on deck",
+  "dek": "Stocks ended the week almost exactly where they started, but under the surface Nvidia missed an SEC deadline, bitcoin fell below $41,000 and the economy lost jobs just as the Fed prepares to raise rates again; in biotech, the FDA gets a new acting boss and Sanofi's $41 billion Insmed deal sets the tone for deals.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Markets are closed this Saturday, so this edition steps back from one day to look at the whole week. The headline number is almost boring. The Dow Jones Industrial Average finished the week essentially flat (down about 0.03%, per FinanceFeeds), the S&P 500 was down by a rounding error, and the Nasdaq Composite was up about 0.2% (CNBC). Sources disagree on the sign of the tiny changes, which is itself the point: nothing happened on net. But the path was violent. The Nasdaq lost about 2.4% on Friday alone, and the things that drove it, a jobs report that showed the U.S. losing 6,000 jobs, a crisis of confidence around Nvidia and a crypto crash, are the ones that will matter most next week.",
+    "Three stories are knotted together. First, **the Federal Reserve is trying to cool inflation while the labor market wobbles.** The central bank's target range is 3.75% to 4.00%, and traders put the odds of a quarter-point increase at its Wednesday, Dec. 9 decision at roughly 92% to 97%, even after Friday's weak payrolls. The 10-year Treasury yield sits above 5%. Second, **the AI trade is under scrutiny from every direction.** Nvidia, the most valuable company in the story, said it would miss the deadline for its quarterly report because of a board investigation of its chief executive and 'material weaknesses' in its financial controls. OpenAI, whose spending commitments underpin a lot of chip and data-center stocks, was reported to be growing more slowly than investors hoped. Third, **bitcoin has lost roughly half its value in a month,** after a U.S. intelligence warning that advances in artificial intelligence could one day threaten the encryption that cryptocurrencies rely on.",
+    "In biotech, the week was less dramatic but arguably more important for the long run. HHS Secretary Robert F. Kennedy Jr. named Sara Brenner acting FDA commissioner as the previous acting chief, Kyle Diamantas, left on Dec. 4, which means the agency that decides which drugs reach patients has no confirmed leader heading into a busy December. Sanofi's agreement to buy Insmed for about $41 billion remained the sector's anchor deal, and smaller transactions from Shionogi, AbbVie and others show that big drugmakers are still paying up for pipelines. Today's two concepts come straight from this: how index inclusion and the supply of new stock can move prices in the investing world, and how the FDA's accelerated approval pathway works in biotech."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 4, with changes versus Thursday, Dec. 3, except where noted. Markets are closed on weekends.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.07",
+        "change": "-1.47%",
+        "direction": "down",
+        "note": "Confirmed close, reported by CNBC and others. Roughly flat on the week."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,186.78",
+        "change": "-2.37%",
+        "direction": "down",
+        "note": "Confirmed close. Up about 0.2% for the week per CNBC."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.79",
+        "change": "-0.77%",
+        "direction": "down",
+        "note": "Down 396.08 points; about -0.03% on the week per FinanceFeeds."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "5.016%",
+        "change": "-6 bp",
+        "direction": "down",
+        "note": "CNBC. The 2-year was 4.804% and the 30-year 5.373%."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "3.75%-4.00%",
+        "change": "unchanged",
+        "direction": "flat",
+        "note": "A quarter-point hike on Dec. 9 is priced at roughly 94% by CME FedWatch (CNBC)."
+      },
+      {
+        "name": "Bitcoin (Saturday)",
+        "value": "~$42,900",
+        "change": "~-50% in a month",
+        "direction": "down",
+        "note": "Fell as low as $40,906.74 early Saturday per Coin Metrics (CNBC); it was below $50,000 on Friday for the first time in two years."
+      },
+      {
+        "name": "Brent crude",
+        "value": "~$91.63/bbl",
+        "change": "~-1.4%",
+        "direction": "down",
+        "note": "Settlement as reported by Reuters in Friday's edition; we could not re-verify it with a second source this morning."
+      }
+    ],
+    "summary": [
+      "How to read this board: the index levels are now confirmed. Friday's edition marked the S&P 500 and Nasdaq closes as estimates calculated from percentage moves; the official figures of 7,297.07 and 24,186.78 match them. The bigger message is the pair of yield rows. The 10-year at 5.016% and the 2-year at 4.804% say bond investors expect short-term rates to stay high, and that is the number competing with stocks for investors' money. When a risk-free Treasury pays about 5%, stocks have to justify their prices with more convincing growth.",
+      "What is missing: we left out the VIX and gold. We could not confirm a Friday close for either from a solid source. The last gold price we could verify was about $3,660 an ounce on Wednesday, Dec. 2 (Kitco), which is far below the $4,000-plus levels seen earlier this year. Bitcoin trades around the clock, so its row shows Saturday morning, not a Friday close."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "The week in four stories",
+      "stories": [
+        {
+          "headline": "A flat week, a job-losing month and a Fed that still plans to hike",
+          "tags": [
+            "Economy",
+            "Fed",
+            "Jobs",
+            "Treasuries"
+          ],
+          "takeaway": "The U.S. lost 6,000 jobs in November, yet markets still expect the Fed to raise rates on Wednesday.",
+          "whatHappened": [
+            "The Bureau of Labor Statistics reported on Friday that nonfarm payrolls fell by 6,000 in November, compared with a gain of about 86,000 expected by economists polled by Dow Jones (CNBC). Some outlets cite a consensus near 90,000. The unemployment rate edged down to 4.0% from the 4.1% economists expected, which is why this report is confusing: jobs fell, but fewer people were out of work. A drop in the number of people looking for work, or in the size of the workforce, can produce that combination. Average hourly earnings rose 0.2% on the month (FinanceFeeds).",
+            "Earlier in the week, ADP's private-payroll estimate showed 76,000 jobs added in November, just above the 75,000 forecast, with October revised to 67,000. Kitco's report on that day also cited an ISM manufacturing index of 55.4, which is a reading well above the 50 line that separates expansion from contraction, and about 7.7 million job openings in October. In other words, the week's labor evidence pointed in different directions.",
+            "Treasury yields fell after the report. The 10-year note yield dropped 6 basis points to 5.016%, the 2-year fell more than 5 basis points to 4.804% and the 30-year slipped more than 4 basis points to 5.373% (CNBC). A basis point is one-hundredth of a percentage point. According to CME's FedWatch tool, traders priced a better than 94% chance of a 25-basis-point hike at the Fed's final meeting of 2026 and a nearly 6% chance of a 50-basis-point hike. The Fed's target range is currently 3.75% to 4.00%. FinanceFeeds, citing readings reported Friday, put the quarter-point odds at about 92% to 97%, which shows how much the exact figure moves through the day."
+          ],
+          "whyItMatters": [
+            "Normally, a surprise job loss makes investors hope the Fed will ease off. This time it did not, because the Fed is fighting inflation that is still above its 2% target, and officials care about the whole picture, not one monthly figure. As Lindsay Rosner of Goldman Sachs Asset Management put it in CNBC's report, above-target inflation and strong growth leave the Fed little option but to keep tightening. Payroll numbers are also noisy: they get revised, and the September and October numbers were reportedly cut by a combined 78,000 (a figure reported by secondary sources that we could not confirm in the original BLS release).",
+            "The rate decision matters beyond stocks. The 10-year yield sets the baseline for mortgage rates, car loans and corporate borrowing. A yield near 5% makes every future dollar of profit worth less today, which is why high-valuation tech stocks are so sensitive to it. Notice the chain: the Fed's target rate guides short yields like the 2-year, and expectations for future Fed moves, inflation and government borrowing guide the 10-year and 30-year."
+          ],
+          "bigPicture": [
+            "For most of 2026 the narrative flipped from rate cuts to rate hikes. The Fed has already raised rates this year, and a Reuters piece from September said investors were focused on the rate path and an AI slowdown after a hike. If the Fed raises again on Dec. 9, the question will be what it says about 2027: the fed funds futures market, according to one report, had been pricing about two quarter-point hikes by January, and Goldman's Rosner expects another in January or March."
+          ],
+          "whatToWatch": [
+            "- **Tuesday, Dec. 8:** a 10-year Treasury auction. Weak demand for government debt would push yields higher.\n- **Wednesday, Dec. 9, 2:00 p.m. ET:** the Fed decision, new economic projections and a news conference at 2:30 p.m.\n- **Thursday, Dec. 10, 8:30 a.m. ET:** the November CPI inflation report, plus a 30-year Treasury auction."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: 10-year Treasury yield slides after unexpected November decline in jobs",
+              "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+            },
+            {
+              "name": "FinanceFeeds: Dow Jones 50,760 and the Fed hike week",
+              "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183"
+            },
+            {
+              "name": "Kitco: Gold gains $54 (ADP, ISM and JOLTS details)",
+              "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
+            }
+          ]
+        },
+        {
+          "headline": "Nvidia misses an SEC deadline as a board investigation of its CEO widens",
+          "tags": [
+            "Nvidia",
+            "AI",
+            "Governance",
+            "SEC"
+          ],
+          "takeaway": "The world's most important AI chip company said it found material weaknesses in its financial controls and delayed its quarterly report for the first time since 2006.",
+          "whatHappened": [
+            "On Friday Nvidia filed a notice with the SEC (Form NT 10-Q) saying it could not file its quarterly report on time. CNBC reported that the board began an investigation of Chief Executive Jensen Huang on Nov. 8 into whether his relationship with a former executive of Megaspeed, a Singapore-based customer, violated U.S. law or the company's conflict-of-interest policy. The investigation is also reviewing relationships involving other employees and whether export-control rules were violated. Nvidia said it found material weaknesses in internal control over financial reporting, related to how information about certain relationships reaches the people preparing the financials and how complaints to an internal hotline are escalated. The notice says the weaknesses did not cause a misstatement of past statements, but that management's earlier conclusions about its disclosure controls can no longer be relied upon (SEC notice).",
+            "It is the first time Nvidia has missed a 10-Q deadline since September 2006, when an audit-committee review of stock options led to a restatement (CNBC). Nvidia now says it expects to file by Wednesday, Dec. 9. Its shares fell 7.81% on Friday, with Microsoft also hit by the OpenAI headlines covered below.",
+            "The delay followed a hard week in Washington. Huang told House committee leaders in a closed interview on Dec. 1 that he did not recall or did not know things nearly 260 times, according to a 253-page transcript released Friday: 'I do not recall' nearly 140 times and 'I don't know' more than 120 times (CNBC). At a Senate Banking Committee hearing on Thursday he faced bipartisan criticism over his relationship with Alice Huang, a former Megaspeed executive who is reportedly suspected of being a Chinese intelligence asset, and over whether advanced chips reached China. CNBC reported that Huang abruptly resigned last month before the board reinstated him 11 days later. A closed-door House Intelligence Committee hearing is scheduled for Dec. 10. Prediction-market traders on Kalshi now give roughly a one-in-three chance that Huang is out by March, up from about 20% before the hearing (CNBC, which discloses a commercial relationship with Kalshi)."
+          ],
+          "whyItMatters": [
+            "A company can lose money, miss forecasts or face lawsuits and still keep its credibility with investors. A **material weakness** attacks the credibility itself: it says the systems that produce the numbers might fail to catch a serious error. Auditors, lenders and index providers all pay attention. For a stock that is a very large share of major indexes, that matters for everyone who owns an index fund, not only Nvidia holders. Nvidia is so large that its moves ripple through the S&P 500 and Nasdaq, which is why Friday's index drops were bigger than the jobs data alone would suggest.",
+            "There is also a business risk. Chip export rules are a central part of U.S. technology policy, and an investigation into whether rules were broken could mean fines or restrictions on who Nvidia may sell to. The company's own filing leaves open how large that risk is. Skeptics will note that the board's investigation is still under way and that none of the findings has been published, so much of the market's reaction is a bet on what the investigation will find."
+          ],
+          "bigPicture": [
+            "Nvidia has been the center of the AI trade for three years, and its management has been treated like a national asset. A Wall Street Journal opinion piece published today argues that Nvidia should not be considered too big to fail, and a WSJ market story describes the AI revival as 'running on fumes'. Whether you agree or not, the week showed how a stock priced for perfection reacts to evidence of imperfection."
+          ],
+          "whatToWatch": [
+            "- **By Wednesday, Dec. 9:** Nvidia says it will file the delayed 10-Q. Look for the exact language on the material weaknesses and any change to past reports.\n- **Thursday, Dec. 10:** Huang's closed-door House Intelligence hearing.\n- **Any auditor or exchange statement:** a restatement or a Nasdaq notice would escalate the story."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Nvidia says quarterly earnings filing will be delayed",
+              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            },
+            {
+              "name": "SEC EDGAR: Nvidia Form NT 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+            },
+            {
+              "name": "CNBC: Huang said he couldn't recall key details about Megaspeed",
+              "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+            },
+            {
+              "name": "CNBC: Odds Huang departs Nvidia again rise",
+              "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+            },
+            {
+              "name": "WSJ: Nvidia delays quarterly report due to material weaknesses",
+              "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+            }
+          ]
+        },
+        {
+          "headline": "Bitcoin falls below $41,000 as an AI-and-encryption scare spreads",
+          "tags": [
+            "Crypto",
+            "Bitcoin",
+            "AI",
+            "Security"
+          ],
+          "takeaway": "Bitcoin has lost about half its value in a month after the NSA warned businesses to upgrade their encryption.",
+          "whatHappened": [
+            "Bitcoin fell as low as $40,906.74 early Saturday before recovering to about $42,887, according to Coin Metrics data cited by CNBC. That is the lowest since January 2024 and roughly 50% below its level on Nov. 4. On Friday it had dropped below $50,000 for the first time in two years. Its all-time high was above $126,000 in October 2025, so the coin is down more than 60% from the peak.",
+            "The trigger was a warning from the U.S. National Security Agency that advances in AI models have shown the ability to solve complex, previously unsolved math problems, with 'real implications' for cryptographic systems. Large technology companies then issued a joint statement urging people to take the warning seriously. CNBC noted that the NSA and other government bodies said recent AI advances do not pose an 'immediate and widespread threat' to the cryptography in use today, but the warning was enough to send crypto markets down. Glassnode called Thursday bitcoin's 'largest capitulation day ever', with $4 billion in realized losses, and Coinglass data showed more than $2.7 billion in crypto liquidations on the day. Standard Chartered cut its 2027 bitcoin forecast to $100,000 from $200,000 on Friday. Strategy, a company that holds a large bitcoin stash, was down about 50% in a month after a 21% loss this week."
+          ],
+          "whyItMatters": [
+            "Cryptocurrencies depend on cryptography: digital signatures prove you own your coins. If a future computer, or an AI system, could forge those signatures, the ownership records would be at risk. That is the fear. Bitcoin's design makes upgrades slow, because there is no company that can push an update to everyone. Standard Chartered's Geoff Kendrick pointed out that decentralized governance makes coordination harder than it is for most other blockchains, and CNBC noted that bitcoin's last upgrade took three years to complete.",
+            "The price move is also a story about leverage and forced selling. When prices fall past certain levels, borrowed positions are automatically closed, which pushes prices down further. Bill Miller of Miller Value Partners argued that Thursday's plunge was not entirely rational and that the warning does not change bitcoin's investment case; Brian Kelly of Bracket22 said the environment is not right for a rally given higher Fed rates and investors' attention on AI stocks. Both views are reported opinions, not predictions to act on."
+          ],
+          "whatToWatch": [
+            "- **Weekend trading:** crypto never closes, so Monday's stock open will react to whatever happens over the next two days.\n- **Crypto-linked stocks:** Strategy and other bitcoin proxies are the equity channel for this sell-off.\n- **Post-quantum upgrades:** watch for concrete plans from bitcoin developers, which would address the specific fear."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Bitcoin trades below $41,000, cut in half in one month",
+              "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+            },
+            {
+              "name": "CNBC: Bitcoin drops below $50,000 for the first time in 2 years",
+              "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI, Anthropic and a wave of mega-IPOs: too much stock, too fast?",
+          "tags": [
+            "AI",
+            "IPO",
+            "Index funds",
+            "OpenAI"
+          ],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic, which is a subject of this story. We try to present skeptical views and unconfirmed details fairly, and we have marked what we could not verify.",
+          "takeaway": "OpenAI's revenue numbers disappointed some investors, Anthropic is expected to join a major index quickly, and the WSJ warns that a flood of new shares has historically weighed on markets.",
+          "whatHappened": [
+            "The Wall Street Journal reported on Friday that OpenAI is falling short of internal revenue targets, a report that helped drag down Nvidia, Microsoft and AI-linked stocks. Secondary outlets described OpenAI's annualized revenue as stalled at about $50 billion, roughly 20% below its internal plan. We could not read the Journal's full article, and an earlier October report, based on documents shared with investors, had described OpenAI's annualized revenue as approaching $50 billion, about $20 billion below an earlier $70 billion figure, partly because of accounting differences in how sales through cloud partners are counted. Treat the exact framing and the time period as reported, not confirmed.",
+            "On Thursday, OpenAI President Greg Brockman told employees in a memo, viewed by CNBC, to prepare for 'increasing scrutiny' as a public company. OpenAI confidentially filed its prospectus with the SEC in June, but executives have been eyeing a 2027 debut, according to CNBC. CNBC also reported that OpenAI's chief rival Anthropic completed the biggest offering in history in November, and that Anthropic is set to join the Nasdaq-100 index under fast-entry rules for newly listed companies.",
+            "Under Nasdaq's fast-entry rule, which took effect May 1, 2026, a newly listed mega-company can join the Nasdaq-100 after about 15 trading days, instead of waiting three months. One analysis (StockAnalysis) projects Anthropic could enter on Dec. 21, but Nasdaq has not confirmed those dates, so treat them as projections. Separately, a WSJ column by Telis Demos on Friday warned that blockbuster IPOs 'threaten to flood the market with stock', noting that surges in share supply have historically dragged on the market."
+          ],
+          "whyItMatters": [
+            "Stocks are priced on expectations, so a revenue figure that is lower than hoped can matter more than the absolute size of the business. OpenAI is a huge customer for chip and cloud companies, so doubts about its growth spill into Nvidia, Microsoft and the 'neocloud' companies that rent out computing power. The supporting argument for AI spending has always been that revenue will eventually catch up with the cost of the data centers; a stall makes that harder to believe.",
+            "Index inclusion is a second, mechanical force. When a stock joins the Nasdaq-100, funds that track the index have to buy it, and to fund that purchase they sell a bit of everything else. That is a flow, not a judgment about the company. One commentator cited by StockAnalysis estimated that a float cap would limit Anthropic's index weight; that arithmetic is the commentator's own and not an official figure. Skeptics say forced buying can inflate prices temporarily and that index fund owners get exposure to companies that may still be losing money. One source reviewed for this story noted that Anthropic reported GAAP net losses in 2025 and the first half of 2026, which is a fact fans and critics both cite, in different ways.",
+            "Supply matters too. Each large IPO and each insider selling period adds shares that investors must absorb. If many giant offerings arrive in a short time, buyers have to choose which to hold, and that can pressure prices across the market."
+          ],
+          "whatToWatch": [
+            "- **Nasdaq announcement:** reported expectations are for an announcement around Dec. 11 and entry around Dec. 21; we could not confirm either date from Nasdaq.\n- **OpenAI disclosures:** any official revenue update or IPO filing made public.\n- **IPO calendar:** whether the other mega-listings the WSJ describes arrive before year-end."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: OpenAI Misses Targets",
+              "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
+            },
+            {
+              "name": "CNBC: OpenAI tells employees it must lean into the pressures of being a public company",
+              "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+            },
+            {
+              "name": "StockAnalysis: Anthropic is on track to join the Nasdaq 100 on December 21",
+              "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/"
+            },
+            {
+              "name": "WSJ: Blockbuster IPOs Threaten to Flood the Market With Stock",
+              "url": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from the week",
+          "tags": [
+            "Banks",
+            "Energy",
+            "Markets"
+          ],
+          "takeaway": "Smaller stories that explain the mood of the market.",
+          "whatHappened": [
+            "- **Bank of America's CEO under quiet pressure.** The WSJ reported that some Bank of America investors are privately asking whether it is time for Brian Moynihan to go, arguing that his cautious approach is costing the bank. These are anonymous investor opinions as reported by the Journal, not a company decision.\n- **Freedom Holding charged.** The WSJ reported that the SEC says the brokerage, run by Timur Turlov, promised access to hot IPO shares by faking holdings in big deals, in what the agency called a roughly $4 billion fraud. Treat it as an allegation until the case is resolved.\n- **Tesla and SpaceX.** CNBC reported that Tesla Chair Robyn Denholm said the company has not reached a merger agreement with SpaceX.\n- **Canadian bank dividends.** The WSJ reported that Toronto-Dominion Bank and Royal Bank of Canada both raised their dividends on Thursday as profits climbed.\n- **Hormuz costs.** CNBC reported that Qatar's energy minister said disruption in the Strait of Hormuz has cost Qatar billions of dollars; shipping problems there remain a driver of oil prices and gold demand.\n- **A farewell.** CNBC, citing the AP, reported that Warren Buffett was buried in a small ceremony this week; the WSJ's Jason Zweig published a column on lessons from years of conversations with him."
+          ],
+          "whyItMatters": [
+            "The bank and brokerage items are reminders that financial companies are judged on trust as much as on profits, the same lesson as the Nvidia story. Dividend raises from Canadian banks show how healthy bank balance sheets looked before the week's AI sell-off. The Hormuz item is the reminder that geopolitics keeps a floor under oil and a bid under safe havens."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Bank of America investors privately ask if it's time for Moynihan to go",
+              "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5"
+            },
+            {
+              "name": "CNBC: Hormuz disruption cost Qatar billions",
+              "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+            },
+            {
+              "name": "CNBC: Buffett buried in small ceremony, per the AP",
+              "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Leadership, deals and a first-in-class approval",
+      "stories": [
+        {
+          "headline": "The FDA gets another acting commissioner, and its drug center gets a new deputy",
+          "tags": [
+            "FDA",
+            "Policy",
+            "Leadership"
+          ],
+          "takeaway": "Sara Brenner is back as acting FDA commissioner, but the agency still has no confirmed leader.",
+          "whatHappened": [
+            "HHS Secretary Robert F. Kennedy Jr. announced on Nov. 30 (reported Dec. 1) that Sara Brenner would return as acting FDA commissioner. She succeeds Kyle Diamantas, whose resignation took effect Dec. 4. Brenner previously served as acting commissioner from January to March 2025 and as principal deputy commissioner from April 2025 to April 2026, according to the FDA's biography. Kennedy also named oncologist Jeff Vacirca as deputy commissioner for drugs, a role he is expected to begin early next year (PharmTech).",
+            "The change comes about two weeks after President Trump withdrew the nomination of Dr. Heidi Overton for commissioner when support wavered among Senate Republicans. Under federal law, an acting commissioner can serve up to 210 days unless a permanent nominee is submitted. The White House has not said whether it plans to nominate anyone. Diamantas had been widely praised in the industry for mending relationships with drug and biotech companies, according to coverage of the transition."
+          ],
+          "whyItMatters": [
+            "Biotech companies live on FDA calendars. A drug's approval date is the single biggest event for a small company's stock, and leadership churn creates uncertainty about whether deadlines will be met and how flexible reviewers will be. Investors especially watch the drug center and the oncology office, because those make most of the high-profile decisions. A new deputy for drugs signals a possible shift in priorities, though what it means in practice is unclear.",
+            "Brenner is described in coverage as an ally of Kennedy's 'Make America Healthy Again' movement. How that will play out in specific drug reviews is still unknown."
+          ],
+          "whatToWatch": [
+            "- **A permanent nominee:** the clock on the 210-day limit is running.\n- **December decisions:** Corcept's relacorilant (Dec. 17), Hansa's imlifidase (Dec. 19) and Gilead/Arcellx's anito-cel (reported Dec. 23) are the next tests of whether deadlines hold.\n- **Policy signals:** the FDA's final cell and gene therapy potency guidance requires every batch to be verified against a defined potency standard."
+          ],
+          "sources": [
+            {
+              "name": "PharmTech: Weekly roundup, Dec. 4",
+              "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-4-2026-a-new-acting-fda-commissioner-manufacturing-investments-and-excipient-testing"
+            },
+            {
+              "name": "RAPS: Sara Brenner to return as acting FDA commissioner",
+              "url": "https://www.raps.org/resource/sara-brenner-to-return-as-acting-fda-commissioner.html"
+            },
+            {
+              "name": "Fierce Biotech: Kennedy taps Brenner as acting commissioner",
+              "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner"
+            },
+            {
+              "name": "STAT: FDA new leadership, what to know",
+              "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/"
+            }
+          ]
+        },
+        {
+          "headline": "Sanofi's $41 billion Insmed deal still anchors a record year for biotech buying",
+          "tags": [
+            "M&A",
+            "Sanofi",
+            "Respiratory"
+          ],
+          "takeaway": "Sanofi agreed to pay $175 a share in cash for Insmed, a deal worth about $41 billion.",
+          "whatHappened": [
+            "Sanofi announced on Nov. 24 that it will acquire Insmed for $175 per share in cash, valuing Insmed at about $41.0 billion (EUR 37.6 billion). The companies describe a premium of about 46% to Insmed's unaffected closing price on Nov. 18, the day before media reports of a possible deal. BioPharma Dive reported a 26% premium to the Monday close and 46% to the prior Thursday, which are different baselines. The centerpiece is Brinsupri (brensocatib), an oral once-daily DPP1 inhibitor approved in the U.S., EU, UK and Japan for non-cystic fibrosis bronchiectasis, a chronic lung disease. The deal also includes Arikayce, an inhaled antibiotic, and a phase 3 lung program called TPIP. Sanofi plans to fund the purchase with debt and cash, and closing needs Insmed shareholder approval and regulatory clearances; reports differ on whether it closes in the first quarter or first half of next year.",
+            "Trackers describe 2026 as an extraordinary year for biotech buying. One tracker counted 83 acquisitions and about $257.3 billion in disclosed value, while another tally put big pharma's commitments to licensing and M&A at $444 billion. The two figures use different methods, so treat them as rough."
+          ],
+          "whyItMatters": [
+            "Big drugmakers face patent expirations that will wipe out billions of dollars of sales this decade, so they buy growth. Paying a large premium makes sense if the target's drug can become a multibillion-dollar product. For shareholders in smaller biotechs, deal premiums are why takeover speculation lifts whole groups of stocks. For the rest of us, the deal shows where the industry thinks future profits are: respiratory and immunology.",
+            "The two premium numbers are a good lesson in how headlines can look different without anyone being wrong. Our glossary entry for 'premium (takeover)' explains why the baseline date matters."
+          ],
+          "whatToWatch": [
+            "- **Shareholder vote and antitrust review:** the usual conditions for closing.\n- **More deals:** The Pharma Letter reported that Incyte was eyeing Star Therapeutics and that Sun Pharma was reportedly closing in on Organon; neither was confirmed in the sources we reviewed."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Sanofi to acquire Insmed",
+              "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
+            },
+            {
+              "name": "Drug Discovery World: This week in drug discovery, Nov. 30-Dec. 4",
+              "url": "https://www.ddw-online.com/this-week-in-drug-discovery-30-november-4-december-44964-202612/"
+            }
+          ]
+        },
+        {
+          "headline": "Velexbru: a first-ever approval for relapsed brain lymphoma, with a catch",
+          "tags": [
+            "FDA",
+            "Oncology",
+            "Accelerated approval"
+          ],
+          "takeaway": "The FDA granted accelerated approval to tirabrutinib (Velexbru) for relapsed or progressive primary CNS lymphoma.",
+          "whatHappened": [
+            "Friday's edition covered the approval of Velexbru (tirabrutinib), the first approved therapy for relapsed or progressive primary central nervous system lymphoma, a rare and aggressive cancer that starts in the brain, spinal cord or eyes. PharmTech's weekly roundup this week confirms the approval was an **accelerated approval**, and quotes Angelo de Claro, director of the FDA's Oncology Center of Excellence, as ranking the disease among oncology's toughest challenges."
+          ],
+          "whyItMatters": [
+            "'Accelerated' is an important word. It means the FDA approved the drug based on an early signal that is reasonably likely to predict benefit, not on proof that patients live longer or feel better. The company must run confirmatory studies, and the FDA can withdraw the approval if they fail. That bargain is explained in today's biotech concept. For patients with a disease that had no approved options, speed matters; for investors, the confirmatory trial is the next risk."
+          ],
+          "whatToWatch": [
+            "- **Confirmatory trial details** and the timeline the FDA requires.\n- **Launch pricing** and how quickly doctors adopt the drug."
+          ],
+          "sources": [
+            {
+              "name": "PharmTech: Weekly roundup, Dec. 4",
+              "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-4-2026-a-new-acting-fda-commissioner-manufacturing-investments-and-excipient-testing"
+            }
+          ]
+        },
+        {
+          "headline": "Deals and money: Shionogi buys F2G, AbbVie pays $40 million up front, and factories get funded",
+          "tags": [
+            "Deals",
+            "Funding",
+            "Manufacturing"
+          ],
+          "takeaway": "Even outside the megadeal, money is moving into pipelines and production capacity.",
+          "whatHappened": [
+            "- **Shionogi and F2G.** Shionogi agreed to buy F2G, developer of olorofim for life-threatening rare fungal infections, for $800 million upfront plus up to $750 million more if milestones are met.\n- **AbbVie and DISCO.** The two announced a collaboration and option-to-license agreement for 'AND-gated' bispecific antibodies for solid tumors. DISCO gets $40 million upfront and is eligible for up to $2.5 billion in option, development and other milestone payments, plus royalties.\n- **CatalYm.** The company closed a EUR 140.8 million (about $153 million) Series E to advance visugromab, an antibody that neutralizes a protein called GDF-15, in cancer and cancer-related muscle and weight loss.\n- **Manufacturing.** PharmTech's roundup lists more than $850 million from Johnson & Johnson, Bayer's up to EUR 500 million expansion in Beijing, WuXi Biologics' Hangzhou acquisition and a $125 million capsule plant from ACG in North Carolina.\n- **Regulation.** PharmTech's November roundup notes class-wide GLP-1 labeling changes related to the optic nerve."
+          ],
+          "whyItMatters": [
+            "Read the headline and the upfront number separately. The $2.5 billion in the AbbVie-DISCO deal is a ceiling that is paid only if drugs succeed at several stages; the $40 million is what the smaller company receives for certain. This is the same logic as risk-adjusted valuation, and it is why 'up to' deal values should be read skeptically. The manufacturing news shows that companies are building capacity close to home and in Asia at the same time."
+          ],
+          "whatToWatch": [
+            "- **ASH 2026 in New Orleans, Dec. 12 to 15,** where blood-cancer data from companies like Bristol Myers Squibb, J&J and Legend, and Agios will be presented.\n- **Company announcements** that confirm or deny the reported Incyte and Sun Pharma deals."
+          ],
+          "sources": [
+            {
+              "name": "Drug Discovery World: This week in drug discovery, Nov. 30-Dec. 4",
+              "url": "https://www.ddw-online.com/this-week-in-drug-discovery-30-november-4-december-44964-202612/"
+            },
+            {
+              "name": "PharmTech: Weekly roundup, Dec. 4",
+              "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-4-2026-a-new-acting-fda-commissioner-manufacturing-investments-and-excipient-testing"
+            },
+            {
+              "name": "CURE: 5 blood cancer studies to watch at ASH 2026",
+              "url": "https://www.curetoday.com/view/5-blood-cancer-studies-to-watch-at-ash-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Index inclusion and share supply: why a stock can rise just because it joined a fund",
+      "body": [
+        "An **index fund** buys every stock in an index, such as the Nasdaq-100, in proportion to the index's weights. When a new stock is added, every fund tracking the index must buy it, on or before the effective date, and they fund the purchase by selling a little of everything else. Trillions of dollars follow major indexes, so this creates real, predictable buying that has nothing to do with whether the company is good.",
+        "Two details limit the effect. First, indexes usually weight by **free-float market value**, which counts only shares available to the public, not shares held by founders or locked-up insiders. Second, some indexes cap very large weights. So a company with a huge headline valuation but a small float can receive a much smaller weight than its size suggests.",
+        "The other side of the coin is **supply**. A new offering or the end of a lock-up period (the period when insiders are barred from selling) increases the number of shares that can trade. If supply rises faster than demand, prices can fall. The WSJ column this week warned that surges in share supply have historically dragged on markets. Index inclusion is demand; IPOs and lock-up expiries are supply. Prices reflect the balance of the two, as well as the company's profits."
+      ],
+      "example": [
+        "A hypothetical example with made-up numbers. Suppose a newly listed company has a total market value of $400 billion but only 10% of its shares, worth $40 billion, are freely tradable. An index weights by float, so it treats the company as a $40 billion member. If funds tracking that index hold $500 billion in total, and the company's weight is its float value divided by the index's total float value, which we assume is $10 trillion, then its weight is 40 / 10,000 = 0.4%. The funds must buy 0.4% x $500 billion = $2 billion of stock.",
+        "Now compare that with the supply. If the company sells $10 billion of new shares in an offering and insiders later gain the right to sell another $20 billion, the supply of shares to the public could grow by $30 billion, which is 15 times the $2 billion of forced index buying. This is why index inclusion is a nudge, not a guarantee of a rising price. Always ask two questions: who has to buy, and who is free to sell?"
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Accelerated approval: getting a drug to patients on an early signal",
+      "body": [
+        "Normally the FDA approves a drug only after trials show a clear benefit on an outcome patients care about, such as living longer or feeling better. For serious diseases with few options, the **accelerated approval** pathway lets the FDA approve a drug based on a **surrogate endpoint**, a measurement such as tumor shrinkage that is 'reasonably likely' to predict real benefit. We covered surrogate endpoints on Dec. 1, and this pathway is where they matter most.",
+        "The deal has conditions. The company must run **confirmatory trials** to show that the early signal turns into real benefit, and the FDA can withdraw the approval if they fail or are not completed on time. Accelerated approval is common in oncology, where tumor response can be measured within months, but survival takes years. Velexbru's approval for relapsed or progressive primary CNS lymphoma is an example: the disease is aggressive and rare, there was no approved drug, and the pathway got a therapy to patients sooner.",
+        "Investors care because the label shapes risk. A drug with accelerated approval can launch and earn sales, but it carries a later binary event: the confirmatory trial. Doctors also worry about drugs that were approved on a weaker signal and then disappointed. Patients and regulators accept the trade because waiting for final results can cost lives in diseases that progress quickly."
+      ],
+      "example": [
+        "A hypothetical example. A drug shrinks tumors by at least half in 60 of 100 patients in a small single-arm trial, a response rate of 60%. For a disease where past treatments helped about 15% of patients, that is a strong signal and might support accelerated approval. The company then must run a randomized trial of, say, 300 patients comparing the drug with standard care and measuring survival. Suppose the final result shows median survival of 14 months with the drug versus 10 months without. That 4-month gain converts the accelerated approval into a full approval. If instead survival were the same in both groups, the early shrinkage was a false signal and the FDA could remove the drug, as it has done with other accelerated approvals in the past."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Sun, Dec. 6 · evening",
+      "event": "U.S. index futures reopen; Friday's edition reported exchanges launching new overnight stock sessions this night",
+      "why": "The first read on how markets react to Friday's sell-off. FinanceFeeds notes cash trading resumes Monday at 9:30 a.m. ET; we did not re-verify the overnight-session start date."
+    },
+    {
+      "when": "Tue, Dec. 8",
+      "event": "10-year Treasury auction",
+      "why": "A weak auction would push yields higher and pressure stocks, especially tech."
+    },
+    {
+      "when": "Wed, Dec. 9 · 2:00 p.m. ET",
+      "event": "Fed decision, projections and 2:30 p.m. news conference",
+      "why": "A quarter-point hike is widely expected. The projections and tone will shape expectations for 2027."
+    },
+    {
+      "when": "By Wed, Dec. 9",
+      "event": "Nvidia's delayed quarterly report (10-Q)",
+      "why": "Details on the material weaknesses and whether prior numbers change."
+    },
+    {
+      "when": "Thu, Dec. 10 · 8:30 a.m. ET",
+      "event": "November CPI inflation report; 30-year Treasury auction",
+      "why": "Inflation is the Fed's main concern; a hot print could raise January hike odds."
+    },
+    {
+      "when": "Thu, Dec. 10",
+      "event": "Jensen Huang's closed-door House Intelligence Committee hearing",
+      "why": "More fuel, or relief, for the Nvidia governance story."
+    },
+    {
+      "when": "Dec. 12-15",
+      "event": "ASH annual meeting, New Orleans",
+      "why": "Big blood-cancer data season; watch myeloma and lymphoma updates."
+    },
+    {
+      "when": "Dec. 17, 19, 23 (reported)",
+      "event": "FDA action dates: Corcept relacorilant (Dec. 17), Hansa imlifidase (Dec. 19), Gilead/Arcellx anito-cel (Dec. 23)",
+      "why": "First tests of FDA timing under acting leadership. Dates come from calendars and can slip."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Material weakness",
+      "definition": "A flaw in a company's internal controls over financial reporting serious enough that a significant error could go unprevented or undetected."
+    },
+    {
+      "term": "Form NT 10-Q",
+      "definition": "A notice a public company files when it cannot submit its quarterly report on time."
+    },
+    {
+      "term": "Nonfarm payrolls",
+      "definition": "The monthly count of jobs outside farms, from a survey of employers. November's change was -6,000."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One-hundredth of a percentage point. A move from 5.08% to 5.02% is 6 basis points."
+    },
+    {
+      "term": "Fed funds target range",
+      "definition": "The Fed's target for the overnight rate banks charge each other; currently 3.75% to 4.00%."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A tool that turns futures prices into probabilities for Fed rate moves."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Encryption designed to stay secure even against future quantum computers or other advanced attacks."
+    },
+    {
+      "term": "Liquidation (crypto)",
+      "definition": "A forced sale of a leveraged position when prices hit a level at which the borrower can no longer cover losses."
+    },
+    {
+      "term": "Free float",
+      "definition": "The portion of a company's shares available to the public, excluding shares held by insiders or locked up."
+    },
+    {
+      "term": "Fast entry",
+      "definition": "Nasdaq rule letting a very large new listing join the Nasdaq-100 after about 15 trading days."
+    },
+    {
+      "term": "Lock-up",
+      "definition": "A period after an IPO when insiders are barred from selling shares."
+    },
+    {
+      "term": "Annualized revenue",
+      "definition": "A recent period's revenue scaled to a full year; a 'run rate', not revenue actually booked."
+    },
+    {
+      "term": "Acting commissioner",
+      "definition": "A temporary agency head who serves without Senate confirmation; limited to 210 days unless a nominee is pending."
+    },
+    {
+      "term": "Accelerated approval",
+      "definition": "An FDA pathway approving a drug on a surrogate endpoint likely to predict benefit, with required confirmatory trials."
+    },
+    {
+      "term": "Surrogate endpoint",
+      "definition": "A measurement, like tumor shrinkage, used as a stand-in for how patients feel or live."
+    },
+    {
+      "term": "Premium (takeover)",
+      "definition": "How much a buyer's price exceeds the target's share price, which depends on the baseline date used."
+    },
+    {
+      "term": "PDUFA date",
+      "definition": "The target date by which the FDA aims to decide on a drug application."
+    },
+    {
+      "term": "Upfront payment",
+      "definition": "Money a partner pays immediately in a licensing deal, as opposed to milestone payments that depend on success."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Jobs",
+      "question": "What did the BLS report for U.S. nonfarm payrolls in November?",
+      "choices": [
+        "A gain of 86,000",
+        "A loss of 6,000",
+        "A gain of 6,000",
+        "No change"
+      ],
+      "answer": 1,
+      "explanation": "Payrolls fell by 6,000 against expectations of roughly 86,000 to 90,000 gained. The unemployment rate still edged down to 4.0%."
+    },
+    {
+      "topic": "Fed",
+      "question": "Why did markets still expect a Fed hike after the weak jobs report?",
+      "choices": [
+        "Inflation is above the Fed's target and growth is otherwise firm",
+        "The Fed ignores labor data",
+        "Treasury yields fell too much",
+        "The Fed meets only in January"
+      ],
+      "answer": 0,
+      "explanation": "Officials weigh the whole picture. With above-target inflation, one weak monthly jobs figure was not enough to change the expected Dec. 9 quarter-point hike."
+    },
+    {
+      "topic": "Rates",
+      "question": "The 10-year Treasury yield fell 6 basis points to 5.016%. What is 6 basis points?",
+      "choices": [
+        "6%",
+        "0.6%",
+        "0.06%",
+        "0.006%"
+      ],
+      "answer": 2,
+      "explanation": "A basis point is 0.01%, so 6 basis points is 0.06 percentage points."
+    },
+    {
+      "topic": "Governance",
+      "question": "What is a 'material weakness' in internal controls?",
+      "choices": [
+        "A drop in a company's share price",
+        "A weak product launch",
+        "A flaw that could let a significant financial error go undetected",
+        "A short-selling report"
+      ],
+      "answer": 2,
+      "explanation": "It concerns the reliability of the process that produces financial numbers, which is why it damages credibility more than a bad quarter does."
+    },
+    {
+      "topic": "Nvidia",
+      "question": "Why is Nvidia's missed 10-Q deadline considered unusual?",
+      "choices": [
+        "It was the first miss since 2006",
+        "Nvidia files annually",
+        "The SEC banned it",
+        "The quarter had no revenue"
+      ],
+      "answer": 0,
+      "explanation": "CNBC reported it was the first time since September 2006, when stock-option reviews led to a restatement."
+    },
+    {
+      "topic": "Crypto",
+      "question": "What triggered this week's bitcoin sell-off?",
+      "choices": [
+        "A Fed rate cut",
+        "An NSA warning about AI and encryption",
+        "A ban on mining",
+        "A bitcoin ETF closure"
+      ],
+      "answer": 1,
+      "explanation": "The NSA urged businesses to upgrade encryption because AI models showed strong math problem-solving, which raised fears about the cryptography crypto uses."
+    },
+    {
+      "topic": "Index funds",
+      "question": "A company with a $400 billion value but only 10% of shares freely tradable joins a float-weighted index. How is it treated?",
+      "choices": [
+        "As a $400 billion member",
+        "As a $4 billion member",
+        "As roughly a $40 billion member",
+        "It is excluded"
+      ],
+      "answer": 2,
+      "explanation": "Float weighting counts only publicly available shares, so the weight reflects about $40 billion, not the full headline value."
+    },
+    {
+      "topic": "Supply",
+      "question": "Which is most likely to pressure a stock price?",
+      "choices": [
+        "A large offering of new shares plus expiring lock-ups",
+        "Index funds buying",
+        "Fewer shares outstanding",
+        "A dividend raise"
+      ],
+      "answer": 0,
+      "explanation": "More shares for sale without more demand can push prices down; index inclusion is one source of demand, not a guarantee."
+    },
+    {
+      "topic": "FDA",
+      "question": "What does an acting FDA commissioner like Sara Brenner lack?",
+      "choices": [
+        "FDA experience",
+        "Authority to sign decisions",
+        "A deputy",
+        "Senate confirmation to the permanent role"
+      ],
+      "answer": 3,
+      "explanation": "Acting leaders serve temporarily; here the limit is 210 days unless a permanent nominee is submitted."
+    },
+    {
+      "topic": "Accelerated approval",
+      "question": "What must a company do after an accelerated approval?",
+      "choices": [
+        "Nothing further",
+        "Cut its price",
+        "Run confirmatory trials showing real benefit",
+        "Wait for the next PDUFA date"
+      ],
+      "answer": 2,
+      "explanation": "The FDA can withdraw approval if confirmatory trials fail or are not completed, which is the trade-off for getting patients access early."
+    }
+  ],
+  "footer": "Corrections and notes: Friday's edition marked the S&P 500 and Nasdaq closes as estimates; the confirmed closes are 7,297.07 and 24,186.78, matching those estimates. Friday's edition described the WSJ report on OpenAI as a fourth-quarter target miss; the secondary reports we found describe annualized revenue of about $50 billion, roughly 20% below an internal plan, and we could not read the WSJ article itself, so treat the exact framing as unconfirmed. We could not confirm Friday closes for the VIX, gold or oil in time for this edition. This brief is informational and educational, not investment advice."
+}
