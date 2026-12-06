@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-06",
+  "title": "Fed week, a delayed Nvidia filing and stock trading that never quite sleeps",
+  "dek": "Markets are closed, but a rate decision, an inflation report and an accounting cloud at Nvidia are all due before Friday, and U.S. exchanges start trading overnight tonight.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "It is Sunday, so there is no new closing bell to report. That makes it the best day to ask what the coming week has to decide. Three things are lined up. On Wednesday, Dec. 9, the Federal Reserve announces its last interest-rate decision of 2026, and traders were pricing a quarter-point increase as very likely (roughly nine in ten, depending on the source and the date). On Thursday, Dec. 10, the government publishes November's Consumer Price Index (CPI), the inflation report that tells the Fed whether a hike was enough. And at some point before the middle of the week, Nvidia says it will file the quarterly report it delayed on Friday, which could settle, or inflame, the biggest question hanging over the AI trade.",
+    "The mood going in is cautious. Friday's session was ugly: the S&P 500 fell 1.47% to 7,297.07, the Nasdaq Composite fell 2.37% to 24,186.78, and the 10-year Treasury yield sat just above 5%. A yield that high matters because it is what a patient investor can earn with almost no risk, and every stock has to compete with it. The Wall Street Journal's weekend columns reflect the same worry. One argues that the market's favorite valuation yardstick is flattering stocks, and another notes that stock funds are up only about 7% for the year, which makes a fourth straight double-digit annual gain look iffy.",
+    "There is also a structural story starting tonight. At 9 p.m. Eastern, Nasdaq and NYSE Arca begin trading stocks for 23 hours a day, five days a week. It will not change what the Fed does or what Nvidia files, but it changes when the market can react. News that lands at 11 p.m. on a Tuesday used to wait for the next morning. Now some of it can be priced in the dark.",
+    "In biotech, the common thread is time. The FDA has again slipped on or extended several decision dates, it is led by yet another interim chief, and a few high-profile readouts disappointed investors even when the underlying science worked. Today's two concepts follow from the week: what a material weakness in accounting controls really means for an investor, and what happens to a drug company when the FDA extends a review deadline."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 4, with changes versus Thursday, Dec. 3. U.S. stock markets are closed on weekends, so these are the latest official closes. Bitcoin trades around the clock and is shown as of Sunday.",
+    "items": [
+      { "name": "S&P 500", "value": "7,297.07", "change": "-1.47%", "direction": "down", "note": "Friday close, confirmed in Saturday's edition against CNBC and others. Roughly flat for the week." },
+      { "name": "Nasdaq Composite", "value": "24,186.78", "change": "-2.37%", "direction": "down", "note": "Friday close. The AI-heavy index took the brunt of Friday's selling." },
+      { "name": "Dow Jones", "value": "50,760.79", "change": "-0.77%", "direction": "down", "note": "Down 396.08 points on Friday." },
+      { "name": "10-yr Treasury yield", "value": "5.016%", "change": "-6 bp", "direction": "down", "note": "Per CNBC's Friday data. The 2-year was 4.804% and the 30-year 5.373%." },
+      { "name": "Fed funds target range", "value": "3.75%-4.00%", "change": "unchanged", "direction": "flat", "note": "Markets expect a quarter-point hike on Wednesday. Odds have ranged from roughly 88% to the mid-90s in recent reports." },
+      { "name": "Bitcoin (Sunday)", "value": "~$46,000", "change": "~+6% in 24 hrs", "direction": "up", "note": "CoinGecko showed about $46,073, up about 6.4% over 24 hours. That follows a Saturday low near $40,907 (Coin Metrics via CNBC), so it is a bounce inside a steep decline, not a recovery." }
+    ],
+    "summary": [
+      "How to read this board: Friday's numbers are the baseline the whole week will be measured against. The S&P 500 and the Nasdaq are both about one trading day away from erasing the week's tiny net gain or loss, which tells you how sensitive things are. The most important row is not an index. It is the 10-year yield at about 5%. When a government bond pays that much, investors demand more proof from expensive stocks, which is why the tech-heavy Nasdaq falls hardest when yields or fears rise.",
+      "What is missing, and why: we left out the VIX (the stock market's fear gauge), gold and oil. We could not confirm Friday closes for them from two solid sources this morning, and we would rather show a gap than a guess. Bitcoin's jump is a good reminder of why a Sunday number is shaky: a 6% daily swing is normal for crypto and says little about direction."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "Sunday preview: what the week has to decide",
+      "stories": [
+        {
+          "headline": "Fed week: a quarter-point hike is expected, but the tone is the real test",
+          "tags": ["Fed", "Rates", "Inflation"],
+          "takeaway": "The Fed meets Tuesday and Wednesday, and a quarter-point hike is widely expected. What moves markets is the message about 2027 and the November CPI that follows a day later.",
+          "whatHappened": [
+            "The Federal Open Market Committee (FOMC), the Fed's rate-setting group, holds a two-day meeting starting Tuesday, Dec. 8, with its decision on Wednesday, Dec. 9, according to the [week-ahead calendar from Finviz](https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings). The current target range for the federal funds rate, the overnight rate banks charge each other, is 3.75% to 4.00%. Traders have priced in an increase of 0.25 percentage points. Earlier reports, after October's hot inflation report, put the odds of a December hike in the high 80s, and a figure in the mid-90s came later in the week even after Friday's weak jobs data. Treat the exact percentage as a moving target.",
+            "The twist is the size debate. One report, from Finimize, said Fed Governor Christopher Waller's baseline was a quarter-point move but that a half-point hike 'should be considered' if core inflation came in at 0.3% or more for the month. We saw that in November coverage, so we can't say whether his view has changed. Other coverage says a half-point move is unlikely. Citi, according to one report we found, expects a hike in December and then a pause.",
+            "The calendar matters because the Fed will publish fresh economic projections on Wednesday (the 'dot plot,' where each official marks where they think rates should be at year-end) and the Fed chair's news conference will be read closely. Thursday at 8:30 a.m. brings the November CPI. Friday has no major U.S. economic report scheduled, according to Finviz, so the CPI is the last big data point of the week."
+          ],
+          "whyItMatters": [
+            "A hike is mostly priced in, which means the decision itself should not shock anyone. A market surprise needs a gap between what is expected and what is delivered. That gap can appear in three places. First, the dots: if officials pencil in more hikes for 2027 than traders assume, bond yields rise and growth stocks fall, because their profits are far in the future and get discounted harder. Second, the language: a statement that sounds comfortable with the labor market will be read as a green light for more tightening. Third, the CPI a day later, which can either validate the Fed or make it look behind.",
+            "The labor market adds tension. Last Friday's jobs report showed the economy losing about 6,000 jobs in November, as covered in Saturday's edition. A central bank raising rates into weakening hiring is a delicate balancing act: it is betting inflation is the bigger threat. Inflation that stays too hot forces more hikes, while a labor market that cracks forces the Fed to reverse course, and either path is uncomfortable for stocks that already trade at high multiples."
+          ],
+          "bigPicture": [
+            "Central banks usually raise rates when inflation is high and the economy is strong. Raising them when jobs are shrinking is unusual, and there is no tidy playbook for it. The honest summary is that no one knows how this specific mix plays out, which is why the market is jumpy and why the tone of Wednesday's news conference matters as much as the number."
+          ],
+          "whatToWatch": [
+            "- **Tuesday, Dec. 8:** the FOMC meeting begins, and a 10-year Treasury auction is on the calendar. A weak auction pushes yields up.\n- **Wednesday, Dec. 9, 2:00 p.m. ET:** the decision and projections, then the chair's news conference at 2:30 p.m.\n- **Thursday, Dec. 10, 8:30 a.m. ET:** November CPI and core CPI (which excludes food and energy), plus a 30-year Treasury auction.\n- **The size of the move:** a half-point surprise is the tail risk, though most coverage treats it as unlikely."
+          ],
+          "sources": [
+            { "name": "Finviz: The Week Ahead (Dec. 3)", "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings" },
+            { "name": "Kiplinger: October CPI clears the way for a December hike", "url": "https://www.kiplinger.com/investing/economy/october-2026-cpi-report-what-to-expect" },
+            { "name": "Finimize: Waller says December hike should stay on track", "url": "https://finimize.com/content/feds-waller-says-december-rate-hike-should-stay-on-track" }
+          ]
+        },
+        {
+          "headline": "Nvidia's accounting problem: why the audit, not the affair, is what investors are asking about",
+          "tags": ["Nvidia", "AI", "Accounting"],
+          "takeaway": "Nvidia delayed its quarterly report after saying its internal controls were ineffective, and the question for investors is no longer just about the CEO's conduct. It is whether past financial results can still be trusted.",
+          "whatHappened": [
+            "On Friday, Nvidia said it could not file its quarterly report (Form 10-Q) on time. According to [the Associated Press](https://www.wdbo.com/news/business/nvidia-misses-an-sec/W7DUKQDLPY2CRMRZ7I6BV6F5GY/), the company's filing said the conduct of CEO Jensen Huang and a former executive revealed 'material weaknesses' in its internal controls over financial reporting. The board is investigating Huang's relationship with a businesswoman suspected of links to Chinese intelligence, whether AI chips were illegally diverted to China, and whether he violated company policies on relationships with employees. A former executive vice president is being investigated over a relationship with a former sales leader at a supplier. The board hired outside counsel.",
+            "The part that matters most for accounting is the language. Nvidia said it 'did not design and maintain an effective control environment' because senior management failed to set an appropriate tone and did not report relationships as required. The AP says the lapses called into question the auditor's earlier finding that Nvidia's financial reporting controls worked. Nvidia also said it was re-evaluating its disclosures after congressional hearings and reviewing shipments of controlled products in Taiwan for compliance with U.S. rules, including any financial-reporting consequences. A weekend [Wall Street Journal analysis](https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27) says investors are looking for assurance that Nvidia's historical numbers are still solid and that its auditor stands behind them.",
+            "One detail we could not pin down: the AP describes Huang as the recently reinstated chief executive and also reports that he resigned in the aftermath of the affair in the context of a security-clearance matter. We have not been able to reconcile the sequence from the sources we reviewed, so we are not asserting his current title here."
+          ],
+          "whyItMatters": [
+            "A scandal about a person is one kind of risk. A scandal about the reliability of the numbers is a different and more serious kind. Investors value a company by its reported revenue and profit, and if those might be restated, every valuation built on them is suspect. Nvidia is also the largest company in the AI trade and a heavy weight in the major indexes, so its problems spill into index funds and into suppliers and customers whose own forecasts depend on it.",
+            "The distinction to learn is between the financial statements and the controls over them. The controls are the processes that make sure the numbers are right. Saying controls were ineffective does not by itself mean any figure was wrong, but it means the safety net was weaker than claimed. That is why the next filing will be read word by word for any hint of a restatement, which is a correction of previously reported numbers."
+          ],
+          "bigPicture": [
+            "Control failures at big companies usually cost money in a predictable order: first the delayed filing, then a stock drop, then the quiet work of auditors re-testing past periods, and only sometimes a restatement. Many cases end with the numbers confirmed and the damage limited to legal costs and management changes. The scale of Nvidia, and the national-security overlay around chip exports, make this one unusual."
+          ],
+          "whatToWatch": [
+            "- **By Wednesday, Dec. 9:** Nvidia says it will file the 10-Q inside the five-day extension period. Read for the wording on material weaknesses and any change to prior numbers.\n- **Thursday, Dec. 10:** Huang's closed-door House Intelligence Committee hearing, as listed in Saturday's edition. We have not re-verified that date this morning.\n- **Auditor or exchange statements:** a restatement notice or a Nasdaq letter would escalate the story."
+          ],
+          "sources": [
+            { "name": "Associated Press (via WDBO)", "url": "https://www.wdbo.com/news/business/nvidia-misses-an-sec/W7DUKQDLPY2CRMRZ7I6BV6F5GY/" },
+            { "name": "Wall Street Journal: Why Jensen Huang's Affair Is Now an Accounting Nightmare for Nvidia", "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27" },
+            { "name": "The Motley Fool: Why Nvidia stock just dropped again", "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/" }
+          ]
+        },
+        {
+          "headline": "Tonight, U.S. stock exchanges start trading 23 hours a day",
+          "tags": ["Market structure", "Nasdaq", "NYSE"],
+          "takeaway": "Nasdaq and NYSE Arca open an overnight session at 9 p.m. ET tonight. Most investors will not use it, but it changes how fast news can move prices.",
+          "whatHappened": [
+            "According to the [Boston Globe](https://www.bostonglobe.com/2026/12/04/business/stock-exchanges-extended-hours-explainer/), the New York Stock Exchange's electronic platform and Nasdaq begin accepting orders at 9 p.m. on Sunday, Dec. 6, and continue until 8 p.m. the next day, then pause for an hour and restart at 9 p.m., except on Friday, when trading ends for the weekend. That adds up to about 23 hours a day, five days a week. The Globe says exchanges are chasing investors around the world, particularly as crypto exchanges, prediction markets and alternative platforms have drawn business by running around the clock.",
+            "Brokers are moving at different speeds. Robinhood and Charles Schwab already offered around-the-clock trading on most stocks and ETFs, and Schwab told the Globe there would be 'no change to the trading experience.' Fidelity is going slower and plans to offer the full hours later in 2027. The Globe also cites regulators saying only about 1% of trading currently happens in extended hours. A [Wall Street Journal report](https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7) says many traders plan to wait until morning before using the new session.",
+            "Other details come from Webull and Databento's explainers: the overnight session is open only through exchange-member broker-dealers, and not every exchange venue is participating at launch. We have not independently confirmed the full venue list."
+          ],
+          "whyItMatters": [
+            "Liquidity is the issue. Liquidity means how easily you can buy or sell without moving the price. At 3 a.m. Eastern, there are far fewer buyers and sellers, so a single large order can push a price more than it would at noon. That is the reason a Boston University finance professor quoted by the Globe warned that overnight trading could be more volatile and could ensnare smaller investors.",
+            "For the big picture, the new hours matter most to the largest institutions and to investors in other time zones. A fund manager in Asia can now react to a Fed headline at 10 p.m. New York time, and a bank can hedge against overnight risk without waiting for the opening bell. The risk is that thin overnight prices become reference points for the next morning's open, so weak trading can still cast a shadow."
+          ],
+          "whatToWatch": [
+            "- **Tonight and Monday morning:** how much volume actually trades overnight, and whether the gap between overnight and opening prices is wide.\n- **Fed night, Wednesday:** the decision is at 2 p.m., so the first reaction trades in regular hours, but follow-through can now run overnight.\n- **Broker policies:** which firms widen access in 2027."
+          ],
+          "sources": [
+            { "name": "Boston Globe: What to know about round-the-clock trading", "url": "https://www.bostonglobe.com/2026/12/04/business/stock-exchanges-extended-hours-explainer/" },
+            { "name": "Wall Street Journal: Stock Exchanges Will Be Open All Night", "url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7" },
+            { "name": "Webull: Nasdaq and NYSE Arca set to launch 23-hour trading", "url": "https://www.webull.com/news/16014035001680896" }
+          ]
+        },
+        {
+          "headline": "Where the year stands: stock funds up about 7%, and a warning about earnings",
+          "tags": ["Stocks", "Valuation", "Bitcoin"],
+          "takeaway": "With four weeks left, the typical stock fund is up about 7% for 2026, and two Journal columns question whether stocks are as cheap as the headline measures suggest. Bitcoin, meanwhile, bounced off a deep low.",
+          "whatHappened": [
+            "The Wall Street Journal's weekend personal-finance coverage says [stock funds are up about 7%](https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871) with the year nearing its end, and that hopes for a fourth straight double-digit annual gain look uncertain. A second Journal column, [on the market's favorite barometer](https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4), argues that earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they have been since 2000. We only had the summaries of both pieces because the articles are paywalled.",
+            "On crypto, bitcoin traded around $46,000 on Sunday (CoinGecko), up about 6% in 24 hours, after touching about $40,907 on Saturday according to Coin Metrics as reported by CNBC. Saturday's edition covered the cause of the slide: an intelligence-community warning about future computers breaking today's encryption, plus forced selling."
+          ],
+          "whyItMatters": [
+            "A 7% gain is perfectly respectable, and it is also a reminder that index performance and portfolio performance are not the same. Funds up 7% include bond-heavy and international funds that behave differently from the S&P 500. The Journal's valuation argument is about the link between price and profits. If stock prices depend more on investor excitement about the future than on near-term earnings, they are more fragile when interest rates rise, because distant profits are worth less today when the risk-free rate is 5%.",
+            "Bitcoin's bounce is a good lesson in volatility. A 6% daily move would be a crisis for a bond fund and a Tuesday for crypto. When a market can swing like that, a Sunday price should be read as a snapshot rather than a trend."
+          ],
+          "whatToWatch": [
+            "- **Monday's open:** whether Friday's AI-related selling continues or fades.\n- **Year-end flows:** fund rebalancing and tax-loss selling often show up in December.\n- **Bitcoin around $40,000:** Saturday's low is the level traders will watch."
+          ],
+          "sources": [
+            { "name": "Wall Street Journal: Stock Funds Are Up 7% as the Year Nears End", "url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871" },
+            { "name": "Wall Street Journal: The Market's Favorite Barometer Is Wrong", "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4" },
+            { "name": "CoinGecko: Bitcoin price", "url": "https://www.coingecko.com/en/coins/bitcoin" }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": ["Earnings", "Retail", "Philanthropy"],
+          "takeaway": "A busy earnings week for retailers and chip and software names sits alongside the Fed and CPI.",
+          "whatHappened": [
+            "- **Earnings week:** Finviz lists Adobe, AeroVironment, AutoZone, Broadcom, Chewy, Ciena, Costco, lululemon, Stitch Fix, Toll Brothers and United Natural Foods among companies reporting this week. We could not confirm the exact day for each, so check each company's investor page.\n- **AMD:** Proactive reported that AMD shares slid about 8% on Friday as concerns about OpenAI's revenue triggered a broader AI sell-off. This is a headline we did not verify against a second source.\n- **Costco:** RBC analysts expect strong comparable-sales growth but flag the stock's valuation, according to Stocktwits.\n- **Buffett's legacy:** The Journal looks at whether [Warren Buffett's model of billionaire giving](https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5) can hold up as wealth gaps grow and public scrutiny of fortunes rises. Buffett died last Tuesday at age 96, as covered earlier this week.\n- **Banking:** The Journal reported Saturday that some Bank of America investors privately question whether CEO Brian Moynihan should stay. It is a report about private views and not a company announcement.\n- **Credit-card fees:** A Journal profile of the Walmart executive who pushed Visa and Mastercard on card fees is a good read on how big merchants wield negotiating power."
+          ],
+          "whyItMatters": [
+            "Earnings for retailers like Costco and lululemon show how consumers are holding up when jobs data is soft, and Broadcom and Adobe show whether AI spending is flowing into real revenue. The market will compare each result with analysts' expectations, as Dec. 3's edition explained."
+          ],
+          "whatToWatch": [
+            "- **Guidance, not just the quarter:** companies' forecasts for the next quarter will drive the stock moves.\n- **Consumer comments:** any signs of spending slowing as the job market weakens."
+          ],
+          "sources": [
+            { "name": "Finviz: The Week Ahead", "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings" },
+            { "name": "Wall Street Journal: Buffett Set the Model for Billionaire Giving", "url": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5" },
+            { "name": "Wall Street Journal markets feed", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Deadlines slip, a vaccine disappoints, and ASH is a week away",
+      "stories": [
+        {
+          "headline": "The FDA has another interim chief, and decision dates keep moving",
+          "tags": ["FDA", "Policy", "PDUFA"],
+          "takeaway": "The FDA again has no confirmed commissioner, and in the past few weeks several decisions were pushed back, including Vertex's kidney drug and Exelixis's colorectal cancer combination.",
+          "whatHappened": [
+            "[BioPharma Dive](https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/) summarizes the leadership picture. Marty Makary's tenure as commissioner ended abruptly in May. Kyle Diamantas, the deputy commissioner for food, filled in and is now leaving, the White House withdrew the nomination of Heidi Overton amid little Senate support, and Health and Human Services Secretary Robert F. Kennedy Jr. named Sara Brenner as the latest interim leader. With Democrats about a month from taking control of the Senate, analysts at TD Cowen predict the agency will go without a full-time commissioner for the rest of this presidential term. The directors of the drug center (CDER, Michael Davis) and the biologics center (CBER, Karim Mikhail) have been made permanent.",
+            "Meanwhile, [Stocktwits reported](https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-savara--vertex-faces-regulatory-delay-five-drugmakers-secured-approvals/cNR4OeER9Fl) several shifts. Vertex's povetacicept, for the kidney disease IgA nephropathy, had a Nov. 30 goal date that was extended to no later than Feb. 28, 2027. Exelixis's zanzalintinib, combined with Roche's Tecentriq in previously treated metastatic colorectal cancer, was pushed to March 3, 2027. Savara's inhaled molgramostim for autoimmune pulmonary alveolar proteinosis had a Nov. 22 deadline that the FDA extended with no new date given. Savara says this is not a rejection. At the same time, BridgeBio's Welgemda for a form of limb-girdle muscular dystrophy was approved four days early."
+          ],
+          "whyItMatters": [
+            "Predictability is a product. Drug companies plan hiring, manufacturing and financing around the decision date, and investors price stocks around it. A shifting date costs money. For a small company with one product, like Savara, an open-ended delay stretches how long its cash must last. For big companies, the effect is smaller but still real.",
+            "Leadership gaps matter less than staff continuity. TD Cowen's survey of industry executives, as cited by BioPharma Dive, found many believe signs of a return to business as usual would be the FDA hitting deadlines more often and convening advisory committees for harder cases. So the question is not who sits in the commissioner's office but whether the review divisions keep their schedule."
+          ],
+          "whatToWatch": [
+            "- **December action dates:** the dates listed in Saturday's edition, Corcept's relacorilant (Dec. 17), Hansa's imlifidase (Dec. 19) and Gilead/Arcellx's anito-cel (reported Dec. 23). Dates in calendars can slip.\n- **Savara:** a new goal date or a surprise decision.\n- **A nominee:** any name from the White House, and whether Senate Democrats engage."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: The week in charts, the FDA's revolving door", "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/" },
+            { "name": "Stocktwits: FDA Decision Watch", "url": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-savara--vertex-faces-regulatory-delay-five-drugmakers-secured-approvals/cNR4OeER9Fl" },
+            { "name": "RTTNews: Biotech stocks facing FDA decision in December 2026", "url": "https://www.rttnews.com/3719122/biotech-stocks-facing-fda-decision-in-december-2026.aspx" }
+          ]
+        },
+        {
+          "headline": "Vaxcyte falls nearly 20% on infant vaccine data that worked, mostly",
+          "tags": ["Vaccines", "Phase 2", "Stocks"],
+          "takeaway": "A next-generation pneumococcal vaccine produced strong immune responses against most bacterial strains in infants but missed on four, and investors punished the stock.",
+          "whatHappened": [
+            "According to [BioPharma Dive](https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/), Vaxcyte's shares fell by nearly 20% this week after Phase 2 data on VAX-31, its experimental pneumococcal vaccine, in infants. The company said the shot caused a strong enough immune response against most of the strains tested and plans a pivotal program. But VAX-31 missed against four strains, three of which an experimental Pfizer vaccine did better against in a different trial. Leerink Partners analyst David Risinger called that a key driver of investor concern, even though the strains in question each account for a small share of invasive pneumococcal disease in infants. Leerink cut its sales projections but argued the shares now undervalue the vaccine. VAX-31 has already succeeded in the first of three Phase 3 trials in adults."
+          ],
+          "whyItMatters": [
+            "This is a clean example of a 'relative' problem. The vaccine was not judged on whether it worked, but on how it looked next to a competitor's numbers from a different trial. Cross-trial comparisons are risky because the populations, assays and designs differ, yet investors do it anyway because they have nothing better. A vaccine's commercial value depends on coverage, since a shot that covers more disease-causing strains is easier to recommend.",
+            "It also shows how a stock can fall on good news with a flaw in it. When expectations are very high, any gap becomes the story."
+          ],
+          "whatToWatch": [
+            "- **Pivotal-program design:** how Vaxcyte plans to handle the four weaker strains.\n- **Adult Phase 3 readouts:** the remaining two trials.\n- **Competitor data:** Pfizer's experimental vaccine results, used by analysts as a yardstick."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: Vaxcyte data sparks investor angst; Ardelyx cuts staff", "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/" }
+          ]
+        },
+        {
+          "headline": "Label expansions: Incyte's skin-disease win, Novo's higher-dose pill and GSK's heart bet on Shingrix",
+          "tags": ["Pharma", "Immunology", "Obesity and diabetes"],
+          "takeaway": "Three companies are trying to get more out of drugs they already have by finding new uses and doses.",
+          "whatHappened": [
+            "Also from [BioPharma Dive](https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/): Incyte said its autoimmune drug povorcitinib met its main goals at both tested doses in two late-stage studies in prurigo nodularis, a chronic itchy skin disease, with meaningful improvement versus placebo after 24 weeks. The drug is already sold in Europe as Povofortay for hidradenitis suppurativa and could soon be cleared for that use in the U.S.; Incyte is preparing filings for prurigo nodularis. TD Cowen analyst Tara Bancroft said the results should support an approval.",
+            "U.S. regulators approved a higher-dose form of Novo Nordisk's Ozempic pill for diabetes. Novo launched 1.5 mg, 4 mg and 9 mg versions in May. In clinical testing, a 25 mg dose helped adults with type 2 diabetes lower blood sugar and lose an average of just over 15 pounds after a year, about 5.5 pounds more than a 14 mg comparator. Novo expects to begin selling it in January. GSK started a trial of more than 16,000 people aged 50 and older with at least two cardiovascular risk factors to see whether the Shingrix shingles vaccine reduces heart attacks and strokes, based on observational data that hinted at a link. Ardelyx, separately, is cutting 20% of its workforce to focus on two marketed drugs, saving $50 million to $60 million a year."
+          ],
+          "whyItMatters": [
+            "Getting a second or third approval for a drug is cheaper than inventing a new one. The safety profile is known, manufacturing exists, and doctors already prescribe it. That is why expansions are a major source of growth for large drugmakers whose first blockbuster is aging.",
+            "The GSK study shows the hardest part: observational data, where researchers look at what already happened to people, can show a link without proving that the vaccine caused the benefit. A randomized trial is how you find out."
+          ],
+          "whatToWatch": [
+            "- **Incyte's filing timeline** for prurigo nodularis and any U.S. decision in hidradenitis suppurativa.\n- **Novo's January launch** and pricing for the higher dose.\n- **GSK's enrollment pace:** this is a long study and results are years away."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: Vaxcyte data sparks investor angst; Ardelyx cuts staff", "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/" }
+          ]
+        },
+        {
+          "headline": "ASH 2026 starts Saturday: what blood-cancer investors will be watching",
+          "tags": ["Oncology", "Conferences", "Myeloma"],
+          "takeaway": "The American Society of Hematology meeting runs Dec. 12 to 15 in New Orleans, and the biggest late-stage blood-cancer trials will be presented there.",
+          "whatHappened": [
+            "Previews from [Pharmacy Times](https://www.pharmacytimes.com/view/ash-2026-preview-key-questions-for-hematology-pharmacists) and others point to a few headline items. In multiple myeloma, one preview says three of four headline readouts were already announced as positive by their sponsors, including the phase 3 MonumenTAL-6 trial of 838 patients with relapsed or refractory disease. In lymphoma, attention is on frontMIND, with a post hoc analysis in previously untreated diffuse large B-cell lymphoma, and on MANGROVE, a phase 3 of 510 adults with untreated mantle cell lymphoma who are not eligible for a stem cell transplant. In acute myeloid leukemia, HOVON150/AMLSG29-18 tests ivosidenib with intensive chemotherapy in newly diagnosed IDH1-mutated patients, and no top-line results have been released, so the data will be new. Sources differ a little on which trials to feature, so the official program is the final word."
+          ],
+          "whyItMatters": [
+            "Medical meetings are catalysts. A positive trial headline pushes a stock up in advance, but the full data can disappoint, which is called 'sell the news.' Details such as how many patients dropped out, how long responses lasted and side effects decide whether a drug is better or merely different. Investors read abstracts and slides within minutes and often move stocks before doctors finish discussing them."
+          ],
+          "whatToWatch": [
+            "- **Dec. 12 to 15:** presentations and company webcasts.\n- **Durability and safety:** the data after the top-line headline.\n- **Late-breaking abstracts:** surprises often come from these."
+          ],
+          "sources": [
+            { "name": "Pharmacy Times: ASH 2026 preview", "url": "https://www.pharmacytimes.com/view/ash-2026-preview-key-questions-for-hematology-pharmacists" },
+            { "name": "CURE: 5 blood cancer studies to watch at ASH 2026", "url": "https://www.curetoday.com/view/5-blood-cancer-studies-to-watch-at-ash-2026" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Material weaknesses and restatements: what they mean for the numbers you rely on",
+      "body": [
+        "Public companies must maintain 'internal control over financial reporting': the policies, reviews and approvals that make sure reported numbers are accurate. Each year, management assesses these controls and an outside auditor also gives an opinion on them. A **material weakness** is a flaw serious enough that there is a reasonable possibility a material error in the financial statements would not be prevented or caught in time. 'Material' in accounting means big enough to change a reasonable investor's decision.",
+        "A material weakness is a warning, not proof of wrongdoing or of wrong numbers. Think of a bank vault with a broken lock. Nothing may have been stolen, but you can no longer be sure. The worst-case outcome is a **restatement**, where the company re-issues past results because they were wrong. Restatements hurt for three reasons: earnings may be lower than reported, the stock's multiple tends to shrink because investors trust management less, and legal costs and investigations can follow.",
+        "Why does this matter to a beginner? Almost every valuation tool, from the P/E ratio to a discounted cash flow, starts with reported earnings. If those inputs are uncertain, the output is too. Control problems are one reason investors keep an eye on the 'quality' of earnings and not only the amount."
+      ],
+      "example": [
+        "A hypothetical company reports earnings per share (EPS) of $4.00 and trades at 30 times earnings, a price of $120. Suppose a restatement lowers past EPS to $3.60, a 10% cut. At the same 30x multiple, the fair price falls to $108, or 10% lower. But trust also matters. If investors now apply 25x because they trust the numbers less, the price is $3.60 x 25 = $90, which is 25% below the original $120. The loss from lower earnings is $12, and the loss from the lower multiple is another $18. The hit from distrust can be larger than the hit from the arithmetic. This is a made-up illustration, not a forecast for Nvidia or any real company."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "When the FDA extends a review: goal dates, major amendments and why a delay costs real money",
+      "body": [
+        "Under the Prescription Drug User Fee Act (PDUFA), the FDA commits to act on a standard application within about ten months of acceptance, and the date it sets is the **PDUFA goal date**. Companies and investors treat it as a deadline, though it is technically a target. If a company submits significant new information during the review, the FDA can classify it as a **major amendment** and extend the goal date by three months. That fits the Vertex example: a Nov. 30 date moved to no later than Feb. 28, 2027.",
+        "An extension is not a rejection. The FDA is often saying it needs time to review something new, such as updated data or a manufacturing detail. A **Complete Response Letter (CRL)** is the actual rejection, listing what must be fixed. Savara's situation, an extended date with no new date announced, is an in-between state, and the company says it is not a CRL.",
+        "Why does a three-month delay matter? Because a biotech without revenue pays its bills from cash on hand. That cash lasts for a period called the runway. Every month of delay adds a month of expenses without sales to offset them."
+      ],
+      "example": [
+        "Imagine a small company with $120 million in cash that spends $30 million a quarter, giving it four quarters of runway. It expects approval in Q1 and first sales in Q2. A three-month extension pushes launch back one quarter. That means one more quarter of spending with no income, $30 million, or 25% of its cash. Runway shrinks from four quarters to three of 'real' time unless it raises money or cuts costs. That is why delayed decisions often lead to layoffs or share sales. This is a hypothetical, not any company's actual numbers."
+      ]
+    }
+  ],
+  "weekAhead": [
+    { "when": "Sun, Dec. 6 · 9 p.m. ET", "event": "Nasdaq and NYSE Arca begin 23-hour overnight stock trading", "why": "The first night shows how much real trading happens when most investors are asleep." },
+    { "when": "Mon, Dec. 7", "event": "U.S. stocks reopen at 9:30 a.m. ET after Friday's AI-led sell-off; consumer credit data", "why": "Sets the tone for the week. Watch Nvidia and other AI names." },
+    { "when": "Tue, Dec. 8", "event": "FOMC meeting begins; NFIB small-business index; trade balance; 10-year Treasury auction", "why": "A weak auction would push yields higher ahead of the Fed." },
+    { "when": "Wed, Dec. 9 · 2:00 p.m. ET", "event": "Fed rate decision, new projections and 2:30 p.m. news conference", "why": "A quarter-point hike is widely expected. The dots and the tone shape 2027 expectations." },
+    { "when": "By Wed, Dec. 9", "event": "Nvidia's delayed quarterly report (10-Q)", "why": "Details on the material weaknesses and whether any prior numbers change." },
+    { "when": "Thu, Dec. 10 · 8:30 a.m. ET", "event": "November CPI and core CPI; jobless claims; 30-year Treasury auction", "why": "Shows whether inflation is cooling enough to justify the Fed's stance." },
+    { "when": "This week (dates unconfirmed)", "event": "Earnings from Broadcom, Adobe, Costco, lululemon, AutoZone, Chewy and others", "why": "Tests whether AI spending and consumer demand are holding up." },
+    { "when": "Dec. 12-15", "event": "ASH annual meeting, New Orleans", "why": "Major blood-cancer data in myeloma, lymphoma and leukemia." }
+  ],
+  "glossary": [
+    { "term": "Federal funds rate", "definition": "The interest rate banks charge each other for overnight loans. The Fed sets a target range for it, currently 3.75% to 4.00%." },
+    { "term": "FOMC", "definition": "The Federal Open Market Committee, the group inside the Fed that votes on interest-rate decisions." },
+    { "term": "Dot plot", "definition": "A chart in the Fed's quarterly projections where each official marks where they expect the policy rate to be in the future." },
+    { "term": "CPI", "definition": "The Consumer Price Index, a measure of how much prices paid by consumers changed. Core CPI leaves out food and energy." },
+    { "term": "Treasury yield", "definition": "The annual return an investor earns on a U.S. government bond. The 10-year yield is a benchmark for borrowing costs." },
+    { "term": "Material weakness", "definition": "A flaw in a company's financial-reporting controls serious enough that a material error might not be caught in time." },
+    { "term": "Restatement", "definition": "A company's correction and re-issue of financial results it previously reported." },
+    { "term": "Form 10-Q", "definition": "The quarterly financial report public U.S. companies file with the SEC." },
+    { "term": "Internal controls", "definition": "The procedures a company uses to make sure its financial numbers are accurate and complete." },
+    { "term": "Liquidity", "definition": "How easily an asset can be bought or sold without moving its price much." },
+    { "term": "Extended-hours trading", "definition": "Stock trading outside the regular 9:30 a.m. to 4 p.m. ET session." },
+    { "term": "Volatility", "definition": "How much and how fast a price moves up and down." },
+    { "term": "PDUFA goal date", "definition": "The date by which the FDA aims to act on a drug application under the user-fee law." },
+    { "term": "Major amendment", "definition": "Significant new information submitted during FDA review that can extend the goal date by three months." },
+    { "term": "Complete Response Letter (CRL)", "definition": "The FDA's letter saying an application cannot be approved yet and listing what must be fixed." },
+    { "term": "Cash runway", "definition": "How long a company can keep operating on the cash it has, at its current spending rate." },
+    { "term": "Label expansion", "definition": "An FDA approval for a drug that is already on the market to be used for a new condition or dose." },
+    { "term": "Pneumococcal vaccine", "definition": "A vaccine against Streptococcus pneumoniae bacteria, which cause pneumonia, ear infections and meningitis." }
+  ],
+  "quiz": [
+    {
+      "topic": "Fed decision",
+      "question": "What is the Fed's current target range for the federal funds rate, going into this week's meeting?",
+      "choices": ["3.50% to 3.75%", "3.75% to 4.00%", "4.00% to 4.25%", "5.00% to 5.25%"],
+      "answer": 1,
+      "explanation": "The range is 3.75% to 4.00%. A quarter-point hike would lift it to 4.00% to 4.25%. The 10-year Treasury yield is above 5%, but that is a market rate, not the Fed's target."
+    },
+    {
+      "topic": "Dot plot",
+      "question": "Why might the Fed's 'dot plot' move markets even if the rate decision itself is expected?",
+      "choices": ["It reveals the exact time of the next meeting", "It shows where officials expect rates to go, which can differ from what traders assumed", "It lists every bank that borrowed from the Fed", "It sets mortgage rates directly"],
+      "answer": 1,
+      "explanation": "The decision may be priced in, but the dots show future intentions. If officials expect more hikes than traders do, yields rise and growth stocks tend to fall."
+    },
+    {
+      "topic": "Material weakness",
+      "question": "What does a 'material weakness' in internal controls mean?",
+      "choices": ["The company has proven fraud", "The company's reported numbers are definitely wrong", "Controls have a flaw serious enough that a material error might not be prevented or caught", "The auditor has resigned"],
+      "answer": 2,
+      "explanation": "It is a warning about the safety net. It does not prove that any number is wrong, but it means investors cannot be as sure the numbers are right."
+    },
+    {
+      "topic": "Restatement math",
+      "question": "In the lesson's hypothetical, EPS is cut from $4.00 to $3.60 and the multiple falls from 30x to 25x. What is the new price?",
+      "choices": ["$120", "$108", "$90", "$72"],
+      "answer": 2,
+      "explanation": "$3.60 x 25 = $90, which is 25% below the original $120. Lower trust shrinks the multiple, so the loss can exceed the loss from lower earnings alone."
+    },
+    {
+      "topic": "Overnight trading",
+      "question": "Why do experts warn that overnight stock trading could be more volatile?",
+      "choices": ["Prices are set by the Fed overnight", "Fewer buyers and sellers means a single order can move a price more", "Overnight trades do not settle", "Only professionals can see the prices"],
+      "answer": 1,
+      "explanation": "Low liquidity means thin order books, so a large order can push the price. Regulators say only about 1% of trading currently happens in extended hours."
+    },
+    {
+      "topic": "Market structure",
+      "question": "When does the new overnight session begin tonight, and when does the week's trading end?",
+      "choices": ["9 p.m. ET Sunday; trading ends 8 p.m. Friday", "Midnight Sunday; trading ends Saturday morning", "9:30 a.m. Monday; trading ends 4 p.m. Friday", "6 p.m. Sunday; trading continues all weekend"],
+      "answer": 0,
+      "explanation": "Per the Boston Globe, orders start at 9 p.m. ET Sunday and the exchanges pause for an hour each night, with Friday ending the week. There is still no weekend trading."
+    },
+    {
+      "topic": "Yields and stocks",
+      "question": "Why does a 10-year Treasury yield near 5% pressure expensive stocks?",
+      "choices": ["Bonds become riskier than stocks", "It gives investors a safe alternative, so stocks must offer more growth to be worth their price", "It lowers company tax rates", "It makes the dollar weaker"],
+      "answer": 1,
+      "explanation": "A high risk-free yield raises the bar. Distant profits are worth less today when you can earn about 5% safely, which hits high-growth stocks hardest."
+    },
+    {
+      "topic": "PDUFA",
+      "question": "What typically happens when the FDA classifies new information as a 'major amendment'?",
+      "choices": ["The drug is rejected", "The goal date is extended by three months", "The company must restart all trials", "An advisory committee is canceled"],
+      "answer": 1,
+      "explanation": "A major amendment can extend the goal date by three months, as with Vertex's move from Nov. 30 to no later than Feb. 28, 2027. It is not a rejection."
+    },
+    {
+      "topic": "Cash runway",
+      "question": "A biotech has $120 million and spends $30 million a quarter. A decision delay pushes launch back one quarter. What does the delay cost, as a share of its cash?",
+      "choices": ["About 10%", "About 25%", "About 50%", "Nothing, because the drug is still approved later"],
+      "answer": 1,
+      "explanation": "One more quarter of spending with no revenue costs $30 million, which is 25% of $120 million. That is why delays often lead to financing or layoffs."
+    },
+    {
+      "topic": "Vaccine data",
+      "question": "Why did Vaxcyte's shares fall nearly 20% even though its vaccine produced strong immune responses against most strains?",
+      "choices": ["The FDA rejected the vaccine", "The vaccine missed on four strains, and investors compared it with a competitor's results from a different trial", "The company stopped development", "The trial was in adults, not infants"],
+      "answer": 1,
+      "explanation": "Per BioPharma Dive, the vaccine missed on four strains, three of which a Pfizer candidate did better against in another trial. Investors worry about coverage even though those strains cause little disease."
+    }
+  ],
+  "footer": "The Daily Compound is an educational publication, not investment advice. Some figures could not be confirmed against two sources: the VIX, gold and oil closes were left out for that reason, the Sunday bitcoin price is a single-source snapshot, and several events (earnings days, a few Fed-odds figures and the Dec. 10 Huang hearing) come from calendars and earlier reporting that we could not re-verify this morning."
+}
