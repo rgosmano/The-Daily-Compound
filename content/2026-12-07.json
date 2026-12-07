@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-07",
+  "title": "Fed week begins with bitcoin bouncing, Nvidia's filing clock ticking and a lupus drug cleared",
+  "dek": "Stock futures slip on the first Monday of near-round-the-clock trading while traders wait for Wednesday's expected Fed hike, bitcoin recovers about 17% from its weekend low after AI labs calmed an encryption scare, oil climbs on Gulf tensions, and in biotech Roche wins a new lupus approval and AstraZeneca reports five-year lung cancer survival data.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Last Friday ended a week in which the headline number looked boring and the story underneath was not. The S&P 500 closed at 7,297.07, almost exactly where it started the week, but it got there by falling 1.47% on Friday after a weak jobs report, a report that OpenAI is behind its own revenue targets, and a late-day announcement that Nvidia could not file its quarterly report on time. This morning, before the opening bell, the pattern is cautious rather than panicked. Futures tied to the S&P 500 are down about 0.25% and futures tied to the Nasdaq-100 are down about 0.5%, according to CNBC. Nobody is trying to be a hero before Wednesday.",
+    "Three threads run through today's edition. The first is the Federal Reserve. A quarter-point rate hike on Wednesday is widely expected, which would lift the target range to 4.00% to 4.25%, so the decision itself is not the surprise. What matters is the new set of projections, called the dot plot, and the tone of Chair Kevin Warsh's news conference, because those will tell investors how many more hikes to expect in 2027. The second thread is AI, but not the usual kind. Last week's fear was that AI models were finding weaknesses in the mathematics that protects the internet, and it hit bitcoin hard, which fell about 50% from early November to a low near $40,900 on Saturday. A joint statement from OpenAI and Anthropic helped calm it, and bitcoin is back near $48,000 this morning. The third thread is plumbing. Since last night, U.S. stocks trade for 23 hours a day on weekdays, so the idea of a single opening bell is fading.",
+    "In biotech the news is steadier and more about evidence. Roche won an FDA approval for its antibody Gazyva in systemic lupus, AstraZeneca showed that 41% of lung cancer patients on its Tagrisso plus chemotherapy combination were still alive at five years, and Genmab and AbbVie said they will commission an extra independent check of their lymphoma trial results before filing in the U.S. All three stories ask the same question: how much should you trust a number, and who has checked it? That question also sits under Nvidia's accounting problem, so you will see it again in the markets section. Today's two concepts are an investing one (what an 'oversold' reading actually measures) and a biotech one (how to read survival data without fooling yourself)."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 4, with changes versus Thursday, Dec. 3, because U.S. markets have not yet opened today. Where noted, Monday's pre-market reading is shown instead. The S&P 500, Nasdaq and Dow closes are as reported by CNBC. The 10-year yield, bitcoin, Brent and WTI are early Monday readings and are marked with ~. The VIX close comes from MarketWatch and Investing.com quote pages that agree. Gold is the one figure where sources differ.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.07",
+        "change": "-1.47%",
+        "direction": "down",
+        "note": "Friday close (CNBC). Futures were down about 0.25% early Monday. Roughly flat for the week."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,186.78",
+        "change": "-2.37%",
+        "direction": "down",
+        "note": "Friday close (CNBC). Nasdaq-100 futures were down about 0.5% early Monday after Nvidia fell in overnight trading."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.79",
+        "change": "-0.77%",
+        "direction": "down",
+        "note": "Down 396.08 points on Friday (CNBC). Dow futures were down about 0.2% early Monday."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "21.67",
+        "change": "+3.21 (+17.4%)",
+        "direction": "flat",
+        "note": "Friday's close per MarketWatch and Investing.com. Above 20 is usually read as nervous but not fearful. Flat tile because higher is bad news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "~5.02%",
+        "change": "~flat",
+        "direction": "flat",
+        "note": "CNBC showed 5.0238% early Monday versus 5.016% at Friday's close. The 2-year was about 4.80% and the 30-year about 5.38%."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "3.75%-4.00%",
+        "change": "hike expected Wed.",
+        "direction": "flat",
+        "note": "Markets expect a quarter-point increase to 4.00%-4.25% on Wednesday (CNBC citing CME FedWatch)."
+      },
+      {
+        "name": "Brent crude",
+        "value": "~$93/bbl",
+        "change": "~+1.7% Monday",
+        "direction": "up",
+        "note": "Friday's settlement was about $91.63 (reported by Reuters in earlier editions and consistent with a 1.4% Friday decline reported by Angel One). CNBC had Brent near $93.03 early Monday. WTI was $83.15 at Friday's settlement (MarketWatch) and about $84.37 Monday."
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,780-$3,820/oz",
+        "change": "~+0.3% to +1.0%",
+        "direction": "up",
+        "note": "Sources disagree. One end-of-day summary had $3,783 (+0.33%); MarketWatch's futures page showed $3,820 (+0.97%). Treat as roughly $3,800."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$48,000",
+        "change": "~+17% from Sat. low",
+        "direction": "up",
+        "note": "CNBC had $48,040 and WSJ $47,874 early Monday. The low was about $40,907 on Saturday (Coin Metrics). Still down roughly 50% from early November."
+      }
+    ],
+    "summary": [
+      "How to read this board: the first row that matters is the 10-year yield at about 5.02%. A government bond that pays 5% gives stocks serious competition, so expensive stocks need steady earnings to justify their prices. That is why a weak AI headline can knock the Nasdaq down 2.4% in a day. The second row is the VIX at 21.67. It jumped 17% on Friday, but it is still in the 'nervous' range, not the 'fearful' range above 30, which suggests investors are paying for some protection without panicking.",
+      "The bitcoin row is the odd one out. A 17% bounce in two days sounds like a recovery, but it follows a 25% to 30% drop in a week, so it is closer to a rebound inside a downtrend. The oil rows matter for a different reason. Higher energy prices feed into inflation, and inflation is exactly what the Fed is trying to fight this week."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "Fed week, an encryption scare that cooled, oil, and the first night of 23-hour trading",
+      "stories": [
+        {
+          "headline": "Fed week opens: a quarter-point hike is priced in, so the dots and the chair's tone decide the reaction",
+          "tags": [
+            "Fed",
+            "Rates",
+            "Inflation"
+          ],
+          "takeaway": "Almost nobody expects a surprise on Wednesday's rate decision. The market is waiting to learn how many more hikes the Fed sees in 2027 and whether Chair Warsh's quieter communication style leaves investors guessing.",
+          "whatHappened": [
+            "The Federal Open Market Committee (FOMC), the Fed's rate-setting group, meets Tuesday and Wednesday. CNBC reported Monday that traders are overwhelmingly pricing in a quarter-point hike on Wednesday, which would lift the federal funds target range from 3.75%-4.00% to 4.00%-4.25%, according to CME FedWatch, a tool that turns futures prices into probabilities. A Korean outlet, Seoul Economic Daily, noted that two committee members had already argued for a hike at the October meeting, and that attention has moved from whether rates rise to how much the dot plot's projection for the end of 2027 gets raised.",
+            "A Yahoo Finance report this week quoted one economist saying investors expect the Fed to pencil in about two hikes for 2027, and that more than that would be 'a hawkish signal,' meaning a message that the Fed is tougher on inflation than markets assumed. Separately, a Wall Street Journal analysis published Monday says that Warsh, six months into the job and running his fifth policy meeting, faces skepticism from other officials about his strategy of saying less in public. Early Monday, Treasury yields were steady: the 10-year was about 5.02% and the 2-year about 4.80%. This week the Treasury also sells $119 billion of notes and bonds, which adds to the supply of bonds that investors have to absorb (CNBC).",
+            "Thursday brings the November consumer price index (CPI) at 8:30 a.m. ET, the last big inflation reading before the year ends."
+          ],
+          "whyItMatters": [
+            "When a rate move is fully expected, the market reaction comes from the gap between what traders believed and what the Fed delivers. Here are the three places a gap can appear. First, the dots: each official anonymously marks where they think the federal funds rate should be at the end of each year. If the median 2027 dot is higher than the roughly two hikes traders have assumed, bond yields tend to rise and growth stocks tend to fall, because profits far in the future are worth less when you discount them at a higher rate. Second, the words in the statement and press conference. Third, Thursday's CPI, which can make the Fed look either right on time or behind.",
+            "The communication question is new. Warsh's approach is to speak less, on the theory that a quieter central bank is more focused. The risk, as the WSJ piece frames it, is that other officials and investors fill the silence with their own guesses. When the chair says little, each sentence he does say carries more weight, and the market can overreact to a single word. That is a reason to expect a choppy Wednesday afternoon even if the decision matches expectations.",
+            "There is also a tension in the economy. The U.S. lost about 6,000 jobs in November, covered in our Dec. 4 edition. Raising rates into weakening hiring is only sensible if inflation is the bigger danger. Energy prices, which we cover below, are one reason the Fed may feel it cannot ease off."
+          ],
+          "bigPicture": [
+            "Central banks normally raise rates when the economy is strong and prices are climbing too fast. Doing it while the job market shrinks is unusual, and no standard playbook exists. That is why the vocabulary this week is about 'data dependence' (the Fed says it will decide meeting by meeting based on incoming data) rather than a pre-announced path."
+          ],
+          "whatToWatch": [
+            "- **Tue., Dec. 8:** the meeting begins; a 10-year note auction is reported for the same day.\n- **Wed., Dec. 9, 2:00 p.m. ET:** rate decision, new projections and the dot plot; news conference follows at 2:30 p.m.\n- **Thu., Dec. 10, 8:30 a.m. ET:** November CPI, then a 30-year bond auction.\n- **The tell:** the median 2027 dot. Two hikes is the baseline traders appear to have in mind; three or more would likely be read as hawkish."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Stock market futures live updates (Dec. 7)",
+              "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Seoul Economic Daily: U.S. rate seen rising to 4.00-4.25%",
+              "url": "https://en.sedaily.com/economy/2026/12/07/us-rate-seen-rising-to-400-425-percent-market-eyes-2027-dot"
+            },
+            {
+              "name": "Yahoo Finance: Investors expect the Fed to pencil in about 2 hikes for 2027",
+              "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html"
+            },
+            {
+              "name": "WSJ: Six months in, Kevin Warsh is struggling to sell his vision for the Fed",
+              "url": "https://www.wsj.com/economy/central-banking/six-months-in-kevin-warsh-is-struggling-to-sell-his-vision-for-the-fed-dfbb1673"
+            },
+            {
+              "name": "WSJ: Treasury yields broadly stable ahead of Fed meeting",
+              "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21"
+            }
+          ]
+        },
+        {
+          "headline": "Bitcoin rebounds to about $48,000 as OpenAI and Anthropic say the encryption weaknesses they found are not an immediate threat",
+          "tags": [
+            "Crypto",
+            "AI",
+            "Cybersecurity"
+          ],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic, and Anthropic is one of the companies in this story. We have tried to report only what independent outlets confirmed and to include the skeptical views, including the possibility that U.S. government restrictions slow Anthropic's own research. Weigh this section with that conflict in mind.",
+          "takeaway": "Bitcoin has recovered about 17% from Saturday's low after two AI labs said weaknesses they found in some encryption do not threaten the public and do not affect the new post-quantum standards, but analysts expect choppy trading and a long-running worry about old wallets.",
+          "whatHappened": [
+            "Bitcoin fell below $50,000 last week and hit a low of about $40,907 early Saturday, according to Coin Metrics via CNBC. That was its weakest level since January 2024 and about a 50% decline from Nov. 4. CNBC reported that the slide accelerated Friday after the U.S. National Security Agency (NSA) issued a warning urging faster adoption of post-quantum cryptography, which sparked more than $4.5 billion of leveraged liquidations (forced sales of borrowed-money bets) along with viral social media rumors about AI breakthroughs that OpenAI researchers denied.",
+            "On Saturday, OpenAI and Anthropic issued a rare joint statement. They said their researchers had separately found weaknesses in some cryptography used to protect internet data while testing unreleased AI models, that the findings pose no immediate threat to the public, and that they do not affect the post-quantum standards from the National Institute of Standards and Technology (NIST). They also said they are moving their own migration to those standards forward to the first half of 2027, have reported the findings to the U.S. government, and have restricted access to the research. Anthropic had announced earlier that its models found a way to solve math problems tied to lattice-based encryption, which many researchers had hoped would be safe against quantum computers (CNBC).",
+            "Bitcoin rebounded about 7% on Sunday and was near $48,000 Monday morning (CNBC, WSJ). Market strategists said the rise looks like a relief rally: Miller Tabak's Matthew Maley noted bitcoin's daily relative strength index fell below 14, its most oversold reading on record, and BTIG's Jonathan Krinsky flagged 'downside exhaustion' near $40,875 while calling for a move up toward $60,000 that still sits inside a bearish trend. Standard Chartered's Geoffrey Kendrick cut his year-end 2026 target by 40% to $60,000 and halved his 2027-2030 targets. His reasoning was not that bitcoin's blockchain is broken but that about 2 million bitcoin in old self-held addresses with exposed public keys cannot be forced to migrate, which he thinks creates a two-to-three-year overhang.",
+            "Reuters reported, citing two people familiar with the matter, that the NSA is weighing sweeping restrictions on AI-powered cryptography research, including security clearances for some work, and that Google, OpenAI and Anthropic have already paused such research at the NSA's request. The companies and the NSA did not immediately comment, and Reuters could not determine how the rules would be imposed."
+          ],
+          "whyItMatters": [
+            "Bitcoin's security rests on digital signatures built from a kind of math called elliptic curves. The weaknesses discussed this week involve lattice-based systems, which are a different family. One crypto news summary noted that Bitcoin and Ethereum depend on elliptic-curve signatures, not lattices, which is why the two labs' reassurance helped. But the fear did not come from a proven break. It came from uncertainty, and uncertainty is exactly what leveraged traders cannot afford. When prices fall, lenders demand more collateral, and traders who cannot pay get sold out automatically. That is how a 25% to 30% decline in a week can become a cascade even when the underlying technology has not changed.",
+            "There are two longer-term issues. One is the migration problem: even if the math holds, moving a decentralized network to new signature schemes needs coordination, and coins that sit untouched in old wallets cannot be moved by anyone but their owners. The other is a policy question that matters well beyond crypto: if the U.S. government restricts how AI labs research cryptography, will that protect the public or just slow American labs? A cybersecurity expert quoted by Reuters argued that foreign AI companies would simply keep doing the research, and the labs' own statement said, in effect, that slowing legitimate research would not stop adversaries from making similar discoveries.",
+            "For investors, the takeaway is about how headlines travel. A real technical result, a government warning, social media rumors and leverage combined to produce a move far larger than the facts alone justified, and then a partial reversal once credible sources spoke. That does not mean the risk is zero. It means price moves in a young, heavily leveraged market can run well ahead of what is actually known."
+          ],
+          "whatToWatch": [
+            "- **Whether the NSA proposals become formal rules,** and which agency would enforce them.\n- **Bitcoin around $60,000,** which Standard Chartered called both a broken technical support level and its new year-end anchor.\n- **Post-quantum migration announcements** from large technology firms and crypto projects, since specific timelines are what markets want to see.\n- **Anthropic's stock (ANT)** has traded actively overnight, and the company is scheduled to join the Nasdaq-100 later this month, per earlier editions."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Bitcoin rebounds past $48,000 as AI labs calm encryption panic",
+              "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+            },
+            {
+              "name": "CNBC: OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+              "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+            },
+            {
+              "name": "CNBC (Reuters): NSA is weighing restrictions on AI-powered cryptography work",
+              "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+            },
+            {
+              "name": "WSJ: Bitcoin rises as AI companies seek to ease encryption fears",
+              "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55"
+            }
+          ]
+        },
+        {
+          "headline": "Oil climbs as the U.S. disables a tanker in the Gulf of Oman and Hormuz tensions escalate",
+          "tags": [
+            "Oil",
+            "Geopolitics",
+            "Inflation"
+          ],
+          "takeaway": "Brent crude rose about 1.7% early Monday to roughly $93 a barrel after reports of a U.S. military strike on a commercial tanker and fires on ships near the Strait of Hormuz. Energy is a big part of why the Fed is still raising rates.",
+          "whatHappened": [
+            "CNBC reported that oil prices climbed Monday as tensions in the Middle East escalated, with the U.S. military disabling a commercial tanker in the Gulf of Oman while peace talks with Iran are stalled. Brent crude futures, the international benchmark, rose 1.67% to $93.03 a barrel, and U.S. West Texas Intermediate (WTI) rose 1.77% to $84.37. The report added that Iranian forces have intensified attacks on vessels in the Strait of Hormuz in recent weeks. Iran's Revolutionary Guard Navy said on Saturday that five oil tankers caught fire after explosions in the eastern strait, according to the semi-official Tasnim news outlet. We could not independently confirm that claim, so treat it as Iranian state-linked reporting.",
+            "The move follows a soft end to last week. Brent settled near $91.63 on Friday, down about 1.4%, as traders weighed supply concerns against worries about U.S. demand after the weak jobs report. WTI settled at $83.15 (MarketWatch). Elsewhere, the WSJ reported that London's FTSE 100 was on pace for a record close Monday as energy stocks lifted the index. The U.K. market has a heavy weighting in oil and gas companies, which is why it behaves differently from the tech-heavy Nasdaq."
+          ],
+          "whyItMatters": [
+            "About a fifth of the world's oil normally passes through the Strait of Hormuz, so any threat to shipping there pushes up the price of crude even if no barrels are lost. That price flows into gasoline, shipping, plastics and airline costs within weeks. Central bankers watch energy because it hits the headline inflation number directly and can leak into core inflation through transport and production costs.",
+            "This is the link to Wednesday. One market commentary this weekend argued that much of current inflation pressure, especially in energy, is tied to the Iran conflict and could fade if tensions ease, which would reduce the need for several more hikes. That is the optimistic reading. The pessimistic one is that if tankers keep burning, energy prices stay high, the Fed has to keep raising rates into a weakening job market, and stocks have to cope with both."
+          ],
+          "whatToWatch": [
+            "- **Brent versus its Friday settlement of about $91.63:** a close above it suggests the geopolitical premium is rebuilding.\n- **Wednesday's U.S. crude inventory report,** which shows whether domestic supplies are tightening.\n- **Any change in the Iran peace talks,** which have stalled according to CNBC.\n- **Thursday's CPI,** which will show how much last month's energy prices fed through."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Stock market futures live updates, oil prices climb as Hormuz tensions escalate",
+              "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "MarketWatch: WTI crude oil front month (Dec. 4 settlement)",
+              "url": "https://www.marketwatch.com/investing/future/cl.1"
+            },
+            {
+              "name": "Angel One: Crude oil prices fall for third session (Dec. 7)",
+              "url": "https://www.angelone.in/news/commodities/crude-oil-prices-fall-for-third-session-as-supply-concerns-and-us-economic-worries-weigh-december-7-2026"
+            },
+            {
+              "name": "WSJ: London's FTSE 100 extends gains, on pace for record",
+              "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a"
+            }
+          ]
+        },
+        {
+          "headline": "The first Monday of 23-hour trading: chip stocks slip overnight, cybersecurity stocks rise, and Nvidia's clock keeps ticking",
+          "tags": [
+            "Stocks",
+            "AI",
+            "Market structure"
+          ],
+          "takeaway": "Nasdaq and NYSE Arca began trading 23 hours a day on weekdays last night. In the first session, chips and AI infrastructure stocks fell and cybersecurity stocks rose, while Nvidia faces a Wednesday deadline to file its delayed quarterly report.",
+          "whatHappened": [
+            "U.S. stock exchanges began 23/5 trading (23 hours a day, five days a week) at 9 p.m. ET Sunday, according to CNBC, so Monday's trading effectively started the night before. The WSJ called it 'the first extended trading session' and said tech stocks dominated it. Nvidia fell about 3% in extended trading per the WSJ, after it said late Friday that it could not file its quarterly report on time because of 'material weaknesses' in internal controls over financial reporting. CNBC had Nvidia down 1.4% as of 10:40 p.m. ET, so the size of the drop depended on the time you looked, which is a good reminder that thinly traded overnight prices can swing.",
+            "Semiconductor and AI infrastructure stocks led losses among Nasdaq-100 companies in extended trading, while cybersecurity stocks gained: Palo Alto Networks rose 1.69%, and Fortinet, Cadence Design Systems and Strategy also rose, CNBC reported. A WSJ analysis published Monday warned that cybersecurity stocks 'have their own vulnerabilities,' pointing to growing competition and high valuations that leave little room for error. Nvidia has until Wednesday to file within an extension the SEC allows, and CEO Jensen Huang is due before the House Intelligence Committee on Thursday. Attorney General Todd Blanche said on Sunday that Nvidia is 'a good corporate citizen' so far, while acknowledging that an investigation into its chip exports is ongoing (CNBC).",
+            "Fundstrat's Hardika Singh was quoted saying that a hike this week would not help and that a year-end Santa Claus rally looks harder and harder to get, though she called the longer-term picture a 'generational buy the dip opportunity.' That is one analyst's view, and the same note admitted that in the short term it feels like 'a bloodbath.'"
+          ],
+          "whyItMatters": [
+            "Extended trading is not new, since people have long been able to trade a few hours before and after the regular session. What is new is how long it lasts and that major exchanges now run it as a normal session. In theory that gives investors in Asia and Europe a way to react to U.S. company news at their own daytime hours. In practice, overnight trading has fewer buyers and sellers, so prices can move more on small orders. A price you see at 3 a.m. is a weaker signal than one you see at 11 a.m. WSJ reporting noted that brokers and analysts expect little change in global trading flows in the near term.",
+            "The Nvidia deadline matters because of what it says about trust in the numbers. A 'material weakness' is an accounting term for a gap in controls that could let a significant error go unnoticed, and a company cannot finish its quarterly report until its auditor is comfortable. The filing, and especially any statement about whether past results will be restated, will tell investors whether this is a paperwork problem or a numbers problem. Our Dec. 6 edition explained that distinction in detail.",
+            "The cybersecurity rise ties back to the encryption story above: investors guessed that heightened fear about AI-found weaknesses would send money toward security vendors. It is a guess about psychology, and the WSJ's caution about valuations is a reminder that a good story can already be in the price."
+          ],
+          "whatToWatch": [
+            "- **By Wednesday, Dec. 9:** Nvidia's 10-Q filing, or another extension or a further delay.\n- **Thursday, Dec. 10:** Huang before the House Intelligence Committee.\n- **Trading hours:** how wide the gaps are between the overnight close and the 9:30 a.m. ET open on days with big news.\n- **Earnings this week:** Toll Brothers (Monday after the close), Broadcom, Adobe, Lululemon, Costco and Campbell's, with exact dates unconfirmed in our sources."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Stock market today, tech stocks dominate first extended trading session",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026"
+            },
+            {
+              "name": "CNBC: U.S. stock exchanges begin 23/5 trading",
+              "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+            },
+            {
+              "name": "CNBC: Stock market futures live updates (Dec. 7)",
+              "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Cybersecurity stocks have their own vulnerabilities",
+              "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8"
+            },
+            {
+              "name": "WSJ: Nvidia delays quarterly report due to material weaknesses",
+              "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": [
+            "Global markets",
+            "Earnings",
+            "Private markets"
+          ],
+          "takeaway": "A weak German factory report, a quiet Asian session, a possible record in London and a very large private valuation for Blue Origin.",
+          "whatHappened": [
+            "- **Europe's economy:** German industrial orders fell 3.1% in October from September, far worse than the 1% rise economists expected, reversing most of September's 4.4% gain, which had been driven by auto orders (CNBC).\n- **Asia:** Markets closed lower. Japan's Nikkei 225 fell 0.54% to 59,623.36, South Korea's Kospi fell 0.34% to 5,223.94 and China's CSI 300 fell 0.29% (CNBC). Europe's Stoxx 600 was roughly flat to slightly higher by mid-morning, with the U.K. and Spain stronger.\n- **Private markets:** Blue Origin, Jeff Bezos's space company, was valued at roughly $140 billion after closing its first outside funding round, according to a CNBC headline. We have not read the details, so we cannot say who invested or how much was raised.\n- **Biotech stocks:** One newsletter, The M&A Hunter, reported that the SPDR biotech fund XBI gained 5.12% last week while bank stocks struggled. It is a single-source figure from a newsletter, so use it as a rough signal, not a verified number.\n- **Banks:** WSJ reported that Standard Chartered is making progress restoring digital banking services after outages during a cybersecurity upgrade, and, in a separate piece, that some Bank of America investors are privately asking whether it is time for CEO Brian Moynihan to go. Neither has been confirmed by the company, so we are reporting the WSJ framing only.\n- **Bonds:** Treasury yields were steady, with the 30-year near 5.38% (CNBC)."
+          ],
+          "whyItMatters": [
+            "The German data is the one to remember. Europe's largest economy is showing weak factory demand just as U.S. rates are rising, which is one reason to watch whether weaker overseas growth eventually pulls U.S. growth lower too."
+          ],
+          "whatToWatch": [
+            "- **Next German data:** industrial production and trade numbers later this week.\n- **Details of the Blue Origin round,** which will tell us how much private markets are willing to pay for space and defense exposure."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Stock market futures live updates (Dec. 7)",
+              "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Standard Chartered makes progress restoring disrupted banking services",
+              "url": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416"
+            },
+            {
+              "name": "The M&A Hunter: Sunday week ahead, Dec. 7-13",
+              "url": "https://maandhunter.substack.com/p/sunday-week-ahead-december-7-13-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A new lupus option, five-year survival in lung cancer, and a lymphoma filing slows down",
+      "stories": [
+        {
+          "headline": "FDA approves Roche's Gazyva for systemic lupus, adding to a run of immune-disease approvals",
+          "tags": [
+            "FDA",
+            "Immunology",
+            "Roche"
+          ],
+          "takeaway": "Roche says the FDA approved Gazyva (obinutuzumab) for moderate-to-severe systemic lupus erythematosus in adults on standard therapy, based on a phase III trial in which more patients improved and fewer needed high-dose steroids.",
+          "whatHappened": [
+            "Roche announced on Dec. 4 that the FDA approved Gazyva for adults with moderate-to-severe systemic lupus erythematosus (SLE), the most common form of lupus, who are already receiving standard therapy. Gazyva is an antibody that targets a protein called CD20 on B cells, the immune cells that make the autoantibodies driving lupus. Roche describes it as the first glycoengineered Type II anti-CD20 therapy to directly target B cells in SLE, and says dosing is twice a year after the first year.",
+            "The approval rests on the phase III ALLEGORY study. At week 52, 76.7% of patients on Gazyva plus standard therapy reached at least a four-point improvement on a scale called SRI-4, compared with 53.5% on placebo plus standard therapy, an adjusted difference of 23.1 percentage points (95% confidence interval 12.5 to 33.6, p<0.001). Gazyva also beat placebo on all key secondary measures, including another disease-activity composite. About 80.0% of Gazyva patients got down to 7.5 mg per day or less of a steroid and stayed there from week 40 to 52, versus 54.1% on placebo. The risk of a flare through week 52 was lower, with a hazard ratio of 0.58 (95% CI 0.40 to 0.82). Roche said no new safety signals were found. All of these numbers come from Roche's announcement.",
+            "Roche says this follows earlier Gazyva approvals in primary membranous nephropathy, idiopathic nephrotic syndrome and lupus nephritis, and that the European Medicines Agency's committee recently issued a positive opinion for adult SLE, with a decision from the European Commission expected soon. Lupus affects more than 200,000 people in the United States, mostly women of childbearing age, per Roche."
+          ],
+          "whyItMatters": [
+            "Steroids control lupus but cause damage over time, including bone loss, weight gain and diabetes, so a drug that lets patients cut the dose is clinically meaningful and not just a statistical win. For Roche, the approval extends one product across several immune diseases that share a common driver, which is a common strategy for big antibody franchises: prove it in the hardest or most valuable disease first, then expand.",
+            "For the lupus field, the competition is real. Other B-cell and immune-targeting drugs are in use or in development, so the market will judge Gazyva on how it compares with them, how doctors weigh twice-a-year infusions against other options, and what the price and insurance coverage look like. The announcement does not give a price, and we are not aware of a head-to-head trial."
+          ],
+          "bigPicture": [
+            "Lupus has been a hard field for drug developers: many trials failed because the disease varies so much from patient to patient and because patients are already on background therapies that make it harder to show an added benefit. Trials that succeed often use composite endpoints like SRI-4 and BICLA, which combine several signs of disease activity into one score. That is why the steroid-reduction result and the flare result are as important as the headline response rate."
+          ],
+          "whatToWatch": [
+            "- **European Commission decision** on SLE, which Roche says is expected soon.\n- **Launch details:** price, label restrictions and early prescribing patterns.\n- **Further trials,** including Roche's work in pediatric lupus nephritis."
+          ],
+          "sources": [
+            {
+              "name": "Roche via BioSpace: FDA approves Gazyva/Gazyvaro for systemic lupus erythematosus",
+              "url": "https://www.biospace.com/press-releases/fda-approves-roches-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus"
+            },
+            {
+              "name": "The Pharma Letter: FDA approves new indication for Roche's Gazyva",
+              "url": "https://www.thepharmaletter.com/biotech-news/fda-approves-new-indication-for-roches-gazyva"
+            }
+          ]
+        },
+        {
+          "headline": "AstraZeneca: 41% of EGFR lung cancer patients on Tagrisso plus chemotherapy alive at five years",
+          "tags": [
+            "Oncology",
+            "Lung cancer",
+            "Data"
+          ],
+          "takeaway": "An updated look at the FLAURA2 trial shows the combination reduced the risk of death by 28% versus Tagrisso alone, with 41% of patients alive at five years versus 27%. It is an exploratory update, and the combination also brings more side effects.",
+          "whatHappened": [
+            "AstraZeneca presented updated results from the phase III FLAURA2 trial at the European Society for Medical Oncology Asia Congress in Singapore (abstract LBA14). The trial compared Tagrisso (osimertinib) plus platinum-pemetrexed chemotherapy against Tagrisso alone in first-line treatment of advanced non-small cell lung cancer with EGFR mutations. The company describes the new analysis as exploratory and the data cut-off as Sept. 28, 2026.",
+            "The combination reduced the risk of death by 28% (hazard ratio 0.72; 95% confidence interval 0.59 to 0.88). The earlier planned final overall survival analysis had a hazard ratio of 0.77, so the benefit looks larger with longer follow-up. Median overall survival, the point at which half of patients are still alive, was 47.5 months with the combination (279 patients) versus 37.6 months with Tagrisso alone (278 patients). The estimated share of patients alive at five years was 41.0% versus 26.9%. At the data cut-off, 176 of 279 patients (63%) had died in the combination arm versus 207 of 278 (74%) in the single-drug arm.",
+            "Side effects were heavier with the combination: grade 3 or higher adverse events from any cause occurred in 73% of patients versus 36%, driven by chemotherapy-related effects, and AstraZeneca reported no new safety concerns. Discontinuation of Tagrisso because of side effects was 13% versus 8%. All figures are from AstraZeneca's press release."
+          ],
+          "whyItMatters": [
+            "In lung cancer, doctors choose between a gentler single drug and a harder combination, and the deciding factor is how much longer the combination keeps patients alive. A median gain of about 10 months and 14 more people alive per 100 at five years are large effects for advanced cancer, which is why AstraZeneca is calling this the preferred first-line standard of care. That is a company claim, and doctors and guideline groups will make their own decisions.",
+            "The caveat is that this is an exploratory analysis, and the benefit comes at the cost of more severe side effects. The trade-off is why oncologists tailor decisions to individual patients: someone with a lot of cancer in the brain or other organs may tolerate chemotherapy differently than someone who is otherwise healthy. For AstraZeneca, Tagrisso is a major product, and strong long-term survival data strengthens its position against competing EGFR treatments."
+          ],
+          "whatToWatch": [
+            "- **Treatment guidelines:** whether major cancer groups update their first-line recommendations.\n- **Competitor data** at upcoming meetings.\n- **Tagrisso sales** in AstraZeneca's next quarterly report."
+          ],
+          "sources": [
+            {
+              "name": "AstraZeneca via BioSpace: Tagrisso plus chemotherapy five-year survival",
+              "url": "https://www.biospace.com/press-releases/tagrisso-osimertinib-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years"
+            }
+          ]
+        },
+        {
+          "headline": "Genmab and AbbVie slow the U.S. filing for epcoritamab in newly diagnosed lymphoma to add an independent data check",
+          "tags": [
+            "FDA",
+            "Oncology",
+            "Regulatory"
+          ],
+          "takeaway": "After talking to the FDA before filing, Genmab and AbbVie plan an additional independent assessment of existing trial data before submitting epcoritamab plus R-CHOP in newly diagnosed DLBCL, which will delay the filing. The reason has not been explained in the sources we found.",
+          "whatHappened": [
+            "Genmab and AbbVie said, following FDA feedback at a pre-submission meeting on the phase III EPCORE DLBCL-2 trial, that they plan to commission an additional independent assessment of the existing data to confirm the previously announced top-line results before a U.S. regulatory submission. As a result, they expect a delay in submitting epcoritamab together with the chemotherapy regimen R-CHOP in newly diagnosed diffuse large B-cell lymphoma (DLBCL). The companies said they are working closely with the FDA on next steps and remain committed to a submission as soon as possible. The Pharma Letter reported the update on Dec. 5, and it linked to Genmab's earlier announcement of positive phase III results on Oct. 6.",
+            "We could not find the full company statement, so we do not know what in the data prompted the request, how long the check will take, or what the share-price reaction was. We are deliberately not guessing."
+          ],
+          "whyItMatters": [
+            "A pre-submission meeting is a routine step where a company asks the FDA what it expects to see in an application. When the FDA's feedback leads a company to add a new independent review of data it already announced, that is a sign that the agency wants more confidence before it starts the formal clock. It is not a rejection, because no application has been filed, but it is a delay and delays cost time on the patent clock and give competitors room to catch up.",
+            "This also fits a pattern from last week's coverage of review extensions: the dates in this industry are targets, not promises, and the real timeline depends on the agency's confidence in the data. The Nvidia story in the markets section is a distant cousin. In both cases, the issue is not whether a result is good but whether someone independent has checked it."
+          ],
+          "whatToWatch": [
+            "- **A new submission timeline** from Genmab and AbbVie.\n- **Whether details emerge** about what the independent assessment will examine.\n- **Competing bispecific antibodies** in DLBCL, where several companies are racing."
+          ],
+          "sources": [
+            {
+              "name": "The Pharma Letter: Genmab and AbbVie update on epcoritamab regulatory timeline",
+              "url": "https://www.thepharmaletter.com/biotech-news/genmab-and-abbvie-update-on-epcoritamab-regulatory-timeline"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech briefs: positive late-stage data from J&J, Lundbeck and argenx, Stoke's long-term epilepsy data, and a cancer drug launches in Europe",
+          "tags": [
+            "Clinical trials",
+            "Neurology",
+            "Oncology"
+          ],
+          "takeaway": "A busy week for data. Several big companies reported positive trials, and two smaller stories show how drugs reach patients after approval.",
+          "whatHappened": [
+            "- **Data roundup:** The Pharma Letter's weekly review said Johnson & Johnson reported positive phase IIb data for its bispecific antibody JNJ-7528 in atopic dermatitis, Lundbeck reported positive phase III results for bexicaserin in severe seizures in children, and argenx and J&J each reported positive phase III results (argenx for empasiprubart in multifocal motor neuropathy; J&J for erdafitinib in bladder cancer). We only have the review's summary, so we cannot give effect sizes.\n- **Epilepsy:** Stoke Therapeutics and Biogen presented long-term clinical data they say support the disease-modifying potential of zorevunersen in Dravet syndrome at the American Epilepsy Society meeting. 'Disease-modifying' is the company's wording; it means the drug may change the course of the disease, not just treat symptoms.\n- **Launch:** Revolution Medicines said its RAS-targeted drug Rasonque (daraxonrasib) is now available in Germany and Austria, which it describes as the first EU countries to commercialize it for metastatic pancreatic cancer.\n- **Meetings:** SABCS (breast cancer, San Antonio) is this week according to one newsletter, and ASH, the American Society of Hematology meeting in New Orleans, runs Dec. 12-15."
+          ],
+          "whyItMatters": [
+            "Late-stage data on this scale rarely move the whole sector, but they set the stage for filings in 2027. Launches in specific countries show how companies stage rollouts: Germany often goes early because its system lets companies sell at a price right after approval, while price negotiations follow later."
+          ],
+          "whatToWatch": [
+            "- **ASH abstracts** and company presentations beginning this weekend.\n- **Filing announcements** from J&J, argenx and Lundbeck.\n- **Further European launches** for Rasonque."
+          ],
+          "sources": [
+            {
+              "name": "The Pharma Letter: The week in pharma, week to Dec. 4",
+              "url": "https://www.thepharmaletter.com/biotech-news/the-week-in-pharma-action-reaction-and-insight-week-to-december-4-2026"
+            },
+            {
+              "name": "Stoke and Biogen via BioSpace: zorevunersen long-term data",
+              "url": "https://www.biospace.com/press-releases/stoke-therapeutics-and-biogen-present-long-term-clinical-data-that-support-the-disease-modifying-potential-of-zorevunersen-an-investigational-medicine-for-the-treatment-of-dravet-syndrome-at-the-2026-american-epilepsy-society-annual-meeting"
+            },
+            {
+              "name": "Revolution Medicines via BioSpace: Rasonque availability in Germany and Austria",
+              "url": "https://www.biospace.com/press-releases/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-metastatic-pancreatic-cancer"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Oversold readings and relief rallies: what the relative strength index really measures",
+      "body": [
+        "When strategists said bitcoin was 'the most oversold on record,' they were using the **relative strength index (RSI)**, a number between 0 and 100 that compares how much an asset has risen on its up days with how much it has fallen on its down days over a recent window, usually 14 days. The formula first computes a ratio, **RS = average gain divided by average loss**, then converts it: **RSI = 100 - 100 / (1 + RS)**.",
+        "By convention, an RSI above 70 is called 'overbought' and below 30 'oversold.' Bitcoin's reading below 14 was far beneath the usual threshold. Another measure cited was trading 'three standard deviations' below the 20-week moving average. A **moving average** is the average price over a set period, and a **standard deviation** measures how spread out prices usually are, so being three of them below the average means the price was extremely far from its recent norm.",
+        "What these tools do and do not tell you matters. They describe how stretched a move was. They do not prove a bounce will happen, and they say nothing about why prices fell. In a market where the cause is a lasting change, such as a real technical threat or a policy shift, oversold can stay oversold for a long time. Relief rallies, the sharp but often temporary bounces after panic selling, happen partly because leveraged sellers have already been forced out and there are fewer sellers left."
+      ],
+      "example": [
+        "Suppose a stock, over 14 days, averages a gain of 0.5% on its up days and a loss of 4.5% on its down days. Then RS = 0.5 / 4.5 = 0.111. RSI = 100 - 100 / (1 + 0.111) = 100 - 90 = **10**, deeply oversold. Now suppose the following two weeks are calmer, with an average gain of 2.0% and average loss of 1.0%. RS = 2.0 / 1.0 = 2. RSI = 100 - 100 / 3 = **66.7**, which is strong but not yet 'overbought.' The index moved from 10 to about 67 because the ratio of gains to losses changed, not because the price recovered all of its earlier fall. In fact, a drop of 25% to 30% needs a gain of roughly 33% to 43% to get back to even, which is why a '17% bounce' can still leave an asset far below where it started."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Reading survival data: medians, 'alive at five years' and the number of patients you treat for one extra survivor",
+      "body": [
+        "Cancer trials report **overall survival (OS)**, the time from treatment start until death from any cause, because it is the hardest endpoint to argue with. Three numbers usually appear together. The **median OS** is the time at which half of the patients have died. It is not an average and not a prediction for any one patient. The **landmark rate** (for example, 'alive at five years') is the share of patients still alive at a fixed time, estimated with a method called Kaplan-Meier that handles patients who left the study or have not yet reached that point. The **hazard ratio (HR)** compares the instantaneous risk of death between two groups at any given moment; an HR of 0.72 means about 28% lower risk of dying at any point in time, a concept covered in our Nov. 26 edition.",
+        "Each number answers a different question. The median shows the typical timing. The landmark rate shows how many patients get long-term survival, which can matter more for a cancer where some patients live for years. The HR summarizes the whole curve in a single number but does not tell you how many extra months or people that means. Also look at **data maturity**, the share of expected deaths that have occurred. FLAURA2's was 69%, meaning the picture is fairly but not entirely complete, which is why AstraZeneca calls it an exploratory update.",
+        "Finally, always weigh benefit against cost. A drug combination that helps patients live longer but doubles the rate of severe side effects, as with 73% versus 36% grade 3 or higher events, can be the right choice for some patients and the wrong one for others."
+      ],
+      "example": [
+        "Using FLAURA2: median OS was 47.5 months with Tagrisso plus chemotherapy versus 37.6 months with Tagrisso alone, a gap of 47.5 - 37.6 = **9.9 months**. At five years, 41.0% were alive on the combination versus 26.9% on Tagrisso alone, a gap of 41.0 - 26.9 = **14.1 percentage points**, which means roughly 14 more people alive per 100 treated. Dividing 100 by 14.1 gives about **7.1**, so roughly seven patients would need the combination for one additional person to be alive at five years who would not have been otherwise. Compare that with the harm side: severe side effects were 73% versus 36%, an extra 37 patients per 100 with a serious event. That is the trade-off an oncologist and patient have to weigh. These are exploratory results reported by the company, so the exact figures could shift as more data arrive."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Mon, Dec. 7 · after the close",
+      "event": "Toll Brothers earnings; first full day of 23-hour trading",
+      "why": "A homebuilder's report shows how high mortgage rates, with the 10-year near 5%, are hitting housing demand."
+    },
+    {
+      "when": "Tue, Dec. 8",
+      "event": "FOMC meeting begins; 10-year Treasury auction (reported); $119 billion of note and bond sales this week",
+      "why": "Weak demand at an auction can push yields higher, which makes stocks less attractive."
+    },
+    {
+      "when": "Wed, Dec. 9 · 2:00 p.m. ET",
+      "event": "Fed decision, new projections (dot plot) and 2:30 p.m. news conference with Chair Warsh",
+      "why": "A quarter-point hike is expected. The 2027 dots and the tone of the press conference are the real test."
+    },
+    {
+      "when": "By Wed, Dec. 9",
+      "event": "Nvidia's delayed quarterly report (10-Q) due under its SEC extension",
+      "why": "It will show whether the company's accounting problem is contained."
+    },
+    {
+      "when": "Thu, Dec. 10 · 8:30 a.m. ET",
+      "event": "November consumer price index (CPI); 30-year Treasury auction",
+      "why": "Shows how much energy and other prices fed through before the Fed's next move."
+    },
+    {
+      "when": "Thu, Dec. 10",
+      "event": "Nvidia CEO Jensen Huang before the House Intelligence Committee",
+      "why": "Chip export questions and the accounting issue are both in the background."
+    },
+    {
+      "when": "This week (dates unconfirmed)",
+      "event": "Earnings from Broadcom, Adobe, Costco, Lululemon and Campbell's",
+      "why": "Broadcom is a read on AI chip demand; Costco and Lululemon read the health of the consumer."
+    },
+    {
+      "when": "Dec. 12-15",
+      "event": "American Society of Hematology (ASH) annual meeting, New Orleans",
+      "why": "Many blood-cancer trial results are presented here, and small biotech stocks often move on them."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Federal funds rate",
+      "definition": "The overnight rate banks charge each other, set as a target range by the Fed. It is currently 3.75%-4.00%."
+    },
+    {
+      "term": "Dot plot",
+      "definition": "A chart in the Fed's quarterly projections where each official marks where they expect the policy rate to be at the end of each year."
+    },
+    {
+      "term": "Hawkish",
+      "definition": "Favoring higher interest rates to fight inflation. A hawkish surprise means the Fed sounds tougher than expected."
+    },
+    {
+      "term": "CME FedWatch",
+      "definition": "A tool that converts Fed funds futures prices into the market's implied probabilities for rate decisions."
+    },
+    {
+      "term": "Basis point",
+      "definition": "One hundredth of a percentage point. A quarter-point hike is 25 basis points."
+    },
+    {
+      "term": "Leveraged liquidation",
+      "definition": "A forced sale of a trader's position when losses wipe out the borrowed-money margin backing it."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Encryption designed to stay secure even against future quantum computers; NIST has published standards."
+    },
+    {
+      "term": "Relative strength index (RSI)",
+      "definition": "A 0-100 momentum score comparing average gains to average losses over a window, usually 14 days."
+    },
+    {
+      "term": "Relief rally",
+      "definition": "A sharp but often short-lived rise after heavy selling, as forced sellers run out."
+    },
+    {
+      "term": "Brent crude",
+      "definition": "The international oil price benchmark, usually quoted per barrel."
+    },
+    {
+      "term": "23/5 trading",
+      "definition": "Exchange sessions that run 23 hours a day, five days a week."
+    },
+    {
+      "term": "Material weakness",
+      "definition": "An accounting-controls gap serious enough that a significant error might not be caught in time."
+    },
+    {
+      "term": "SLE",
+      "definition": "Systemic lupus erythematosus, the most common form of lupus, an autoimmune disease that can affect many organs."
+    },
+    {
+      "term": "CD20",
+      "definition": "A protein on the surface of B cells that some antibody drugs, such as Gazyva, target."
+    },
+    {
+      "term": "Overall survival (OS)",
+      "definition": "The time from treatment start until death from any cause."
+    },
+    {
+      "term": "Median OS",
+      "definition": "The time at which half of the patients in a group have died. Not an average."
+    },
+    {
+      "term": "Hazard ratio",
+      "definition": "Compares the risk of an event, such as death, at any moment in two groups. 0.72 means about 28% lower risk."
+    },
+    {
+      "term": "Pre-submission meeting",
+      "definition": "A meeting where a company asks the FDA what it expects in an application before filing it."
+    },
+    {
+      "term": "Bispecific antibody",
+      "definition": "An antibody engineered to bind two different targets at once, often a tumor cell and an immune cell."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Fed decision",
+      "question": "The Fed is widely expected to raise rates by a quarter point on Wednesday. Why can the market still move sharply?",
+      "choices": [
+        "Because a hike is always unexpected",
+        "Because the reaction depends on the gap between expectations and what the dot plot and press conference say",
+        "Because the Fed only speaks on rate decisions",
+        "Because stock prices ignore interest rates"
+      ],
+      "answer": 1,
+      "explanation": "When a move is already priced in, markets react to surprises in the projections (the dots), the statement language and the news conference, not to the hike itself."
+    },
+    {
+      "topic": "Fed rate level",
+      "question": "If the Fed raises rates by 0.25 percentage points on Wednesday, what will the federal funds target range be?",
+      "choices": [
+        "3.50%-3.75%",
+        "3.75%-4.00%",
+        "4.00%-4.25%",
+        "4.25%-4.50%"
+      ],
+      "answer": 2,
+      "explanation": "The current range is 3.75%-4.00%. Adding 0.25 points to both ends gives 4.00%-4.25%."
+    },
+    {
+      "topic": "Bitcoin and encryption",
+      "question": "Why did the OpenAI and Anthropic joint statement help bitcoin recover?",
+      "choices": [
+        "It announced a bitcoin purchase",
+        "It proved bitcoin is immune to every attack",
+        "It banned AI research on cryptography",
+        "It said the weaknesses found are not an immediate threat and do not affect the NIST post-quantum standards"
+      ],
+      "answer": 3,
+      "explanation": "The labs said the findings pose no immediate public threat and do not affect the post-quantum standards. They did not say bitcoin was immune, and the NSA reportedly weighing restrictions is a separate story."
+    },
+    {
+      "topic": "Leverage",
+      "question": "How can a 25% to 30% drop in bitcoin be larger than the news alone justifies?",
+      "choices": [
+        "Leveraged positions get force-sold when prices fall, which pushes prices down further",
+        "Bitcoin has no buyers",
+        "The SEC freezes accounts",
+        "Prices are set once a day"
+      ],
+      "answer": 0,
+      "explanation": "Traders who borrow to buy are liquidated automatically when losses exceed their margin. CNBC reported more than $4.5 billion of liquidations, which amplified the fall."
+    },
+    {
+      "topic": "RSI",
+      "question": "A stock averages 1% gains on up days and 3% losses on down days. What is its approximate RSI?",
+      "choices": [
+        "25",
+        "33",
+        "50",
+        "75"
+      ],
+      "answer": 0,
+      "explanation": "RS = 1 / 3 = 0.333. RSI = 100 - 100 / 1.333 = 100 - 75 = 25, which is in oversold territory."
+    },
+    {
+      "topic": "Oil and inflation",
+      "question": "Why does the Strait of Hormuz matter to the Fed's rate decision?",
+      "choices": [
+        "The Fed sets oil prices",
+        "Higher oil prices feed into inflation, which the Fed is trying to fight",
+        "It controls U.S. interest payments",
+        "It sets the VIX"
+      ],
+      "answer": 1,
+      "explanation": "A large share of the world's oil ships through the strait. Higher energy prices raise headline inflation and can spread into core prices through transport and production costs."
+    },
+    {
+      "topic": "Extended trading",
+      "question": "What is a key drawback of overnight trading compared with the regular session?",
+      "choices": [
+        "It is illegal for individuals",
+        "Prices are fixed at the prior close",
+        "It has fewer buyers and sellers, so prices can swing on smaller orders",
+        "Only bonds trade"
+      ],
+      "answer": 2,
+      "explanation": "Thinner trading means less liquidity. That is why Nvidia looked down 1.4% at one hour and about 3% at another."
+    },
+    {
+      "topic": "Lupus approval",
+      "question": "In the ALLEGORY trial, what share of Gazyva patients reached the SRI-4 response at week 52, versus placebo?",
+      "choices": [
+        "76.7% versus 53.5%",
+        "53.5% versus 76.7%",
+        "41% versus 27%",
+        "80.0% versus 54.1%"
+      ],
+      "answer": 0,
+      "explanation": "76.7% of Gazyva patients reached the SRI-4 response versus 53.5% on placebo. The 80.0% versus 54.1% figure is the share who cut steroids to 7.5 mg per day or less."
+    },
+    {
+      "topic": "Survival data",
+      "question": "In FLAURA2, the combination had median overall survival of 47.5 months versus 37.6 months. What does the median mean?",
+      "choices": [
+        "Every patient lived 47.5 months",
+        "The average age at diagnosis",
+        "The time to first side effect",
+        "Half of patients had died by about that time"
+      ],
+      "answer": 3,
+      "explanation": "The median is the time by which half of the patients have died. It is not an average or a promise for any one patient."
+    },
+    {
+      "topic": "Reading trial results",
+      "question": "Why should you be cautious about the claim that 41% of patients were alive at five years on Tagrisso plus chemotherapy?",
+      "choices": [
+        "It was exploratory, company-reported, and the combination also caused more severe side effects",
+        "The trial was in mice",
+        "The number was lower than the control",
+        "It only tested healthy people"
+      ],
+      "answer": 0,
+      "explanation": "AstraZeneca calls the update exploratory, the numbers come from the company, data maturity was 69%, and grade 3 or higher adverse events were 73% versus 36%."
+    }
+  ],
+  "footer": "The Daily Compound is an educational brief, not investment advice. Figures are as of the dates shown, and early-morning readings (Monday's futures, yields, bitcoin and oil) will have changed by the time you read this. Anthropic, the maker of Claude, appears in one story; see the disclosure there."
+}
