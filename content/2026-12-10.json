@@ -1,0 +1,752 @@
+{
+  "date": "2026-12-10",
+  "title": "The Fed hikes and points higher, inflation holds at 3.7%, and stocks slide the day after",
+  "dek": "The Fed raised rates to 4.00%-4.25% and penciled in at least two more hikes for 2027; November prices fell at the pump but core inflation stayed sticky; Nvidia finally filed its quarterly report; and in biotech, Lilly's next obesity drug beat its current one while the FDA put conditions on a Cogent approval.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Our last edition was Monday morning, so today covers two busy days. On Wednesday the Federal Reserve did what everyone expected: it raised its benchmark rate by a quarter point, to a range of 4.00% to 4.25%, in a unanimous 12-0 vote. What markets did not fully expect was how far officials think they still have to go. The new projections show the typical official wanting two more increases in 2027, and eight of the 18 officials penciling in three. Stocks dropped about 1.4% within minutes, then clawed all of it back, and the S&P 500 finished up less than one point at 7,258.07.",
+    "Thursday morning delivered the November consumer price index (CPI). Prices fell 0.1% for the month, the first monthly drop since June, almost entirely because gasoline fell 8.6%. But over 12 months prices are still up 3.7%, and core inflation, which strips out food and energy, rose 0.2% for the month and 2.9% for the year. That mix gave the Fed no reason to back off. By midday Thursday the S&P 500 was down roughly 1.8% to 2%, the Dow more than 2%, the dollar was at its highest level in about 21 months and bitcoin had slipped back below $48,000. Nvidia, which filed its delayed quarterly report Wednesday night, was down about 4%.",
+    "The thread that ties this together is the price of money. A central bank that keeps raising rates makes every future dollar of profit worth less today, makes borrowing for big projects (like AI data centers) more expensive, and pulls money toward the dollar. That is why the strongest company results of the week, Broadcom's 97% revenue growth, could not lift the whole market. In biotech the same pressure shows up as discipline: Sanofi is shrinking its pipeline, big drugmakers are buying small, focused companies, and the FDA's conditions on a Cogent drug show how a safety requirement can erase a third of a stock's value in a morning.",
+    "Our two concepts today are built directly from the news: how to read the Fed's dot plot (and why a median of 18 opinions can jump with one vote), and what a REMS is, the FDA tool behind Cogent's bad Tuesday."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Wednesday, Dec. 9, with changes versus Tuesday, Dec. 8, except where noted. Thursday's markets were open while this edition was written, so the first tile and several notes show midday Thursday readings (about noon ET), which will have changed by the time you read this. Stock index closes match in AP and The Closing Print. The 10-year yield, oil and gold come from sources that differ slightly, and we show ranges where they do.",
+    "items": [
+      {
+        "name": "S&P 500 (Thu. midday)",
+        "value": "~7,125",
+        "change": "~-1.8%",
+        "direction": "down",
+        "note": "Yahoo Finance quotes around noon ET Thursday. The Dow was down about 2.1% (near 49,660) and the Nasdaq about 1.8% (near 23,640)."
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,258.07",
+        "change": "+0.01%",
+        "direction": "flat",
+        "note": "Wednesday close, up 0.99 points (AP). It was down about 1.4% at its low after the Fed. Up about 6% for the year."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,063.38",
+        "change": "+0.16%",
+        "direction": "up",
+        "note": "Wednesday close, up 37.28 points (AP). Chip stocks rose while software fell."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,735.17",
+        "change": "-0.01%",
+        "direction": "flat",
+        "note": "Down 3.63 points on Wednesday (AP). Fell more than 1,000 points by midday Thursday."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "20.73",
+        "change": "-5.0%",
+        "direction": "flat",
+        "note": "Wednesday close per The Closing Print; we could not confirm it with a second source. It was about 23.6 midday Thursday. Flat tile because higher is bad news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "~4.93%",
+        "change": "~-7 to -9 bp",
+        "direction": "flat",
+        "note": "Wednesday closes reported between 4.92% and 4.94% by different sources. It briefly touched about 5% after the decision. The 2-year was about 4.78%."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "+0.25 pt",
+        "direction": "flat",
+        "note": "Raised Wednesday by a 12-0 vote. Median projection for end-2027: 4.6% (about two more hikes)."
+      },
+      {
+        "name": "WTI crude",
+        "value": "~$82.0-$82.4/bbl",
+        "change": "~flat",
+        "direction": "flat",
+        "note": "Wednesday settlement; sources differ ($82.01 vs. $82.35). Brent settled around $89.70-$90.10, its lowest close in about two weeks by one account."
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,859/oz",
+        "change": "~+1.6%",
+        "direction": "up",
+        "note": "Wednesday futures close per The Closing Print (one source). The WSJ reported gold falling Thursday after the CPI report."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$47,700",
+        "change": "~-6% from Wed.",
+        "direction": "down",
+        "note": "Midday Thursday (Yahoo Finance). It had climbed back above $50,000 Wednesday for the first time since last week's crash, near $50,080 Wednesday evening."
+      }
+    ],
+    "summary": [
+      "Read the board in two layers. Wednesday's closes say the market absorbed the Fed: indexes ended flat, volatility eased and the 10-year yield fell, because the hike itself was fully expected and the bounce from the lows suggests investors had already prepared for a tough message. Thursday's midday readings say the second test, inflation, went worse for markets even though the CPI matched forecasts. A report that removes doubt about further hikes can hurt more than one that surprises, because it closes off the hope that the Fed might pause.",
+      "Watch the cross-asset pattern on Thursday: stocks down, bitcoin down, gold down and the dollar up. When everything priced in dollars falls at once while the dollar rises, the common factor is usually higher expected interest rates in the U.S., not something specific to any one asset."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A rate hike, a sticky inflation report and a late filing",
+      "stories": [
+        {
+          "headline": "The Fed raises rates to 4.00%-4.25% and signals at least two more hikes in 2027",
+          "tags": [
+            "Fed",
+            "Rates",
+            "Inflation"
+          ],
+          "takeaway": "The hike was certain; the projections were the news. Officials now expect to keep tightening next year, and almost half of them see three more increases, not two.",
+          "whatHappened": [
+            "On Wednesday, Dec. 9, the Federal Open Market Committee (FOMC), the Fed group that sets short-term interest rates, raised the target range for the federal funds rate by a quarter percentage point to **4.00% to 4.25%**. The vote was 12-0. The federal funds rate is what banks charge each other for overnight loans, and it ripples out into mortgage rates, car loans and corporate borrowing. This is the second hike of 2026, after one in September, and it returns the range to a level last seen in the fall of 2025.",
+            "The [official statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) was short. It described the economy as 'expanding at a strong pace,' said productivity growth is strong, and stated plainly that inflation 'remains elevated.' It ended with a line Chair Kevin Warsh repeated at his news conference: the committee 'will deliver price stability.'",
+            "The bigger news came in the [Summary of Economic Projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm), the quarterly forecasts every official submits. The median projection for the federal funds rate at the end of 2027 rose to **4.6%**, from 4.1% in September. Since today's midpoint is 4.125%, that implies two more quarter-point hikes. Looking at the individual 'dots': 8 officials put 2027 at 4.875% (three hikes), 9 at 4.625% (two hikes) and 1 at 3.625% (two cuts). Officials also raised their 2026 growth estimate to 2.9% from 2.3%, raised their 2027 core PCE inflation forecast to 2.7% from 2.5%, and see unemployment at about 4.2%.",
+            "Markets swung hard. The S&P 500 and Nasdaq were down roughly 1.4% and 1.5% at their lows after 2:00 p.m. ET, and the Dow fell close to 600 points, before all three recovered to finish nearly unchanged (The Closing Print, AP). The 10-year Treasury yield briefly touched about 5% and then settled near 4.93%.",
+            "The meeting also came with political pressure. The New York Times reported, and Yahoo Finance relayed, that President Trump had an aide email Fed officials on Tuesday arguing for lower rates."
+          ],
+          "whyItMatters": [
+            "Markets do not react to a decision they already priced in; they react to the gap between what they assumed and what they got. Going into the meeting, CME FedWatch put the odds of a hike near 96%, so the hike itself moved nothing. The projections were the surprise. In September, a majority of officials had rates ending 2027 at or below today's level, according to The Closing Print. Now nearly every official sees them higher. When the expected path of short-term rates rises, the value of distant cash flows falls, which is why growth stocks and long bonds are sensitive to the dots.",
+            "The Fed's reasoning is visible in its own numbers. It sees the economy growing at almost 3% this year with unemployment barely moving, while core PCE inflation (the Fed's preferred measure, which excludes food and energy) is still projected at 3.3% for 2026, far above the 2% goal. A central bank raises rates when it thinks demand is running hotter than the economy can supply without pushing prices up. The statement's line about strong capital investment is a quiet nod to the AI data-center boom, which is part of what keeps demand strong.",
+            "The quick recovery on Wednesday afternoon also matters. It suggests many investors had already positioned for a tough message, so there were fewer sellers left once the news hit. That is different from saying the market liked it: Thursday's slide after the inflation report shows the worry did not go away."
+          ],
+          "bigPicture": [
+            "Raising rates while hiring is weakening is unusual. As our Dec. 4 edition covered, the U.S. lost jobs in November. The Fed is betting that inflation, not unemployment, is the bigger risk, and its projections show unemployment staying near 4.1% to 4.2%. If hiring weakens faster than they expect, officials would have to choose between their two mandates: stable prices and maximum employment. For background on how the Fed actually moves rates, see our Nov. 29 concept on the target range and the tools that enforce it."
+          ],
+          "whatToWatch": [
+            "- Whether traders price a hike at the next meeting in late January; Goldman Sachs warned the next hike could come sooner than expected (Yahoo Finance)\n- The 10-year yield near 5%, a level it keeps testing\n- More White House pressure on the Fed and how officials respond\n- The minutes of this meeting, released about three weeks later, for detail on how officials argued"
+          ],
+          "sources": [
+            {
+              "name": "Federal Reserve: FOMC statement, Dec. 9",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "name": "Federal Reserve: Summary of Economic Projections, Dec. 9",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+            },
+            {
+              "name": "Yahoo Finance: Wednesday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+            },
+            {
+              "name": "AP (via Yahoo Finance): How major US stock indexes fared Wednesday",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+            },
+            {
+              "name": "The Closing Print: Post-market summary, Dec. 9",
+              "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
+            },
+            {
+              "name": "WSJ: Fed's Hawkish Message Sends Stocks on Roller-Coaster Ride",
+              "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+            }
+          ]
+        },
+        {
+          "headline": "November CPI: prices fall 0.1% on cheaper gasoline, but the 3.7% annual rate and sticky core keep the pressure on",
+          "tags": [
+            "Inflation",
+            "Economy",
+            "Dollar"
+          ],
+          "takeaway": "Headline prices dropped for the first time since June because gasoline plunged, but the parts of inflation the Fed watches most closely barely cooled, and markets fell as the report confirmed the case for more hikes.",
+          "whatHappened": [
+            "The Bureau of Labor Statistics said Thursday that the consumer price index (CPI), which tracks what households pay for a basket of goods and services, **fell 0.1%** in November on a seasonally adjusted basis, after rising 0.4% in October and 0.6% in September. Over the past 12 months, prices rose **3.7%**. Morningstar reported that economists surveyed by FactSet expected exactly that: a 0.1% decline and a 3.7% annual rate.",
+            "Energy explained the drop. The energy index fell 4.6% in the month and gasoline fell 8.6%, the largest contributor to the decline. But energy is still up 13.9% from a year earlier, and gasoline is up 22.2%. Food rose 0.5% in the month, with groceries up 0.6%.",
+            "**Core CPI**, which excludes food and energy because they swing so much, rose 0.2% for the month (after three straight months of 0.3%) and **2.9%** over 12 months. Shelter, the biggest piece of core, rose 0.4%. Used cars fell 1.6% and apparel slipped. Some coverage, including Morningstar's, noted that part of the rise in the annual core rate reflects an unusually low starting point in November 2025, when the federal government shutdown disrupted data collection.",
+            "Markets moved against risk after the release. By about noon ET the Dow was down more than 2%, the S&P 500 about 1.8% and the Nasdaq about 1.8%, according to Yahoo Finance quotes. The WSJ reported that the ICE dollar index hit a 21-month high, gold fell and the Treasury yield curve flattened: yields fell, but the 2-year fell more slowly than the 10-year."
+          ],
+          "whyItMatters": [
+            "A monthly decline sounds like good news, but the Fed cares about where inflation is heading once temporary swings wash out. Gasoline is a classic temporary swing: a large drop one month can reverse the next, especially with tensions around the Strait of Hormuz still in the background. Core inflation is a better guide to the trend, and at 0.2% a month it is running at roughly a 2.4% annual pace on its own, but 0.3% readings in the three months before that work out to roughly 3.6%. That mixed picture is not enough to make the Fed stop.",
+            "Why did stocks fall on a report that matched forecasts? Because the main uncertainty for investors was whether the Fed's new projections were too aggressive. A soft core reading could have argued that they were. An in-line reading took that hope away. The WSJ also tied the selloff to a growing worry that higher rates make it harder to finance the AI buildout, which relies heavily on borrowed money.",
+            "The flattening yield curve is worth understanding. Short-term yields mostly follow expected Fed policy, while long-term yields also reflect long-run growth and inflation. When the 2-year holds up while the 10-year falls, investors are saying: rates will be high in the near term, and that tightness may slow the economy later. A flatter curve is often read as a growth warning."
+          ],
+          "bigPicture": [
+            "Headline inflation has been whipsawed by oil all year: the monthly CPI swung from +0.5% in May to -0.4% in June and back to +0.6% in September, according to the BLS table. Core has been far steadier, in a narrow band of 0.0% to 0.3% a month. That steadiness is why the Fed leans on core, and why a single month of falling gasoline prices rarely changes policy. Our Nov. 25 concept covers headline versus core and month-over-month versus year-over-year in more detail."
+          ],
+          "whatToWatch": [
+            "- December CPI in mid-January, the last inflation reading before the Fed's next meeting\n- The Fed's preferred measure, the PCE price index, due later this month\n- Whether the dollar's rally continues; a stronger dollar lowers the overseas earnings of U.S. multinationals when they are converted back to dollars\n- Gasoline prices, which could quickly reverse November's drop"
+          ],
+          "sources": [
+            {
+              "name": "BLS: Consumer Price Index, November 2026",
+              "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+            },
+            {
+              "name": "Morningstar: November CPI report",
+              "url": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate"
+            },
+            {
+              "name": "Yahoo Finance: Thursday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+            },
+            {
+              "name": "WSJ: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
+              "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026"
+            },
+            {
+              "name": "WSJ: Dollar Rises to 21-Month High on Rate-Rise Prospects",
+              "url": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677"
+            },
+            {
+              "name": "WSJ: Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+              "url": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa"
+            },
+            {
+              "name": "WSJ: Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f"
+            }
+          ]
+        },
+        {
+          "headline": "Nvidia files its delayed quarterly report, cuts Jensen Huang's pay to $1 and lists his departure as a risk",
+          "tags": [
+            "Stocks",
+            "Nvidia",
+            "Governance"
+          ],
+          "takeaway": "The filing beat its extended deadline, but it confirmed lawsuits, government investigations and weak internal controls, and the stock fell about 4% on Thursday.",
+          "whatHappened": [
+            "Nvidia filed its third-quarter 10-Q, the detailed quarterly report every U.S. public company must file with the Securities and Exchange Commission, on Wednesday night. That was within the five-day extension it took after missing last Friday's deadline, which our Dec. 5 and Dec. 6 editions covered. A WSJ headline called it a 'buzzer beater.'",
+            "According to Yahoo Finance, the filing says Nvidia faces 'multiple securities class action and shareholder derivative lawsuits' tied to CEO Jensen Huang and his relationship with a former executive of Megaspeed, a company at the center of chip-smuggling allegations. It added new risk factors, including the possible loss of Huang as CEO and ongoing government investigations. A **risk factor** is a disclosure in which a company lists the things that could seriously hurt its business; new ones signal what management and its lawyers now think investors need to know.",
+            "In a separate filing, Nvidia said Huang gave up all of his unvested stock awards, worth about $189 million, when he resigned in November, and now earns a base salary of $1. He will not get cash bonuses or new equity awards in fiscal 2028. Huang was reinstated as CEO on Nov. 23. The company also repeated its finding of a **material weakness** in internal control over financial reporting, saying senior management did not set an appropriate 'tone at the top' or report personal relationships as its code of conduct requires.",
+            "On Tuesday, the Justice Department unsealed an indictment accusing a Chinese electronics executive and two people formerly connected to Super Micro of conspiring to smuggle Nvidia processors to China, Yahoo Finance reported. Those are allegations, not findings. Huang was due to testify behind closed doors before the House Intelligence Committee at 2 p.m. ET Thursday. Nvidia stock rose about 2.3% Wednesday and was down about 4.3% near $127 at midday Thursday."
+          ],
+          "whyItMatters": [
+            "Filing on time removes the most immediate threat: companies that stay delinquent can face exchange listing problems and lose access to quick ways of raising money. But the filing replaces one uncertainty with several. Securities class actions are lawsuits by shareholders claiming they were misled; derivative suits are brought on the company's behalf against its own leaders. Neither is resolved quickly.",
+            "The most important reader of the filing is Nvidia's auditor. As the WSJ framed it this week, PwC now holds unusual power, because an auditor has to decide whether it can rely on what management tells it. Our Dec. 6 concept explained material weaknesses: they do not mean the numbers are wrong, but they mean the systems that make the numbers trustworthy failed somewhere. If the auditor cannot get comfortable with management's word, it can affect the annual audit, which is the document lenders, index providers and big funds lean on.",
+            "Nvidia is also the largest weight in the major U.S. indexes, so its troubles move retirement accounts whether or not anyone owns it directly. Thursday's 4% decline came on a day when the whole market fell, but it underperformed even so."
+          ],
+          "whatToWatch": [
+            "- Any statement after Thursday's closed-door hearing\n- Whether PwC signals any change to its audit relationship\n- Updates from the board's investigation, which began Nov. 8\n- Progress in the smuggling case unsealed Tuesday"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance: Nvidia files delayed 10-Q",
+              "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+            },
+            {
+              "name": "Yahoo Finance: Nvidia lists losing Jensen Huang as a risk factor",
+              "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html"
+            },
+            {
+              "name": "WSJ: Nvidia's Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+              "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6"
+            },
+            {
+              "name": "Yahoo Finance: Thursday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+            },
+            {
+              "name": "The Closing Print: Post-market summary, Dec. 9",
+              "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
+            }
+          ]
+        },
+        {
+          "headline": "Broadcom grows 97% and chips rally, but software and borrowers take the hit",
+          "tags": [
+            "Stocks",
+            "AI",
+            "Earnings"
+          ],
+          "takeaway": "The AI trade is splitting: companies selling chips into the buildout are still posting huge numbers, while software companies and heavy borrowers are being marked down as rates rise.",
+          "whatHappened": [
+            "Broadcom reported fiscal fourth-quarter results after the bell Wednesday. In its [SEC filing](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm), revenue rose 97% from a year earlier to **$35.4 billion**, AI semiconductor revenue rose 245% to **$22.3 billion**, and adjusted earnings were $3.91 a share. It guided next quarter's revenue to about **$38.7 billion**. The Closing Print reported that analysts had expected $34.88 billion in revenue and $3.81 in adjusted earnings for the quarter and $37.2 billion for next quarter's guide, and that Broadcom announced a buyback of up to $20 billion. The stock was up about 3% at midday Thursday while the broader market fell.",
+            "Chip stocks surged on Wednesday too. The Philadelphia Semiconductor Index gained 3.3% and Micron jumped about 11% after a two-year restriction on buybacks, a condition of its CHIPS Act funding, expired.",
+            "Software went the other way. Microsoft fell about 4%, its worst day in months, and Salesforce, CrowdStrike and Okta also dropped, according to The Closing Print. Adobe beat estimates after the close but guided fiscal 2027 revenue to $27.9 billion-$28.1 billion against about $29 billion expected, and fell more than 6% after hours.",
+            "Debt markets added a warning. Yahoo Finance, citing Bloomberg data and FT Alphaville, reported that insuring Oracle's debt against default now costs more than the extra yield the average junk bond pays, even though Oracle is still rated investment grade. The WSJ ran an analysis this week noting that many of the hottest AI-related stocks have lost nearly half their value within months."
+          ],
+          "whyItMatters": [
+            "Broadcom shows that the money is still flowing into AI hardware. Its customers, the big cloud and AI companies, keep spending on custom chips and networking. That spending is revenue to Broadcom today. The market's doubt is about the other side of the trade: whether the companies doing the spending will earn enough to justify it, and whether they can keep borrowing to pay for it as rates rise.",
+            "Software is being hit for a different reason. Investors worry that AI tools could compress how much companies can charge per user, the pricing model most software firms depend on. Adobe's guidance cut fed that fear. When a company with steady revenue guides below expectations, investors often assume the slowdown will last, which is why the drop can be larger than the miss.",
+            "Oracle's debt pricing matters to ordinary investors because of a rule many bond funds follow: they may hold only investment-grade debt. If a big issuer is downgraded to junk, a 'fallen angel,' those funds have to sell at once, which can push prices down further. Yahoo Finance noted Oracle would be about 6% of the U.S. junk-bond market if that happened."
+          ],
+          "whatToWatch": [
+            "- Oracle earnings on Monday, Dec. 14, and anything it says about funding its data centers\n- Micron's results on Thursday, Dec. 17\n- Whether chip stocks keep outperforming software if yields stay near 5%"
+          ],
+          "sources": [
+            {
+              "name": "Broadcom fiscal Q4 2026 results (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+            },
+            {
+              "name": "The Closing Print: Post-market summary, Dec. 9",
+              "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
+            },
+            {
+              "name": "Yahoo Finance: Wednesday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+            },
+            {
+              "name": "Yahoo Finance: Thursday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+            },
+            {
+              "name": "WSJ: The AI Drag on the Stock Market Is Even Worse Than It Looks",
+              "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": [
+            "Quick hits"
+          ],
+          "disclosure": "One item below concerns Anthropic. The Daily Compound is written by Claude, an AI model made by Anthropic. We report the facts as published by others and include skeptical views.",
+          "takeaway": "Home sales hit a 15-year low, bitcoin round-trips, an IPO lockup looms and the Fed loosens bank capital rules.",
+          "whatHappened": [
+            "- **Home sales slump:** Existing-home sales fell 14.7% from a year earlier in November to a seasonally adjusted annual rate of 3.49 million, the lowest since July 2010, the National Association of Realtors said Wednesday. The 30-year mortgage rate averaged about 7.2% in November per Freddie Mac (Yahoo Finance).\n- **Bitcoin round trip:** Bitcoin rose back above $50,000 on Wednesday for the first time since last week's crash, then fell to about $47,700 by midday Thursday after the Fed and CPI (Yahoo Finance).\n- **Anthropic lockup:** About 303 million Anthropic shares held by early investors and insiders become eligible for sale on Dec. 15, about a month after its IPO, which 22V Research estimates would raise the public float by about 21% (Yahoo Finance). A lockup is an agreement that stops insiders from selling for a set period after an IPO. When it ends, more shares can hit the market, and analysts warn that can weigh on the price.\n- **Bank capital:** The Fed is set to finalize rules letting large banks hold billions of dollars less capital against downturns, over objections from three Democratic-appointed governors, the WSJ reported.\n- **JPMorgan spending:** JPMorgan expects 2027 expenses of $116 billion to $117 billion, above the $114 billion analysts projected in October, its CFO said Wednesday.\n- **Retail earnings:** Chewy jumped about 28% Wednesday on sales growth; Lululemon fell about 6% after hours Tuesday after sales fell 9% and it said it would exit footwear; Birkenstock fell about 22% at midday Thursday after reporting results (The Closing Print, Yahoo Finance)."
+          ],
+          "whyItMatters": [
+            "Most of these items point back to rates. Mortgage rates near 7% freeze the housing market because owners with cheaper old loans don't want to move. Bitcoin, which pays no interest, loses appeal when cash and bonds pay more. And when the Fed lets banks hold less capital, banks can lend more, which supports growth but leaves a thinner cushion if loans go bad."
+          ],
+          "whatToWatch": [
+            "- Anthropic's share price around Dec. 15\n- Costco's results after the bell Thursday"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance: Wednesday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+            },
+            {
+              "name": "Yahoo Finance: Thursday live coverage",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+            },
+            {
+              "name": "WSJ: The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
+              "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108"
+            },
+            {
+              "name": "The Closing Print: Post-market summary, Dec. 9",
+              "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-09/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A new obesity leader, an FDA condition and a company that is shrinking on purpose",
+      "stories": [
+        {
+          "headline": "Lilly's 'triple-G' retatrutide beats its own Zepbound in a head-to-head trial: 26% weight loss versus 20%",
+          "tags": [
+            "Obesity",
+            "Clinical trials",
+            "Eli Lilly"
+          ],
+          "takeaway": "Lilly showed its next obesity drug works better than its current best-seller, which could let it extend its lead before rivals catch up, at the cost of more side effects.",
+          "whatHappened": [
+            "On Monday, Dec. 7, Eli Lilly reported results from **TRIUMPH-5**, a trial that compared its experimental drug **retatrutide** directly against **Zepbound** (tirzepatide), its own approved obesity medicine. The trial enrolled 863 people with obesity, some of whom also had type 2 diabetes, and gave each person the highest dose of either drug they could tolerate for 80 weeks, BioPharma Dive reported.",
+            "Among people who took the drug as planned for the full period, retatrutide produced **26%** average weight loss versus **20%** for Zepbound. In people without diabetes the figures were 29% versus 24%; with diabetes, 23% versus 17%. Retatrutide caused more gastrointestinal side effects such as nausea and vomiting, and 8% of retatrutide patients stopped treatment versus 4% on Zepbound.",
+            "Lilly plans to file for U.S. approval by the end of March 2027. Leerink Partners analyst David Risinger predicted annual retatrutide sales could reach $15 billion by 2032. Zepbound, sold as Mounjaro for diabetes, already brings in more than $5 billion a quarter."
+          ],
+          "whyItMatters": [
+            "The drugs differ by how many gut hormones they mimic. Wegovy acts on one, GLP-1. Zepbound acts on two, GLP-1 and GIP. Retatrutide adds a third, glucagon, which may increase how much energy the body burns. Each added target has so far meant more weight loss, but also more side effects to manage.",
+            "Head-to-head trials are rare and risky for companies, because losing one can define a drug. Most trials compare a drug with a placebo, which tells you it works but not whether it is better than what doctors already use. Insurers and pharmacy benefit managers increasingly want proof of superiority before they pay more. A clear win over a strong active comparator, as here, is the kind of evidence that can justify a higher price or a preferred spot on a formulary.",
+            "A wrinkle: the 26% figure counts people who stayed on treatment. Because twice as many people stopped retatrutide, results that also count everyone who was randomized (an 'intention-to-treat' analysis) may show a smaller gap. Investors will want those numbers in the full publication.",
+            "Strategically, Lilly is competing against itself on purpose. Replacing Zepbound with a better Lilly drug before a rival does protects the franchise, even if it shifts some sales from one Lilly product to another."
+          ],
+          "whatToWatch": [
+            "- The full TRIUMPH-5 data, including intention-to-treat results\n- Lilly's U.S. filing by the end of March 2027\n- Novo Nordisk's triple-acting candidates, which are still in Phase 2\n- Pricing and insurance coverage decisions for a third-generation obesity drug"
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Lilly retatrutide beats Zepbound",
+              "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+            }
+          ]
+        },
+        {
+          "headline": "The FDA demands a liver-safety program before approving Cogent's bezuclastinib for a rare disease, and the stock falls about 30%",
+          "tags": [
+            "FDA",
+            "Safety",
+            "Rare disease"
+          ],
+          "takeaway": "A late-stage FDA request for a risk management plan likely delays the approval and makes the drug harder to prescribe than investors assumed.",
+          "whatHappened": [
+            "Cogent Biosciences said Monday, Dec. 7, that the FDA asked 'late in the review cycle' for a risk management plan before it can approve **bezuclastinib** for **non-advanced systemic mastocytosis**, a rare immune disorder in which mast cells (immune cells that release histamine and other chemicals) build up in organs. The FDA is concerned about possible severe liver injury in patients who otherwise have a near-normal life expectancy, BioPharma Dive reported. No such cases were seen in clinical trials, but the agency thinks they could appear in a larger population.",
+            "The FDA also flagged 'safe use gaps,' such as patients missing liver enzyme tests after starting treatment. Cogent now expects the FDA to extend its review beyond the current Dec. 30 decision date. Its shares fell nearly 30% early Tuesday, erasing the gains that followed the drug's recent approval, under the name Ekitna, for a type of stomach cancer called gastrointestinal stromal tumor. That cancer approval is not affected.",
+            "Stifel analyst Laura Prendergrast called the selloff 'warranted,' arguing revenue forecasts have to be cut for a 'less competitive' product. The main rival is Ayvakit, originally developed by Blueprint Medicines, which Sanofi now owns."
+          ],
+          "whyItMatters": [
+            "The request is for what the FDA calls a **REMS**, a Risk Evaluation and Mitigation Strategy, explained in today's biotech concept. A REMS can be as light as a patient leaflet or as heavy as requiring certified prescribers and regular lab tests before each refill. The heavier the requirements, the fewer doctors bother to prescribe and the more patients drop off, which is why investors cut sales estimates immediately.",
+            "The context makes it sharper. Non-advanced systemic mastocytosis is a chronic condition people live with for decades, so the FDA weighs even a small risk of serious harm heavily. For a deadly cancer, regulators accept more risk because the alternative is worse. Same drug, different disease, different risk tolerance.",
+            "Competitive position matters as much as safety. If bezuclastinib requires routine liver monitoring and Ayvakit does not, doctors choosing between two similar pills will tend to pick the easier one, even if efficacy is comparable."
+          ],
+          "whatToWatch": [
+            "- A formal FDA notice extending the review past Dec. 30\n- Details of the REMS Cogent proposes, especially how often liver tests are required\n- Whether the FDA adds similar requirements for other KIT-targeting drugs"
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: FDA demands safeguards before approving Cogent drug",
+              "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/"
+            }
+          ]
+        },
+        {
+          "headline": "Sanofi's 'R&D reset': fewer projects, no new bets in cancer or common brain diseases, more deals from China",
+          "tags": [
+            "Pharma",
+            "Strategy",
+            "Sanofi"
+          ],
+          "takeaway": "Facing a giant patent cliff, Sanofi is narrowing to immunology, rare diseases and vaccines and plans to get half its new drugs from outside.",
+          "whatHappened": [
+            "On Wednesday, Dec. 9, Sanofi said it will cut its clinical pipeline to **61 projects from 77** and direct about **80%** of research investment to three areas: immunology, rare diseases and vaccines, BioPharma Dive reported. It will stop making new investments in oncology and in common neurological diseases like Alzheimer's and Parkinson's.",
+            "CEO Belen Garijo, who replaced Paul Hudson earlier this year, told investors the company's research productivity had not been high enough to secure long-term growth and that it 'cannot build leadership everywhere.' Sanofi is aiming for a 50/50 split between drugs discovered internally and those acquired or licensed, and its R&D chief said that could mean four to five times as many assets sourced from China.",
+            "Fierce Biotech reported that the shift puts the future of Sarclisa, Sanofi's approved multiple myeloma drug, in doubt. The reset follows Sanofi's $41 billion deal to buy Insmed, covered in our Dec. 5 edition."
+          ],
+          "whyItMatters": [
+            "The core problem is **Dupixent**, Sanofi's immunology blockbuster, developed with Regeneron, which earned $17.8 billion last year. Patents on it start expiring in 2031. Our Nov. 24 concept explained why drug revenue can collapse after loss of exclusivity: generic or biosimilar copies cut prices sharply within a few years. A company facing that cliff has to replace a huge revenue stream, and it can no longer afford to spread money across dozens of diseases where it is not a leader.",
+            "Narrowing focus is a bet on where a company has an edge. Sanofi already sells big immunology and vaccine products, so it has the doctors, trial networks and sales teams in those areas. Cancer and common brain diseases are crowded and expensive, with high failure rates.",
+            "The China angle reflects a broad industry trend. Chinese biotechs now generate many promising early-stage drug candidates, and licensing them is often cheaper and faster than discovering drugs in-house. The risk is geopolitical: U.S. lawmakers have debated limits on deals with some Chinese companies."
+          ],
+          "whatToWatch": [
+            "- Which programs Sanofi cuts or sells, including Sarclisa\n- Sanofi's first China licensing deals under the new plan\n- Progress on closing the Insmed acquisition"
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Sanofi cuts down drug pipeline in an 'R&D reset'",
+              "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/"
+            },
+            {
+              "name": "Fierce Biotech: Sarclisa's future at Sanofi in doubt",
+              "url": "https://www.fiercebiotech.com/biotech/sarclisas-future-sanofi-doubt-pharma-pulls-back-oncology-neurology"
+            }
+          ]
+        },
+        {
+          "headline": "Deals and data: Bristol buys Halia for $1.8 billion, Kiniksa and Sobi license new drugs, an ALS win for Otsuka and Ionis, and Vanda fends off Bausch",
+          "tags": [
+            "Deals",
+            "M&A",
+            "Clinical trials"
+          ],
+          "takeaway": "Big companies are paying for focused bets that fit what they already sell, and one inflammation target, NLRP3, drew two deals in two days.",
+          "whatHappened": [
+            "**Bristol Myers Squibb** agreed on Thursday to buy private biotech **Halia Therapeutics** for $1.8 billion in cash plus undisclosed future payments. Halia's lead drug, ofirnoflast, blocks inflammatory signaling from a protein called **NLRP3**, which scientists think contributes to poor red blood cell production in lower-risk myelodysplastic syndromes (MDS), a group of bone-marrow disorders. Bristol already sells Reblozyl for MDS. RBC Capital Markets analyst Trung Huynh called it 'a savvy bolt-on deal,' BioPharma Dive reported.",
+            "**Kiniksa Pharmaceuticals** will pay AC Immune $56.4 million up front, and up to $818 million in total, for a portfolio of oral NLRP3 inhibitors led by KPL-630, which it plans to take into a mid-stage heart-disease study (Fierce Biotech).",
+            "**Sobi** is paying China's Ribo Life Science $100 million up front for options on six small interfering RNA (siRNA) programs, drugs that silence specific genes. The deal is worth up to $2.7 billion, or $4.4 billion if Sobi adds four more programs (Fierce Biotech).",
+            "**Otsuka and Ionis** released more detail from a Phase 3 trial of **ulefnersen** in ALS caused by mutations in the FUS gene. Among 73 evaluable patients, the drug cut the combined risk of death, permanent ventilation, rescue treatment or withdrawal due to disease progression by 72% versus placebo, and reduced neurofilament light chain, a blood marker of nerve damage, by 50%. FUS mutations cause only about 0.6% of ALS cases but a large share of juvenile cases (Fierce Biotech).",
+            "**Vanda Pharmaceuticals** rejected an unsolicited $7-a-share, roughly $454 million takeover proposal from Bausch Health and adopted a shareholder rights plan, the WSJ reported Thursday."
+          ],
+          "whyItMatters": [
+            "A **bolt-on** acquisition is a small purchase that plugs into an existing business. For Bristol, the logic is that its sales force already calls on the hematologists who treat MDS, so a new drug there costs less to launch. Bristol needs new products because its blood thinner Eliquis, which earned more than $14 billion last year, faces patent expiry.",
+            "NLRP3 has become a crowded target because it sits upstream of inflammation linked to heart disease, obesity and blood disorders. Lilly bought Ventyx for $1.2 billion earlier this year for the same reason. When many companies chase one mechanism, early winners can be bought at a premium, and later entrants have to prove they are different.",
+            "Small upfront payments with large 'up to' totals are the norm in licensing. Kiniksa's $56.4 million upfront is about 7% of the $818 million headline. Most of the rest depends on the drug succeeding, so the headline number overstates what the seller is likely to collect.",
+            "A **shareholder rights plan**, or poison pill, lets existing shareholders buy extra shares cheaply if a hostile bidder crosses an ownership threshold, which makes a takeover without the board's agreement very expensive. Vanda used the same tool against an earlier bidder in 2024."
+          ],
+          "whatToWatch": [
+            "- Halia's Phase 2b trial, which was due to start by the end of the year\n- Whether Bausch raises its offer for Vanda\n- Otsuka and Ionis's talks with the FDA about an expedited approval pathway for ulefnersen"
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Bristol to buy Halia for $1.8B",
+              "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/"
+            },
+            {
+              "name": "Fierce Biotech: BMS inks $1.8B Halia buyout",
+              "url": "https://www.fiercebiotech.com/biotech/bms-inks-18b-halia-buyout-bag-nlrp3-inflammasome-inhibitor"
+            },
+            {
+              "name": "Fierce Biotech: AC Immune offloads NLRP3 pipeline to Kiniksa",
+              "url": "https://www.fiercebiotech.com/biotech/kiniksa-pays-818m-ac-immunes-anti-inflammatory-nlrp3-pipeline"
+            },
+            {
+              "name": "Fierce Biotech: Sobi pens $4.4B pact with Ribo",
+              "url": "https://www.fiercebiotech.com/biotech/sobi-pens-44b-pact-ribo-could-span-10-programs-across-cardio-nephrology-and-hematology"
+            },
+            {
+              "name": "Fierce Biotech: Otsuka spells out data from Phase 3 ALS win",
+              "url": "https://www.fiercebiotech.com/biotech/otsuka-ionis-spell-out-data-phase-3-als-win"
+            },
+            {
+              "name": "WSJ: Vanda Rebuffs Bausch Health's $454 Million Buyout Bid",
+              "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Reading the dot plot: why a median of 18 opinions can jump with a single vote",
+      "body": [
+        "Four times a year, each Fed policymaker (up to 19 of them: 7 governors and 12 regional bank presidents) submits an anonymous forecast for where the federal funds rate should be at the end of the current year, the next few years and 'the longer run.' The Fed plots each forecast as a dot on a chart, which is why it is called the **dot plot**. It is part of the **Summary of Economic Projections (SEP)**, which also includes forecasts for growth, unemployment and inflation.",
+        "Each dot is the **midpoint** of a target range. Today's range of 4.00%-4.25% has a midpoint of 4.125%. A quarter-point hike moves the midpoint up 0.25, so 4.375% means one more hike, 4.625% two and 4.875% three. The headline number most people quote is the **median**: line up all the dots from lowest to highest and take the middle one. With an even number of dots, the median is the average of the two middle ones.",
+        "Three cautions. First, the dots are not a promise or a committee decision; they are individual guesses based on each official's own view of the economy. Second, not every dot-maker votes in a given year, because the regional presidents rotate. Third, and most important for reading headlines, a median hides how opinions are spread. When the dots are clustered at two adjacent levels, a single person changing their mind can move the median a full quarter point or more. That is why analysts look at the distribution, not just the middle."
+      ],
+      "example": [
+        "Use this week's actual 2027 dots. There are 18: one at 3.625%, nine at 4.625% and eight at 4.875%. Sorted from lowest to highest, positions 2 through 10 are all 4.625%, and positions 11 through 18 are 4.875%. With 18 dots the median is the average of positions 9 and 10: (4.625 + 4.625) / 2 = **4.625%**, which the Fed rounds to 4.6%. Starting from today's midpoint of 4.125%, that is (4.625 - 4.125) / 0.25 = **two hikes**.",
+        "Now suppose just one official had moved from 4.625% to 4.875%. Positions 2 through 9 would be 4.625% and positions 10 through 18 would be 4.875%. The median becomes (4.625 + 4.875) / 2 = **4.75%**, or 2.5 hikes. If two officials had moved, positions 9 and 10 would both be 4.875%, and the median would be **4.875%**, three hikes. So the headline could have been 'Fed sees three hikes' with a shift by only two of 18 people. The distribution tells you how close that was: eight officials are already at three hikes, so a hawkish surprise in early 2027 would not take much."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "REMS: the FDA's safety strings, and how they change a drug's value",
+      "body": [
+        "A **Risk Evaluation and Mitigation Strategy (REMS)** is a safety program the FDA can require when it decides a drug's benefits outweigh its risks only if extra steps are taken. It goes beyond the standard label and warnings. The FDA has had this power since 2007.",
+        "REMS come in levels. The lightest is a **Medication Guide**, a leaflet patients receive with each prescription. Next is a **communication plan**, in which the company must educate doctors about a risk. The heaviest are **Elements to Assure Safe Use (ETASU)**: doctors or pharmacies must be certified to prescribe or dispense the drug, patients must enroll in a registry, or the drug can be dispensed only with proof of a recent lab test, such as liver enzymes, pregnancy tests or blood counts. Well-known examples include the program for isotretinoin (an acne drug that can cause birth defects) and the program for clozapine (a schizophrenia drug that requires blood monitoring).",
+        "For investors, a REMS matters in three ways. It can **delay approval**, because the company and FDA must agree on the program, as Cogent now expects. It can **slow uptake**, because every extra step loses some doctors and patients along the way. And it can **shift competition** toward rivals without the same requirements. On the other hand, a REMS can be the price of getting a risky but valuable drug approved at all, and sometimes the FDA removes a REMS years later once real-world data show the risk is manageable."
+      ],
+      "example": [
+        "Imagine a rare-disease drug that analysts expected to reach **8,000 patients** at peak, at a net price of **$250,000** a year: 8,000 x $250,000 = **$2.0 billion** in peak sales. Now the FDA requires a REMS with monthly liver tests for the first six months. Suppose analysts assume 25% fewer patients start and stay on it because of the hassle and because a rival has no such requirement: 8,000 x 0.75 = 6,000 patients, or **$1.5 billion** at peak.",
+        "The REMS also delays approval by about six months. At a 10% annual discount rate, pushing every future dollar back half a year multiplies its present value by 1 / (1.10)^0.5 = about **0.953**, a loss of nearly 5%. Combine the two effects: 0.75 x 0.953 = about 0.71, so the drug's value falls by roughly **29%**. That is close to the 30% one-day drop in Cogent's shares, though the real-world numbers for Cogent are not public and the match here is only an illustration of how the arithmetic works."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Thu, Dec. 10 · 2:00 p.m. ET",
+      "event": "Nvidia CEO Jensen Huang testifies in a closed-door House Intelligence Committee hearing",
+      "why": "Any statements afterward could move Nvidia, the largest weight in the major indexes."
+    },
+    {
+      "when": "Thu, Dec. 10 · after the close",
+      "event": "Costco earnings",
+      "why": "A read on consumer spending and on how inflation is affecting shoppers' choices."
+    },
+    {
+      "when": "Sat, Dec. 12 - Tue, Dec. 15",
+      "event": "American Society of Hematology (ASH) annual meeting, New Orleans",
+      "why": "The biggest blood-cancer and blood-disorder conference of the year; data can move hematology stocks."
+    },
+    {
+      "when": "Mon, Dec. 14",
+      "event": "Oracle earnings",
+      "why": "Investors will look for how Oracle funds its data-center buildout as its debt trades like junk."
+    },
+    {
+      "when": "Tue, Dec. 15",
+      "event": "About 303 million Anthropic shares become eligible for sale (lockup expiry)",
+      "why": "Lifts the public float by about 21% (22V Research); can pressure the share price if insiders sell."
+    },
+    {
+      "when": "Thu, Dec. 17",
+      "event": "Micron and Nike earnings; FDA action date for Corcept's relacorilant (reported)",
+      "why": "Micron is a key read on AI memory demand; Nike on the consumer."
+    },
+    {
+      "when": "Dec. 19 and Dec. 23 (reported)",
+      "event": "FDA action dates for Hansa's imlifidase and Gilead/Arcellx's anito-cel",
+      "why": "Dates have been slipping at the FDA recently, as our Dec. 6 edition covered."
+    },
+    {
+      "when": "Wed, Dec. 30",
+      "event": "Current FDA goal date for Cogent's bezuclastinib in systemic mastocytosis",
+      "why": "Cogent expects the FDA to extend it to review a risk management plan."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Federal funds rate",
+      "definition": "The interest rate banks charge each other for overnight loans; the Fed sets a target range for it, currently 4.00%-4.25%."
+    },
+    {
+      "term": "FOMC",
+      "definition": "Federal Open Market Committee, the Fed group that votes on interest rates; 12 members vote at each meeting."
+    },
+    {
+      "term": "Dot plot",
+      "definition": "A chart of each Fed official's anonymous forecast for the federal funds rate at the end of coming years."
+    },
+    {
+      "term": "Summary of Economic Projections (SEP)",
+      "definition": "The Fed's quarterly set of officials' forecasts for growth, unemployment, inflation and rates."
+    },
+    {
+      "term": "Median",
+      "definition": "The middle value when numbers are sorted; with an even count, the average of the two middle values."
+    },
+    {
+      "term": "Consumer price index (CPI)",
+      "definition": "A government measure of the prices households pay for a fixed basket of goods and services."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation excluding food and energy prices, which swing a lot; used to judge the underlying trend."
+    },
+    {
+      "term": "PCE price index",
+      "definition": "The Fed's preferred inflation measure, from the Commerce Department; it covers a broader set of spending than CPI."
+    },
+    {
+      "term": "Flattening yield curve",
+      "definition": "When the gap between long-term and short-term bond yields shrinks; often read as a signal of slower growth ahead."
+    },
+    {
+      "term": "10-Q",
+      "definition": "The quarterly report U.S. public companies must file with the SEC, with financial statements and risk disclosures."
+    },
+    {
+      "term": "Material weakness",
+      "definition": "A serious flaw in a company's internal controls over financial reporting that could let a significant error go undetected."
+    },
+    {
+      "term": "Risk factor",
+      "definition": "A section of a company filing listing events or conditions that could seriously harm the business."
+    },
+    {
+      "term": "Fallen angel",
+      "definition": "A bond downgraded from investment grade to junk, which can force some funds to sell it."
+    },
+    {
+      "term": "Lockup expiry",
+      "definition": "The date when insiders and early investors are first allowed to sell shares after an IPO."
+    },
+    {
+      "term": "Head-to-head trial",
+      "definition": "A study comparing two active drugs directly, rather than a drug against a placebo."
+    },
+    {
+      "term": "REMS",
+      "definition": "Risk Evaluation and Mitigation Strategy, an FDA-required safety program such as lab monitoring or prescriber certification."
+    },
+    {
+      "term": "Bolt-on acquisition",
+      "definition": "A small purchase that fits into a company's existing business, often in a field where it already sells products."
+    },
+    {
+      "term": "NLRP3",
+      "definition": "A protein complex that triggers inflammation; a popular drug target for heart, metabolic and blood disorders."
+    },
+    {
+      "term": "Shareholder rights plan (poison pill)",
+      "definition": "A defense that lets existing shareholders buy cheap extra shares if a hostile bidder crosses an ownership threshold."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Fed decision",
+      "question": "Where did the Fed set the federal funds target range on Dec. 9, and what was the vote?",
+      "choices": [
+        "3.75%-4.00%, 11-1",
+        "4.00%-4.25%, 12-0",
+        "4.25%-4.50%, 12-0",
+        "4.00%-4.25%, 10-2"
+      ],
+      "answer": 1,
+      "explanation": "The FOMC raised the range by a quarter point to 4.00%-4.25% in a unanimous 12-0 vote, the second hike of 2026."
+    },
+    {
+      "topic": "Market reaction",
+      "question": "A rate hike was priced at about 96% before the meeting. Why did stocks still fall about 1.4% right after the announcement?",
+      "choices": [
+        "The hike was larger than expected",
+        "The Fed cut its growth forecast sharply",
+        "Trading was halted during the news conference",
+        "The projections showed more future hikes than many investors had assumed"
+      ],
+      "answer": 3,
+      "explanation": "Markets react to surprises. The hike was expected, but the dot plot moved the expected 2027 path higher, with eight officials seeing three more hikes. That lowers the value of future profits and hits growth stocks."
+    },
+    {
+      "topic": "Dot plot",
+      "question": "Today's target range midpoint is 4.125%. If an official's 2027 dot is at 4.875%, how many more quarter-point hikes does that official expect?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 2,
+      "explanation": "(4.875 - 4.125) / 0.25 = 3. Each quarter-point hike adds 0.25 to the midpoint."
+    },
+    {
+      "topic": "Medians",
+      "question": "Why can the median dot jump a full quarter point when just a couple of officials change their forecasts?",
+      "choices": [
+        "Because the dots were clustered at two adjacent levels, so the middle position sits right at the boundary",
+        "Because the Fed rounds every dot up",
+        "Because the chair's dot counts double",
+        "Because only voting members submit dots"
+      ],
+      "answer": 0,
+      "explanation": "With nine dots at 4.625% and eight at 4.875%, the middle positions sit at the edge of the 4.625% group. Moving one or two officials up shifts which value lands in the middle, changing the median to 4.75% or 4.875%."
+    },
+    {
+      "topic": "CPI",
+      "question": "November CPI fell 0.1% for the month. What was the main reason?",
+      "choices": [
+        "Shelter costs fell",
+        "Food prices dropped",
+        "Gasoline fell 8.6%",
+        "Used-car prices collapsed"
+      ],
+      "answer": 2,
+      "explanation": "The BLS said gasoline was the largest contributor to the decline. Shelter rose 0.4% and food rose 0.5%, so the drop was an energy story."
+    },
+    {
+      "topic": "Core inflation",
+      "question": "Why did markets fall after a CPI report that matched forecasts?",
+      "choices": [
+        "It showed deflation across the economy",
+        "It was released late",
+        "It showed core inflation at 5%",
+        "It removed hope that inflation was cooling fast enough for the Fed to pause, confirming the case for more hikes"
+      ],
+      "answer": 3,
+      "explanation": "With core inflation still at 2.9% over 12 months and headline at 3.7%, the report gave no reason to doubt the Fed's plan to keep tightening. Removing that hope pushed yields on near-term rates and the dollar up and stocks down."
+    },
+    {
+      "topic": "Nvidia",
+      "question": "Which statement about Nvidia's material weakness is most accurate?",
+      "choices": [
+        "It proves the reported revenue was false",
+        "It means controls that make the numbers trustworthy failed somewhere, which puts more weight on the auditor's judgment",
+        "It only matters if the stock falls",
+        "It is the same thing as a late filing"
+      ],
+      "answer": 1,
+      "explanation": "A material weakness is a serious flaw in internal controls. It does not by itself mean the numbers are wrong, but it raises the stakes for the auditor, PwC, in deciding whether it can rely on management."
+    },
+    {
+      "topic": "Fallen angels",
+      "question": "Why could a downgrade of Oracle to junk status force selling even by investors who like the company?",
+      "choices": [
+        "Many bond funds are allowed to hold only investment-grade debt",
+        "Junk bonds cannot be traded",
+        "The Fed would buy all the bonds",
+        "Oracle would have to repay the bonds immediately"
+      ],
+      "answer": 0,
+      "explanation": "Fund rules often restrict holdings to investment-grade bonds. A downgrade creates a \"fallen angel\" that those funds must sell, regardless of their view of the company."
+    },
+    {
+      "topic": "Retatrutide",
+      "question": "Why is a head-to-head win over Zepbound more valuable to Lilly than another win over placebo?",
+      "choices": [
+        "It guarantees FDA approval within weeks",
+        "It means retatrutide has fewer side effects",
+        "Placebo trials are no longer allowed",
+        "It shows superiority over an existing standard, which supports pricing and insurance coverage decisions"
+      ],
+      "answer": 3,
+      "explanation": "Beating an active, effective drug shows retatrutide is better than what doctors already use. Payers want that evidence. Note that retatrutide actually had more side effects and twice the discontinuation rate."
+    },
+    {
+      "topic": "REMS",
+      "question": "In today's REMS example, peak sales fall 25% and approval is delayed six months at a 10% discount rate. Roughly how much value is lost?",
+      "choices": [
+        "About 5%",
+        "About 25%",
+        "About 29%",
+        "About 50%"
+      ],
+      "answer": 2,
+      "explanation": "Sales are multiplied by 0.75 and the delay multiplies present value by about 0.953. 0.75 x 0.953 = about 0.71, a loss of roughly 29%."
+    }
+  ],
+  "footer": "The Daily Compound is an educational brief, not investment advice. Wednesday's figures are closing levels; Thursday's figures are midday readings that will have changed by the time you read this. Where sources disagreed (the 10-year yield, oil) we show a range, and the VIX and gold closes come from a single source. Anthropic, the maker of Claude, appears in one item; see the disclosure there."
+}
