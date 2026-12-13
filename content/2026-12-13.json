@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-13",
+  "title": "Sunday preview: Oracle's cash test, Anthropic's first unlock and the biggest value-over-growth gap since 2000",
+  "dek": "Investors are swapping AI promises for cash they can count, which makes Monday's Oracle report and Tuesday's Anthropic share unlock the week's big tests. At ASH, a chemotherapy-free lymphoma combination and pills of donor gut microbes posted strong data, and myeloma doctors debated a word they once avoided: cure.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "It is Sunday, so there is no new closing bell. Instead there is a number that sums up 2026 so far. According to Dow Jones Market Data, first reported by the Wall Street Journal, the **Russell 1000 Value index is up about 18% this year while the Russell 1000 Growth index is down about 9.8%**. That is the widest gap in favor of value stocks since 2000. Value stocks are mature companies that already produce steady profits, like Exxon Mobil, Johnson & Johnson and Walmart. Growth stocks are priced for profits that are expected to arrive later, which this year has mostly meant AI.",
+    "The rotation explains why this week's calendar matters so much. On **Monday after the close, Oracle** reports. It has a $664 billion order backlog, mostly AI computing contracts, but it spent about $5.4 billion more than it brought in last quarter. Investors want to know when that turns around. On **Tuesday, Anthropic**, the maker of Claude and one of the most valuable newly listed companies on record, reaches its first lockup expiry, when up to about 303 million insider shares become eligible to sell. Analysts at the banks that ran its IPO are expected to publish their first ratings around the same time, and on Dec. 21 the stock joins the Nasdaq-100. Both stories are about the same question: how much is a promise of future AI revenue worth when risk-free Treasury yields are near 5%?",
+    "The weekend's other threads point the same way. Carl Icahn's holding company faces a $1.4 billion bond payment in May, and its bonds yield as much as 35%, a sign of how quickly lenders punish weak cash flow. The Journal's Sunday columnist argued that Fed Chair Kevin Warsh has good reasons to stay calm while tech stocks fall, which suggests investors shouldn't count on the Fed to rescue them. Abroad, three more central banks (the ECB and Bank of England on Thursday, the Bank of Japan on Friday) are expected to raise rates.",
+    "In biotech, the American Society of Hematology (ASH) meeting in New Orleans delivered real wins. Genmab and AbbVie said a chemotherapy-free combination cut the risk of lymphoma progression or death by 60% in a Phase 3 trial. A Fred Hutch study found that capsules of donor gut bacteria roughly halved severe graft-versus-host disease after stem cell transplants. Myeloma researchers spent the weekend on a word they used to avoid: cure. Today's concepts follow the news: **free cash flow** (why Oracle can earn record profits and still burn cash) and **minimal residual disease** (how doctors count one cancer cell in a million, and why that test now defines a cure)."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 11, with daily changes versus Thursday, Dec. 10. U.S. markets are closed on weekends, so these are the latest official closes (the same board as Saturday's edition). Bitcoin trades around the clock and is shown as of about 9 a.m. ET Sunday. Where sources differ (gold, VIX), we show a range.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17",
+        "change": "+0.28%",
+        "direction": "up",
+        "note": "Down 3.2% for the week, its second straight weekly loss, and about 9.6% below its Oct. 6 record close. A 10% drop from a record is a 'correction'."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,587.96",
+        "change": "+1.09%",
+        "direction": "up",
+        "note": "Chip stocks led Friday's rebound. Down about 2.5% for the week."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,993.88",
+        "change": "-0.31%",
+        "direction": "down",
+        "note": "Fell Friday as oil stocks dropped with crude. Down about 3.5% for the week."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "~23.3",
+        "change": "~-11%",
+        "direction": "flat",
+        "note": "Sources report 23.25 and about 23.4, down from 26.23 Thursday. Above 20 means options traders expect a bumpy month. Flat tile because higher is bad news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "4.88%",
+        "change": "-5 bp",
+        "direction": "flat",
+        "note": "U.S. Treasury daily par yield curve. It was 5.01% a week earlier. The 2-year ended at 4.74%."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$84.77/bbl",
+        "change": "-6.0%",
+        "direction": "down",
+        "note": "Fell as Israel changed leaders and Washington moved to limit the Iran war. U.S. crude (WTI) ended near $77.20."
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,720-$3,745/oz",
+        "change": "~-1% week",
+        "direction": "down",
+        "note": "Futures quotes differ by contract and source (WSJ: $3,720.60 Comex; Yahoo Finance data about $3,744)."
+      },
+      {
+        "name": "Bitcoin (Sun. morning)",
+        "value": "~$47,800",
+        "change": "~flat 24h",
+        "direction": "flat",
+        "note": "CoinGecko ($47,857) and Coinbase ($47,811) at about 9 a.m. ET Sunday. It touched about $48,700 overnight, per crypto news sites."
+      },
+      {
+        "name": "Anthropic (ANT)",
+        "value": "$121.64",
+        "change": "+4.68%",
+        "direction": "up",
+        "note": "Friday close (StockAnalysis, Stock Titan). About 47% above its $83 IPO price from Nov. 19. Shown because of this week's lockup expiry; see the disclosure in that story."
+      }
+    ],
+    "summary": [
+      "Nothing on this board has changed since Saturday except bitcoin, so read it as a starting line for the week. Two levels matter most. The S&P 500 sits about 29 points above the 10% 'correction' line measured from its October record, and the 10-year yield sits just below 5%, a level that has acted as a ceiling several times this autumn. A strong Oracle report could lift the AI stocks that have led the decline. A hot producer price report on Tuesday could push yields back toward 5%.",
+      "Notice what isn't falling: the stocks that make up value indexes. That is today's lead story. A market can look weak in the headline indexes, which are dominated by a few giant tech companies, while many ordinary companies quietly rise."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "The week ahead runs through Oracle, Anthropic and three central banks",
+      "stories": [
+        {
+          "headline": "Value stocks beat growth by the widest margin since 2000 as money leaves the AI trade",
+          "tags": ["Stocks", "Rotation", "AI"],
+          "takeaway": "Investors are paying up for profits they can see today and marking down profits promised for later, and the gap between the two styles is the largest in 26 years.",
+          "whatHappened": [
+            "The **Russell 1000 Value index has gained about 18% so far in 2026**, while the **Russell 1000 Growth index has fallen about 9.8%**, according to Dow Jones Market Data cited by the Wall Street Journal on Saturday. That is the biggest gap in value's favor since 2000. The Russell 1000 is an index of roughly the 1,000 largest U.S. companies; FTSE Russell splits it into a 'value' half and a 'growth' half using measures like price relative to book value and expected earnings growth.",
+            "Winners include familiar names. Per the Journal's data as summarized by Seeking Alpha, Exxon Mobil is up about 27% this year, Johnson & Johnson about 25%, Berkshire Hathaway's Class A shares about 11% and Walmart more than 11%. Financials, energy and industrials, the traditional backbone of value indexes, have led.",
+            "The shift accelerated in the last two weeks, as a stalled AI data center, the Fed's hawkish outlook and a sticky inflation report hit growth stocks. On Thursday, only 29 stocks in the S&P 500 rose and 474 fell, the fewest gainers in nearly a year, per Dow Jones Market Data.",
+            "The valuations have converged. Per LSEG Datastream, the growth index recently traded at about **17.9 times expected earnings** and the value index at about **17.2 times**, nearly the same. Analysts quoted by the Journal were split. Joshua Schachter of Easterly Snow said there is more unwinding ahead, while Robert Robotti of Robotti & Co. warned it is too soon to declare victory."
+          ],
+          "whyItMatters": [
+            "Value and growth aren't just labels; they respond differently to interest rates. A growth stock's worth depends on profits expected far in the future, and future dollars are worth less when risk-free yields are high, because you could earn nearly 5% in a Treasury bond while you wait. That makes growth stocks behave like long-duration bonds (see our Nov. 27 concept on duration): when rates rise, they fall more. Value stocks return cash sooner, through current profits and dividends, so they are less sensitive.",
+            "The AI trade added a second blow. Growth indexes are dominated by a handful of tech giants whose prices assumed years of booming AI spending. When financing for data centers got harder this month, investors questioned those assumptions. Money that left AI stocks had to go somewhere, and steady cash producers were the obvious destination.",
+            "There's a catch worth knowing. With both indexes near 17 to 18 times earnings, value is no longer obviously cheap. Some of value's gain came from investors paying more for each dollar of profit, not from profits rising, and that part of a rally can reverse quickly. The definitions are also blurrier than they were in 2000: some large tech and chip companies now sit in value indexes, and chip stocks helped lift value earlier this year."
+          ],
+          "bigPicture": [
+            "The 2000 comparison is pointed. That year, as the dot-com bubble deflated, the Russell 1000 Value index gained roughly 7% while the growth index lost roughly 22%, and value kept winning for several years. But history doesn't promise a repeat. In 2022, value also beat growth by a wide margin when the Fed raised rates quickly, and growth then led again in 2023 and 2024 as AI excitement took hold. Style leadership tends to run in long cycles, but the turning points are hard to time."
+          ],
+          "whatToWatch": [
+            "- Oracle (Monday) and Micron (Thursday): strong AI numbers could slow the rotation\n- The annual Nasdaq-100 reconstitution before the open on Monday, Dec. 21, which reshuffles what index funds must own\n- Whether the 10-year yield stays below 5%; a jump would likely hurt growth stocks again"
+          ],
+          "sources": [
+            { "name": "WSJ: Value stocks are outperforming high-growth firms by widest margin since 2000", "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e" },
+            { "name": "Seeking Alpha via TradingView: Value stocks outperform growth by widest margin since 2000", "url": "https://www.tradingview.com/news/seekingalpha:57ba245a2094b:0-value-stocks-outperform-growth-by-widest-margin-since-2000-wsj/" }
+          ]
+        },
+        {
+          "headline": "Oracle reports Monday: a $664 billion backlog, negative cash flow and $125 billion of debt",
+          "tags": ["Earnings", "AI", "Credit"],
+          "takeaway": "Oracle has more signed AI business than almost anyone, but it has to borrow heavily to build the data centers that deliver it, and Monday's report is the market's next check on whether that math works.",
+          "whatHappened": [
+            "Oracle reports fiscal second-quarter results (the three months through November) after the market closes on **Monday, Dec. 14**. In September, it guided to revenue growth of 30% to 34% and adjusted earnings of **$1.85 to $1.93 a share**. Consensus estimates compiled by data providers cluster around **$21.3 billion in revenue** and **about $1.89 a share**, though figures vary by provider.",
+            "Last quarter set the stage. Per CNBC, revenue rose almost 30% to $19.35 billion and adjusted earnings were $1.92 a share, both above estimates. Cloud infrastructure revenue more than doubled to $7.4 billion. Its **remaining performance obligations (RPO)**, the value of contracts signed but not yet delivered, reached **$664 billion**, up $209 billion from a year earlier, per ERP Today. Oracle raised its full-year outlook to at least $90 billion in revenue and $8.10 in adjusted earnings per share.",
+            "The cash side was the problem. Capital spending jumped to **$28.5 billion** from $8.5 billion a year earlier, while operating cash flow was about $23 billion, leaving **free cash flow of about -$5.4 billion**. Oracle's debt stood at about **$125 billion**. It has kept its full-year capital spending plan of roughly $90 billion to $95 billion, and executives said they expect customer prepayments and outside financing to keep the net cash cost under $70 billion. Oracle said most of the $30 billion-plus in new AI contracts signed last quarter were structured with prepayments or customer-supplied hardware, so they wouldn't need extra capital from Oracle.",
+            "Oracle's shares were down about 22% for the year at the time of its September report, per CNBC, and have fallen further since as AI infrastructure stocks sold off. We could not confirm Friday's closing price with two solid sources, so we leave it out."
+          ],
+          "whyItMatters": [
+            "Oracle is the cleanest test of the AI buildout's financing. Microsoft, Alphabet and Amazon can pay for data centers out of huge cash flows from other businesses. Oracle can't, so it borrows and asks customers to pay up front. That makes it a canary: if its cash burn grows faster than its revenue, lenders get nervous, borrowing costs rise and the buildout slows. That's the same squeeze that paused Nscale's West Virginia campus last week.",
+            "Investors will look past the headline earnings. The key numbers are RPO (is demand still growing?), capital spending and free cash flow (how much is it costing?), and any update on how much of the cost customers and partners are carrying. **Free cash flow** is today's investing concept, and Oracle is the worked example.",
+            "A strong report could steady the AI trade heading into Micron's results on Thursday. A weak one, especially a capex increase without matching new prepayments, would likely feed the value-over-growth rotation in today's lead story."
+          ],
+          "bigPicture": [
+            "Oracle spent decades as a software company with high margins and little need for buildings or hardware. Its pivot to renting computing power turned it into something closer to a utility: heavy up-front spending, long contracts and returns spread over many years. Utilities can be good businesses, but they are financed very differently from software companies, and the stock market is still repricing Oracle for that change."
+          ],
+          "whatToWatch": [
+            "- Free cash flow: whether the gap narrows from about -$5.4 billion\n- Any change to the $90 billion-plus revenue outlook or the capex plan\n- How much of new contracts come with prepayments\n- The reaction in other AI infrastructure stocks Tuesday morning"
+          ],
+          "sources": [
+            { "name": "CNBC: Oracle Q1 fiscal 2027 earnings report", "url": "https://www.cnbc.com/2026/09/10/oracle-orcl-q1-earnings-report-2027.html" },
+            { "name": "ERP Today: Oracle Q1 FY27, $664B backlog and negative cash flow", "url": "https://erp.today/oracle-q1-fy27-results-664b-backlog-ai-contracts" },
+            { "name": "MLQ.ai: Week ahead, Oracle, Micron and three rate decisions", "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/" },
+            { "name": "Nasdaq/Zacks: Oracle before Q2 earnings", "url": "https://www.nasdaq.com/articles/oracle-q2-earnings-should-you-buy-sell-or-hold-stock" }
+          ]
+        },
+        {
+          "headline": "Anthropic's big week: underwriter analysts weigh in, 303 million shares unlock, then Nasdaq-100 entry",
+          "tags": ["IPO", "AI", "Index funds"],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. Anthropic is a publicly traded company and the subject of this story. We have tried to report it as we would any other stock, including the skeptical views.",
+          "takeaway": "Three events in one week change who owns Anthropic stock and who is allowed to talk about it, and each can move the price for reasons unrelated to the business itself.",
+          "whatHappened": [
+            "Anthropic (ticker ANT) closed Friday at **$121.64**, up 4.68% on the day, per StockAnalysis and Stock Titan. That is about 47% above its **$83 IPO price** from Nov. 19. Market values reported by data providers range from about $1.55 trillion to $1.66 trillion, depending on how they count share classes.",
+            "**Around Monday, Dec. 14**, analysts at the banks that underwrote the IPO, led by Goldman Sachs and Morgan Stanley, are expected to start publishing ratings, according to secondhand accounts of a Bloomberg report. Under FINRA rules, underwriters' analysts must wait at least 10 days after an IPO, and banks often wait longer. Firms that didn't underwrite the deal started earlier: Melius began with a buy rating and a $155 target, and Needham with a buy and a $150 target, according to the same reports. We could not confirm the exact date for every bank.",
+            "**On Tuesday, Dec. 15**, the first lockup step expires. Up to about **303 million shares** (about 174 million Class A and 129 million Class N) become eligible for sale, according to several summaries of the prospectus. 22V Research estimated earlier this month that this would lift the publicly tradable float by about 21%. More releases follow in January and February, and the co-founders are locked up longer.",
+            "**Before the open on Monday, Dec. 21**, Anthropic joins the Nasdaq-100 under Nasdaq's 'fast entry' rules, at the same time as the index's annual reshuffle, Nasdaq has said."
+          ],
+          "whyItMatters": [
+            "Each event pushes on supply or demand for the shares. A **lockup expiry** adds potential sellers: employees and early investors who have waited weeks to sell, often to diversify or pay taxes. Research on IPOs has generally found small average price declines around lockup expiries, though the effect varies widely. **Index inclusion** adds buyers: funds that track the Nasdaq-100 must own the stock in proportion to its weight (our Dec. 5 concept explains why that can lift a price). The two effects land within a week of each other, which makes the next few days hard to read.",
+            "Underwriter research is the third force. These analysts work at the banks that sold the stock, so their first ratings are usually positive. That isn't proof of bias in any single case, but it is a known pattern, and readers should weigh it. Independent analysts started earlier, and their targets cluster only modestly above Friday's price.",
+            "Skeptics have plenty to point to. The company's valuation is very high compared with its current revenue, AI competition is intense, and last week's pause at an Nscale data center that was being built for Anthropic shows that its computing supply depends on partners who need outside financing. Supporters point to rapid revenue growth and strong demand for its models. Neither view can be settled by this week's share-supply events."
+          ],
+          "bigPicture": [
+            "Big tech IPOs have often been volatile in the months after listing, as early holders sell and new index and fund buyers arrive. The price that emerges after the lockups end is usually a better guide to what investors think the company is worth than the first-day pop."
+          ],
+          "whatToWatch": [
+            "- The underwriters' first ratings and price targets, and whether any are neutral\n- Trading volume Tuesday, a hint of how many insiders sell\n- The next lockup steps in early January\n- Index-fund buying ahead of the Dec. 21 Nasdaq-100 entry"
+          ],
+          "sources": [
+            { "name": "StockAnalysis: Anthropic (ANT) quote", "url": "https://stockanalysis.com/stocks/ant/" },
+            { "name": "Nasdaq: Anthropic stock after the Dec. 15 lockup expiration", "url": "https://www.nasdaq.com/articles/prediction-anthropic-stock-will-do-after-dec-15-lock-expiration-according-history" },
+            { "name": "FourWeekMBA: Why Anthropic's IPO banks couldn't rate it", "url": "https://fourweekmba.com/ai-ipo-research-quiet-period-explained/" },
+            { "name": "MLQ.ai: Anthropic joins the Nasdaq-100 on Dec. 21", "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/" }
+          ]
+        },
+        {
+          "headline": "Carl Icahn's empire faces a $1.4 billion bill, and rival groups of bondholders are lining up",
+          "tags": ["Credit", "Distressed debt"],
+          "takeaway": "When a company's bonds yield 28% to 36%, lenders are telling you they doubt they'll be paid in full, and the fight shifts to who gets what if they aren't.",
+          "whatHappened": [
+            "Icahn Enterprises, the publicly traded holding company of activist investor Carl Icahn, owes **more than $1.4 billion in May 2027**, mostly from 5.25% bonds coming due, per CNBC. The Wall Street Journal reported Sunday that Icahn is fighting to save his 'crumbling empire' and that rival groups of bondholders are preparing for a battle.",
+            "Bondholders have organized. One group has hired law firm Davis Polk & Wardwell and has been moving toward a cooperation agreement to act together, Bloomberg reported on Dec. 4; another group is working with Gibson Dunn & Crutcher, the Journal reported. The company has reportedly worked with restructuring lawyer Thomas Lauria of White & Case.",
+            "The market prices this as distress. As of Dec. 3, Icahn Enterprises' 9.75% bond due January 2029 yielded **35.6%** and its 10% bond due November 2029 yielded **27.56%**, per FactSet data cited by CNBC. The stock fell almost 20% on Dec. 4 after the first reports. S&P Global Ratings cut the company in August to B+, citing persistent losses in its investment funds."
+          ],
+          "whyItMatters": [
+            "A bond's yield moves opposite to its price. A bond paying a 10% coupon that yields 28% must be trading far below its face value, because buyers will only pay a deep discount for a risky stream of payments. Yields that high usually mean investors think a default or a restructuring, where lenders accept less, is likely.",
+            "Bondholder groups matter because, in a restructuring, organized creditors negotiate as a bloc. Two rival groups suggest holders of different bonds have different interests: those owed money soon (the May 2027 notes) want to be paid first, while holders of later bonds want to make sure the company doesn't drain cash to pay the earlier ones. That tension often decides how a restructuring plays out.",
+            "There is also a lesson about leverage. A holding company that borrows to invest needs those investments to produce enough cash to cover its interest. When the investments lose money and rates are near 5%, refinancing gets expensive or impossible. Our Nov. 26 concept on leverage showed how borrowed money magnifies losses; this is that idea at the scale of a whole company."
+          ],
+          "bigPicture": [
+            "Icahn spent decades as Wall Street's most feared activist, pressuring company boards from TWA to Apple. The irony is that his holding company now faces the kind of creditor pressure he once applied to others. It is also a sign of the times: high rates are exposing borrowers that relied on cheap refinancing, from apartment lenders to AI data-center builders to holding companies."
+          ],
+          "whatToWatch": [
+            "- Any refinancing, asset sale or exchange offer ahead of the May 2027 maturity\n- Whether the bondholder groups merge or fight\n- Further rating downgrades"
+          ],
+          "sources": [
+            { "name": "WSJ: Wall Street crusader Carl Icahn is fighting to save his crumbling empire", "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1" },
+            { "name": "CNBC: Carl Icahn's stock tumbles on report creditors seeking action", "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html" },
+            { "name": "Bloomberg: Icahn bondholders tap Davis Polk", "url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse" }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": ["Quick hits"],
+          "takeaway": "A holiday ceasefire plan for Ukraine, a merger that didn't happen, a deadly blast in Serbia and a quiet weekend for bitcoin.",
+          "whatHappened": [
+            "- **Ukraine holiday ceasefire.** President Trump said Friday that Vladimir Putin agreed to pause fighting from Dec. 31 to Jan. 2 and again from Jan. 6 to Jan. 8, and that a prisoner swap was finalized (CNBC, CBS). Trump said Dec. 24-26 was also under consideration. Ukraine backs the plan, but fighting continues, and markets have mostly treated such announcements cautiously.\n- **Tesla and SpaceX called off their merger talks.** Filings reported Dec. 7 said the companies couldn't agree on valuation and other terms; Tesla's special committee was dissolved, and Tesla fell about 9% in early trading that day (Washington Post, The Hill). We covered the talks on Nov. 30 and Dec. 1 but missed the Dec. 7 ending in later editions; we're noting it now. The WSJ reported Saturday that many retail Tesla holders feel shut out of the AI boom.\n- **SoftBank sold a data-center startup over a possible link to Alice Huang**, the former Megaspeed executive at the center of the Nvidia export questions we've covered, the WSJ reported. Nvidia CEO Jensen Huang had talked up the startup, SkyVault, to SoftBank's Masayoshi Son.\n- **Explosions at a Serbian arms plant** outside Belgrade killed 11 people and injured more than 1,600, forcing mass evacuations, the WSJ reported Saturday. The factory has supplied ammunition used by Ukraine.\n- **Washington is holding up a Saudi civil nuclear deal** until Riyadh joins the Abraham Accords with Israel, the WSJ reported, citing a senior U.S. official. In Israel, a violent protest called by ousted Prime Minister Netanyahu signaled early challenges for new Prime Minister Gadi Eisenkot's coalition.\n- **Bitcoin was steady near $47,800** Sunday morning (CoinGecko, Coinbase), up roughly 10% from its Dec. 5 low near $43,000 but still well below the $50,000 it briefly reclaimed on Dec. 9.\n- **Is the Fed going to blink?** A Sunday WSJ column argued Fed Chair Kevin Warsh has good reasons to stay calm as tech stocks fall, since a stock decline that cools spending can help the Fed's inflation fight."
+          ],
+          "whyItMatters": [
+            "The Tesla item is a reminder that merger rumors move prices before deals exist. Tesla rose on merger hopes in late November and fell when the talks ended. The Warsh column connects to the value rotation: if the Fed won't cut rates to support stocks, investors are more likely to favor companies that generate cash today."
+          ],
+          "whatToWatch": [
+            "- Whether the Ukraine ceasefire windows hold, and their effect on European gas and oil prices\n- Any revival of Musk merger talk\n- Fed officials' speeches this week"
+          ],
+          "sources": [
+            { "name": "CNBC: Trump says Putin agreed to holiday ceasefire", "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html" },
+            { "name": "Washington Post: Tesla and SpaceX end merger talks", "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/" },
+            { "name": "The Hill: Tesla, SpaceX ending merger talks", "url": "https://thehill.com/policy/technology/6262976-tesla-spacex-merger-talks-end/" },
+            { "name": "WSJ: SoftBank sold data-center startup over possible Alice Huang link", "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e" },
+            { "name": "WSJ: Blasts at Serbian arms plant", "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f" },
+            { "name": "WSJ: Trump to hold up Saudi nuclear deal over Israel normalization", "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027" },
+            { "name": "WSJ: Markets are freaking out, and that's fine with Kevin Warsh", "url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2" },
+            { "name": "CoinGecko: Bitcoin price", "url": "https://www.coingecko.com/en/coins/bitcoin" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "ASH weekend in New Orleans, an oral GLP-1 for diabetes and a manufacturing rejection",
+      "stories": [
+        {
+          "headline": "ASH weekend: a chemo-free lymphoma combo cuts progression risk 60%, and donor-microbe pills halve severe transplant complications",
+          "tags": ["ASH", "Lymphoma", "Bispecifics"],
+          "takeaway": "Two very different approaches, an immune-cell-recruiting antibody and a capsule of gut bacteria, both beat the standard approach in randomized trials, which is the kind of evidence that changes practice.",
+          "whatHappened": [
+            "**Genmab and AbbVie** said on Dec. 12 that their Phase 3 **EPCORE DLBCL-4** trial met its main goal. In people with relapsed or refractory **diffuse large B-cell lymphoma (DLBCL)**, the most common aggressive lymphoma, who couldn't get a stem cell transplant or CAR-T therapy, **epcoritamab plus lenalidomide** reduced the risk of the cancer progressing or the patient dying by **60%** compared with standard chemotherapy plus rituximab (R-GemOx). The hazard ratio was 0.40 under the U.S. analysis rules and 0.44 under the rules used elsewhere.",
+            "The complete response rate, meaning no detectable cancer on scans, was **51.4% versus 28.3%**, and the overall response rate was 69.4% versus 46.4%. Overall survival data were immature: at the cutoff, with about half the expected deaths counted, there was no difference yet (hazard ratio 0.998). Severe side effects (grade 3 or 4) occurred in 89.0% of patients on the combination and 74.4% on chemotherapy. Full results will be presented Monday, Dec. 14 (abstract 919).",
+            "**Fred Hutch** researchers reported Sunday that patients who swallowed **fecal microbiota transplant (FMT) capsules** for seven days around a donor stem cell transplant were roughly **half as likely** to develop severe **graft-versus-host disease (GVHD)** as those on placebo, STAT reported. GVHD occurs when donor immune cells attack the patient's own tissues, and it is one of the main dangers of these transplants. An outside expert, Mikkael Sekeres of the University of Miami, called it a major reduction but said larger trials are needed. The study is a randomized, placebo-controlled Phase 2 trial that enrolled 157 people, per its registry listing.",
+            "**BeOne Medicines** presented long-term data in chronic lymphocytic leukemia (CLL). It said 99% of previously untreated patients on its BTK inhibitor zanubrutinib (Brukinsa) plus its BCL2 inhibitor sonrotoclax reached a deep remission with no detectable leukemia at a sensitive threshold, after about 40 months of follow-up."
+          ],
+          "whyItMatters": [
+            "Epcoritamab is a **bispecific antibody**: one arm grabs a protein on lymphoma cells (CD20) and the other grabs T cells, dragging the patient's own immune cells onto the cancer. Unlike CAR-T, which requires engineering each patient's cells over weeks, bispecifics are off-the-shelf. Combined with lenalidomide, an oral pill, the regimen avoids traditional chemotherapy. If approved for this use, it would give older or frailer patients who can't handle transplants or CAR-T a much stronger option.",
+            "Commercially, this expands epcoritamab (sold as Epkinly in the U.S.) into earlier and larger patient groups, which matters for Genmab, whose growth depends on it. The open question is overall survival. A drug can delay progression without extending life if patients on the control arm later get effective treatments. Regulators often accept progression-free survival in lymphoma, but doctors will watch the survival curves as data mature.",
+            "The FMT result is notable because it targets a cause, not a symptom. Transplant conditioning and antibiotics wipe out healthy gut bacteria, and a damaged gut microbiome is linked to severe GVHD. Restoring it with donor bacteria is cheap compared with most transplant drugs. But stool-based products are hard to standardize: results can depend on the donor, which is why this trial used a run-in phase to pick its donor."
+          ],
+          "whatToWatch": [
+            "- The full EPCORE DLBCL-4 presentation Monday, especially side effects like cytokine release syndrome and infections\n- Whether Genmab and AbbVie file for approval in this setting\n- A larger confirmatory FMT trial\n- STAT's ASH recap on Thursday, Dec. 17"
+          ],
+          "sources": [
+            { "name": "Genmab/AbbVie release: EPCORE DLBCL-4 results (via Investing News)", "url": "https://investingnews.com/epcoritamab-plus-lenalidomide-significantly-reduced-the-risk-of-disease-progression-or-death-compared-to-standard-chemotherapy-for-relapsed-refractory-diffuse-large-b-cell-lymphoma-in-phase-3-trial/" },
+            { "name": "STAT: Fecal microbiota capsules may cut risk of complications", "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/" },
+            { "name": "ClinicalTrials.gov: FMT to prevent acute GVHD (NCT06026371)", "url": "https://clinicaltrials.gov/study/NCT06026371" },
+            { "name": "BeOne: ASH 2026 CLL data", "url": "https://www.marketminute.com/article/bizwire-2026-12-13-beone-presents-unprecedented-data-at-ash-2026-demonstrating-durable-disease-control-and-deep-responses-across-the-cll-treatment-continuum" }
+          ]
+        },
+        {
+          "headline": "Myeloma doctors now have a formal definition of 'cure,' and ASH is debating how many patients can reach it",
+          "tags": ["ASH", "Myeloma", "MRD"],
+          "takeaway": "A cancer long called incurable now has a strict, testable cure definition built on counting leftover cancer cells, and that could change how long patients are treated and how drugmakers earn money.",
+          "whatHappened": [
+            "Multiple myeloma is a cancer of plasma cells, the antibody-making cells in the bone marrow. For decades it was described as treatable but not curable: patients cycled through therapies as the disease returned. At ASH this weekend, STAT reported, myeloma researchers grappled with a word that once felt out of reach: cure.",
+            "The debate builds on a definition announced Sept. 29 by the **International Myeloma Society (IMS)** and the **International Myeloma Working Group**. A patient may be considered cured after **five years in complete remission without any myeloma treatment**, counted from the end of therapy. The criteria require **at least four negative minimal (or measurable) residual disease (MRD) tests**, including one at five years, each sensitive enough to find **one myeloma cell in a million**, plus imaging that shows no disease at the start and end of the period.",
+            "The IMS also highlighted data showing why the question has become realistic. In the Phase 3 PERSEUS trial, **81.1%** of patients on a four-drug regimen including daratumumab were alive without progression at six years, versus **56.1%** on three drugs. Experts at an earlier IMS summit estimated that **5% to 30%** of patients could be cured, depending on age, risk group and treatment, according to a report on that meeting.",
+            "The IMS stressed that not meeting the definition doesn't mean treatment failed; many patients live for years in remission without meeting every criterion."
+          ],
+          "whyItMatters": [
+            "A clear definition lets trials aim for cure, not just longer remission. That requires a way to measure tiny amounts of remaining cancer, which is today's biotech concept: **MRD testing**, which can detect one cancer cell among a million or more normal cells using DNA sequencing or advanced flow cytometry.",
+            "It could also reshape the business. Many myeloma drugs, including Johnson & Johnson's Darzalex, the best-selling drug in the field, are given continuously until the disease progresses. If MRD tests let doctors safely stop treatment in patients who are cancer-free, sales per patient could fall, even as more patients do better. Companies selling the tests, like Adaptive Biotechnologies, which highlighted its role in the definition, stand to benefit. This is analysis, not a forecast: stopping treatment based on MRD is still being studied in trials.",
+            "The definition is deliberately strict. Five years off treatment is a long wait, so it will be years before many patients formally qualify, and the number who do will depend on who can access the newest four-drug regimens, CAR-T and bispecific antibodies."
+          ],
+          "bigPicture": [
+            "Other blood cancers walked this road first. Childhood acute lymphoblastic leukemia went from mostly fatal in the 1960s to curable in most children, and chronic myeloid leukemia became a manageable condition after the drug Gleevec arrived in 2001; some CML patients can now stop treatment entirely. In both cases, sensitive tests for leftover disease were what let doctors decide when it was safe to stop."
+          ],
+          "whatToWatch": [
+            "- Trials that use MRD results to decide when to stop therapy\n- Whether the FDA leans more on MRD as an early endpoint for myeloma approvals\n- Long-term follow-up from four-drug regimens like PERSEUS"
+          ],
+          "sources": [
+            { "name": "International Myeloma Society: Global experts define cure", "url": "https://www.myelomasociety.org/ims-news-room/global-myeloma-experts-define-cure-as-new-approaches-to-treatment-advance/" },
+            { "name": "STAT: At ASH, excitement over Beam's sickle cell candidate and advances in multiple myeloma", "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/" },
+            { "name": "The Limbic: Global experts agree on definition of myeloma cure", "url": "https://thelimbic.com/haematology/global-experts-agree-on-definition-of-myeloma-cure/" },
+            { "name": "Adaptive Biotechnologies: MRD testing in the new definition of cure (BioSpace)", "url": "https://www.biospace.com/press-releases/adaptive-biotechnologies-highlights-role-of-highly-sensitive-mrd-testing-in-new-international-myeloma-society-definition-of-cure" }
+          ]
+        },
+        {
+          "headline": "Lilly's GLP-1 pill Foundayo wins a second approval, for type 2 diabetes",
+          "tags": ["FDA", "Obesity", "Diabetes"],
+          "takeaway": "Lilly's daily pill, already approved for weight loss, can now be prescribed for type 2 diabetes, opening a much larger market where it beat Novo's pill in a head-to-head trial.",
+          "whatHappened": [
+            "On **Dec. 11**, the FDA approved **Foundayo (orforglipron)**, Eli Lilly's once-daily GLP-1 pill, to improve blood sugar control in adults with **type 2 diabetes**, alongside diet and exercise. The drug was first approved on April 1, 2026, for chronic weight management.",
+            "The approval rests on the Phase 3 ACHIEVE program. Across trials, Foundayo lowered **A1C** (a measure of average blood sugar over about three months) by about 1.2 to 1.9 percentage points depending on dose, per AJMC. In ACHIEVE-3, in people already taking metformin, the higher doses lowered A1C more than **Novo Nordisk's oral semaglutide** (Rybelsus) and produced more weight loss, up to **8.2%** at the top dose over 52 weeks. A comparison with insulin glargine supported its heart safety (hazard ratio 0.84 for major heart events, with a confidence interval that included no difference).",
+            "Lilly said two of the three largest **pharmacy benefit managers (PBMs)** will cover it for diabetes; all three already cover it for weight loss. Like other GLP-1 drugs, the label carries a boxed warning about thyroid C-cell tumors, and stomach side effects are common. Foundayo can be taken with or without food."
+          ],
+          "whyItMatters": [
+            "Pills change the economics of GLP-1 drugs. Wegovy, Zepbound and Ozempic are peptides, small proteins that are expensive to manufacture and usually injected. Orforglipron is a **small molecule**, a simpler chemical that can be made in large chemical plants at lower cost and shipped without refrigeration. That makes it easier to supply at scale, including in countries where injectables are hard to distribute.",
+            "Diabetes is a bigger and better-insured market than obesity. Insurers and Medicare broadly cover diabetes drugs, while coverage for weight loss alone is patchier. Beating Novo's pill in a head-to-head trial and not needing to be taken on an empty stomach, as Rybelsus does, gives Lilly a strong pitch to doctors.",
+            "For Novo, it is another front where Lilly leads. Last week's retatrutide data (covered Dec. 10) showed Lilly's next injectable beating its own Zepbound, and now its pill beat Novo's in diabetes."
+          ],
+          "whatToWatch": [
+            "- Early prescription data for the diabetes use in January\n- Pricing and the third PBM's coverage decision\n- Novo's response, including its own higher-dose oral semaglutide"
+          ],
+          "sources": [
+            { "name": "AJMC: FDA expands orforglipron approval to adults with type 2 diabetes", "url": "https://www.ajmc.com/view/fda-expands-orforglipron-approval-to-adults-with-type-2-diabetes" },
+            { "name": "Pharmacy Times: FDA approves orforglipron for type 2 diabetes", "url": "https://www.pharmacytimes.com/view/fda-approves-orforglipron-for-type-2-diabetes" },
+            { "name": "Eli Lilly investor news", "url": "https://investor.lilly.com/node/55426" }
+          ]
+        },
+        {
+          "headline": "Setbacks and splits: a factory problem blocks Vanda's psoriasis drug, Acrivon halves, and BioNTech's founders lose their deal",
+          "tags": ["FDA", "CRL", "Deals"],
+          "takeaway": "A drug can pass every clinical test and still be rejected because of the plant that makes it, and a single interim analysis can erase most of a small company's value.",
+          "whatHappened": [
+            "**Vanda Pharmaceuticals** said Dec. 11 that the FDA issued a **complete response letter (CRL)**, a rejection that lists what must be fixed, for **Quimilza (imsidolimab)**, an antibody for **generalized pustular psoriasis**, a rare and severe skin disease. The FDA's decision date was Dec. 12. Vanda said the letter cited two manufacturing issues at a third-party plant: problems found during an FDA inspection, and the need for more validation that the vials' caps seal properly. It said the FDA didn't question the drug's efficacy or safety and had agreed on the label. Shares fell after hours, per Nasdaq.com. Vanda gave no resubmission date.",
+            "**Acrivon Therapeutics** said Dec. 9 that a pre-planned interim analysis of its drug **ACR-368** in all-comer serous endometrial cancer, meaning patients not selected with its biomarker test, missed the bar it set for continuing, and it stopped that Phase 2b study. Shares fell about 43% to around $0.50 in premarket trading on Dec. 10, per Benzinga. Acrivon said it will focus on its own pipeline, with its next key readout expected in 2027.",
+            "**BioNTech** and its co-founders Ugur Sahin and Ozlem Tureci mutually agreed not to proceed with a deal that would have licensed mRNA technology to the founders' new company, Arife, STAT and Fierce Biotech reported Dec. 11. BioNTech gave few details. The founders announced in March that they would leave to start the venture.",
+            "Also: **Niroda Therapeutics** launched with **$195 million** to develop non-opioid pain drugs that would compete with Vertex's Journavx, and the NIH said it would study Novo's Ozempic as a treatment for long Covid, STAT reported."
+          ],
+          "whyItMatters": [
+            "Manufacturing CRLs are a reminder that the FDA approves a drug *and* the way it is made. Inspections cover the plant, the process and the packaging; a vial that doesn't seal properly can let in contamination. These letters are often faster to fix than clinical ones, but not always: if the contract manufacturer has broader problems, the delay can stretch for many months, and other drugs made at the same plant can be affected. Our Nov. 22 concept covered how approvals and CRLs work.",
+            "Acrivon shows the danger of an 'all-comer' bet. The company's pitch was that its biomarker test identifies which patients will respond. Testing the drug in unselected patients was a way to show broader use; when it failed, it reinforced that the drug likely works only in a narrower group, which shrinks the potential market. For a company trading near $1, that can also raise questions about cash runway and stock-exchange listing rules.",
+            "The BioNTech split matters for governance. A deal between a public company and a startup owned by its own founders is a related-party transaction: the founders sit on both sides. Investors had worried about whether BioNTech was getting a fair price for its technology. With the deal off, the question becomes what Arife will build without it."
+          ],
+          "whatToWatch": [
+            "- Vanda's timeline for fixing the plant issues and resubmitting\n- Acrivon's cash position in its next filing\n- What the BioNTech founders do next, and BioNTech's new CEO's first strategy update"
+          ],
+          "sources": [
+            { "name": "Vanda press release: CRL for Quimilza (PR Newswire)", "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html" },
+            { "name": "Nasdaq: Vanda stock drops after hours", "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours" },
+            { "name": "CancerNetwork: ACR-368 misses interim efficacy threshold", "url": "https://www.cancernetwork.com/view/acr-368-misses-interim-efficacy-threshold-in-all-comer-serous-endometrial-cancer" },
+            { "name": "Benzinga: Acrivon shares fall", "url": "https://www.benzinga.com/node/64029791" },
+            { "name": "STAT: BioNTech's deal with Arife falls apart", "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/" },
+            { "name": "Fierce Biotech: BioNTech founders' plan falls apart", "url": "https://www.fiercebiotech.com/biotech/biontech-founders-plan-launch-related-mrna-company-falls-apart" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Free cash flow: how Oracle can report record profits and still burn cash",
+      "body": [
+        "**Earnings** (net income) and **cash** are not the same thing. Accounting rules spread the cost of a big purchase, like a data center, across the years it will be used, through a charge called **depreciation**. So a company can spend $28 billion on buildings and chips in one quarter but only subtract a small slice of that cost from this quarter's profit. Profit can look great while the bank balance shrinks.",
+        "**Free cash flow (FCF)** cuts through this. The simplest version is: **operating cash flow minus capital expenditures**. Operating cash flow is the cash the business actually collected from customers minus the cash it actually paid for running costs, interest and taxes. Capital expenditures (capex) are cash spent on long-lived assets. What's left is the cash the company could use to pay down debt, buy back stock, pay dividends or save, without borrowing.",
+        "Negative free cash flow isn't automatically bad. A young or fast-growing company often invests more than it earns, betting the assets will produce cash later. Amazon had years of thin or negative free cash flow while building warehouses and data centers. The questions are whether the investments will pay off, and how the gap is funded in the meantime. If it's funded with debt, rising interest rates make the bet more expensive, which is exactly the pressure on Oracle and other AI builders.",
+        "This is also why value stocks are winning this year. Investors are rewarding companies with positive, predictable free cash flow today and discounting companies whose cash flow depends on a big future payoff. A useful ratio is the **free cash flow yield**: free cash flow per share divided by the share price. A 5% FCF yield means the company generates $5 of free cash a year for every $100 of stock, roughly comparable to what you could earn on a 10-year Treasury right now."
+      ],
+      "example": [
+        "**Oracle's last quarter.** Operating cash flow was about **$23.1 billion**. Capital spending was **$28.5 billion**. Free cash flow = $23.1 billion - $28.5 billion = **about -$5.4 billion**. Over the same quarter, Oracle reported net income of **$4.68 billion**. So the company was profitable on paper while spending about $5.4 billion more cash than it brought in, a gap covered largely by borrowing and customer prepayments.",
+        "**A simpler company.** Imagine a laundromat that earns $100,000 of cash from operations this year. It buys $60,000 of new washing machines that will last 10 years. Its accounting profit only includes $6,000 of depreciation for the machines this year, so profit looks large, but free cash flow is $100,000 - $60,000 = **$40,000**. If it bought $150,000 of machines instead, free cash flow would be **-$50,000**, and the owner would need a loan, even though the business is profitable.",
+        "**FCF yield comparison.** Company A has free cash flow of $8 a share and a $100 stock price: FCF yield = 8 / 100 = **8%**. Company B has free cash flow of $1 a share and a $100 stock price: **1%**. Investors buy B only if they expect its free cash flow to grow much faster. When Treasury yields are near 5%, B's low current yield has to be justified by a lot of growth, which is the bar AI-heavy growth stocks are struggling to clear."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Minimal residual disease (MRD): counting one cancer cell in a million",
+      "body": [
+        "After treatment, a cancer patient can be in **complete remission**: scans and standard blood or bone marrow tests show no cancer. But standard tests aren't very sensitive. Under a microscope, a pathologist might reliably spot cancer only when it makes up a few percent of the cells. Millions of cancer cells can hide below that level and later regrow. That leftover cancer is called **minimal (or measurable) residual disease (MRD)**.",
+        "MRD tests look for the cancer's unique fingerprint. In myeloma and many leukemias and lymphomas, each patient's cancer cells share a distinctive DNA sequence (a rearranged antibody gene, for example). **Next-generation sequencing** reads DNA from millions of cells and counts how many carry that fingerprint. **Next-generation flow cytometry** sorts millions of cells by the proteins on their surface to find abnormal ones. The best tests can detect **one cancer cell in 1 million** (written 10^-6).",
+        "Sensitivity depends on how many cells you test. To find one cancer cell in a million, you need to analyze at least a million cells, and in practice more, because a test that examines exactly a million cells could easily miss a single cancer cell by chance. A **negative MRD test** means 'below the detection limit,' not 'zero cancer.' That's why the myeloma cure definition requires several negative tests over five years, not one.",
+        "MRD matters to drug developers too. Being MRD-negative is strongly linked to longer survival in myeloma and some leukemias, so regulators have been considering it as an early endpoint (see our Dec. 1 concept on surrogate endpoints). An early endpoint can shorten trials by years. The catch, as with all surrogates, is proving that changing MRD rates actually changes how long patients live."
+      ],
+      "example": [
+        "**How deep is 'one in a million'?** These numbers are illustrative. Suppose a sample of bone marrow contains **2 million cells**. Under a microscope, a pathologist might only notice cancer at about 5%, or **100,000 cancer cells** in that sample. A flow cytometry test sensitive to 1 in 10,000 (10^-4) would catch as few as **200**. A sequencing test sensitive to 1 in 1 million (10^-6) would catch as few as **2**. Each step down is a 100-fold improvement in what you can see.",
+        "**What 'MRD-negative' can still hide.** If a patient's body still holds, say, 10 billion blood-forming cells and the test's limit is 10^-6, a negative result is still consistent with up to roughly 10,000 cancer cells somewhere (10 billion x 1/1,000,000). That's why repeated negatives over years, as in the cure definition, are much more convincing than a single test.",
+        "**Why it changes trial math.** Imagine a myeloma trial that must wait for patients to relapse. If the median time to relapse is 6 years, the trial might take 8 years. If MRD negativity at one year is accepted as an early endpoint, a sponsor could seek accelerated approval after about 2 years, then confirm the survival benefit later. That's six years sooner for patients and for the drugmaker's revenue, which is why the industry cares so much about whether regulators accept MRD."
+      ]
+    }
+  ],
+  "weekAhead": [
+    { "when": "Mon, Dec. 14 · after the close", "event": "Oracle fiscal second-quarter results; Genmab/AbbVie present EPCORE DLBCL-4 at ASH", "why": "Oracle is the key test of AI data-center financing. Underwriter analysts' first Anthropic ratings are also expected around Monday." },
+    { "when": "Tue, Dec. 15 · 8:30 a.m. ET", "event": "U.S. producer price index (November); Empire State manufacturing survey; Anthropic lockup expiry", "why": "Wholesale inflation feeds into consumer prices. Up to about 303 million Anthropic shares become eligible to sell." },
+    { "when": "Wed, Dec. 16 · 8:30 a.m. ET", "event": "November retail sales; Lennar and Jabil results after the close", "why": "Analysts expect roughly no change after October's 0.2% gain, per CMC Markets. Lennar is a read on a housing market at a 15-year sales low." },
+    { "when": "Thu, Dec. 17", "event": "ECB and Bank of England rate decisions; U.S. housing starts; Micron, Nike, Accenture and General Mills results", "why": "Both central banks are expected to raise rates. Micron, which guided to $61.5 billion in quarterly revenue, is the week's second big AI test." },
+    { "when": "Thu, Dec. 17 (reported)", "event": "FDA action date for Corcept's relacorilant; STAT's ASH recap; Commerce Secretary Lutnick's Senate interview on Nvidia chip exports", "why": "A decision on Corcept's cortisol-blocking drug; FDA dates have slipped often lately." },
+    { "when": "Fri, Dec. 18", "event": "Bank of Japan decision; University of Michigan consumer sentiment; quarterly options and futures expiration", "why": "All 70 economists in a Reuters poll expect the BOJ to raise its rate to 1.5%. Expiration days can bring large, sudden swings." },
+    { "when": "Dec. 19 and Dec. 23 (reported)", "event": "FDA dates for Hansa's imlifidase and Gilead/Arcellx's anito-cel", "why": "Pending decisions in kidney transplant and multiple myeloma." },
+    { "when": "Mon, Dec. 21 · before the open", "event": "Anthropic joins the Nasdaq-100 alongside the annual reconstitution", "why": "Index funds must buy the stock, and the annual reshuffle changes holdings across the index." }
+  ],
+  "glossary": [
+    { "term": "Value stock", "definition": "A share in a company that trades at a modest price relative to its current profits, assets or dividends, usually a mature business with steady cash flow." },
+    { "term": "Growth stock", "definition": "A share in a company whose price reflects expectations of fast future growth in sales and profits, often with less profit today." },
+    { "term": "Style index", "definition": "An index that splits a broad market, like the Russell 1000, into value and growth halves using measures such as price-to-book and expected growth." },
+    { "term": "Remaining performance obligations (RPO)", "definition": "The value of contracts a company has signed but not yet delivered and recognized as revenue; a measure of backlog." },
+    { "term": "Capital expenditures (capex)", "definition": "Cash spent on long-lived assets such as buildings, equipment and chips." },
+    { "term": "Free cash flow (FCF)", "definition": "Operating cash flow minus capital expenditures: the cash left over after running and investing in the business." },
+    { "term": "Depreciation", "definition": "The accounting charge that spreads the cost of a long-lived asset over its useful life, so profit doesn't fall by the full cost in the year it is bought." },
+    { "term": "Lockup expiry", "definition": "The date when insiders and early investors are allowed to sell shares they agreed not to sell right after an IPO." },
+    { "term": "Quiet period (research)", "definition": "The time after an IPO during which analysts at the underwriting banks can't publish research on the stock; at least 10 days under FINRA rules." },
+    { "term": "Distressed debt", "definition": "Bonds or loans trading at such low prices (and high yields) that investors see a serious risk of default or restructuring." },
+    { "term": "Yield to maturity", "definition": "The total annual return a bond buyer earns if they hold to maturity and are paid in full; it rises as the bond's price falls." },
+    { "term": "Bispecific antibody", "definition": "An engineered antibody with two different arms, often one that binds a cancer cell and one that binds an immune T cell, bringing them together." },
+    { "term": "Complete response", "definition": "In cancer trials, no detectable disease on the standard tests and scans after treatment." },
+    { "term": "Minimal residual disease (MRD)", "definition": "Cancer cells that remain after treatment at levels too low for standard tests, detected with sensitive sequencing or flow cytometry." },
+    { "term": "Graft-versus-host disease (GVHD)", "definition": "A complication of donor stem cell transplants in which the donor's immune cells attack the patient's tissues." },
+    { "term": "Fecal microbiota transplant (FMT)", "definition": "Transferring gut bacteria from a healthy donor's stool, here in capsules, to restore a patient's gut microbiome." },
+    { "term": "A1C", "definition": "A blood test reflecting average blood sugar over roughly three months; used to measure diabetes control." },
+    { "term": "Small molecule", "definition": "A drug made of a relatively small chemical compound, usually manufactured by chemical synthesis and often taken as a pill." },
+    { "term": "Complete response letter (CRL)", "definition": "The FDA's letter declining to approve a drug application as submitted, listing what must be fixed." }
+  ],
+  "quiz": [
+    {
+      "topic": "Value vs. growth",
+      "question": "According to Dow Jones Market Data cited by the WSJ, how have the Russell 1000 Value and Growth indexes performed so far in 2026?",
+      "choices": [
+        "Value up about 9.8%, growth up about 18%",
+        "Value up about 18%, growth down about 9.8%",
+        "Both up about 18%",
+        "Value down about 9.8%, growth down about 18%"
+      ],
+      "answer": 1,
+      "explanation": "Value has gained about 18% and growth has fallen about 9.8%, the widest gap in value's favor since 2000."
+    },
+    {
+      "topic": "Rates and growth stocks",
+      "question": "Why do high interest rates tend to hurt growth stocks more than value stocks?",
+      "choices": [
+        "Growth companies pay higher taxes when rates rise",
+        "More of a growth stock's value comes from profits far in the future, and future cash is worth less when you can earn a high yield risk-free today",
+        "Value companies are legally protected from rate changes",
+        "Growth stocks always carry more debt than value stocks"
+      ],
+      "answer": 1,
+      "explanation": "Growth stocks behave like long-duration bonds. Their cash flows are further away, so a higher discount rate shrinks their present value more. Debt levels vary, and taxes and legal protection aren't the mechanism."
+    },
+    {
+      "topic": "Free cash flow",
+      "question": "A company has operating cash flow of $50 million and capital expenditures of $70 million. What is its free cash flow, and what does that imply?",
+      "choices": [
+        "+$120 million; it has extra cash to return to shareholders",
+        "+$20 million; it is growing slowly",
+        "-$20 million; it must fund the gap with cash on hand, borrowing or other financing",
+        "$0; capex doesn't affect free cash flow"
+      ],
+      "answer": 2,
+      "explanation": "Free cash flow = operating cash flow minus capex = $50 million - $70 million = -$20 million. Negative FCF means the company spent more than it generated and must cover the shortfall somehow, as Oracle did last quarter with debt and prepayments."
+    },
+    {
+      "topic": "Earnings vs. cash",
+      "question": "How could Oracle report net income of $4.68 billion in a quarter while its free cash flow was about -$5.4 billion?",
+      "choices": [
+        "Accounting rules spread the cost of its $28.5 billion of capex over many years through depreciation, so profit falls only a little while cash falls a lot",
+        "Oracle's auditors made an error",
+        "Free cash flow excludes all revenue from cloud contracts",
+        "Net income is measured in a different currency"
+      ],
+      "answer": 0,
+      "explanation": "Depreciation spreads big asset purchases over their useful lives, so profit isn't hit by the full cost upfront. Cash leaves the company immediately. That gap is why investors watch free cash flow alongside earnings."
+    },
+    {
+      "topic": "Lockups and index inclusion",
+      "question": "Which pair of events this week pushes on Anthropic's stock from opposite directions?",
+      "choices": [
+        "The lockup expiry adds potential sellers, while Nasdaq-100 inclusion forces index funds to buy",
+        "The ECB decision and the BOJ decision",
+        "Oracle earnings and Micron earnings",
+        "The FDA's Corcept decision and the retail sales report"
+      ],
+      "answer": 0,
+      "explanation": "On Dec. 15, up to about 303 million shares become eligible to sell (more supply). On Dec. 21, Nasdaq-100 index funds must buy the stock (more demand). The two effects land within a week, which makes price moves hard to interpret."
+    },
+    {
+      "topic": "Distressed bonds",
+      "question": "Icahn Enterprises' 10% bond due 2029 recently yielded about 27.6%. What does that tell you?",
+      "choices": [
+        "The bond's price is far above its face value because investors love it",
+        "The bond's price is far below its face value, because investors see a real risk they won't be paid in full",
+        "Icahn raised the coupon to 27.6%",
+        "The bond is guaranteed by the U.S. government"
+      ],
+      "answer": 1,
+      "explanation": "Yield moves opposite to price. A 10% coupon bond can only yield 27.6% if it trades at a deep discount, which signals that investors expect a possible default or restructuring."
+    },
+    {
+      "topic": "Bispecifics",
+      "question": "What advantage did EPCORE DLBCL-4 highlight for epcoritamab plus lenalidomide compared with CAR-T and transplant?",
+      "choices": [
+        "It is the only lymphoma treatment that has proven longer overall survival",
+        "It is off-the-shelf and chemotherapy-free, so it can help patients who can't get transplants or CAR-T",
+        "It requires engineering each patient's own T cells",
+        "It has no serious side effects"
+      ],
+      "answer": 1,
+      "explanation": "Bispecifics don't require custom cell manufacturing, and this combo avoided traditional chemotherapy. Overall survival data were still immature (HR 0.998), and grade 3-4 side effects occurred in 89% of patients, so the other answers are wrong."
+    },
+    {
+      "topic": "MRD",
+      "question": "Why does the myeloma cure definition require several negative MRD tests over five years rather than one?",
+      "choices": [
+        "Because MRD tests are only allowed once a year",
+        "Because a negative test means cancer is below the detection limit, not zero, so repeated negatives over time are more convincing",
+        "Because the first MRD test is always positive",
+        "Because insurers require five tests"
+      ],
+      "answer": 1,
+      "explanation": "Even a test sensitive to one in a million can miss a small number of remaining cancer cells. Staying negative on repeated tests, with no treatment, shows the disease isn't regrowing."
+    },
+    {
+      "topic": "Oral GLP-1",
+      "question": "Why does it matter that Foundayo (orforglipron) is a small-molecule pill rather than an injected peptide?",
+      "choices": [
+        "Small molecules can't cause side effects",
+        "Small molecules are usually cheaper and easier to manufacture at scale and don't need refrigeration, which helps supply and access",
+        "Pills are automatically covered by every insurer",
+        "Peptides can't lower blood sugar"
+      ],
+      "answer": 1,
+      "explanation": "Peptide drugs like semaglutide are costly to make and usually injected. A chemically synthesized pill can be produced in bulk and distributed more easily. Coverage still depends on insurers, and Foundayo carries a boxed warning and common stomach side effects."
+    },
+    {
+      "topic": "Manufacturing CRLs",
+      "question": "The FDA rejected Vanda's Quimilza even though, per Vanda, it raised no concerns about efficacy or safety. Why?",
+      "choices": [
+        "The FDA ran out of time to review it",
+        "The FDA approves how a drug is made as well as the drug itself, and it found problems at a third-party plant, including vial sealing",
+        "Vanda withdrew the application",
+        "The drug is already approved in Europe, so the FDA can't approve it"
+      ],
+      "answer": 1,
+      "explanation": "Vanda said the CRL cited inspection deficiencies at a contract manufacturer and the need to validate that vial caps seal properly. Manufacturing problems can block approval even when clinical data are acceptable."
+    }
+  ],
+  "footer": "The Daily Compound is an educational brief, not investment advice. Market closes are from Friday, Dec. 11; bitcoin is as of Sunday morning. We could not confirm Oracle's Friday closing price or the exact date each underwriter will start covering Anthropic, so we describe those as reported or leave them out. Correction and follow-up: we covered Tesla-SpaceX merger talks on Nov. 30 and Dec. 1 but didn't report in later editions that the talks ended on Dec. 7; see Quick hits. Anthropic, the maker of Claude, appears in one story; see the disclosure there."
+}
