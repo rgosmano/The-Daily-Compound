@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-14",
+  "title": "Oracle's night, a $10 billion obesity bet and a lymphoma win with a catch",
+  "dek": "Futures edge up before Oracle reports and four central banks meet; Wall Street's first Anthropic ratings arrive a day before shares unlock; AstraZeneca nears a deal for Rhythm; and full lymphoma data from ASH show why 'risk of progression or death' isn't the same as 'risk of death.'",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Last week ended with the S&P 500 about 29 points above 'correction' territory, the Fed promising more rate hikes and investors questioning whether the AI building boom can pay for itself. This week puts those worries through a run of tests. **Oracle**, which has borrowed heavily to build data centers for customers like OpenAI, reports after Monday's close. On Friday night the *Wall Street Journal* reported that OpenAI's business revenue ran far behind its own targets in November. Oracle's results and OpenAI's numbers both come down to one question: will the customers who signed huge computing contracts be able to pay for them?",
+    "Rates are the second test. Fed Governor Christopher Waller said Friday that he supports another quarter-point hike in January, and the gap between 2-year and 10-year Treasury yields fell to its smallest in about two years on Monday morning. That pattern, short rates pushed up by the Fed while long rates stay put, is what bond investors call a **flattening yield curve**, and it usually means markets expect slower growth ahead. Producer prices on Tuesday and retail sales on Wednesday are the last big U.S. reports before the holidays. The European Central Bank, the Bank of England and the Bank of Japan all decide on rates Thursday and Friday, and Japan's big manufacturers just reported their best mood since 1991.",
+    "In biotech, the deal machine keeps running. **AstraZeneca** is near a deal for **Rhythm Pharmaceuticals**, which makes a drug for rare genetic forms of obesity, at a price reported above $10.5 billion. And the full presentation of a lymphoma trial at the American Society of Hematology meeting showed something the headlines skipped: the new combination held cancer back far longer, but so far patients aren't living longer, and more of them died of side effects. Today's two concepts, **options-implied moves** and **contingent value rights**, explain how traders price Oracle's night and how buyers like AstraZeneca split a price into 'now' and 'maybe later.'"
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 11, with daily changes versus Thursday, Dec. 10, except where noted. This edition was written before Monday's open, so the first tile shows premarket futures, and bitcoin is shown as of about 7:25 a.m. ET Monday. Index closes match in CNBC and other outlets cited in Saturday's edition. Where sources differ (gold, VIX), we show a range.",
+    "items": [
+      { "name": "S&P 500 futures (Mon. premarket)", "value": "~+0.1% to +0.5%", "change": "~up", "direction": "up", "note": "Readings vary by time and source: Reuters had S&P 500 E-minis up about 0.2% around 5:30 a.m. ET, while other services showed gains of 0.5% or more overnight. Nasdaq-100 futures hovered near flat. Treat these as a mood check, not a forecast." },
+      { "name": "S&P 500", "value": "7,066.17", "change": "+0.28%", "direction": "up", "note": "Down 3.2% last week, its second straight weekly loss, and about 9.6% below its Oct. 6 record close. A close below about 7,037 would mark a 10% 'correction.'" },
+      { "name": "Nasdaq Composite", "value": "23,587.96", "change": "+1.09%", "direction": "up", "note": "Chip stocks led Friday's bounce. Down about 2.5% for the week." },
+      { "name": "Dow Jones", "value": "48,993.88", "change": "-0.31%", "direction": "down", "note": "Fell Friday with oil stocks. Down about 3.5% for the week." },
+      { "name": "VIX (fear gauge)", "value": "~23.3", "change": "~-11%", "direction": "flat", "note": "Sources report 23.25 and about 23.4 for Friday. Above 20 means options traders expect a bumpy month. Flat tile because higher is bad news." },
+      { "name": "10-yr Treasury yield", "value": "4.88%", "change": "-5 bp", "direction": "flat", "note": "Treasury's daily par yield curve for Friday. The 2-year ended at 4.74%. On Monday morning the gap between the two touched about 0.12 percentage point, its smallest in about two years (WSJ)." },
+      { "name": "Brent crude", "value": "$84.77/bbl", "change": "-6.0%", "direction": "down", "note": "Friday settlement after Israel changed governments. U.S. crude (WTI) ended near $77.20." },
+      { "name": "Gold", "value": "~$3,720-$3,745/oz", "change": "~-1% week", "direction": "down", "note": "Futures quotes differ by contract and source (WSJ: $3,720.60 Comex; Yahoo Finance data about $3,744)." },
+      { "name": "Bitcoin (Mon. morning)", "value": "~$46,800", "change": "~-1.8% 24h", "direction": "down", "note": "CoinGecko ($46,806) and Coinbase ($46,787) at about 7:25 a.m. ET Monday, down from about $47,800 on Sunday morning." },
+      { "name": "Fed funds target range", "value": "4.00%-4.25%", "change": "+0.25 pt (Dec. 9)", "direction": "flat", "note": "Futures and prediction markets put the odds of another hike on Jan. 27 at roughly 77% to 80%, according to reports Friday and Sunday." }
+    ],
+    "summary": [
+      "The closing numbers haven't changed since Friday, so read today's board for what it sets up. Stocks are trying to steady after two losing weeks, and the futures tile shows a small, uncertain bounce. The bond tile matters more. The 10-year yield fell last week even though the Fed raised rates, while the 2-year stayed high because traders expect more hikes. When the two converge, the curve 'flattens,' and investors start to price slower growth.",
+      "The fear gauge above 20 and bitcoin's slide back under $47,000 say risk appetite is still thin. Oracle's report tonight is the first of two big AI tests this week (Micron reports Thursday), so expect the Nasdaq and the most borrowed-against parts of the AI trade to swing on what Oracle says about cash and customers."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "Oracle, the Fed's next step and four central banks in one week",
+      "stories": [
+        {
+          "headline": "Oracle reports tonight, three days after a report that OpenAI's sales are running well behind plan",
+          "tags": ["Earnings", "AI", "Credit"],
+          "takeaway": "Oracle has borrowed to build data centers that OpenAI and others agreed to rent, so news that OpenAI's revenue is stalling hits Oracle's stock and its bonds at the same time.",
+          "whatHappened": [
+            "**Oracle** reports its fiscal second-quarter results after the close on **Monday, Dec. 14**. Analysts expect about **$21.3 billion in revenue** and about **$1.89 in adjusted earnings per share**, according to estimates compiled by MarketBeat, Zacks and AlphaStreet. Oracle guided in September to revenue growth of 30% to 34% and adjusted EPS of $1.85 to $1.93, and it has a full-year target of at least $90 billion in revenue.",
+            "The stock has roughly halved this year. On Friday, Dec. 4, it fell about **9.4% to $97.52**, its lowest close in about three years, after the WSJ reported that OpenAI ended November with roughly $50 billion in annualized revenue, close to 20% below its internal fourth-quarter goal. That same day, the cost of insuring Oracle's debt against default through **five-year credit default swaps** hit a record of about **385 basis points**, according to Markit data reported by Reuters. S&P rates Oracle **BBB-**, one notch above junk.",
+            "On **Friday night, Dec. 11**, the WSJ reported more detail from OpenAI's internal financials. According to accounts of that report, OpenAI's business products ran about **42% behind** their fourth-quarter revenue target in November, total revenue rose only about 3% from October to November, and a few big customers cut spending sharply on its new GPT-6.2 Astra model soon after launch. Executives acknowledged the model was poorly received and are counting on its successor, GPT-6.3 Astra, released last week, to revive growth. OpenAI hasn't publicly confirmed the figures.",
+            "Why the link matters: OpenAI accounts for roughly half of Oracle's contract backlog, according to S&P Global. That backlog, called **remaining performance obligations**, was $664 billion as of Aug. 31. Options prices imply one of Oracle's biggest earnings-day moves in over a decade (see today's Investing concept)."
+          ],
+          "whyItMatters": [
+            "A backlog is a promise, not cash. Oracle spends money now on buildings, power and chips, and collects rent from customers over years. Our Sunday concept showed how that makes Oracle's **free cash flow** negative even while it reports profits. That's fine if the customers pay. If OpenAI's revenue grows slower than its spending plans, which reports put at about $750 billion of computing commitments, the risk moves down the chain to the companies that built capacity for it: Oracle, data-center developers like Nscale, and the lenders behind them.",
+            "That's why credit markets matter here. A record CDS spread means bond investors are demanding more protection against Oracle's default than at any time on record. Stockholders are paid last if things go wrong, so when lenders get nervous, stock investors usually notice. Tonight, investors will listen for three things: whether new contracts come with **prepayments** (cash up front, which reduces Oracle's funding needs), whether Oracle trims its spending plan, and how it plans to fund the rest.",
+            "The other side deserves a hearing too. Oracle's cloud revenue is still growing very fast; analysts expect its cloud infrastructure sales to roughly double from a year ago. OpenAI has a new model out, and one month of slow sales doesn't decide a multiyear contract. Bulls argue the stock already prices in a lot of bad news at around half its January level."
+          ],
+          "bigPicture": [
+            "Big infrastructure booms are often financed by the suppliers. In the late 1990s, telecom equipment makers lent money to their own customers so they could buy fiber and switches. When those customers failed, the lenders took the losses. Today's setup is different in important ways (OpenAI isn't a startup carrier, and contracts are signed), but the question investors are asking is the same: who is holding the risk if demand arrives late?"
+          ],
+          "whatToWatch": [
+            "- Oracle's free cash flow, capex plan and any change to its $90 billion revenue target\n- Comments on OpenAI's contracts and on prepayments from customers\n- Moves in Oracle's credit default swaps and bond prices Tuesday\n- Micron's results Thursday, the week's second big AI test"
+          ],
+          "sources": [
+            { "name": "WSJ: OpenAI financials show how much it has riding on new model launches", "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98" },
+            { "name": "Android Headlines: OpenAI's enterprise revenue missed targets by 42%", "url": "https://www.androidheadlines.com/2026/12/openai-enterprise-revenue-missed-targets-gpt-6-3-astra.html" },
+            { "name": "Yahoo Finance: Oracle dips to over 3-year low as debt fears rise", "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-dips-over-3-low-022349140.html" },
+            { "name": "Forbes Middle East: Oracle credit risk hits record", "url": "https://www.forbesmiddleeast.com/money/markets/oracle-debt-risks-mount-as-openai-revenue-miss-raises-investor-concerns" },
+            { "name": "Zacks: Oracle before Q2 earnings", "url": "https://www.zacks.com/stock/news/3044052/oracle-before-q2-earnings-should-you-buy-sell-or-hold-the-stock" },
+            { "name": "MarketBeat: Oracle Q2 2027 earnings estimates", "url": "https://www.marketbeat.com/earnings/reports/2026-12-14-oracle-co-stock/" }
+          ]
+        },
+        {
+          "headline": "Waller backs a January hike, and the yield curve is the flattest in two years",
+          "tags": ["Fed", "Bonds", "Economy"],
+          "takeaway": "A key Fed governor wants another rate increase next month, and bond traders are responding by pricing slower growth further out.",
+          "whatHappened": [
+            "Speaking at a forum in Miami on **Friday, Dec. 11**, Fed Governor **Christopher Waller** said he supports another quarter-point hike at the Fed's next meeting on **Jan. 27**, according to Yahoo Finance and other reports. He argued that a quarter point last week plus another in January adds up to the larger half-point move he had floated in November. He declined to say whether he expects two or three hikes in 2027.",
+            "Futures markets priced about an **80% chance** of a January hike on Friday, up from about 70% a week earlier, according to one report; the prediction market Polymarket showed about 77% over the weekend, per Unusual Whales. The Fed raised its target range to **4.00%-4.25%** on Dec. 9, and officials' median projection points to about two more hikes in 2027.",
+            "On Monday morning, the gap between the **2-year and 10-year Treasury yields** narrowed to about **12.3 basis points** after touching **11.7**, its smallest in about two years, according to the WSJ. (A basis point is one-hundredth of a percentage point.) Friday's Treasury data showed the 2-year at 4.74% and the 10-year at 4.88%.",
+            "U.S. stock futures were modestly higher early Monday after the S&P 500's 3.2% weekly drop. The **producer price index** for November is due Tuesday at 8:30 a.m. ET, with one calendar expecting a 0.2% monthly rise. **Retail sales** follow Wednesday; forecasts we found range from a small drop to a 0.6% gain, so the consensus is unclear."
+          ],
+          "whyItMatters": [
+            "The 2-year yield tracks where traders think the Fed's rate is heading over the next couple of years, so it rises when officials like Waller talk about more hikes. The 10-year reflects longer-term growth and inflation expectations plus a 'term premium' for tying money up longer. When the Fed pushes up short rates and long rates don't follow, the market is saying: these hikes will slow the economy and inflation later. A flat curve has often come before slowdowns, though it doesn't say when, and it isn't a reliable timing tool.",
+            "For stocks, the mix is awkward. Higher short-term rates raise borrowing costs for companies and consumers right away, while long rates near 4.9% still compete with stocks for investors' money. Our Dec. 10 concept on the dot plot explained why a single official's view can move expectations: when the median projection depends on a handful of votes, speeches like Waller's can shift the odds quickly."
+          ],
+          "bigPicture": [
+            "The curve was **inverted** (short yields above long ones) for much of 2022 to 2024, the longest stretch on record, and a recession many expected then never came. That history is why many strategists now treat the curve as one signal among many rather than a countdown clock."
+          ],
+          "whatToWatch": [
+            "- PPI Tuesday and retail sales Wednesday, the last big U.S. data before the holidays\n- Whether the 2-year/10-year gap falls to zero or below\n- More Fed speeches, and whether any officials push back on a January hike\n- Quarterly options and futures expiration Friday"
+          ],
+          "sources": [
+            { "name": "WSJ: Two- to 10-year Treasury yield curve flattening continues", "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555" },
+            { "name": "Yahoo Finance: Waller says FOMC locked in hawkish signal for January hike", "url": "https://finance.yahoo.com/economy/policy/article/feds-waller-fomc-locked-in-hawkish-signal-for-january-hike-matching-a-half-point-move-204128023.html" },
+            { "name": "Unusual Whales: week ahead, PPI and Fed hike odds", "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13" },
+            { "name": "BLS: PPI release schedule", "url": "https://www.bls.gov/schedule/news_release/ppi.htm" },
+            { "name": "WSJ: U.S. futures rise ahead of busy week for central bank decisions", "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38" },
+            { "name": "Yahoo Finance (Reuters): US stock futures muted as AI stocks steady", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html" }
+          ]
+        },
+        {
+          "headline": "Anthropic's underwriters start coverage with buy ratings, a day before its first share unlock",
+          "tags": ["IPO", "AI", "Analysts"],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. Anthropic is a publicly traded company and the subject of this story. We have tried to report it as we would any other stock, including the skeptical views.",
+          "takeaway": "The banks that sold Anthropic's IPO all started with positive ratings, which is normal and worth reading with care, just as insiders gain the right to sell about 303 million shares.",
+          "whatHappened": [
+            "On **Monday, Dec. 14**, analysts at the banks that underwrote Anthropic's November IPO began publishing research after the post-IPO 'quiet period' ended. Reuters reported that Morgan Stanley, Jefferies, Barclays and TD Cowen all started with buy-equivalent ratings and that price targets ranged from **$148 to $175**, with Morgan Stanley and TD Cowen highest and Barclays lowest.",
+            "Morgan Stanley started at Overweight with a **$175** target, citing what it expects to be the largest pool of computing power among AI labs, according to Investing.com. Investing.com also reported a Goldman Sachs buy rating with a $164 target; we couldn't confirm that one in a second source. One brokerage, unnamed by Reuters, flagged risks from the company's large infrastructure commitments.",
+            "Anthropic (ticker ANT) closed Friday at **$121.64**, about 47% above its **$83** IPO price. On **Tuesday, Dec. 15**, the first lockup step lets up to about **303 million shares** become eligible for sale, and on **Monday, Dec. 21**, the stock joins the Nasdaq-100. Sunday's edition explained both events."
+          ],
+          "whyItMatters": [
+            "Underwriters' first ratings are rarely negative. The banks earned fees selling the stock, and the research is published after a mandatory waiting period. That doesn't mean the analysis is wrong, but it is a known pattern, and the useful information is often in the details: which risks each analyst highlights, what revenue they assume, and how wide the range of targets is. Here, the lowest target ($148) sits about 22% above Friday's close, and the highest ($175) about 44% above.",
+            "The timing also matters. Positive research the day before a lockup expires can support the price just as insiders become free to sell. Investors often watch trading volume on expiry day to judge how much stock comes to market. The skeptical case hasn't changed: the valuation is very high compared with current revenue, competition is intense (Friday's OpenAI report shows how fast a model's reception can change sales), and Anthropic depends on partners like Nscale, which paused a data center being built for it last week while it looks for financing."
+          ],
+          "whatToWatch": [
+            "- Trading volume and price action Tuesday as the lockup ends\n- Whether any independent analyst starts with a neutral or sell rating\n- Index-fund buying ahead of the Dec. 21 Nasdaq-100 entry\n- Further lockup releases in January and February"
+          ],
+          "sources": [
+            { "name": "Investing.com (Reuters): Wall Street bullish on Anthropic as analysts initiate coverage", "url": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729" },
+            { "name": "Investing.com: Morgan Stanley initiates Anthropic at Overweight, $175 target", "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-initiates-anthropic-stock-coverage-with-overweight-rating-175-target-93CH-5084520" },
+            { "name": "MarketScreener: Wall Street bullish on Anthropic", "url": "https://www.marketscreener.com/news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-ce7850d9d089f227" }
+          ]
+        },
+        {
+          "headline": "Japan's factories are the most upbeat since 1991, and three more central banks are set to hike this week",
+          "tags": ["Global", "Central banks", "Japan"],
+          "takeaway": "Strong business sentiment gives the Bank of Japan cover to raise rates Friday, which matters far beyond Japan because cheap yen loans fund trades around the world.",
+          "whatHappened": [
+            "The Bank of Japan's quarterly **Tankan** survey, released Monday, showed the index for large manufacturers rising to **+27** from +24, its highest since 1991 and a seventh straight quarterly gain, according to Yahoo Finance and The Japan Times. Economists had expected about +26. Companies cited demand tied to AI, chips and data centers. The large non-manufacturers' index rose to +36 from +35. Large manufacturers expect conditions to cool, to +23, over the next three months.",
+            "The **Bank of Japan** decides on Friday, Dec. 18. All 70 economists in a Reuters poll cited in Sunday's edition expected a rise to **1.5%**. The **ECB** and **Bank of England** decide on Thursday and are expected to raise rates to match the Fed, but the WSJ reports they are unlikely to signal more increases in 2027 the way the Fed did.",
+            "Leaders and officials from about 35 countries gather for the **G-20 summit** on Dec. 14-15 at President Trump's Doral resort near Miami, according to CBS News and Al Jazeera. The U.S. wants to extend a trade truce with China that expires in early January, though officials have played down hopes for a broader deal. A trade deal with Vietnam and progress toward one with India are possible announcements, per reports."
+          ],
+          "whyItMatters": [
+            "The Tankan is a **diffusion index**: the share of companies saying conditions are good minus the share saying they are bad. A reading of +27 means far more optimists than pessimists. Central banks like that kind of evidence because it suggests the economy can handle higher rates.",
+            "Japan's rate matters globally because investors have long borrowed in yen at low rates to buy higher-yielding assets elsewhere, a strategy called the **carry trade**. Each Japanese hike makes that borrowing more expensive, and in past episodes, such as August 2024, a fast unwind forced selling in stocks around the world. A widely expected quarter-point move is less likely to cause that than a surprise, but guidance about future hikes will be watched closely.",
+            "When the Fed, ECB, BOE and BOJ all tighten within ten days, global borrowing costs rise together. That's part of why long-term yields have stayed high even as growth worries build."
+          ],
+          "whatToWatch": [
+            "- ECB and BOE decisions Thursday, and whether either hints at more hikes\n- BOJ decision Friday and the yen's reaction\n- Any U.S.-China announcement on extending the trade truce\n- Whether Japan's outlook index (+23) shows up in actual orders"
+          ],
+          "sources": [
+            { "name": "Yahoo Finance: Japan business sentiment hits 35-year high", "url": "https://finance.yahoo.com/economy/policy/articles/japan-business-sentiment-hits-35-052209123.html" },
+            { "name": "The Japan Times: Tankan shows confidence at highest since 1991", "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/" },
+            { "name": "WSJ: ECB and BOE expected to match Fed's hike, but not its guidance", "url": "https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e" },
+            { "name": "CBS News: What to know as Trump hosts G20 at Doral", "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/" },
+            { "name": "Al Jazeera: G20 Miami summit, who's attending", "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda" }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": ["Roundup"],
+          "takeaway": "A shipping takeover tries again, two tech giants go dark, and Washington stays open until March.",
+          "whatHappened": [
+            "- **Hapag-Lloyd revised its offer for Israeli shipper Zim** to ease the Israeli government's national-security concerns, the WSJ reported Monday. The German carrier's roughly $4.2 billion, $35-a-share bid needs Israeli approval; earlier changes offered a stronger 'golden share' (special veto rights) for the state (WSJ, FreightWaves).\n- **Meta and Microsoft suffered outages** Monday that left tens of thousands of users unable to reach their services, per a WSJ headline. Causes weren't clear when we published.\n- **The government is funded through March 19.** President Trump signed a stopgap bill Friday after the Senate passed it 82-14; it extends some Medicare programs through March 31 but leaves out a bigger health package (Forbes, STAT). More in the biotech section.\n- **Carlsberg's India unit** launched an IPO seeking a valuation of about $2.65 billion (WSJ).\n- **Antares**, a startup building small nuclear reactors for military bases, has raised nearly $1 billion this year, the WSJ reported, part of investors' push into power for data centers and defense.\n- **European chip stocks edged up** Monday as sentiment around AI steadied, per the WSJ."
+          ],
+          "whyItMatters": [
+            "The Zim deal shows how national security now shapes cross-border mergers, especially in shipping during a regional war. Big cloud outages are a reminder that a few providers carry much of the internet, which is a business risk for their customers. And a funded government removes one source of year-end market uncertainty, at least until March."
+          ],
+          "whatToWatch": [
+            "- An Israeli cabinet decision on Zim\n- Explanations from Meta and Microsoft for Monday's outages\n- Whether Congress passes the larger health package before year-end"
+          ],
+          "sources": [
+            { "name": "WSJ: Hapag-Lloyd revises offer for Zim", "url": "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872" },
+            { "name": "FreightWaves: Hapag-Lloyd revises Zim offer", "url": "https://www.freightwaves.com/news/hapag-lloyd-revises-zim-offer-as-israeli-approval-concerns-persist" },
+            { "name": "WSJ: Meta, Microsoft suffer outages", "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a" },
+            { "name": "Forbes: Trump signs stopgap funding bill", "url": "https://www.forbes.com/sites/joshuacohen/2026/12/13/trump-signs-stopgap-funding-bill-as-congress-debates-year-end-healthcare-deal/" },
+            { "name": "WSJ: Carlsberg's India business seeks $2.65 billion valuation", "url": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93" },
+            { "name": "WSJ: The startup racing to put mini nuclear reactors on military bases", "url": "https://www.wsj.com/business/energy-oil/the-startup-racing-to-put-mini-nuclear-reactors-on-military-basesand-in-space-0d93b7f4" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A rare-obesity takeover, the fine print at ASH and the year's deal tally",
+      "stories": [
+        {
+          "headline": "AstraZeneca nears a deal for Rhythm, maker of a drug for rare genetic obesity, at a reported $10.5 billion-plus",
+          "tags": ["M&A", "Obesity", "Rare disease"],
+          "takeaway": "AstraZeneca is reportedly paying a big price for a company whose drug works on a different hunger pathway from Wegovy and Zepbound, in rare patients those drugs don't help much.",
+          "whatHappened": [
+            "**AstraZeneca** is close to buying **Rhythm Pharmaceuticals** in a deal the WSJ valued at more than **$10.5 billion**, according to reports Sunday; the *Financial Times* put it at about $10 billion. Reported terms are about **$130 a share in cash plus a contingent value right (CVR)**, a payment tied to future milestones, though neither company had announced anything when we published. The WSJ said AstraZeneca had offered about $124 a share in October.",
+            "Rhythm's shares closed at **$125.67** on Friday, Dec. 11, already close to the reported price after the FT first reported talks earlier this month. The deal would be AstraZeneca CEO Pascal Soriot's biggest since the 2021 Alexion acquisition, which became AstraZeneca's rare-disease unit.",
+            "Rhythm sells **Imcivree** (setmelanotide), a daily injection approved for several rare genetic forms of obesity and, since **March 2026**, for **acquired hypothalamic obesity**, which can follow damage to a brain region called the hypothalamus, often after surgery for a brain tumor. In its pivotal trial of 142 patients, people on the drug lost about 18 percentage points more body weight than those on placebo, per BioPharma Dive. Imcivree's sales were **$71.3 million** in the second quarter. Rhythm is also developing a pill, **bivamelagon**, and a weekly injection."
+          ],
+          "whyItMatters": [
+            "Imcivree targets the **MC4R pathway**, the brain's main 'I'm full' switch. In some rare conditions, a broken gene or brain injury cuts the signal upstream, so patients feel constant, extreme hunger. GLP-1 drugs like Wegovy act on different signals and help these patients less. Setmelanotide switches on MC4R directly. That makes Rhythm a rare-disease business with pricing power (rare drugs often cost hundreds of thousands of dollars a year), not a head-on rival to Lilly and Novo.",
+            "For AstraZeneca, which is behind Lilly and Novo in mass-market obesity drugs, Rhythm offers revenue now and a link to the obesity theme through a rare-disease door it already knows from Alexion. The CVR structure, explained in today's Biotech concept, lets the buyer pay more only if risky goals are met, which can bridge a gap when the seller thinks the pipeline is worth more than the buyer does.",
+            "Notice the small gap between Friday's price and the reported offer: about 3%. When takeover talk leaks early, the stock moves before the deal is signed. The remaining gap reflects the chance that the deal falls through and the time until it closes."
+          ],
+          "bigPicture": [
+            "Big pharma companies face a wave of patent expirations later this decade and have spent heavily on biotech this year. BioPharma Dive reported that spending on acquisitions in 2026 reached a seven-year high despite a slower second half. Our Nov. 23 concept on takeover premiums explains how buyers justify paying more than market value."
+          ],
+          "whatToWatch": [
+            "- An official announcement, the final price and what milestones trigger the CVR\n- Antitrust review (likely light, since the companies' products don't overlap much)\n- Rhythm's Phase 3 start for bivamelagon, targeted for year-end 2026\n- Imcivree's growth in acquired hypothalamic obesity in coming quarters"
+          ],
+          "sources": [
+            { "name": "WSJ: AstraZeneca nears Rhythm deal that could top $10.5 billion", "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77" },
+            { "name": "Bloomberg: AstraZeneca nears $10.5 billion deal for Rhythm, WSJ reports", "url": "https://www.bloomberg.com/news/articles/2026-12-14/astrazeneca-nears-10-5-billion-deal-for-rhythm-wsj-reports" },
+            { "name": "City AM: AstraZeneca closes in on $10bn pharma swoop", "url": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/" },
+            { "name": "BioPharma Dive: Rhythm obesity drug wins broader use from FDA", "url": "https://www.biopharmadive.com/news/rhythm-imcivree-fda-approve-acquired-hypothalamic-obesity/815276/" },
+            { "name": "Rhythm Q2 2026 results (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000162828026052170/q22026earningspr_draft.htm" }
+          ]
+        },
+        {
+          "headline": "The full lymphoma data at ASH: epcoritamab combo holds cancer back far longer, but survival hasn't improved yet",
+          "tags": ["Oncology", "ASH", "Trials"],
+          "takeaway": "A 60% cut in the 'risk of progression or death' is a big win, but it isn't a 60% cut in deaths, and the full data show more fatal side effects on the new combination so far.",
+          "whatHappened": [
+            "**AbbVie and Genmab** presented the Phase 3 **EPCORE DLBCL-4** trial at the American Society of Hematology meeting in New Orleans (abstract 919). It tested **epcoritamab** plus **lenalidomide**, a chemotherapy-free combination, against standard chemo-immunotherapy (R-GemOx) in people with diffuse large B-cell lymphoma whose cancer came back or didn't respond to earlier treatment.",
+            "The combination cut the risk of the cancer worsening or the patient dying by **60%** (hazard ratio 0.40). Median **progression-free survival** was **16.5 months versus 3.4 months**. Complete responses, where scans show no remaining cancer, were 51.4% versus 28.3%, according to the companies' release.",
+            "**Overall survival** data were immature. At the interim cutoff, about half the expected deaths had occurred and the hazard ratio for survival was about **1.0**, meaning deaths were occurring at about the same pace in both groups, according to reports of the presentation. Fatal side effects occurred in about **6.9%** of patients on the combination versus 2.5% on chemo, and serious infections were more common, per AllSci and OncoDaily.",
+            "Some Monday headlines, including the WSJ's, described the therapy as cutting the 'risk of death.' The trial's main result is about progression *or* death combined, which is a different measure."
+          ],
+          "whyItMatters": [
+            "Progression-free survival counts an event when the cancer grows *or* the patient dies, whichever comes first. A drug can delay cancer growth for months without making people live longer, for example if patients whose cancer returns get effective later treatments either way, or if side effects cause some deaths. That's why regulators and doctors want to see **overall survival** before calling a new regimen the standard. (Our Dec. 7 concept on reading survival data and Nov. 26 concept on hazard ratios cover the math.)",
+            "Epcoritamab is a **bispecific antibody**: one arm grabs a marker on lymphoma cells (CD20) and the other grabs T cells, pulling the immune system's killers onto the cancer. These drugs can cause infections and immune reactions, which helps explain the safety signal. For AbbVie and Genmab, a cleaner win in this setting would expand epcoritamab's market; the immature survival data and higher fatal toxicity give the FDA and doctors reasons to wait for more follow-up."
+          ],
+          "whatToWatch": [
+            "- Updated overall survival as more events occur\n- Whether AbbVie and Genmab file for approval in this setting, and what the FDA asks for\n- Detailed breakdowns of fatal events and infections, and whether preventive antibiotics help\n- Competing bispecifics and CAR-T therapies in relapsed lymphoma"
+          ],
+          "sources": [
+            { "name": "AbbVie/Genmab release via Yahoo Finance", "url": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-significantly-reduced-130000252.html" },
+            { "name": "AllSci: epcoritamab combo extends PFS in DLBCL, with more severe infections", "url": "https://allsci.com/news/clinical-trials/epcoritamab-dlbcl-abbvie-genmabs-meets-phase-iii/" },
+            { "name": "OncoDaily: ASH 2026 epcoritamab plus lenalidomide", "url": "https://oncodaily.com/hematology/epcoritamab-dlbcl-652079" },
+            { "name": "WSJ: Genmab, AbbVie say experimental therapy cuts risk of death in lymphoma patients", "url": "https://www.wsj.com/health/pharma/genmab-abbvie-say-experimental-therapy-cuts-risk-of-death-in-lymphoma-patients-c647a357" }
+          ]
+        },
+        {
+          "headline": "Biotech's money machine: acquisition spending at a seven-year high, a monthly obesity shot surges, and startups find side doors to the market",
+          "tags": ["Funding", "M&A", "Obesity"],
+          "takeaway": "Big buyers, a hot obesity market and creative ways to go public have made late 2026 one of the better fundraising windows biotech has seen in years.",
+          "whatHappened": [
+            "Spending on biotech acquisitions in 2026 reached its highest level in **seven years**, even with a slower second half, BioPharma Dive reported Friday in its year-end review. Recent examples covered in this brief include Sanofi's roughly $41 billion Insmed deal, Bristol Myers Squibb's $1.8 billion Halia deal and Roche's purchase of an MS startup.",
+            "**MBX Biosciences** shares jumped as much as about 59% last Wednesday after early data on **MBX 4291**, a once-a-month obesity injection. In a 12-week Phase 1 study of 54 adults, the best dose group lost about **10.6%** of body weight versus 0.3% on placebo, with no serious side effects reported, according to Fierce Biotech and the company. A Phase 2b trial is planned for the second half of 2027.",
+            "Startups used side doors to reach public markets. **Epicrispr**, which is developing a one-time epigenetic treatment for a form of muscular dystrophy, agreed to go public through a **SPAC** (a shell company that's already listed) with about $202 million in funding. **Pinnacle** agreed to a **reverse merger** with Artiva, a deal where a private company takes over a listed one. And **Niroda Therapeutics** launched with **$195 million** to develop non-opioid pain drugs that would compete with Vertex's Journavx (BioPharma Dive, STAT)."
+          ],
+          "whyItMatters": [
+            "Acquisitions recycle cash: when a big drugmaker buys a biotech, investors get money back that they often reinvest in younger companies. That's why a strong M&A year usually lifts private funding and IPOs the next year. Monthly obesity shots like MBX's aim at the next competition in the field: today's drugs are weekly, and a monthly dose could be easier for patients and better for adherence. Twelve weeks in a small study is very early, though, and these numbers can't be compared directly with longer trials of other drugs.",
+            "SPACs and reverse mergers let companies list without a traditional IPO, often faster. The trade-off is that they skip some of the price discovery and scrutiny of a regular IPO, and many companies that listed through SPACs in 2020 and 2021 performed poorly."
+          ],
+          "whatToWatch": [
+            "- MBX's data from still-blinded dose groups and full Phase 1 results in 2027\n- The J.P. Morgan Healthcare Conference in January, where many deals are announced\n- Whether Rhythm becomes the year's last big takeover"
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: The year in biotech M&A and IPOs", "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/" },
+            { "name": "Fierce Biotech: MBX shares surge on monthly obesity data", "url": "https://www.fiercebiotech.com/biotech/mbx-shares-surge-analysts-hail-best-class-monthly-obesity-data" },
+            { "name": "BioPharma Dive: Epicrispr to go public via SPAC", "url": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/" },
+            { "name": "BioPharma Dive: Pinnacle reverse merges", "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/" },
+            { "name": "STAT: Niroda launches with $195 million", "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/" }
+          ]
+        },
+        {
+          "headline": "Washington and the clinic: a 'skinny' health package, Ozempic for long Covid, and a new myelofibrosis hope",
+          "tags": ["Policy", "Research", "ASH"],
+          "takeaway": "Congress kept Medicare's temporary fixes alive for three months, and federal scientists are testing a blockbuster drug for a new use.",
+          "whatHappened": [
+            "The stopgap funding law signed Friday keeps the government open through **March 19** and extends expiring Medicare and public health programs through **March 31**, including a temporary bump of about 2.4% in Medicare payments to doctors, according to STAT, Forbes and Healthcare Finance News. A larger bipartisan health package was left out; House Republicans plan to vote on it separately, but its fate is uncertain.",
+            "The **National Institutes of Health** will study Novo Nordisk's **semaglutide** (Ozempic) as a treatment for inflammation in long Covid, STAT reported Friday.",
+            "At ASH, early data on Incyte's experimental antibody **'989**, which targets a mutated protein called CALR that drives some cases of the bone marrow cancer **myelofibrosis**, drew attention as promising, per STAT's weekend recap. We couldn't confirm specific numbers, so we're not reporting them.",
+            "The CDC on Friday began counting all measles deaths reported by states, ending a policy that experts said undercounted the toll (STAT)."
+          ],
+          "whyItMatters": [
+            "Short extensions keep doctors' pay and programs running but push hard decisions, like broader drug-pricing and pharmacy-benefit reforms, into an election year. For drugmakers, a stalled package means rules affecting middlemen called PBMs stay unsettled.",
+            "Testing old drugs for new uses (called **repurposing**) is cheap compared with inventing new ones, because safety is already known. GLP-1 drugs reduce inflammation as well as weight, which is why researchers are testing them in conditions from heart disease to long Covid. Incyte's '989 matters because current myelofibrosis drugs (like Incyte's own Jakafi) ease symptoms but rarely change the disease; a drug that targets the mutation itself could."
+          ],
+          "whatToWatch": [
+            "- A House vote on the bigger health package\n- NIH trial design and timing for semaglutide in long Covid\n- Incyte's next '989 data and any plans for a pivotal trial"
+          ],
+          "sources": [
+            { "name": "STAT: Congress passes stopgap with 'skinny' health package", "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/" },
+            { "name": "Healthcare Finance News: Stopgap gives physicians temporary pay increase", "url": "https://www.healthcarefinancenews.com/news/stopgap-funding-bill-would-give-physicians-temporary-pay-increase" },
+            { "name": "STAT: NIH to study Ozempic as long Covid treatment", "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/" },
+            { "name": "STAT: ASH highlights, Incyte's '989", "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/" },
+            { "name": "STAT: CDC measles death tally now matches states", "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "The implied move: how options traders price an earnings-day swing",
+      "body": [
+        "Before a company reports earnings, nobody knows whether the stock will rise or fall. But options markets do put a number on **how much** traders expect it to move. That number is called the **implied move**, and it's one of the most useful figures to check before a big report like Oracle's.",
+        "An **option** is a contract that gives the right to buy (a **call**) or sell (a **put**) a stock at a set price, called the **strike**, before a set date. Options get more expensive when traders expect bigger swings, because a big move in either direction makes some options very valuable. A **straddle** is buying one call and one put at the same strike, usually the one closest to today's price. A straddle profits if the stock moves a lot in *either* direction, so its price is the market's estimate of the size of the move.",
+        "The rule of thumb: **implied move ≈ price of the at-the-money straddle ÷ stock price**, using options that expire just after the report. After the report, the uncertainty disappears and option prices usually drop sharply, a pattern called **volatility crush**. That's why buying options before earnings can lose money even when the stock moves, if it moves less than the market expected.",
+        "The implied move isn't a forecast of direction, and it isn't a ceiling. Stocks often move more or less than implied. But comparing the actual move with the implied one tells you whether the news surprised the market, which is more informative than the raw percentage."
+      ],
+      "example": [
+        "Suppose a stock trades at **$100** the afternoon before earnings. A call with a $100 strike costs $6.50 and a put with a $100 strike costs $6.00, both expiring Friday. The straddle costs **$12.50**, so the implied move is $12.50 ÷ $100 = **12.5%** in either direction.",
+        "Scenario 1: the stock jumps 8% to $108. The call is now worth about $8 and the put close to $0. The straddle buyer paid $12.50 and gets back about $8, a loss of about $4.50, even though the stock moved a lot. The market had expected more.",
+        "Scenario 2: the stock falls 20% to $80. The put is worth about $20, so the straddle buyer gains about $7.50. The move beat expectations.",
+        "Reading the news: if Oracle's options imply, say, a 12% move and the stock moves 4%, the report was less surprising than feared, even if headlines call it a 'big drop.' Reports this week said Oracle's options were pricing one of its largest earnings moves since 2011."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Contingent value rights (CVRs): paying now, and paying more only if the drug delivers",
+      "body": [
+        "When a drugmaker buys a biotech, the two sides often disagree on what the pipeline is worth. The seller thinks its next trial will succeed; the buyer prices in the risk that it won't. A **contingent value right**, or **CVR**, bridges that gap. Shareholders get a fixed cash price at closing, plus a right to an extra payment later **if** a specific milestone happens by a deadline, such as an FDA approval or a sales threshold.",
+        "For the buyer, a CVR keeps the upfront price lower and shifts risk: if the milestone fails, it pays nothing more. For the seller's shareholders, it keeps some of the upside they believe in. CVRs can be **tradeable** (listed on an exchange, so holders can sell them) or **non-tradeable** (held until paid or expired).",
+        "CVRs have a mixed record. Milestones often slip past deadlines, buyers can change priorities after closing, and disputes have gone to court. Investors therefore value a CVR well below its face amount, using the same probability-times-payout logic as **risk-adjusted NPV** (our Nov. 28 concept).",
+        "So when you read 'about $130 a share plus a CVR' in a deal like AstraZeneca and Rhythm, the true value to shareholders is the cash plus the *expected* value of the CVR, discounted for time and the chance it pays nothing."
+      ],
+      "example": [
+        "Imagine a buyer offers **$130 in cash** per share plus a CVR worth **$10** if the target's pill wins FDA approval by the end of 2029.",
+        "You estimate a **40%** chance the milestone is met on time. The expected payout is 0.40 × $10 = **$4**. Because you'd wait about three years, discount it at 10% a year: $4 ÷ (1.10)³ ≈ $4 ÷ 1.331 ≈ **$3.00**.",
+        "So the deal is worth about $130 + $3 = **$133** a share to a shareholder with those assumptions, not the 'headline' $140. Someone more optimistic (say 70%) would value the CVR at about 0.70 × $10 ÷ 1.331 ≈ $5.26, or about $135.26 in total.",
+        "That gap between views is exactly why CVRs exist: the buyer pays the extra $10 only in the world where the drug succeeds, and both sides can sign the deal without agreeing on the odds."
+      ]
+    }
+  ],
+  "weekAhead": [
+    { "when": "Mon, Dec. 14 · after the close", "event": "Oracle fiscal second-quarter results; G-20 summit at Doral (through Tue.)", "why": "Oracle is the week's first big test of AI data-center finances, days after reports that OpenAI's sales are behind plan." },
+    { "when": "Tue, Dec. 15 · 8:30 a.m. ET", "event": "U.S. producer price index (November); Empire State manufacturing survey; Anthropic lockup expiry; ASH meeting ends", "why": "Wholesale prices feed into consumer inflation. Up to about 303 million Anthropic shares become eligible to sell." },
+    { "when": "Wed, Dec. 16 · 8:30 a.m. ET", "event": "November retail sales; Lennar results after the close", "why": "The first hard read on holiday spending; forecasts vary widely. Lennar shows how home builders are handling high mortgage rates." },
+    { "when": "Thu, Dec. 17", "event": "ECB and Bank of England decisions; Micron, Nike, Accenture and General Mills results; FDA action date for Corcept's relacorilant (reported)", "why": "Both central banks are expected to hike. Micron is the week's second big AI test." },
+    { "when": "Fri, Dec. 18", "event": "Bank of Japan decision; University of Michigan consumer sentiment; quarterly options and futures expiration", "why": "A BOJ hike to 1.5% is widely expected; its guidance matters for the yen carry trade. Expiration days can bring sudden swings." },
+    { "when": "Dec. 19 and Dec. 23 (reported)", "event": "FDA dates for Hansa's imlifidase and Gilead/Arcellx's anito-cel", "why": "Pending decisions in kidney transplant and multiple myeloma; FDA dates have slipped often lately." },
+    { "when": "Mon, Dec. 21 · before the open", "event": "Anthropic joins the Nasdaq-100 alongside the annual reconstitution", "why": "Index funds must buy the stock, and the annual reshuffle changes holdings across the index." }
+  ],
+  "glossary": [
+    { "term": "Remaining performance obligations (RPO)", "definition": "Revenue a company has under signed contracts but hasn't yet recognized. Oracle's was $664 billion as of Aug. 31." },
+    { "term": "Credit default swap (CDS)", "definition": "A contract that pays out if a borrower defaults. Its price, quoted in basis points per year, measures how risky lenders think the borrower is." },
+    { "term": "Basis point (bp)", "definition": "One-hundredth of a percentage point. 385 basis points = 3.85% a year." },
+    { "term": "BBB-", "definition": "The lowest 'investment-grade' credit rating at S&P. One notch lower is 'junk,' or high-yield." },
+    { "term": "Prepayment", "definition": "Cash a customer pays before receiving a service. It reduces how much the supplier has to borrow." },
+    { "term": "Yield curve flattening", "definition": "When the gap between short-term and long-term yields shrinks. Often a sign markets expect slower growth." },
+    { "term": "Producer price index (PPI)", "definition": "A measure of prices businesses receive for goods and services, often read as a preview of consumer inflation." },
+    { "term": "Quiet period", "definition": "The waiting time after an IPO before the underwriting banks' analysts may publish research." },
+    { "term": "Lockup expiry", "definition": "The date insiders and early investors may start selling shares after an IPO." },
+    { "term": "Tankan", "definition": "The Bank of Japan's quarterly survey of business conditions, reported as a diffusion index." },
+    { "term": "Diffusion index", "definition": "The share of respondents saying conditions are good minus the share saying they are bad." },
+    { "term": "Carry trade", "definition": "Borrowing in a low-interest currency, like the yen, to invest in higher-yielding assets elsewhere." },
+    { "term": "MC4R pathway", "definition": "A brain signaling route that tells the body it has eaten enough. Rhythm's Imcivree switches it on directly." },
+    { "term": "Contingent value right (CVR)", "definition": "A promise in a takeover to pay shareholders extra if a future milestone, like an FDA approval, is met." },
+    { "term": "Progression-free survival (PFS)", "definition": "Time until a patient's cancer worsens or the patient dies, whichever comes first." },
+    { "term": "Overall survival (OS)", "definition": "Time until death from any cause. The most important, but slowest, cancer trial measure." },
+    { "term": "Bispecific antibody", "definition": "An antibody with two different targets, often one on a cancer cell and one on an immune T cell." },
+    { "term": "SPAC", "definition": "A listed shell company that raises cash and then merges with a private company, taking it public." },
+    { "term": "Implied move", "definition": "The size of a stock swing that options prices imply, roughly the at-the-money straddle price divided by the stock price." },
+    { "term": "Volatility crush", "definition": "The sharp drop in option prices after a known event, like earnings, removes uncertainty." }
+  ],
+  "quiz": [
+    {
+      "topic": "Oracle and OpenAI",
+      "question": "Why does a report that OpenAI's revenue is behind plan hit Oracle's stock and bonds?",
+      "choices": [
+        "OpenAI owns a majority of Oracle's shares",
+        "Oracle has borrowed to build data centers that OpenAI agreed to rent, and OpenAI makes up roughly half of Oracle's contract backlog",
+        "Oracle guarantees OpenAI's bank loans",
+        "OpenAI and Oracle report earnings on the same day"
+      ],
+      "answer": 1,
+      "explanation": "Oracle spends now and collects rent over years. If its biggest customer's revenue stalls, investors worry about whether those payments will come, which raises Oracle's borrowing costs and weighs on the stock."
+    },
+    {
+      "topic": "Credit default swaps",
+      "question": "Oracle's five-year CDS spread hit a record of about 385 basis points. What does that tell you?",
+      "choices": [
+        "Oracle's stock is expected to rise 3.85%",
+        "Oracle is paying 3.85% interest on all its bonds",
+        "Insuring against an Oracle default costs about 3.85% of the insured amount per year, the highest on record, so lenders see more risk",
+        "Oracle has defaulted on its debt"
+      ],
+      "answer": 2,
+      "explanation": "A CDS is insurance against default, and its annual cost is quoted in basis points. A rising spread means lenders want more compensation for the risk of not being repaid."
+    },
+    {
+      "topic": "Yield curve",
+      "question": "The Fed is expected to keep hiking, the 2-year yield stays high, and the 10-year has fallen. What is the market most likely signaling?",
+      "choices": [
+        "That inflation will speed up sharply in the long run",
+        "That the Fed will cut rates in January",
+        "That long-term bonds have become riskier than short-term ones",
+        "That higher short-term rates will slow growth and inflation later, which keeps long-term yields from rising as much"
+      ],
+      "answer": 3,
+      "explanation": "Short yields follow expected Fed policy; long yields reflect longer-run growth and inflation. A flattening curve means investors expect the hikes to cool the economy over time."
+    },
+    {
+      "topic": "Fed odds",
+      "question": "According to reports Friday, roughly what chance did futures markets put on a Fed rate hike at the Jan. 27 meeting?",
+      "choices": ["About 20%", "About 50%", "About 80%", "100%"],
+      "answer": 2,
+      "explanation": "Futures priced about an 80% chance on Friday, up from about 70% a week earlier, after Governor Waller backed a January hike. Polymarket showed about 77% over the weekend."
+    },
+    {
+      "topic": "Analyst ratings",
+      "question": "Why should readers weigh the first ratings from Anthropic's IPO underwriters with extra care?",
+      "choices": [
+        "Underwriters are legally required to rate every IPO a buy",
+        "The banks earned fees selling the stock, and their initial ratings are historically almost always positive, so the details matter more than the rating",
+        "Underwriter analysts aren't allowed to set price targets",
+        "Their research is published before the IPO"
+      ],
+      "answer": 1,
+      "explanation": "There's no rule requiring buy ratings, but a known pattern of positive initiations from underwriters means the useful information is in the assumptions, risks and range of targets."
+    },
+    {
+      "topic": "Carry trade",
+      "question": "Why can a Bank of Japan rate hike affect stock markets far outside Japan?",
+      "choices": [
+        "Japan sets the interest rate for all U.S. banks",
+        "Investors who borrowed cheaply in yen to buy assets elsewhere may sell those assets if yen borrowing gets more expensive",
+        "Higher Japanese rates automatically lower U.S. Treasury yields",
+        "Japanese companies own most U.S. stocks"
+      ],
+      "answer": 1,
+      "explanation": "This is the yen carry trade. When borrowing costs rise or the yen jumps, investors may unwind those positions by selling assets around the world, as happened in August 2024."
+    },
+    {
+      "topic": "Rhythm's drug",
+      "question": "How is Rhythm's Imcivree different from GLP-1 drugs like Wegovy and Zepbound?",
+      "choices": [
+        "It's a pill rather than an injection",
+        "It switches on the brain's MC4R 'fullness' pathway directly, helping rare patients whose signal is broken upstream",
+        "It blocks fat absorption in the gut",
+        "It's approved for anyone with a BMI over 30"
+      ],
+      "answer": 1,
+      "explanation": "Imcivree is a daily injection that activates MC4R. It's approved for rare genetic obesity and acquired hypothalamic obesity, where GLP-1 drugs help less, which makes Rhythm a rare-disease business rather than a mass-market rival."
+    },
+    {
+      "topic": "CVRs",
+      "question": "A takeover pays $130 cash plus a CVR worth $10 if a drug is approved by 2029. You think the odds are 40% and ignore discounting. What is the deal worth per share to you?",
+      "choices": ["$130", "$134", "$136", "$140"],
+      "answer": 1,
+      "explanation": "Expected CVR value = 0.40 × $10 = $4, so $130 + $4 = $134. Discounting for the wait would lower it further, to about $133 at 10% a year over three years."
+    },
+    {
+      "topic": "PFS vs. survival",
+      "question": "EPCORE DLBCL-4 cut the 'risk of progression or death' by 60%. Why is it wrong to say it cut the risk of death by 60%?",
+      "choices": [
+        "Because the trial didn't include any deaths",
+        "Because the 60% figure measures the cancer worsening or death combined, and overall survival data were immature, with deaths so far occurring at a similar pace in both groups",
+        "Because hazard ratios only measure side effects",
+        "Because the trial compared the drug with a placebo"
+      ],
+      "answer": 1,
+      "explanation": "Progression-free survival counts whichever comes first, cancer growth or death. The survival hazard ratio was about 1.0 at the interim cutoff, and fatal side effects were higher on the combination (about 6.9% vs. 2.5%)."
+    },
+    {
+      "topic": "Implied move",
+      "question": "A stock is at $100 before earnings and the at-the-money straddle costs $12.50. The stock rises 8% after the report. What happened to someone who bought the straddle?",
+      "choices": [
+        "They made money because the stock moved a lot",
+        "They broke even",
+        "They likely lost money, because the stock moved less than the 12.5% the options implied",
+        "They lost everything they paid"
+      ],
+      "answer": 2,
+      "explanation": "The call is worth about $8 and the put about $0, so the $12.50 straddle returns about $8. A straddle profits only if the move beats the implied move, which is why volatility crush catches many earnings traders."
+    }
+  ],
+  "footer": "The Daily Compound is an educational brief, not investment advice. Market closes are from Friday, Dec. 11; futures are from early Monday and varied by source and time; bitcoin is as of about 7:25 a.m. ET Monday. The AstraZeneca-Rhythm terms are reported, not announced. We could confirm Goldman Sachs's Anthropic rating in only one source, and EPCORE DLBCL-4's overall-survival figures come from reports of the presentation rather than the full abstract. We didn't report Oracle's Friday closing price because sources disagreed. Clarification: some headlines described the epcoritamab combination as cutting the risk of death; the trial's main result is the risk of progression or death combined, as our Sunday edition reported. Anthropic, the maker of Claude, appears in one story; see the disclosure there."
+}
