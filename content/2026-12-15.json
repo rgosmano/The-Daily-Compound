@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-15",
+  "title": "The S&P 500 enters a correction, Oracle bounces 10%, and AstraZeneca pays $10.1 billion for a rare-obesity drug",
+  "dek": "Monday's slide left the S&P 500 more than 10% below its record, then Oracle's results lifted tech while hot core wholesale prices hit the Dow; Anthropic's first share unlock passes quietly, AstraZeneca buys Rhythm with a contingent payout, and a second blood-thinner failure shows how high the bar is.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Two big market ideas collided this week. The first is the Fed: it raised rates last Wednesday, officials keep saying more hikes are coming, and on Tuesday the government's wholesale-price report showed 'core' prices (which leave out food and energy) rising 0.4% in November, twice what economists expected. The second is the AI buildout: investors have spent weeks asking whether the companies borrowing to build data centers will be paid back. On Monday that doubt pushed the **S&P 500** to a close 10.7% below its Oct. 6 record, which is the textbook definition of a **correction**. On Tuesday, **Oracle** answered part of the question. Its results beat, its cloud business grew 80%, and it told investors its building plan is fully funded. The stock jumped about 10%.",
+    "The answer was not clean. Oracle still burned $24.4 billion of cash in the quarter, and its contract backlog came in below the figure we reported Sunday even after $42 billion of new deals. Meanwhile the Dow Jones Industrial Average fell about 1.1% on Tuesday as Nvidia dropped to a new low for the year and healthcare stocks kept sliding. So the day's lesson is that 'AI demand is real' and 'AI financing is risky' can both be true at once, and prices are swinging between those two ideas. Anthropic, which went public at $83 last month, passed its first test too: up to 303 million shares became eligible to sell on Tuesday, and the stock rose to a record instead of falling.",
+    "In biotech, the news was about the **bar**. AstraZeneca agreed to buy Rhythm Pharmaceuticals for $10.1 billion in cash plus a contingent payment, a deal structure we explained yesterday. Merck's Phase 3 ulcerative colitis drug 'won' its trial but underwhelmed analysts because earlier approved drugs set a higher bar. Bristol Myers and Johnson & Johnson's blood thinner failed a second large trial. And a Cabaletta cell therapy patient died, which stopped the company's studies. Today's two concepts, **lockup expirations** and **statistical significance versus effect size**, explain why a stock can rise on a 'supply' event and why a drug can succeed in a trial and still disappoint."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Monday, Dec. 14, with daily changes versus Friday, Dec. 11, from Yahoo Finance's daily price history. Treasury yields are from the U.S. Treasury's daily par yield curve for Monday. Because this edition was written during Tuesday's session, the final tile shows rough Tuesday midday readings (about 12:30 p.m. ET), which will differ from today's close. Bitcoin is a Tuesday midday CoinGecko reading.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "6,984.58",
+        "change": "-1.15%",
+        "direction": "down",
+        "note": "A 10.7% drop from the Oct. 6 record close of 7,818.93, so it's a correction (a drop of 10% or more from a peak). The 10% line was about 7,037. Around midday Tuesday it traded near 6,950, down about 0.5%."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,308.75",
+        "change": "-1.18%",
+        "direction": "down",
+        "note": "Tech led Monday's slide, with Nvidia closing at its lowest level since May 2025. Tuesday midday it was roughly flat to up 0.2% as Oracle lifted cloud and software shares."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,499.55",
+        "change": "-1.01%",
+        "direction": "down",
+        "note": "Down again Tuesday, by about 1.1% (around 500 points) at midday, which put the Dow slightly negative for 2026 for the first time since Nov. 20 (CNBC)."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "24.61",
+        "change": "+5.9%",
+        "direction": "flat",
+        "note": "Above 20 means options traders expect big swings. Flat tile because a higher VIX is bad news. It was near 25 on Tuesday midday."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "4.86%",
+        "change": "-2 bp",
+        "direction": "flat",
+        "note": "The 2-year yield was 4.72%, so the gap between them was about 0.14 percentage point, still one of the flattest in about two years. A basis point (bp) is 0.01 percentage point."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$84.78/bbl",
+        "change": "~flat",
+        "direction": "flat",
+        "note": "Settled almost unchanged Monday after Friday's 6% plunge. U.S. crude (WTI) was $77.52. Both fell again Tuesday: Brent near $81.6 and WTI near $75.8 around midday."
+      },
+      {
+        "name": "Gold (Comex futures)",
+        "value": "~$3,690/oz",
+        "change": "-1.4%",
+        "direction": "down",
+        "note": "Futures price from Yahoo Finance; spot and other contracts differ by a few dollars. WSJ reported gold rising more than 1% on Tuesday but still under $3,800."
+      },
+      {
+        "name": "Bitcoin (Tue. midday)",
+        "value": "~$44,900",
+        "change": "~-3.7% 24h",
+        "direction": "down",
+        "note": "CoinGecko reading about 12:30 p.m. ET Tuesday. It was near $46,800 on Monday morning, per our Monday edition."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "+0.25 pt (Dec. 9)",
+        "direction": "flat",
+        "note": "Raised last Wednesday, the second quarter-point hike since September. Officials projected at least two more in 2027, and St. Louis Fed President Alberto Musalem said Monday he sees 'a few more' increases."
+      }
+    ],
+    "summary": [
+      "Read the board in two layers. Monday's closes show a market that has fallen about 11% from its peak in under ten weeks, with the VIX in the mid-20s and bitcoin sliding, so investors are paying up for protection and cutting risk. Tuesday's partial readings show a split market: the Nasdaq holds up because Oracle and Micron are rallying, while the Dow sinks because of Nvidia, banks and healthcare.",
+      "The yield tiles matter as much as the stock tiles. The 10-year yield barely moved even though the Fed is hiking, which means bond investors expect hikes to slow growth later. Oil and gasoline are falling, which helps headline inflation, but Tuesday's core wholesale-price number reminded everyone that the Fed cares about the prices left after food and energy are removed."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A correction, an Oracle rally, a hot core number and Anthropic's first lockup",
+      "stories": [
+        {
+          "headline": "The S&P 500 closes in a correction, then Oracle's rally collides with a hot core wholesale-price reading",
+          "tags": [
+            "Stocks",
+            "Correction",
+            "Inflation"
+          ],
+          "takeaway": "Monday's drop put the S&P 500 officially in a correction; Tuesday's rebound in tech was real but narrow, and a hotter-than-expected core PPI kept the Fed and the Dow in the spotlight.",
+          "whatHappened": [
+            "On **Monday, Dec. 14**, the **S&P 500** fell 1.15% to **6,984.58**, the **Nasdaq Composite** fell 1.18% to **23,308.75** and the **Dow** fell 1.01% to **48,499.55**, according to Yahoo Finance's price history. The S&P 500's record close was 7,818.93 on Oct. 6. A close at least 10% below that, about 7,037 or lower, is a correction, and Monday's close was 10.7% below the peak. Friday's close of 7,066.17 had been only about 29 points above the line.",
+            "CNBC reported that bank stocks and tech names came under pressure, with worries about financing for AI infrastructure and higher expectations for Fed rate increases next year in focus. **Nvidia** fell 3.1% to $123.62, its lowest close since May 2025, which erased every dollar of the 31% rally that followed the Nov. 23 announcement that Jensen Huang was returning as CEO.",
+            "On **Tuesday**, the day began higher. The Nasdaq jumped about 0.9% at the open after Oracle's report, but the gains faded. By midday the Nasdaq was roughly flat to slightly up near 23,340, the S&P 500 was down about 0.5% near 6,950 and the Dow was down about 1.1%. CNBC said the Dow was on pace to finish the year negative, a first since Nov. 20.",
+            "The government's **producer price index (PPI)**, which tracks the prices businesses receive at the wholesale level, showed prices **fell 0.1%** in November, in line with forecasts and helped by cheaper energy. But **core PPI**, which leaves out food and energy, **rose 0.4%**, above the 0.2% economists polled by Dow Jones expected. The healthcare sector also kept sliding: CNBC noted the Health Care Select Sector SPDR ETF (XLV) was on pace for a seventh straight losing day, and Pfizer was down about 4.6% at midday."
+          ],
+          "whyItMatters": [
+            "A correction is a label, not a verdict. The S&P 500 has dropped 10% or more many times, and some corrections turn into bear markets while many end within a few months. What matters is the cause. This one has two: **higher expected interest rates**, which lower what future profits are worth today, and **doubt about AI financing**, which hits the biggest and most-owned stocks. Because those stocks make up so much of the index, a drop in a few names pulls the whole S&P 500 down.",
+            "The Oracle bounce shows how fast sentiment can flip on one data point, and also how narrow the rally is. When the Nasdaq is flat and the Dow falls 500 points on the same day, money is rotating, not simply leaving. Hot core inflation matters for the same reason it did last week: if businesses are still paying more for goods and services after energy is removed, the Fed has less reason to stop raising rates, and higher rates are bad news for growth stocks and for borrowers."
+          ],
+          "bigPicture": [
+            "Strategists quoted by CNBC described the move as a 'healthy' drawdown in one case, while another warned that 'there's a lot of doubt starting to seep in about what is the real demand for AI.' Both can be right: valuations needed to come down, and doubt is what brings them down. In his Tuesday column, CNBC's Mike Santoli argued the market had lost its usual year-end lift. Historically, late December is a seasonally friendly stretch, so a weak one is itself information about how fragile sentiment is."
+          ],
+          "whatToWatch": [
+            "- Wednesday: retail sales for November, the last big U.S. consumer report before the holidays (scheduled date from our Monday edition; check the Census Bureau calendar).\n- Thursday: Micron's earnings, the second major AI test of the week, plus Bank of England and European Central Bank decisions.\n- Whether the S&P 500 can close back above about 7,037, which would put it out of correction territory, or breaks lower."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance: S&P 500 price history",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+            },
+            {
+              "name": "CNBC: stock market today live updates",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "The Motley Fool: market midday, Dec. 15",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+            },
+            {
+              "name": "CNBC: Santoli on the market's lost mojo",
+              "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"
+            },
+            {
+              "name": "WSJ: Stock Market Today, Dec. 15",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Oracle beats, says its AI buildout is 'fully funded,' and still burns $24.4 billion in a quarter",
+          "tags": [
+            "Earnings",
+            "AI",
+            "Cash flow"
+          ],
+          "takeaway": "Oracle grew 38% and its cloud-infrastructure business grew 146%, which calmed the market; but free cash flow was deeply negative and the contract backlog is smaller than the figure we reported on Sunday.",
+          "whatHappened": [
+            "Oracle reported fiscal second-quarter results after Monday's close. According to its press release, **total revenue rose 38% to $22.1 billion**, ahead of the roughly $21.3 billion analysts expected, according to estimates we cited Monday. **Cloud revenue rose 80% to $14.3 billion**, with **cloud infrastructure (renting computing power) up 146% to $10.0 billion** and cloud applications up 10% to $4.3 billion. **Non-GAAP earnings per share were $2.04** against about $1.89 expected, and GAAP EPS was $1.58. Non-GAAP figures exclude certain items the company chooses to leave out.",
+            "The cash picture is the other half. **Operating cash flow was $6.4 billion**, but **free cash flow was negative $24.4 billion** because Oracle paid for data-center construction earlier than planned. It finished a gigawatt-scale campus in Abilene, Texas ahead of schedule. Oracle reaffirmed its fiscal-2027 capital spending guidance of $90 billion to $95 billion and said it expects free cash flow of about negative $5 billion in the second half of the fiscal year, turning positive in the second half of fiscal 2028 and above $30 billion in fiscal 2029.",
+            "**Remaining performance obligations (RPO)**, the revenue under signed contracts that hasn't been recognized yet, ended at **$638 billion**, up $115 billion from a year earlier. Oracle signed $42 billion of new cloud-infrastructure contracts with Google, Meta and other customers during the quarter. However, the Reuters headline said the backlog fell despite those deals, and the $638 billion is below the $664 billion we reported Sunday as the figure for Aug. 31. We could not confirm from Oracle's release why it fell, and a drop can reflect contracts being converted into revenue, changes in existing contracts or both.",
+            "On funding, Oracle said it raised $20 billion in the quarter: about $10 billion from selling 86.2 million new shares at $116 each and $10 billion of senior notes. It says it is now **fully funded for fiscal 2027 through 2030**, excluding refinancing. It also plans to defer about **$110 billion** of upfront costs through $40 billion of customer prepayments, $45 billion of hardware customers provide themselves and $25 billion of vendor financing. Oracle's third-quarter guidance calls for total revenue growth of 36% to 40% in U.S. dollars. The stock rose about 10% on Tuesday, near $109 to $110, after closing Monday at $98.60. CNBC reported Oracle's debt is nearing $135 billion."
+          ],
+          "whyItMatters": [
+            "Investors were not really judging one quarter's revenue. They were judging whether Oracle can pay for the data centers it is building for customers like OpenAI. Three details moved the answer in Oracle's favor: customers are prepaying (a $40 billion pool), customers are supplying hardware ($45 billion) and vendors are lending ($25 billion). Each one shifts some cost and risk off Oracle's balance sheet. That is why the stock jumped even though free cash flow was the worst number on the page.",
+            "The caution is that those arrangements are promises too. If a prepaying customer cannot keep paying, Oracle holds the data centers and the debt. The WSJ's Tuesday piece called Oracle 'on an AI knife-edge' and said the stretch until Oracle generates cash from AI computing looks more uncertain than it did several months ago. The backlog figure is also not a revenue forecast: it only counts what customers have signed, not whether they will be able to pay for it."
+          ],
+          "bigPicture": [
+            "Oracle's stock sale at $116 per share in the quarter is a small lesson in itself. The shares closed Monday at $98.60, well below that offering price, so investors who bought in that sale were down about 15% before the earnings jump. Even after Tuesday's rally the stock is still below $116. A company can be 'right' about growth and still have investors lose money, depending on the price they paid."
+          ],
+          "whatToWatch": [
+            "- Whether Oracle's backlog keeps shrinking or rebuilds when it reports in March.\n- OpenAI's finances: last week's reports said its business revenue is behind its own targets, and its payments underpin a large share of Oracle's backlog.\n- Micron's report Thursday for a read on AI memory-chip demand."
+          ],
+          "sources": [
+            {
+              "name": "Oracle: Q2 FY27 earnings press release",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+            },
+            {
+              "name": "CNBC: stock market today live updates",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Oracle Earnings Give Nasdaq a Lift",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
+            },
+            {
+              "name": "The Motley Fool: market midday, Dec. 15",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+            }
+          ]
+        },
+        {
+          "headline": "Core wholesale prices rise 0.4% as Fed officials talk up more hikes and Europe's banks slump",
+          "tags": [
+            "Fed",
+            "Inflation",
+            "Bonds"
+          ],
+          "takeaway": "The Fed's message is that it isn't done, and Tuesday's core PPI backed that up; bond yields barely moved, which is the market's way of saying growth is the worry.",
+          "whatHappened": [
+            "On **Monday**, St. Louis Fed President **Alberto Musalem** told CNBC he sees 'a few more' rate increases and that the Fed needs 'to do more work' through the spring. He is not a voting member this year, but he takes part in the meetings and shares projections. The Fed raised its target range by a quarter point to **4.00%-4.25% on Dec. 9**, the second hike since September, and officials indicated at least two more are likely in 2027. Chicago Fed President Austan Goolsbee said Friday he worries inflation is 'getting worse,' and Governor Christopher Waller has argued for a hike in January.",
+            "On **Tuesday**, the November **PPI** showed prices down 0.1% overall but up 0.4% in the core measure, against 0.2% expected. CNBC reported that the core reading added to fears the Fed will raise rates several times in 2027, and that some investors worry it will go too far. The WSJ reported that the 2-year Treasury yield was flat and the 10-year was higher after the 'mixed' data.",
+            "On Monday, Treasury data showed the 2-year yield at **4.72%** and the 10-year at **4.86%**. That gap, about **0.14 percentage point**, is among the narrowest in about two years. Overseas, the Stoxx 600 banks index fell 2.2% to its lowest since June, and investors expect rate hikes from the **Bank of England and the European Central Bank** this week. The Bank of Japan decides Friday, and a WSJ item said it looks unlikely to intervene to support the yen even though the currency hit its weakest level against the dollar in more than four months (according to XM, cited by the WSJ).",
+            "Strains also show up in credit. A CNBC report said yields on the lowest-rated 'CCC' junk bonds topped 18%, and the WSJ reported that write-downs on loans to software companies hit a six-year high as AI tools spread. DoubleLine's Jeffrey Gundlach warned last week of 'classic signs of credit deterioration.'"
+          ],
+          "whyItMatters": [
+            "A central bank raises rates to slow spending and cool prices. The risk is that it hikes too long and tips the economy into a downturn. Markets express that fear through the **yield curve**: the Fed controls short-term rates, so the 2-year yield stays high, while the 10-year yield reflects what investors expect over a decade. If they expect hikes to slow growth, long yields stop rising and the curve flattens. Flat curves are not a recession call, but a flat or inverted curve has often come before slowdowns.",
+            "Core PPI matters because it measures what businesses pay for inputs, which can pass through to consumer prices later. A hot core number makes more hikes easier for the Fed to justify. For stocks, higher rates cut the present value of far-off profits, which is why long-duration assets such as growth stocks and unprofitable companies fall hardest. For credit, higher rates raise interest bills for leveraged companies, which is why junk-bond yields and software loan write-downs are worth tracking."
+          ],
+          "whatToWatch": [
+            "- Wednesday's retail sales report for signs the consumer is slowing.\n- ECB and Bank of England decisions Thursday and the Bank of Japan on Friday.\n- The Fed's next meeting, scheduled for Jan. 27, with futures pricing a high chance of another hike (as of our Monday edition, roughly 77% to 80%; we did not re-check that figure Tuesday)."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: Musalem sees 'a few more' rate hikes",
+              "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+            },
+            {
+              "name": "U.S. Treasury: daily par yield curve rates",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "name": "CNBC: stock market today live updates",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Treasury yields hold steady after mixed wholesale price data",
+              "url": "https://www.wsj.com/finance"
+            },
+            {
+              "name": "CNBC: Goolsbee worries inflation is 'getting worse'",
+              "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic's first share unlock passes quietly as the stock hits a record, and a nominee's stake raises questions",
+          "tags": [
+            "IPO",
+            "AI",
+            "Lockup"
+          ],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic, the company in this story. We report the facts and the skeptical views as fairly as we can, but you should read it with that conflict of interest in mind. Nothing here is investment advice.",
+          "takeaway": "Up to 303 million Anthropic shares became eligible to sell Tuesday, yet the stock rose to a record, with trading well below its normal volume and big holders reportedly in no hurry to sell.",
+          "whatHappened": [
+            "Anthropic (ticker **ANT**) went public on Nov. 19 at **$83** per share. Its first **lockup** release took effect Tuesday: up to **303 million shares** held by earlier investors and employees became eligible for sale. Shares closed Monday at **$123.21** and traded around **$130** at midday Tuesday, up about 5.5%, with an intraday record of $131.84, according to Yahoo Finance data and the Motley Fool. By late morning volume was about 79 million shares, far below the average of roughly 220 to 235 million a day (Motley Fool).",
+            "JPMorgan analyst Samik Chatterjee wrote that he does not expect Amazon or Alphabet, Anthropic's two largest backers, 'to sell in size near-term.' He called the lockups 'a notable but temporary overhang' and estimated up to **7.1 billion more shares**, more than half the company, could unlock around Anthropic's fiscal 2026 results and its May 2027 report (TIKR summary of the note). Anthropic's first earnings as a public company is expected in February (Motley Fool). It is also due to join the **Nasdaq-100** index on Dec. 21, according to the Motley Fool, with media reports that CoreWeave is leaving it.",
+            "Separately, CNBC reported that Kirsten Davies, President Trump's nominee for national cyber director, disclosed owning $1,001 to $15,000 of Anthropic stock in a Nov. 25 filing, six days after the IPO. Davies, the Pentagon's chief information officer, helped put Anthropic on a Pentagon blacklist, and her office can grant temporary exemptions to it. CNBC reported she has pledged to divest from Anthropic and 25 other companies if confirmed. Last week, Time named Anthropic CEO Dario Amodei its Person of the Year (CNBC)."
+          ],
+          "whyItMatters": [
+            "A lockup is a promise by early shareholders not to sell for a set period after an IPO. When it ends, a large block of shares *could* hit the market, which can push the price down if holders sell. At 303 million shares, Tuesday's release was worth up to about **$37 billion** at Monday's close, so traders watched closely. That the stock rose instead suggests holders aren't rushing to sell, though one quiet morning is not proof. It does not prove the overhang is gone: the much bigger releases JPMorgan flags are still ahead.",
+            "The Davies disclosure is a conflict-of-interest question, not a market story. It shows how widely held a newly public AI lab is: even government officials who regulate it own shares. The Motley Fool lists Anthropic's market capitalization near $1.65 trillion (counting publicly traded shares only) and a gross margin of 48.6%. A valuation that large already assumes enormous growth, which is the core skeptical argument, while supporters point to its position as a leading AI lab."
+          ],
+          "whatToWatch": [
+            "- The Nasdaq-100 inclusion on Dec. 21 and the forced buying by index funds that comes with it.\n- Later lockup releases, and whether Amazon and Alphabet stay put.\n- Whether the Senate confirmation process for Davies addresses the Pentagon ban and her disclosure."
+          ],
+          "sources": [
+            {
+              "name": "The Motley Fool: why Anthropic stock was climbing again",
+              "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
+            },
+            {
+              "name": "TIKR: Anthropic soars on lockup day",
+              "url": "https://www.tikr.com/blog/anthropic-soars-7-on-lockup-day-as-oracle-lifts-ai-jpmorgan-sees-a-notable-but-temporary-overhang"
+            },
+            {
+              "name": "CNBC: Trump's cyber chief pick invested in Anthropic",
+              "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+            },
+            {
+              "name": "CNBC: Time names Dario Amodei Person of the Year",
+              "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+            },
+            {
+              "name": "Yahoo Finance: ANT price history",
+              "url": "https://finance.yahoo.com/quote/ANT/history/"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": [
+            "Quick hits"
+          ],
+          "takeaway": "Six other things that moved markets this week.",
+          "whatHappened": [
+            "- **Nvidia** extended its slide, falling 3.1% Monday to $123.62 and to roughly $121 Tuesday, a new low for the year and down more than 35% in 2026 (CNBC). CNBC also reported that S&P is reviewing Nvidia's AA credit rating as governance scrutiny around Huang weighs on its bonds.\n- **Cloudflare** rose about 9% Tuesday after announcing an $8.6 billion infrastructure deal with an unnamed U.S. AI company (CNBC, Motley Fool).\n- **Gasoline** averaged about $3.40 a gallon Tuesday, the lowest since March 6, as U.S. crude fell about 25% from late October to near $76. But AAA says it is the highest price for mid-December since at least 2000, not adjusting for inflation (CNBC).\n- **Principal Financial** said Tuesday its core systems were restored after a roughly 12-day outage that left 401(k) customers unable to transact (CNBC).\n- **Puma** fell another 4% after Monday's 14.5% plunge, after warning that 2026 earnings would miss guidance (CNBC).\n- **India and the U.S.** announced Monday they had concluded negotiations on an interim trade agreement at the G-20 summit in Miami. Details are scant and the deal has not been formally signed (CNBC)."
+          ],
+          "whyItMatters": [
+            "The common thread is that the AI trade is splitting. Customers that supply the picks and shovels, such as Cloudflare and Oracle, rallied on funding clarity, while the most-owned names, led by Nvidia, kept sliding on concerns about governance, valuation and the cost of capital."
+          ],
+          "whatToWatch": [
+            "- S&P's decision on Nvidia's credit rating review.\n- Details and timing of the India-U.S. trade deal, which has not been formally signed."
+          ],
+          "sources": [
+            {
+              "name": "CNBC: stock market today live updates",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "CNBC: gas prices fall to the lowest since early March",
+              "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+            },
+            {
+              "name": "CNBC: Principal says core systems restored",
+              "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A $10 billion obesity-adjacent deal, a stroke-drug failure and a safety setback in cell therapy",
+      "stories": [
+        {
+          "headline": "AstraZeneca agrees to buy Rhythm for $10.1 billion, with a $14-a-share bonus tied to a Prader-Willi approval",
+          "tags": [
+            "M&A",
+            "Rare disease",
+            "Obesity"
+          ],
+          "takeaway": "AstraZeneca is paying $128 a share in cash for the maker of the first approved drug for certain genetic forms of obesity, plus a contingent value right that pays more only if its Prader-Willi programs win FDA approval.",
+          "whatHappened": [
+            "AstraZeneca announced a definitive agreement Tuesday to buy Boston-based **Rhythm Pharmaceuticals** for **$128 per share in cash**, an equity value of about **$10.1 billion**. Each Rhythm share also comes with one **contingent value right (CVR)** that could pay **$14**, about $1.1 billion in total, if the FDA approves selected Rhythm programs for **Prader-Willi syndrome**, a rare genetic disorder that causes intense hunger (BioPharma Dive). AstraZeneca said it will pay using new debt backed by a committed bridge loan, and the deal is expected to close in the first half of 2027.",
+            "Rhythm's one marketed drug, **Imcivree (setmelanotide)**, is approved for certain obesity caused by genetic mutations or damage to the hypothalamus. Imcivree's net revenue was **$224 million** in the first nine months of 2026, up about 63% from a year earlier. Rhythm also has two experimental drugs, bivamelagon and RM-718. All of them aim to activate a receptor called **MC4R**, which helps regulate hunger and energy use. AstraZeneca's rare-disease chief Marc Dunoyer said the MC4R franchise could exceed **$5 billion** in peak annual sales.",
+            "Our Monday edition reported the deal as near at above $10.5 billion including the bonus; the final terms put the cash price at $10.1 billion and the maximum total near $11.2 billion. Rhythm stock closed Monday at $127.75, just under the $128 offer, a common sign that traders see the deal as very likely to close. Analysts quoted by BioPharma Dive praised the 'strong strategic fit.' CNBC noted that AstraZeneca lacks a major approved obesity treatment, unlike some rivals."
+          ],
+          "whyItMatters": [
+            "The deal copies the playbook of AstraZeneca's $39 billion purchase of Alexion: buy a company with one precise biology (there, the complement system; here, MC4R), then use a large company's global reach to sell the drug in more countries and test it in more diseases. Rare-disease drugs charge high prices to small patient groups, so success depends on finding those patients and getting them covered.",
+            "The CVR is the key to reading the price. A buyer and seller often disagree about how likely a program is to be approved. A CVR lets AstraZeneca pay the extra $1.1 billion only if the approval happens, and lets Rhythm's shareholders keep upside if their optimism is right. Notice that the trigger is a regulatory event, approval, not sales, which is easier to verify and harder for the buyer to influence."
+          ],
+          "whatToWatch": [
+            "- Antitrust and shareholder approvals ahead of the first-half 2027 close.\n- FDA decisions on Prader-Willi, which would trigger the $14-a-share payment.\n- Whether other large drugmakers without an obesity franchise try similar deals."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+              "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/"
+            },
+            {
+              "name": "STAT: AstraZeneca to buy Rhythm for $10.1B upfront",
+              "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/"
+            },
+            {
+              "name": "CNBC: stock market today live updates",
+              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        {
+          "headline": "A second big failure for milvexian, and a Merck colitis win that 'underwhelms'",
+          "tags": [
+            "Phase 3",
+            "Cardiovascular",
+            "Immunology"
+          ],
+          "takeaway": "Bristol Myers and J&J's blood thinner missed in stroke prevention, and Merck's TL1A drug beat placebo in ulcerative colitis but fell short of what analysts hoped to see.",
+          "whatHappened": [
+            "On Monday, Bristol Myers Squibb and Johnson & Johnson said **milvexian**, an experimental blood thinner, failed to significantly reduce stroke recurrence versus placebo in the Phase 3 **LIBREXIA Stroke** trial, which enrolled more than 12,000 people who had a stroke or mini-stroke. It follows an earlier Phase 3 failure in acute coronary syndrome. One more big trial, in people with irregular heartbeat (atrial fibrillation), is expected to report in early 2027. Bristol shares fell about 8% Monday, closing at $54.87.",
+            "Analysts were surprised because Bayer's Factor XIa drug **Sunharbo**, approved in November, reduced the relative risk of later strokes by 26% in a similar setting. RBC called the stroke study 'the study we and [investors] expected to succeed,' and Leerink's David Risinger called the results 'stunning,' raising the possibility that trial design, not the drug, was to blame (BioPharma Dive). Bristol had expected milvexian to produce more than $5 billion a year, a cushion for coming patent losses on Eliquis and Opdivo.",
+            "On Tuesday, **Merck** said its **tulisokibart**, an antibody that blocks a protein called TL1A, met its main goal in a Phase 3 ulcerative colitis trial. At 52 weeks, clinical remission rates were **22% to 24%** among drug recipients, significantly better than placebo, but little different from the 21% to 25% seen after the first 12 weeks. RBC's Trung Huynh noted that Skyrizi and Tremfya reached above 40% at 52 weeks in their trials, and said the new drug may only fit as a later-line option. Merck bought the drug through its $10.8 billion Prometheus deal in 2023. Rivals developing TL1A drugs rose, and Abivax, with a different colitis drug, gained 11%."
+          ],
+          "whyItMatters": [
+            "Both stories are about what counts as 'enough.' Milvexian faced a high bar because a rival had just succeeded, so a miss now looks worse and leaves the third trial as the last chance. Tulisokibart cleared the regulatory bar (better than placebo) but missed the commercial bar (better than what doctors already use). Large pharma companies pay billions for drugs on the assumption they will beat or match leaders, so a 'win' that looks weak can lower the value of the purchase.",
+            "Also note the Oruka result, reported Monday: its psoriasis antibody, ORKA-001, kept 25 of 28 patients (89%) who had completely clear skin clear a year later after two initial doses, suggesting once-yearly dosing. Oruka shares rose 17% and its market value passed $7 billion (BioPharma Dive). The target is the same IL-23 protein that Skyrizi hits, so the contrast is the point: a small trial with a strong signal can lift a company more than a big trial with a modest one."
+          ],
+          "whatToWatch": [
+            "- The atrial-fibrillation readout for milvexian in early 2027, and what Bristol says about its outlook.\n- Merck's plans for tulisokibart and Crohn's disease data.\n- Oruka's Phase 3 start in the first quarter of 2027."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: milvexian fails in stroke study",
+              "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/"
+            },
+            {
+              "name": "BioPharma Dive: Merck's tulisokibart underwhelms",
+              "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/"
+            },
+            {
+              "name": "BioPharma Dive: Oruka psoriasis results",
+              "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
+            }
+          ]
+        },
+        {
+          "headline": "Cabaletta pauses its CAR-T studies after a patient death, and its shares lose more than two-thirds",
+          "tags": [
+            "Cell therapy",
+            "Safety",
+            "Autoimmune"
+          ],
+          "takeaway": "A death in a late-stage trial of an autoimmune CAR-T therapy shows that the same treatments that clear cancer carry serious risks when moved into diseases that aren't usually fatal.",
+          "whatHappened": [
+            "Cabaletta Bio said Monday that a patient died in a late-stage trial of **rese-cel** (resecabtagene autoleucel), its CAR-T therapy for autoimmune disease. The patient, who had **myositis** (an immune attack on muscle), developed mild cytokine release syndrome nine days after infusion, then **ICANS**, a neurological side effect, and died despite intensive care. The company paused enrollment and dosing in all studies and withdrew its forecasts. Shares fell more than two-thirds Monday morning.",
+            "Cabaletta said an initial review found 'unusually high and broad immune activation' before the patient received the chemotherapy given to prepare the body for treatment. The company had shown data in November from three small studies in which some patients reached remission or stopped immune-suppressing drugs, and it had not reported serious safety events until now. BioPharma Dive described it as the latest big setback in a field with several programs slowed by serious safety concerns."
+          ],
+          "whyItMatters": [
+            "**CAR-T** therapy takes a patient's own immune cells, engineers them to attack a target and returns them. In cancer, where the alternative is often death, serious side effects are accepted. In autoimmune disease, many patients have long, manageable conditions, so regulators and doctors tolerate far less risk. One death can reshape a whole program, and a field. Companies are now racing toward safer designs, including donor-derived cells that need no custom manufacturing and milder pre-treatment regimens.",
+            "For investors, this is a lesson in how small biotechs are valued. Cabaletta's value depended heavily on one drug, so a single safety event erased most of it. Companies with a single lead program are riskier than those with many programs, which is why larger firms buy a portfolio rather than one asset."
+          ],
+          "whatToWatch": [
+            "- The FDA's response and any clinical hold on rese-cel.\n- Whether other autoimmune CAR-T developers report similar events or tighten patient selection.\n- Cabaletta's findings on what caused the immune overreaction."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Cabaletta halts testing after patient death",
+              "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/"
+            }
+          ]
+        },
+        {
+          "headline": "Approvals and policy: a first multi-cancer screening test, a Sjogren's drug and a Medicare obesity program that cost $900 million in five months",
+          "tags": [
+            "FDA",
+            "Policy",
+            "Diagnostics"
+          ],
+          "takeaway": "Regulators approved a first-of-its-kind cancer blood test and the first targeted drug for Sjogren's disease, while Medicare's obesity-drug pilot drew 1.1 million seniors.",
+          "whatHappened": [
+            "According to STAT, the **FDA approved Grail's Galleri test**, the first approved test meant to screen for multiple types of cancer from a blood sample. Details of the label, such as who it is cleared for and what performance it must show, sit behind STAT's paywall, so we are not describing them.",
+            "STAT also reported that Novartis's **Khondaya** won FDA approval for **Sjogren's disease**, a severe autoimmune condition that damages glands and can affect organs, and is the first targeted drug for it.",
+            "STAT reported that Medicare's **$50-a-month weight-loss drug pilot** cost nearly **$900 million over five months** and attracted **1.1 million seniors**, putting the government on track to spend billions. A STAT opinion piece noted that Medicare's coverage of obesity drugs ends after 2027. Separately, the House passed a major health package that now goes to the Senate (STAT).",
+            "In small-cap trial news: **Absci** shares fell about 34% Tuesday after interim data on a hair-loss drug despite results the company described as positive (Motley Fool, Proactive); **Kodiak Sciences** and **Relay Therapeutics** rose after reporting positive late- and mid-stage results (Proactive). We have not verified the trial details beyond those headlines."
+          ],
+          "whyItMatters": [
+            "Cancer screening is a long-sought goal. A blood test that can flag many cancers early could change screening, but approval is only the start. The key questions are how often it misses cancers, how often it raises false alarms and who pays for it, and the FDA label answers some of them.",
+            "On obesity drugs, the Medicare numbers show the pull of demand when the price drops to $50 a month: 1.1 million enrollees in five months. They also show the budget problem: nearly $900 million in that time suggests a multi-billion-dollar annual bill, which is why Congress and the administration are debating what to do after 2027. The Absci move is an example of how stocks can fall on 'good' data when investors expected more."
+          ],
+          "whatToWatch": [
+            "- The full Galleri label and when insurers or Medicare decide on coverage.\n- Senate action on the House health package.\n- What replaces the Medicare obesity pilot after 2027."
+          ],
+          "sources": [
+            {
+              "name": "STAT: FDA grants broad approval to Grail's cancer detection blood test",
+              "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/"
+            },
+            {
+              "name": "STAT: Novartis drug cleared for severe autoimmune disease",
+              "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/"
+            },
+            {
+              "name": "STAT: Medicare's obesity drug pilot",
+              "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/"
+            },
+            {
+              "name": "The Motley Fool: market midday, Dec. 15",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Lockup expirations: when early shareholders are allowed to sell",
+      "body": [
+        "When a company goes public, the people who owned it before, such as founders, employees, venture investors and early backers, usually agree not to sell their shares for a period, commonly **90 to 180 days**. That agreement is a **lockup**. It exists to keep a flood of sellers from swamping a newly listed stock. The lockup is not a law, it is a contract with the underwriting banks, and many are staged so that portions unlock at different times or tied to events such as earnings.",
+        "The expiration matters because it increases the **float**, the number of shares that can actually trade. If a large number of shares could suddenly be sold and holders want to sell, the price can fall. Traders know the date in advance, so the effect often shows up before the date, as shorting or selling beforehand, and then reverses if the sellers do not show up. Research on lockups has often found small price declines around them, but the effect varies a lot by company, and a new stock with strong demand can rise.",
+        "Several things decide whether an unlock hurts. **Who holds the shares** matters: strategic holders, such as large partners with business ties to the company, tend to hold, while venture funds with deadlines tend to sell. **Size relative to float** matters: 303 million shares is small next to a company with billions of shares, but large next to the shares that traded at the IPO. **Price versus IPO price** matters: holders sitting on a big gain are more likely to take profits. And **index inclusion** matters: when a stock joins an index like the Nasdaq-100, index funds must buy, which can absorb selling."
+      ],
+      "example": [
+        "A made-up company, Acme, has 1,000 million shares. 200 million trade freely and 800 million are locked up. At $50, the float is worth $10 billion. A lockup release of 300 million shares increases the float by **150%** (300 divided by 200) to 500 million shares. If holders sold only 10% of the released shares, that's 30 million shares, or **$1.5 billion** at $50. If Acme's average daily volume is 20 million shares, that selling equals one and a half days of normal trading, so the market can likely absorb it over a few weeks. If holders sold half, 150 million shares, that is 7.5 days of normal volume, a much heavier weight.",
+        "Now apply it to Anthropic. Up to 303 million shares unlocked Tuesday. At Monday's close of $123.21 that is up to **$37.3 billion** (303 million times $123.21). But by late morning only about 79 million shares had traded, versus an average of roughly 220 to 235 million a day, so there was no evidence of heavy selling. The stock's rise suggests supply was less than traders feared. The caution is that JPMorgan sees far larger releases later, so one quiet day tells you about holders' mood, not the whole supply picture."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Statistically significant is not the same as clinically meaningful: effect size and the bar to beat",
+      "body": [
+        "A Phase 3 trial usually has a **primary endpoint**, the main result the company said in advance it would measure, such as the share of patients in remission. The trial 'succeeds' if the drug beats placebo by a margin that is **statistically significant**, meaning it is unlikely to be luck. That is what the FDA wants for approval. But significance depends partly on the number of patients: a big enough trial can detect a tiny difference. So significance tells you the effect is *probably real*, not that it is *big*.",
+        "**Effect size** tells you how big. A common measure is the **placebo-adjusted difference**: drug response minus placebo response. Another is the **number needed to treat (NNT)**: how many patients must take the drug for one extra patient to benefit, calculated as 1 divided by the difference. Smaller NNT means a stronger drug. Investors and doctors compare effect sizes with the drugs already available, the **standard of care**. This is why Merck's 'positive' colitis trial disappointed: analysts compared its 22% to 24% remission rate at 52 weeks with Skyrizi and Tremfya, which reached above 40%.",
+        "A warning: **cross-trial comparisons are error-prone**. Different trials enroll different patients (some have already failed other drugs, which lowers response), use different definitions and have different placebo rates. A drug in sicker patients may look worse without being worse. Analysts still make these comparisons because head-to-head trials are rare, but they treat them as rough guides. Also remember **trial design** can cause failure: Leerink's comment that milvexian's stroke trial design may be to blame is an example. A failed trial can mean a weak drug or a poorly matched design."
+      ],
+      "example": [
+        "Suppose Drug A has 24% remission in its trial and placebo had 8%. The placebo-adjusted difference is **16 percentage points**, so NNT is 1 / 0.16 = **6.25**, about 6 patients treated for one extra remission. Suppose Drug B in a different trial has 42% remission versus 20% placebo: a difference of 22 points, NNT of 1 / 0.22 = **4.5**. Drug B looks stronger. But if Drug A's patients had all failed two earlier drugs and Drug B's were new to treatment, the comparison is not fair. (These are made-up numbers for teaching, not Merck's actual placebo figures.)",
+        "Now a different idea: **durability**. Oruka reported that 25 of 28 patients, or 89% (25 divided by 28 is about 0.893), kept completely clear skin a year after two doses. A drug that works as well as the leaders but needs one dose a year instead of one every few months could win on convenience, so 'as good' can be enough if it is easier. The bar can be about effect, safety, convenience or price."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Wed, Dec. 16",
+      "event": "U.S. retail sales for November (date from our Monday edition; confirm on the Census Bureau calendar)",
+      "why": "The last major consumer-spending report before the holidays, and a test of whether higher prices are slowing shoppers."
+    },
+    {
+      "when": "Thu, Dec. 17",
+      "event": "Micron earnings; Bank of England and European Central Bank rate decisions (both expected to hike, per CNBC)",
+      "why": "Micron is the second big AI test of the week, after Oracle. Central bank hikes would add to pressure on global bonds and banks."
+    },
+    {
+      "when": "Fri, Dec. 18",
+      "event": "Bank of Japan rate decision",
+      "why": "The yen is at its weakest in more than four months against the dollar, and the WSJ reports the bank looks unlikely to step in to support it."
+    },
+    {
+      "when": "Mon, Dec. 21",
+      "event": "Anthropic (ANT) joins the Nasdaq-100 index, per the Motley Fool",
+      "why": "Index funds tracking the Nasdaq-100 must buy shares, which can absorb some of the selling from lockup releases."
+    },
+    {
+      "when": "Jan. 27",
+      "event": "Next Fed meeting",
+      "why": "Futures were pricing a high chance of another hike as of our Monday edition. Officials such as Musalem and Waller have signaled more increases."
+    },
+    {
+      "when": "Early 2027",
+      "event": "Milvexian atrial-fibrillation Phase 3 data (Bristol Myers, J&J)",
+      "why": "The last big trial for a drug once seen as a $5 billion-a-year product."
+    },
+    {
+      "when": "Q1 2027",
+      "event": "Oruka plans to start Phase 3 testing of ORKA-001 in psoriasis",
+      "why": "A test of whether once-yearly dosing holds up in large trials."
+    },
+    {
+      "when": "First half of 2027",
+      "event": "Expected close of AstraZeneca's Rhythm purchase",
+      "why": "Regulatory and shareholder approvals come first; the $14 CVR depends on later FDA decisions in Prader-Willi syndrome."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Correction",
+      "definition": "A drop of 10% or more in an index or stock from its recent peak. The S&P 500 closed 10.7% below its Oct. 6 record on Monday."
+    },
+    {
+      "term": "Bear market",
+      "definition": "A drop of 20% or more from a peak. Not every correction becomes one."
+    },
+    {
+      "term": "Producer price index (PPI)",
+      "definition": "A government measure of the prices businesses receive for goods and services at the wholesale level. It can signal where consumer prices go next."
+    },
+    {
+      "term": "Core PPI",
+      "definition": "PPI excluding food and energy, whose prices swing a lot. It rose 0.4% in November."
+    },
+    {
+      "term": "Yield curve",
+      "definition": "A line showing Treasury yields across maturities. When short- and long-term yields converge, the curve is 'flattening,' often a sign investors expect slower growth."
+    },
+    {
+      "term": "Basis point (bp)",
+      "definition": "One hundredth of a percentage point. A 2 bp move in the 10-year yield is 0.02 percentage point."
+    },
+    {
+      "term": "Remaining performance obligations (RPO)",
+      "definition": "Revenue under signed contracts that a company hasn't yet recognized. Oracle's was $638 billion."
+    },
+    {
+      "term": "Free cash flow",
+      "definition": "Cash from operations minus capital spending. Oracle's was negative $24.4 billion last quarter because of data-center construction."
+    },
+    {
+      "term": "Non-GAAP earnings",
+      "definition": "Earnings adjusted to leave out certain items a company chooses to exclude. Oracle's non-GAAP EPS was $2.04, versus $1.58 on a GAAP basis."
+    },
+    {
+      "term": "Lockup",
+      "definition": "An agreement by early shareholders not to sell for a set time after an IPO."
+    },
+    {
+      "term": "Float",
+      "definition": "The number of a company's shares that can actually trade on the open market."
+    },
+    {
+      "term": "Contingent value right (CVR)",
+      "definition": "A right that pays shareholders extra money in a deal only if a stated event happens, such as an FDA approval."
+    },
+    {
+      "term": "MC4R",
+      "definition": "A receptor in the brain that helps regulate hunger and energy use. Rhythm's drugs activate it."
+    },
+    {
+      "term": "Primary endpoint",
+      "definition": "The main outcome a trial is designed to measure, set in advance."
+    },
+    {
+      "term": "Effect size",
+      "definition": "How large a drug's benefit is, not just whether it is statistically real."
+    },
+    {
+      "term": "Number needed to treat (NNT)",
+      "definition": "How many patients must receive a drug for one extra patient to benefit. It equals 1 divided by the placebo-adjusted difference."
+    },
+    {
+      "term": "CAR-T",
+      "definition": "A therapy that engineers a patient's own immune cells to attack a target. Used in cancer and now tested in autoimmune disease."
+    },
+    {
+      "term": "ICANS",
+      "definition": "Immune effector cell-associated neurotoxicity syndrome, a neurological side effect of cell therapies."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Correction",
+      "question": "Why did Monday's close count as a stock-market 'correction' for the S&P 500?",
+      "choices": [
+        "It fell more than 1% in one day",
+        "It fell below its 2025 closing level",
+        "It closed at least 10% below its record close",
+        "The VIX rose above 20"
+      ],
+      "answer": 2,
+      "explanation": "A correction is a decline of 10% or more from a peak. The S&P 500 closed at 6,984.58, about 10.7% below its Oct. 6 record of 7,818.93."
+    },
+    {
+      "topic": "Core PPI",
+      "question": "Core PPI rose 0.4% in November while headline PPI fell 0.1%. What explains the gap?",
+      "choices": [
+        "Core PPI excludes food and energy, and cheaper energy pulled down the headline number",
+        "Core PPI includes only housing prices",
+        "Headline PPI is revised each month while core is not",
+        "Core PPI counts only imported goods"
+      ],
+      "answer": 0,
+      "explanation": "Headline PPI includes volatile food and energy prices, which fell. Core strips them out and rose more than expected, which is why the Fed watches it."
+    },
+    {
+      "topic": "Yield curve",
+      "question": "The Fed raised rates yet the 10-year Treasury yield barely moved, narrowing the gap with the 2-year. What does that most likely signal?",
+      "choices": [
+        "Investors expect inflation to fall quickly with no more hikes",
+        "The Treasury is selling fewer bonds",
+        "Banks are demanding higher yields",
+        "Investors expect the Fed's hikes to slow growth later"
+      ],
+      "answer": 3,
+      "explanation": "Short-term yields track the Fed, while the 10-year reflects longer-term growth and inflation expectations. A flattening curve often means investors expect tighter policy to weigh on growth."
+    },
+    {
+      "topic": "Oracle cash",
+      "question": "Oracle's revenue grew 38% but its free cash flow was negative $24.4 billion. Why?",
+      "choices": [
+        "Revenue is recognized before customers sign contracts",
+        "It spent heavily to build data centers sooner than planned",
+        "It paid a special dividend",
+        "Customers stopped paying invoices"
+      ],
+      "answer": 1,
+      "explanation": "Oracle finished data-center capacity early, which brought forward capital spending. Profit and cash flow differ: building costs cash now while rent comes in over years."
+    },
+    {
+      "topic": "Funding structure",
+      "question": "Which of these did Oracle say would help defer about $110 billion of upfront costs?",
+      "choices": [
+        "A sale of its Abilene campus",
+        "Government grants",
+        "Customer prepayments, customer-provided hardware and vendor financing",
+        "Cutting its capital spending to zero"
+      ],
+      "answer": 2,
+      "explanation": "Oracle listed $40 billion of customer prepayments, $45 billion of hardware customers provide and $25 billion of vendor financing."
+    },
+    {
+      "topic": "Lockup",
+      "question": "Anthropic's first lockup release made up to 303 million shares eligible for sale, yet the stock rose. Which is the best reading?",
+      "choices": [
+        "Holders weren't selling heavily, and big holders were reportedly in no hurry, though larger unlocks remain ahead",
+        "Lockups only matter for companies that have lost money",
+        "The unlock removed all future supply",
+        "Lockups raise a stock's price by law"
+      ],
+      "answer": 0,
+      "explanation": "Volume was far below average and JPMorgan did not expect Amazon or Alphabet to sell in size. But the same note flagged up to 7.1 billion more shares that could unlock later."
+    },
+    {
+      "topic": "CVR",
+      "question": "In AstraZeneca's deal for Rhythm, what triggers the extra $14-per-share payment?",
+      "choices": [
+        "Rhythm's stock rising above $150",
+        "Imcivree sales passing $5 billion",
+        "The deal closing before June",
+        "FDA approval of selected Rhythm programs for Prader-Willi syndrome"
+      ],
+      "answer": 3,
+      "explanation": "The contingent value right pays about $1.1 billion in total once the FDA approves selected programs for Prader-Willi syndrome."
+    },
+    {
+      "topic": "Deal terms",
+      "question": "What was the headline cash price AstraZeneca agreed to pay for Rhythm, and why do CVRs help bridge disagreements?",
+      "choices": [
+        "$14 billion in stock; a CVR guarantees a minimum return",
+        "$10.1 billion in cash ($128 a share); a CVR pays more only if a risky program succeeds",
+        "$5 billion in cash; a CVR is a loan",
+        "$10.1 billion in stock; a CVR cancels the deal if sales fall"
+      ],
+      "answer": 1,
+      "explanation": "The upfront price is $128 a share, about $10.1 billion. The CVR lets the buyer avoid overpaying for uncertain approvals while letting sellers share upside if the programs succeed."
+    },
+    {
+      "topic": "Effect size",
+      "question": "Merck's tulisokibart beat placebo in Phase 3 yet disappointed analysts. What is the main reason?",
+      "choices": [
+        "The trial was not statistically significant",
+        "The FDA rejected the application",
+        "Its remission rate at 52 weeks (22% to 24%) was well below what marketed drugs such as Skyrizi and Tremfya reached in their trials",
+        "The drug caused severe side effects in most patients"
+      ],
+      "answer": 2,
+      "explanation": "The trial met its goal, but analysts compared the effect size with rivals' results above 40%, even though cross-trial comparisons are imperfect. Significance does not equal commercial strength."
+    },
+    {
+      "topic": "NNT",
+      "question": "A drug produces remission in 30% of patients and placebo in 10%. What is the number needed to treat?",
+      "choices": [
+        "5",
+        "2",
+        "10",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "The placebo-adjusted difference is 20 percentage points, or 0.20. NNT is 1 divided by 0.20, which is 5 patients treated for one extra remission."
+    }
+  ],
+  "footer": "The Daily Compound is an educational brief, not investment advice. Market closes are from Monday, Dec. 14 (Yahoo Finance daily history; Treasury yields from the U.S. Treasury). Tuesday figures were taken at about midday ET and will differ from the close. Not fully confirmed: why Oracle's backlog fell from the $664 billion reported as of Aug. 31 to $638 billion (we relied on Oracle's release and a Reuters headline); the dates of Wednesday's retail sales and Thursday's central bank decisions (taken from our Monday edition and CNBC's 'this week' wording); the Jan. 27 Fed meeting odds (not re-checked); why Pfizer fell on Tuesday; and the details of the Grail, Novartis, Absci, Kodiak and Relay items, which come from headlines and summaries of paywalled or partial sources. Correction and clarification: our Monday edition cited the AstraZeneca-Rhythm price as 'above $10.5 billion'; the announced terms are $10.1 billion in cash plus up to $1.1 billion in CVRs. Anthropic, the maker of Claude, appears in one story; see the disclosure there."
+}
