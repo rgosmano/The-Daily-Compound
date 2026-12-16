@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-16",
+  "title": "The Dow gives back its 2026 gains, chips rebound on a China headline, and a sleep drug and a depression drug send two biotechs soaring",
+  "dek": "Tuesday's selloff took the S&P 500 to its lowest close since April and erased the Dow's gains for the year; Wednesday's tech-led bounce came with flat retail sales, while Alkermes and Xenon posted trial wins and Harmony bought a seizure-spray maker.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Two days, two very different tapes. On **Tuesday, Dec. 15**, Oracle's results were good enough to send its own stock up nearly 10%, and it still could not rescue the market. The S&P 500 fell 1.3% to 6,893.46, its lowest close since April 13, and the Dow closed below where it started the year for the first time in 2026. On **Wednesday**, the same market bounced hard, with chip stocks leading after Chinese state media said Washington and Beijing had agreed to 'cooperate in the chip sector.' Near the close, the S&P 500 was up about 1.3%, but that reading is a snapshot, not a final close.",
+    "The thread connecting both days is the AI trade. Stocks tied to AI spending fell sharply on financing worries and then jumped on one vague headline. That is what a market looks like when it is deciding how much to pay for uncertain future profits while the Fed is raising interest rates. Higher rates make every dollar of future profit worth less today, and the profits being priced in are the most uncertain ones in the market. Add a core wholesale-price reading that came in twice as hot as forecast on Tuesday, and you have the ingredients for violent swings in both directions.",
+    "In biotech, the news was mostly about **single bets paying off or failing**. Alkermes and Xenon each jumped on clinical-trial data, Harmony Biosciences paid $585 million in cash for a seizure nasal spray, and a cell-therapy company gave up on two programs and cut almost half its staff. Today's concepts connect the two worlds: the arithmetic of **market drawdowns** (why a 12% fall needs a bigger rise to undo), and **multiplicity** in clinical trials (why a result that is 'nominally significant' deserves a more careful read)."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Tuesday, Dec. 15, with daily changes versus Monday's close, from the closing tables in Eurasia Business News's Dec. 15 wrap, which matched Yahoo Finance's Wednesday starting levels. Treasury yields are from WSJ quotes at 4:09 p.m. ET Tuesday. Because this edition was written near the end of Wednesday's session, notes give approximate Wednesday readings from Yahoo Finance's quote bar about two minutes before the 4 p.m. close. Those are not final closes.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "6,893.46",
+        "change": "-1.30%",
+        "direction": "down",
+        "note": "Lowest close since April 13, about 11.8% below the Oct. 6 record close of 7,818.93. A bear market (a 20% fall) would be about 6,255. Wednesday near the close: roughly 6,984, up about 1.3% (not final)."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,106.43",
+        "change": "-0.87%",
+        "direction": "down",
+        "note": "Back in the red for 2026 and, per Eurasia Business News, nearly 16% below its Oct. 6 peak. Wednesday near the close: roughly 23,498, up about 1.7% (not final)."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "47,713.51",
+        "change": "-1.62%",
+        "direction": "down",
+        "note": "A 786-point drop, the fifth straight decline, and which wiped out its 2026 gain, leaving it about 0.7% below its end-of-2025 level (Eurasia Business News). Wednesday near the close: roughly 47,969, up about 0.5% (not final)."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "~25.4",
+        "change": "~+3%",
+        "direction": "flat",
+        "note": "Implied from Yahoo Finance's Wednesday quote (23.42 after a 1.98-point drop). Other sources quoted slightly different Tuesday readings, so treat it as approximate. Flat tile because a higher VIX is not good news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "4.84%",
+        "change": "~-2 bp",
+        "direction": "flat",
+        "note": "WSJ showed 4.838% at 4:09 p.m. and the 2-year at 4.689%, a gap of about 0.15 percentage point. Wednesday it ticked up to about 4.89% on Yahoo's quote. A basis point (bp) is 0.01 percentage point."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$83.17/bbl",
+        "change": "-1.9%",
+        "direction": "down",
+        "note": "February Brent settled at its lowest since Aug. 6. U.S. crude (WTI) settled at $76.08, also down 1.9%. Wednesday near the close, Yahoo showed WTI up about 3.6% to roughly $78.8."
+      },
+      {
+        "name": "Gold (spot)",
+        "value": "~$3,695/oz",
+        "change": "~-0.2%",
+        "direction": "flat",
+        "note": "Kitco's late-Tuesday bid was $3,694.90, after a daily range of about $3,652 to $3,728. Futures differ by a few dollars. Wednesday near the close, Yahoo's futures quote was about $3,669, down roughly 1.8%."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$45,000",
+        "change": "~-1% to -5% (24h)",
+        "direction": "down",
+        "note": "Sources disagree on the 24-hour move because bitcoin trades around the clock: Tuesday's range ran from about $43,666 to $47,205. Wednesday near the close Yahoo showed about $43,780, down roughly 3.5%."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "+0.25 pt (Dec. 9)",
+        "direction": "flat",
+        "note": "The next meeting is Jan. 26-27. Per Eurasia Business News, futures priced roughly an 83% chance of another hike there. That figure comes from one outlet, so check CME FedWatch for the live number."
+      }
+    ],
+    "summary": [
+      "Read the board as two snapshots. The closes (Tuesday) show a market that has now lost almost 12% on the S&P 500 and nearly 16% on the Nasdaq since early October, with the VIX above 25 and bitcoin still dropping. The late-Wednesday quotes show how quickly that can reverse: a roughly 1.3% jump in the S&P 500 and a 1.7% jump in the Nasdaq on a day when the economic data itself was not especially good.",
+      "Notice what did not rise on Wednesday. The 10-year yield edged up rather than down, and gold fell about 1.8% as the dollar firmed. That is not a 'flight to safety unwinding' so much as a risk-on bounce driven by a chip-sector headline. Bounces that depend on one headline are the kind that can fail the next day, which is why Thursday's Micron report and the central-bank decisions matter."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A lower low on Tuesday, a sharp bounce on Wednesday, and the same unanswered questions",
+      "stories": [
+        {
+          "headline": "Oracle jumps nearly 10% and the market still falls: the S&P 500 hits its lowest close since April and the Dow erases its 2026 gain",
+          "tags": ["Stocks", "AI", "Oracle"],
+          "takeaway": "Even a strong earnings report from a leading AI company could not stop a second straight day of losses on Tuesday, a sign that the market's problem is price and rates, not just one company's results.",
+          "whatHappened": [
+            "On **Tuesday, Dec. 15**, the **S&P 500** fell 1.30% to **6,893.46**, its lowest close since April 13. The **Dow Jones Industrial Average** lost 786.04 points, or 1.62%, to **47,713.51**, its fifth straight decline, which took it below its end-of-2025 level. The **Nasdaq Composite** fell 0.87% to **23,106.43**, and the small-company **Russell 2000** fell 1.3% to 2,585.55 (Eurasia Business News, using closing data).",
+            "The day started well. Futures were up about 0.6% before the open after **Oracle**, which reported Monday night, said its cloud revenue jumped about 80% and that its investment plans through fiscal 2030 are fully funded. Oracle shares rose about 9.9%. But the gains faded for the second day in a row. **Nvidia** fell 3.56% and led all 30 Dow components lower, hitting a new low for the year and down about 36% in 2026, per the same source. American Express fell 3.5%, Honeywell 3.1%, Chevron 2.8% and Visa 2.7%.",
+            "Overseas markets showed the same fear. South Korea's Kospi plunged 4.3% to 4,911.69, with Samsung Electronics down 4.5%. Japan's Nikkei 225 slid 1.1%, and Europe's STOXX 600 fell 1.06%."
+          ],
+          "whyItMatters": [
+            "When bad news hits a stock, it falls. When good news hits a stock and the market still falls, that tells you something different: the market is worried about the **price it is willing to pay**, not about the news. Oracle's results were good. What the market weighed against them was a higher expected path for interest rates (which shrinks the present value of future profits) and doubt about whether the huge AI spending of the past two years will earn enough to justify itself.",
+            "Another clue is breadth. In a healthy decline, defensive sectors hold up. Tuesday's drop hit financials (American Express, Visa), industrials (Honeywell) and energy (Chevron) alongside tech. One data provider counted all 11 S&P 500 sectors falling, which suggests selling across the board rather than a rotation. Rotation is when money moves from one part of the market to another. Broad selling is when it leaves."
+          ],
+          "bigPicture": [
+            "The S&P 500 has now fallen about **11.8%** from its Oct. 6 record close of 7,818.93, which is a correction (a fall of 10% or more) and more than a point deeper than the 10.7% in yesterday's edition. A bear market, by the common definition, is a 20% decline, which from today's level would mean roughly another 9% drop. Nothing about that is predicted here. It is a reminder that corrections are common, that they often stop short of 20%, and that the label does not tell you where the market goes next.",
+            "Today's investing concept explains why a 12% fall is harder to undo than it sounds."
+          ],
+          "whatToWatch": [
+            "- Whether the Wednesday bounce holds on Thursday, when Micron reports after the close.\n- Whether the S&P 500 closes below Tuesday's 6,893.46, which would make a new low for the cycle.\n- Whether the Dow stays below its end-of-2025 level, a number many commentators use as a yearly scorecard."
+          ],
+          "sources": [
+            { "name": "Eurasia Business News: Stock market today, Dec. 15, 2026", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" },
+            { "name": "Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html" },
+            { "name": "WSJ Markets headlines (RSS)", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" }
+          ]
+        },
+        {
+          "headline": "Wall Street rebounds on Wednesday as chip stocks leap on a China headline, but retail sales are flat and homebuilders are gloomy",
+          "tags": ["Stocks", "Chips", "Economy"],
+          "takeaway": "A vague Chinese state-media report about chip 'cooperation' sparked a big rally in semiconductor stocks, while the real economic data on Wednesday was soft.",
+          "whatHappened": [
+            "Near the end of Wednesday's session, Yahoo Finance's quote bar showed the **S&P 500 at about 6,984 (+1.3%)**, the **Nasdaq at about 23,498 (+1.7%)** and the **Dow at about 47,969 (+0.5%)**. These are readings from about two minutes before the 4 p.m. close, so final numbers may differ slightly. Earlier in the day, other outlets had the gains smaller, with the S&P 500 up about 0.6%, so the market strengthened as the afternoon went on.",
+            "Yahoo Finance reported that chip stocks led. **AMD** gained about 8%, **Broadcom** and **Nvidia** each about 3%, **Micron** more than 7% and South Korea's SK Hynix more than 9%. The trigger was a report from Chinese state media that the U.S. and China 'agreed to cooperate in the chip sector to achieve mutual benefit' after a private dinner between President Trump and China's leader Xi Jinping at the G20 summit. Yahoo noted that Beijing gave few details, so it is unclear which chips or what 'cooperation' would involve.",
+            "On the economy, **November retail sales were flat** compared with October, with falling gasoline prices masking stronger spending elsewhere, according to Yahoo Finance's live coverage. Separately, homebuilder sentiment fell to a **15-year low**. We could not pull the Census Bureau's full tables before publication, so check the Census release for the exact figures, including the 'control group' that strips out autos, gasoline, building materials and food services."
+          ],
+          "whyItMatters": [
+            "Think of a stock price as the market's guess about future profits, discounted for risk. A headline that raises the odds of selling more chips to China raises the guess for companies that could sell them. That is why AMD and memory-chip makers jumped. But a headline with 'few details' changes the guess by an amount nobody can measure, so the move is as much about **positioning** as about fundamentals. After two days of selling, many investors had bet against these stocks, and a surprise forces them to buy back, which pushes prices up further. That is called a short squeeze.",
+            "Flat retail sales matter because consumers are about two-thirds of the U.S. economy. A flat number is not automatically bad: gasoline prices fell, which reduces the dollar total of gas-station sales without meaning households bought less. The warning sign is the housing number. Homebuilder sentiment at a 15-year low is what higher mortgage rates look like in practice, and it is the part of the economy that responds most directly to the Fed's rate increases."
+          ],
+          "whatToWatch": [
+            "- Any detail from Washington or Beijing about what chip 'cooperation' covers, and Commerce Secretary Howard Lutnick's Senate Banking testimony on Thursday about export controls.\n- Whether the semiconductor rebound survives Micron's results Thursday after the bell.\n- The Census Bureau's full retail-sales tables for the control-group figure."
+          ],
+          "sources": [
+            { "name": "Yahoo Finance: Stock market today (Wednesday live coverage)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html" },
+            { "name": "TradingKey: chip stocks rebound ahead of retail sales", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262351172-stock-ai-chip-nvda-intc-tsm-skhy-sndk-tradingkey" }
+          ]
+        },
+        {
+          "headline": "Nvidia's governance questions deepen, and OpenAI reportedly targets a spring IPO",
+          "tags": ["AI", "Nvidia", "IPO"],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic, which is now a public company (ticker ANT). Anthropic's stock and its rival OpenAI's plans are covered here as news, and skeptical views are reported as fairly as supportive ones.",
+          "takeaway": "Two AI stories point the same way: the biggest AI companies now face investigations and public-market scrutiny, not just enthusiasm.",
+          "whatHappened": [
+            "Yahoo Finance reported Wednesday that **Nvidia's board** is facing growing scrutiny in Congress over its decision to reinstate CEO Jensen Huang only 11 days after accepting his resignation, including questions about the board's communications with the Trump administration in that period. The report also said New York Attorney General Letitia James subpoenaed Nvidia in November over the CEO's personal conduct and a customer accused by U.S. officials of smuggling chips to China, which a source confirmed to Yahoo after the WSJ first reported it. Nvidia shares hit their lowest close since May 2025 on Monday and fell another 3.56% Tuesday, then rose about 3% Wednesday.",
+            "Also Wednesday, The Information reported (via Yahoo Finance) that **OpenAI** is targeting a **spring 2027 initial public offering**, with executives discussing filing public documents in late February. OpenAI filed confidential paperwork in June. It would follow **Anthropic**, which went public in November, and SpaceX as the third IPO of that scale in a year, according to Yahoo, with a valuation expected to be above $1 trillion. Timing could change with market conditions.",
+            "Google also agreed to a **$1 billion settlement with the FTC** over its handling of student and child accounts, and will let schools turn off AI Mode and AI Overviews for students in the coming months, Yahoo Finance reported."
+          ],
+          "whyItMatters": [
+            "Corporate governance, meaning who has the power to hire, fire and be held accountable, is invisible when stocks go up and suddenly central when they go down. An investigation does not mean wrongdoing was found. It does raise the odds of costs, distraction and rule changes, which is why shares react to it. For a company the size of Nvidia, whose chips are the physical backbone of the AI buildout, those questions spill over onto every company that depends on it.",
+            "The OpenAI report matters for a different reason: **supply of new shares**. When a very large company lists, buyers have to find a lot of cash. Funds that want exposure to it may sell other holdings to make room, which can weigh on similar stocks. A spring IPO would be about three months away from now. Whether it happens will depend on whether the market has recovered, which is why every wobble in AI stocks is also a question about how much investors will pay for the next one."
+          ],
+          "whatToWatch": [
+            "- Lutnick's Senate testimony on export controls Thursday and any new congressional letters to Nvidia's board.\n- Whether OpenAI's filing timeline holds if AI stocks keep falling.\n- Anthropic's Nasdaq-100 entry on Monday, Dec. 21, reported in our earlier editions."
+          ],
+          "sources": [
+            { "name": "Yahoo Finance: Stock market today (Wednesday live coverage)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html" }
+          ]
+        },
+        {
+          "headline": "Hot core wholesale prices, a firm dollar and cheaper oil: the rate, currency and commodity picture behind the selloff",
+          "tags": ["Fed", "Dollar", "Oil", "Inflation"],
+          "takeaway": "Tuesday's inflation report, the dollar's rise and a four-month low in oil all point at a market trying to price how many more Fed hikes are coming.",
+          "whatHappened": [
+            "The government's November **producer price index (PPI)**, which measures what businesses receive at the wholesale level, fell 0.1% as expected, helped by cheaper energy. But the **core** measure (excluding food and energy) rose **0.4%**, double the 0.2% forecast. Eurasia Business News reported that futures were pricing roughly an **83% chance** of another Fed rate hike at the Jan. 26-27 meeting. We could only find that figure in one outlet, so treat it as indicative.",
+            "The WSJ's markets feed carried a story on Wednesday headlined 'The Dollar Is On an AI-Fueled Bull Run,' saying the U.S. currency is at its highest level in almost two years. It also nicknames the effect the 'chipdollar.' We could not read the full article, which is paywalled, so we are relying on its headline and summary: money is flowing into dollar assets in part because of AI investment. Another WSJ item put the WSJ Dollar Index at about 100.3.",
+            "In energy, February **Brent** crude settled at **$83.17**, down 1.9% and the lowest close since Aug. 6, while January **WTI** settled at **$76.08**, also down 1.9%. WTI has fallen by more than a quarter since the end of October, even though it is still on track for its biggest annual gain since 2022. The American Petroleum Institute reported a 1.43 million-barrel drop in U.S. crude inventories for the week ended Dec. 11, against an expected build of 1.2 million barrels, which may help explain why Yahoo showed WTI up about 3.6% Wednesday afternoon."
+          ],
+          "whyItMatters": [
+            "Follow the chain. Hotter inflation means the Fed is more likely to keep raising rates. Higher U.S. rates make dollar-denominated bonds more attractive, so global investors buy dollars, which pushes the dollar up. A stronger dollar makes gold (priced in dollars) more expensive for foreign buyers, which is why gold has been under pressure. It also hurts U.S. multinationals, whose foreign sales translate into fewer dollars, and it squeezes emerging markets that borrowed in dollars.",
+            "Oil is the odd one out. Falling oil should be good news for inflation, since gasoline feeds directly into the monthly price numbers. But traders cut oil because they worry about **demand**, not because supply suddenly grew. Weak demand is what you would expect if the economy slows. In other words, oil is quietly voting for the 'growth scare' side of the argument while the PPI votes for the 'inflation scare' side. The Fed has to decide which one to believe."
+          ],
+          "bigPicture": [
+            "Central banks have not paused anywhere. The European Central Bank and the Bank of England meet Thursday, Dec. 17, and the Bank of Japan finishes its meeting Dec. 17-18, with a decision expected Friday. Eurasia Business News noted that a Japanese hike could unwind 'carry trades,' in which investors borrow cheaply in yen to buy higher-yielding assets elsewhere. When the borrowing gets more expensive, those positions get sold, which can hit stocks and crypto at the same time."
+          ],
+          "whatToWatch": [
+            "- ECB and Bank of England decisions Thursday, and the Bank of Japan on Friday.\n- The weekly EIA oil-inventory report (due Wednesday) against the API's reported draw.\n- The 10-year yield near 4.84% to 4.89%: a break higher would pressure growth stocks again."
+          ],
+          "sources": [
+            { "name": "Eurasia Business News: Stock market today, Dec. 15, 2026", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" },
+            { "name": "WSJ Markets headlines (RSS)", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" },
+            { "name": "Yahoo Finance: Wednesday market quotes", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html" }
+          ]
+        },
+        {
+          "headline": "Quick hits from around the market",
+          "tags": ["Quick hits"],
+          "takeaway": "Smaller stories worth knowing from the past 24 hours.",
+          "whatHappened": [
+            "- **Probe news at a big money manager:** The WSJ reported that three insurers and Guggenheim Partners are no longer targets in a federal criminal probe tied to Dodgers owner Mark Walter, though authorities told the firms the investigation is ongoing. A separate WSJ item said Walter and TWG Global are in talks to resolve the probe. Details were behind a paywall, so we are relying on the headlines and summaries.\n- **Chip money keeps flowing:** Texas Governor Greg Abbott said the state provided more than $261 million in subsidies for TSMC's planned $22.6 billion chip campus in Brazos County (as summarized by TradingKey). STMicroelectronics announced a multi-billion-dollar, multi-year laser-chip deal with Amazon Web Services, and CoreWeave reportedly secured a $4.3 billion loan secured by nearly 60,000 Nvidia GPUs. The last two come from secondary summaries, so check the company releases.\n- **Micron and Apple:** Yahoo Finance reported that Micron and Apple announced expanded chip deals, including an $8.5 billion agreement to make chips in the United States. Micron reports earnings Thursday after the close.\n- **Record fee:** The WSJ reported that Goldman Sachs is in line to earn $134 million for advising Insmed on its $41 billion sale to Sanofi, the largest disclosed fee for a single bank on a deal. Sanofi announced the cash deal on Nov. 24 at $175 per share.\n- **Bitcoin sentiment:** Eurasia Business News reported the Crypto Fear and Greed Index at 5 out of 100, 'extreme fear,' and spot bitcoin ETFs saw about $289 million in net outflows Monday. Bitcoin is down about 64.5% from its all-time high of $126,080.\n- **Housing credit:** A WSJ story from Dec. 7 reported that an Indiana bank with nearly $6 billion in assets collapsed because of heavy exposure to troubled apartment-building loans, which the WSJ called the first banking victim of a $1.8 trillion apartment-debt problem."
+          ],
+          "whyItMatters": [
+            "Read these together and a theme appears: money is still pouring into AI infrastructure (chips, power, data centers) at the same time that the stock market is questioning how it will be repaid. Meanwhile, parts of the economy that depend on borrowing costs, like apartment lending and homebuilding, are showing stress.",
+            "Treat the unconfirmed items with care. The CoreWeave and STMicroelectronics numbers come from summaries, not company filings."
+          ],
+          "whatToWatch": [
+            "- Micron's guidance Thursday.\n- Any follow-up on the apartment-loan problem at other regional banks."
+          ],
+          "sources": [
+            { "name": "WSJ Markets headlines (RSS)", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" },
+            { "name": "TradingKey: chip stocks rebound", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262351172-stock-ai-chip-nvda-intc-tsm-skhy-sndk-tradingkey" },
+            { "name": "Eurasia Business News: Stock market today, Dec. 15, 2026", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Two trial wins with fine print, a seizure-spray deal, and another cell-therapy retreat",
+      "stories": [
+        {
+          "headline": "Alkermes jumps more than 20% as its sleep drug works in idiopathic hypersomnia, with a statistical asterisk",
+          "tags": ["Clinical trials", "Neurology", "Sleep"],
+          "takeaway": "A mid-stage win for Alkermes' orexin drug in a second sleep disorder lifted the stock and the whole class, but the company itself called the results only 'nominally' significant.",
+          "whatHappened": [
+            "On **Wednesday, Dec. 16**, **Alkermes** announced new mid-stage results for **alixorexton**, a once-daily pill it is developing for sleep disorders. The latest study tested the drug in **idiopathic hypersomnia**, a condition marked by excessive daytime sleepiness with no clear cause. BioPharma Dive reported the trial enrolled **141 patients**. In the first part, patients took placebo or one of three doses once a day. In the second, a fifth of patients got placebo and the rest got a higher, split dose totaling **24 milligrams** a day.",
+            "Alkermes said the split-dose group met both the main and the secondary goals, which measure daytime sleepiness and other symptoms. On the **Epworth Sleepiness Scale**, a 0-to-24-point questionnaire asking how likely patients are to doze off in different situations, the drug group improved by **5.3 points more** than the placebo group. Alkermes shares were up more than 23% to about $66 by late Wednesday morning. The company said the data support starting a global Phase 3 program in idiopathic hypersomnia. The drug is already in late-stage testing for narcolepsy types 1 and 2.",
+            "BioPharma Dive flagged a limit: the trial tested several doses and measured several outcomes but did **not adjust its p-values** for those multiple comparisons, so Alkermes described the results as 'nominally statistically significant.'"
+          ],
+          "whyItMatters": [
+            "Alixorexton works by activating the **orexin-2 receptor**, a switch in the brain that helps control wakefulness. A drug that works in narcolepsy and also in idiopathic hypersomnia is a drug aimed at a bigger market. Analysts quoted by BioPharma Dive saw read-through: Evercore ISI's Umer Raffat asked whether peak sales could reach roughly $2 billion or more across conditions, Jefferies called it a 'significant turning point for the orexin space,' and RBC called it a 'clear win' that makes Alkermes the leader. Takeda's orexin drug Orzeyful was recently approved for narcolepsy, and Eli Lilly paid $6.3 billion for Centessa earlier this year to enter the area. That is a lot of money chasing one mechanism, so a win for one company is good news for them all.",
+            "The asterisk matters because of how trials are judged. Today's second concept explains why testing many doses and outcomes without correcting for it makes a 'significant' result easier to get by luck. It does not mean the result is wrong. It means the Phase 3 trial, which will have a single pre-specified main goal, is where the question gets answered."
+          ],
+          "bigPicture": [
+            "Orexin drugs have been one of the more crowded races in neurology. Competition cuts two ways: it proves the idea works, and it shrinks each company's share if several drugs reach the market. Alkermes' case is helped by having a data package across several sleep conditions, which would give it more ways to win."
+          ],
+          "whatToWatch": [
+            "- Detailed data at a future medical meeting, including safety and the share of patients who dropped out.\n- The design of the Phase 3 program in idiopathic hypersomnia, especially the main goal and how many doses it tests.\n- Takeda's Orzeyful launch as a benchmark for how fast this class sells."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: Alkermes pops on new data for sleep drug", "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/" }
+          ]
+        },
+        {
+          "headline": "Xenon surges nearly 30% after a depression trial win, even though side effects could limit the drug",
+          "tags": ["Clinical trials", "Psychiatry", "Safety"],
+          "takeaway": "Xenon's drug beat placebo in major depression after a scary pause in September, but a high dropout rate means the win comes with a tolerability question.",
+          "whatHappened": [
+            "Shares of **Xenon Pharmaceuticals** rose nearly 30% on Wednesday after Phase 3 data showed its lead drug **azetukalner** beat placebo at relieving symptoms of **major depressive disorder**. The trial enrolled **357 people**, split into two equal groups, with one getting a daily dose of azetukalner and the other placebo, and measured changes over six weeks. Treatment was associated with a **12.3-point reduction** on a standard depression scale, a difference of nearly four points compared with placebo. It was also about three points better on a second scale measuring enjoyment of everyday activities (BioPharma Dive).",
+            "The trial's backstory made the result more dramatic. Three months ago Xenon paused enrollment because of 'neuropsychiatric adverse events' that had not shown up in earlier depression testing. The company later described reversible hallucinations. In the final data, **3.4%** of people on the drug had hallucinations and **1.1%** stopped treatment because of that side effect. Overall, nearly **20%** of people treated with azetukalner dropped out of the trial because of side effects. BioPharma Dive reported that Xenon finished the study with about 80% of the participants it needed to show a clinically meaningful benefit.",
+            "Azetukalner is also under review by U.S. regulators as a treatment for a type of seizure (focal onset seizures), which investors see as the more important indication, per RBC analyst Brian Abrahams."
+          ],
+          "whyItMatters": [
+            "A drug is judged on benefit **and** burden. Analysts split on exactly that. TD Cowen's Joseph Thome wrote that tolerability may 'constrain broader adoption' in depression, because a drug people cannot stay on is a drug that does not work in the real world. Stifel's Paul Matteis argued the data could still have 'significant value' if a better dosing plan reduces side effects, and noted that the depression market is large enough that even a small share is meaningful.",
+            "For investors, the result also does something indirect. The seizure application is what the FDA is reviewing now, and RBC wrote that nothing in the new safety data should change the agency's view of it. A scare in one disease can raise questions about a drug's overall safety, and this readout reduced those worries for the seizure decision."
+          ],
+          "whatToWatch": [
+            "- The FDA decision on azetukalner in focal onset seizures (we could not confirm the review date from the sources we read).\n- Whether Xenon tests lower or adjusted doses in depression to cut the dropout rate.\n- Fuller trial data, especially how many patients on the drug remained in the study to the end."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: Xenon bounces back with surprise win in depression study", "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/" }
+          ]
+        },
+        {
+          "headline": "Harmony Biosciences buys Neurelis, maker of the Valtoco seizure nasal spray, for $585 million in cash plus milestones",
+          "tags": ["M&A", "Epilepsy", "Deals"],
+          "takeaway": "A mid-sized drugmaker is using cash from its existing products to buy a second marketed drug, a small, steady deal compared with the multi-billion-dollar blockbuster purchases of recent weeks.",
+          "whatHappened": [
+            "On Wednesday, **Harmony Biosciences** announced a definitive agreement to acquire **Neurelis**, the company behind **Valtoco**, a nasal spray of diazepam used to treat seizure clusters. Harmony will pay **$585 million in cash** (subject to customary adjustments) at closing, plus additional contingent payments. BioPharma Dive described it as Harmony's first acquisition since 2023 and a potentially billion-dollar deal. Another report put the potential milestone payments at up to $550 million, which we could not verify in the company's filing.",
+            "Harmony says Valtoco had net revenue of **$311 million in 2025** and unaudited net revenue of **$272 million through the third quarter of 2026**. Harmony also says the deal will add to its earnings per share right away. Those figures come from Harmony's own announcement, which is a company description rather than an independent analysis."
+          ],
+          "whyItMatters": [
+            "Buying a product that already sells has a very different risk profile from buying a drug in testing. With a drug in trials, a buyer is paying for the chance of future sales and can lose everything if the trial fails. With a marketed product, a buyer is paying for sales that are already visible, so the main risks are competition, price pressure and how long patents last. That is why such deals often cost a modest multiple of annual sales: $585 million upfront against about $311 million of 2025 revenue is roughly 1.9 times last year's sales before milestones. Add the contingent payments and the multiple rises, which is why headlines quote 'up to' totals.",
+            "For Harmony, the strategy is to build a second 'franchise' in epilepsy alongside its sleep-disorder drug, so it is not reliant on one product. Diversification is a main reason mid-sized biotechs buy revenue-generating products."
+          ],
+          "whatToWatch": [
+            "- The expected closing date and any antitrust review (the sources we read did not state one).\n- How much of the contingent payment depends on sales milestones versus regulatory ones.\n- Whether more mid-sized drugmakers copy this 'buy revenue' strategy as acquisition spending stays near seven-year highs, a trend BioPharma Dive covered this week."
+          ],
+          "sources": [
+            { "name": "Harmony Biosciences 8-K exhibit (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001802665/000110465926137591/hrmy-ex99d1.htm" },
+            { "name": "BioPharma Dive: homepage and deals coverage", "url": "https://www.biopharmadive.com/" }
+          ]
+        },
+        {
+          "headline": "Adicet cuts nearly half its staff and shelves two cell therapies, the latest retreat in autoimmune CAR-T",
+          "tags": ["Cell therapy", "Autoimmune", "Layoffs"],
+          "takeaway": "Money for lab-grown 'off-the-shelf' cell therapies is drying up, and safety scares are hurting the idea of using CAR-T in autoimmune disease.",
+          "whatHappened": [
+            "**Adicet Bio** said Wednesday it is cutting almost half its staff and ending work on two clinical-stage cell therapies, just weeks after promoting their potential, according to BioPharma Dive. The company was preparing to start Phase 1 testing of **ADI-212** in prostate cancer after getting the go-ahead from regulators. The other, **prula-cel**, was further along and had shown promise in early testing in people with lupus. Both are **allogeneic**, or 'off-the-shelf,' treatments made from donor cells.",
+            "Adicet plans to focus on **in vivo** therapies, which are designed to reprogram cells directly inside the patient's body. CEO Chen Schor said the 'financing environment for allogeneic cell therapies' and the scale of investment needed for later-stage trials led the company to seek partners to carry the two programs forward. The news follows Monday's report that **Cabaletta** paused its CAR-T studies after a patient death, which sent its shares down more than two-thirds, as covered in Tuesday's edition."
+          ],
+          "whyItMatters": [
+            "**CAR-T** therapy takes immune cells (T cells), engineers them to find a target, and gives them back. In cancer, it has produced long remissions, and companies hoped it could 'reset' the immune system in lupus and similar diseases. The trade-off is risk. The calculus for a patient with a deadly cancer is not the same as for a patient with a chronic, manageable condition, and several autoimmune programs have run into serious safety events. Investors have responded by pulling back funding.",
+            "'Off-the-shelf' versions were meant to solve cost and speed, since they do not require making a custom product from each patient's cells. But they need large trials to prove themselves, and small biotechs cannot afford that without a partner. The pivot to **in vivo** approaches reflects a bet that making the engineered cells inside the body will be simpler than making them in a factory. That idea is still early."
+          ],
+          "whatToWatch": [
+            "- Whether Adicet finds partners for prula-cel and ADI-212, which would show there is still demand for allogeneic cell therapy.\n- Safety updates from other autoimmune CAR-T programs after the Cabaletta death.\n- More layoffs or pivots among small cell-therapy companies."
+          ],
+          "sources": [
+            { "name": "BioPharma Dive: Adicet cuts staff, gives up on autoimmune cell therapy", "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/" },
+            { "name": "BioPharma Dive: homepage", "url": "https://www.biopharmadive.com/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Drawdowns: why a 12% fall needs a bigger rise to undo",
+      "body": [
+        "A **drawdown** is the fall from a peak to a later low, measured as a percentage of the peak. The S&P 500's peak close was 7,818.93 on Oct. 6. Tuesday's close of 6,893.46 is a drawdown of about 11.8%. Wall Street also has names for sizes of drawdown: a **correction** is a fall of 10% or more from a peak, and a **bear market** is a fall of 20% or more. These labels are conventions, not laws, and they mark how deep a decline has gone, not where it will end.",
+        "The key idea is that **percentage losses and gains are not symmetrical**. A loss shrinks the amount of money you have, so the gain needed to get back to where you started is measured against a smaller base. A 10% loss needs about an 11.1% gain to recover. A 20% loss needs 25%. A 50% loss needs a 100% gain, a doubling. The bigger the drop, the faster the required recovery grows.",
+        "This is one reason investors think about **risk** and not only about average returns. Two portfolios with the same average yearly return can leave you in very different places if one of them suffers a deep drawdown along the way, because the recovery math works against it. It is also why long-term investors pay attention to how long a market takes to climb back above an old peak, a period known as the **recovery time**. Historical recovery times vary widely, from a few months to many years, which is why no one can promise a bounce on a schedule.",
+        "A final point for beginners: a drawdown is a measure of the past. It describes what has already happened. It does not tell you what to do, and this brief does not give investment advice. Its use is to give you a way to talk about how far a market has fallen and how much it would have to rise to repair the damage."
+      ],
+      "example": [
+        "**Step 1: current S&P 500 drawdown.** Peak close = 7,818.93. Tuesday close = 6,893.46. Drawdown = (6,893.46 - 7,818.93) / 7,818.93 = **-11.84%**.",
+        "**Step 2: gain needed to get back.** Required gain = 7,818.93 / 6,893.46 - 1 = 1.1343 - 1 = **+13.4%**. So an 11.8% fall needs a 13.4% rise just to return to the record.",
+        "**Step 3: the bear-market line.** A 20% fall from the peak is 7,818.93 x 0.80 = **6,255.14**. From Tuesday's close, that would be a further drop of (6,255.14 / 6,893.46) - 1 = **-9.3%**.",
+        "**Step 4: the Nasdaq.** Eurasia Business News said the Nasdaq Composite was nearly 16% below its peak. A 16% loss needs 1 / 0.84 - 1 = **+19.0%** to recover.",
+        "**Step 5: a sanity check on the pattern.** Loss of 10% -> needs +11.1%. Loss of 20% -> needs +25.0%. Loss of 30% -> needs +42.9%. Loss of 50% -> needs +100%."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Multiplicity: why testing many things makes 'significant' easier to get by luck",
+      "body": [
+        "A **p-value** is a number between 0 and 1 that answers a narrow question: if the drug actually did nothing, how likely is it that we would see a result at least this large by pure chance? By long convention, a p-value below **0.05** is called 'statistically significant,' which means a 5% chance of a fluke under that assumption. That is a reasonable standard for **one** pre-planned test.",
+        "The trouble starts when a trial asks **many** questions. A study might test several doses, several outcomes and several time points. Each comparison is a chance for luck to produce a p-value under 0.05. The more questions you ask, the more likely it is that at least one will look significant by accident. This problem is called **multiplicity** (or the multiple-comparisons problem).",
+        "Trialists fix this with a **multiplicity adjustment**. The simplest is the **Bonferroni correction**: divide the 0.05 threshold by the number of tests. Other methods test goals in a fixed order and stop if one fails, or share the 0.05 budget across several goals. The point is that the **overall** chance of at least one false positive stays at 5%. A trial that does not adjust usually calls its findings **nominal**, meaning 'significant on its own, but not corrected for the number of looks.'",
+        "In Alkermes' idiopathic hypersomnia study, BioPharma Dive noted the company did not adjust its p-values even though it tested several doses and measured several outcomes, so Alkermes described the results as 'nominally statistically significant.' This does not mean the drug does not work. A 5.3-point gain on the Epworth scale is large compared with the 0-to-24-point range. But a nominal result is a signal to be confirmed, not a final answer. That is what the planned Phase 3 trial is for: it will have a pre-specified main goal and a proper statistical plan.",
+        "Related ideas: **exploratory** versus **confirmatory** trials (the first look for signals, the second prove them), and **p-hacking**, where analysts keep slicing data until something is significant. Regulators care about the plan being written before the data come in for exactly this reason."
+      ],
+      "example": [
+        "**Step 1: one test.** Chance of at least one false positive with a single test at 0.05 = **5%**.",
+        "**Step 2: ten independent tests.** Chance of no false positive in all ten = 0.95^10 = 0.599. Chance of at least one = 1 - 0.599 = **40.1%**.",
+        "**Step 3: twenty independent tests.** 0.95^20 = 0.358, so the chance of at least one false positive = 1 - 0.358 = **64.2%**.",
+        "**Step 4: the Bonferroni fix for ten tests.** Use a stricter threshold of 0.05 / 10 = **0.005** for each test. Now the overall chance of at least one false positive is about 1 - 0.995^10 = **4.9%**, close to the 5% target.",
+        "**Step 5: what this means.** If a trial reports a p-value of 0.02 for one of ten outcomes, it passes the unadjusted 0.05 line but fails the adjusted 0.005 line. That is the difference between 'nominally significant' and 'significant after adjustment.'",
+        "(These worked numbers are textbook illustrations of the math, not the actual number of tests in the Alkermes study, which BioPharma Dive did not specify.)"
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Thu, Dec. 17 · after the close",
+      "event": "Micron earnings",
+      "why": "The second big AI-hardware test of the week after Oracle, with the stock up more than 7% on Wednesday going in, so expectations are high."
+    },
+    {
+      "when": "Thu, Dec. 17",
+      "event": "European Central Bank and Bank of England rate decisions",
+      "why": "Eurasia Business News and earlier editions flagged these as possible hikes. Check each bank's release for the actual decision."
+    },
+    {
+      "when": "Thu, Dec. 17",
+      "event": "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee on export controls",
+      "why": "Questions about how advanced Nvidia chips reached China could move chip stocks and test the Wednesday rally on 'cooperation.'"
+    },
+    {
+      "when": "Dec. 17-18 (decision expected Fri, Dec. 18)",
+      "event": "Bank of Japan meeting",
+      "why": "A hike could unwind yen carry trades, which can pressure stocks and crypto."
+    },
+    {
+      "when": "Mon, Dec. 21",
+      "event": "Anthropic (ANT) set to join the Nasdaq-100, as reported in earlier editions",
+      "why": "Index funds tracking the Nasdaq-100 would need to buy shares. Confirm the date with Nasdaq's announcement."
+    },
+    {
+      "when": "Jan. 26-27",
+      "event": "Next Federal Reserve meeting",
+      "why": "Futures reportedly price a high chance of another hike after Tuesday's hot core PPI."
+    },
+    {
+      "when": "Date not confirmed",
+      "event": "FDA decision on Xenon's azetukalner for focal onset seizures",
+      "why": "The drug is under review, and Wednesday's depression data eased some safety worries. The sources we read did not give a review date."
+    },
+    {
+      "when": "Date not confirmed",
+      "event": "Alkermes' Phase 3 program for alixorexton in idiopathic hypersomnia",
+      "why": "The confirmatory step that will show whether Wednesday's mid-stage signal holds up under a stricter statistical plan."
+    }
+  ],
+  "glossary": [
+    { "term": "Correction", "definition": "A fall of 10% or more from a recent peak in a market or index. It is a label for size, not a prediction." },
+    { "term": "Bear market", "definition": "A decline of 20% or more from a peak, by the common convention." },
+    { "term": "Drawdown", "definition": "The percentage drop from a peak to a later low. Recovering from a drawdown takes a larger percentage gain than the loss." },
+    { "term": "Producer price index (PPI)", "definition": "A government measure of prices that businesses receive at the wholesale level. Core PPI leaves out food and energy." },
+    { "term": "Core inflation", "definition": "Price measures that exclude volatile food and energy, used to see underlying trends." },
+    { "term": "VIX", "definition": "An index of expected S&P 500 volatility over the next 30 days, based on options prices. Often called the fear gauge." },
+    { "term": "Basis point (bp)", "definition": "One hundredth of a percentage point (0.01%). A 2 bp move in a yield is 0.02 percentage point." },
+    { "term": "Carry trade", "definition": "Borrowing in a low-interest currency, such as the yen, to invest in higher-yielding assets elsewhere. It can unwind quickly when borrowing costs rise." },
+    { "term": "Short squeeze", "definition": "A sharp price rise caused by investors who bet against a stock being forced to buy it back to limit losses." },
+    { "term": "Lowest close since", "definition": "A common market phrase meaning the closing price is the lowest recorded since a stated past date." },
+    { "term": "Orexin", "definition": "A brain chemical system that helps control wakefulness. Drugs that activate the orexin-2 receptor aim to treat sleep disorders like narcolepsy." },
+    { "term": "Idiopathic hypersomnia", "definition": "A sleep disorder with excessive daytime sleepiness and no clear cause." },
+    { "term": "p-value", "definition": "The probability of seeing a result at least as extreme as the one observed if the treatment did nothing." },
+    { "term": "Multiplicity", "definition": "The problem that testing many doses or outcomes raises the chance that at least one looks significant by luck." },
+    { "term": "Nominally significant", "definition": "A result that passes the usual p-value threshold on its own but has not been adjusted for multiple comparisons." },
+    { "term": "Allogeneic cell therapy", "definition": "A cell therapy made from donor cells and meant to be used for many patients, unlike one made from a patient's own cells." },
+    { "term": "In vivo cell therapy", "definition": "A therapy that reprograms cells inside the patient's body instead of in a factory." },
+    { "term": "Contingent payment", "definition": "Money a buyer pays later only if certain milestones, such as sales or approvals, are reached." },
+    { "term": "Dropout rate", "definition": "The share of trial participants who leave a study before it ends, a clue to how well a drug is tolerated." }
+  ],
+  "quiz": [
+    {
+      "topic": "Drawdowns",
+      "question": "The S&P 500's record close was 7,818.93 and Tuesday's close was 6,893.46. About how large a gain is needed to get back to the record?",
+      "choices": ["About 11.8%", "About 13.4%", "About 20%", "About 25%"],
+      "answer": 1,
+      "explanation": "The fall was about 11.8%, but recovering requires 7,818.93 / 6,893.46 - 1, about 13.4%, because the gain is measured on a smaller base."
+    },
+    {
+      "topic": "Market close",
+      "question": "Which statement about Tuesday's close is supported by the sources?",
+      "choices": ["The Nasdaq rose while the Dow fell", "The Dow closed below its end-of-2025 level, wiping out its 2026 gain", "The S&P 500 closed at a record", "The VIX fell below 20"],
+      "answer": 1,
+      "explanation": "The Dow lost 786 points to 47,713.51, its fifth straight decline, wiping out its gain for the year. The S&P 500 and Nasdaq also fell, and the VIX rose to around 25."
+    },
+    {
+      "topic": "Reading the selloff",
+      "question": "Why does it matter that Oracle jumped nearly 10% but the market still fell?",
+      "choices": ["It proves Oracle's results were bad", "It suggests the market's concern is about rates and valuations, not one company's results", "It means the Dow cannot fall", "It shows oil caused the selloff"],
+      "answer": 1,
+      "explanation": "Good company news that fails to lift the market points to broader pressures, such as higher expected interest rates and doubts about AI spending returns."
+    },
+    {
+      "topic": "Inflation data",
+      "question": "What was notable about Tuesday's producer price index report?",
+      "choices": ["Headline prices fell 0.1% but core prices rose 0.4%, double the forecast", "Prices rose 5% in a month", "Core prices fell 0.4%", "The report was delayed"],
+      "answer": 0,
+      "explanation": "Cheaper energy pulled headline PPI down 0.1%, but core PPI rose 0.4% against a 0.2% forecast, which kept rate-hike worries alive."
+    },
+    {
+      "topic": "Rates and the dollar",
+      "question": "How does a firmer U.S. rate outlook tend to affect gold, which is priced in dollars?",
+      "choices": ["It lifts gold, because gold pays interest", "It pressures gold, because a stronger dollar and higher yields make it less attractive", "It has no effect", "It makes gold cheaper to mine"],
+      "answer": 1,
+      "explanation": "Gold pays no interest, so higher yields raise the cost of holding it, and a stronger dollar makes it pricier for foreign buyers."
+    },
+    {
+      "topic": "Why chips jumped",
+      "question": "What triggered Wednesday's rally in chip stocks, according to Yahoo Finance?",
+      "choices": ["A Fed rate cut", "Chinese state media saying the U.S. and China agreed to cooperate in the chip sector", "Oracle's earnings", "A drop in oil prices"],
+      "answer": 1,
+      "explanation": "After a Trump-Xi dinner at the G20, Chinese state media reported an agreement to cooperate in chips, but gave few details. Yahoo noted AMD, Micron and others jumped."
+    },
+    {
+      "topic": "Alkermes trial",
+      "question": "Why did Alkermes describe its idiopathic hypersomnia results as 'nominally statistically significant'?",
+      "choices": ["The trial had no placebo group", "The trial tested multiple doses and outcomes without adjusting the p-values", "The FDA rejected the data", "Only one patient was enrolled"],
+      "answer": 1,
+      "explanation": "BioPharma Dive reported the study did not adjust p-values for multiple comparisons, so the results are significant on their own but not corrected for the number of tests."
+    },
+    {
+      "topic": "Multiplicity math",
+      "question": "If a trial runs 10 independent tests, each at the 0.05 level, about how likely is at least one false positive?",
+      "choices": ["5%", "10%", "About 40%", "About 95%"],
+      "answer": 2,
+      "explanation": "The chance of no false positive in ten tests is 0.95^10, about 0.60, so the chance of at least one is about 40%."
+    },
+    {
+      "topic": "Xenon safety",
+      "question": "What made Xenon's depression win come with a caution?",
+      "choices": ["The drug failed its main goal", "Nearly 20% of drug-treated patients dropped out because of side effects", "The trial had 10 patients", "The FDA withdrew its review"],
+      "answer": 1,
+      "explanation": "Azetukalner beat placebo, but about 20% of treated patients left the trial over side effects, including hallucinations in 3.4%, which analysts said could limit adoption."
+    },
+    {
+      "topic": "Deals and risk",
+      "question": "Why is buying a marketed product like Valtoco generally lower-risk than buying an experimental drug?",
+      "choices": ["The sales already exist, so the buyer pays for visible revenue rather than trial outcomes", "Marketed drugs have no competitors", "The FDA guarantees profits", "Patents never expire"],
+      "answer": 0,
+      "explanation": "An experimental drug can fail a trial and lose all its value. A marketed product has revenue (Valtoco: about $311 million in 2025 per Harmony), though competition and patents still matter."
+    }
+  ],
+  "footer": "Corrections and caveats: Wednesday's index levels are approximate readings taken about two minutes before the close, not official closing values. The roughly 83% Fed-hike odds come from a single outlet. The CoreWeave loan, STMicroelectronics-Amazon deal and Harmony's milestone figure come from secondary summaries. WSJ articles are paywalled, so WSJ items rely on headlines and summaries. This brief is educational and not investment advice."
+}
