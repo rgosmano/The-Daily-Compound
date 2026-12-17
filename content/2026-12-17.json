@@ -1,0 +1,754 @@
+{
+  "date": "2026-12-17",
+  "title": "Chips roar back, the ECB hikes while the Bank of England blinks, and a cancer vaccine moves beyond melanoma",
+  "dek": "A two-day chip rally lifted the Nasdaq about 4.5% from Tuesday's close by late Thursday morning; Europe's two big central banks split on rates; Lutnick faced the Senate over Nvidia; and Merck and Moderna's personalized mRNA vaccine cleared an early hurdle in bladder cancer.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "Two days ago the market looked like it was breaking. On Tuesday the S&P 500 closed at its lowest level since April and the Dow erased its gain for 2026. Since then, stocks have rebounded hard. On Wednesday, a memory-chip deal between Apple and Micron and a Chinese report that President Trump wants to sell more chips to China sent semiconductor stocks up 6%. By about 11 a.m. ET Thursday, the Nasdaq was up another 3%, Nvidia was up almost 9% while its regulator was being questioned in the Senate, and the Dow was on track to get back above its 2025 closing level.",
+    "Rates moved the other way. Treasury yields rose on Wednesday and again on Thursday, and the 10-year yield got close to 5%. The European Central Bank raised rates by a quarter point, a week after the Federal Reserve did. The Bank of England, which markets expected to hike too, held rates in a 5-4 vote. Its message was that evidence since November didn't justify a second straight increase. The pound fell after the decision. Today's investing concept uses that surprise to explain why markets react to the gap between what was expected and what happened, not to the news itself.",
+    "In biotech, the day belonged to **intismeran**, the personalized mRNA cancer vaccine from Merck and Moderna. It already worked in a large melanoma trial. On Thursday the companies said it passed an early efficacy check in bladder cancer, a tumor with fewer mutations for the immune system to target. Moderna shares rose about 24% by late morning. The companies released no numbers, and the check involved no formal statistical test, so our biotech concept explains what an **interim analysis** is and why the final readout still decides the question.",
+    "Also today: GSK paid up to $1.4 billion for a lung-disease antibody from a startup that never came out of stealth, two members of Congress from opposite parties want to ban prediction-market bets on drug trials, and we correct an FDA date that appeared in two recent editions."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Wednesday, Dec. 16, with daily changes versus Tuesday's close, from Yahoo Finance's daily price history. Index closes and the VIX match the closing tables in Eurasia Business News's Dec. 16 wrap. Treasury yields are from the U.S. Treasury's daily par yield curve. This edition was written during Thursday's session, so the notes give Thursday readings from Yahoo Finance at about 11:05 a.m. ET. Those are not closing values and will change by the close.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "6,974.08",
+        "change": "+1.17%",
+        "direction": "up",
+        "note": "Up 80.62 points, ending a two-day slide. Still about 10.8% below the Oct. 6 record close of 7,818.93, so it remains in a correction. Thursday at about 11:05 a.m.: roughly 7,132, up about 2.3%."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,448.50",
+        "change": "+1.48%",
+        "direction": "up",
+        "note": "The Philadelphia Semiconductor Index (SOX) jumped about 6% to 9,369.93. Thursday at about 11:05 a.m.: roughly 24,152, up about 3.0%, with the chip index up another 6%."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "47,916.42",
+        "change": "+0.43%",
+        "direction": "up",
+        "note": "Snapped a five-day losing streak. Thursday at about 11:05 a.m.: roughly 48,654, up about 1.5%, which Yahoo Finance said put it on track to turn positive for 2026 again."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "23.77",
+        "change": "-6.4%",
+        "direction": "flat",
+        "note": "Down from 25.40 on Tuesday. Thursday morning it fell to about 21.2. Readings above 20 still signal that options traders expect a bumpy month. The tile is flat because a higher VIX isn't good news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "4.90%",
+        "change": "+6 bp",
+        "direction": "up",
+        "note": "Treasury's par yield for Wednesday. The 2-year was 4.71%, so the gap between them widened to about 0.19 percentage point. On Thursday morning Yahoo Finance quoted the 10-year near 4.97%. A basis point (bp) is 0.01 percentage point."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$86.18/bbl",
+        "change": "+3.6%",
+        "direction": "up",
+        "note": "Bounced from a four-month low after a surprise drop in U.S. crude stockpiles and new tanker attacks in the Gulf. U.S. crude (WTI) settled at $78.34, up about 3%. WTI traded near $80.60 on Thursday morning."
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,640-$3,660/oz",
+        "change": "~-1% to -3%",
+        "direction": "down",
+        "note": "Sources differ by contract. Kitco's spot quote ended Wednesday near $3,660 after touching a two-week low, about 1% lower on the day, while Yahoo Finance's futures price settled at $3,638.80, down about 2.7%. A strong dollar weighed on it. Futures were near $3,695 on Thursday morning."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$44,000",
+        "change": "~-2%",
+        "direction": "down",
+        "note": "Wednesday evening reading. Bitcoin slid even as stocks rose, touching about $43,700. It was near $45,500 on Thursday morning on both Yahoo Finance and CoinGecko."
+      },
+      {
+        "name": "British pound",
+        "value": "~$1.276",
+        "change": "~-0.6%",
+        "direction": "down",
+        "note": "Thursday morning reading from Yahoo Finance, versus about $1.284 on Wednesday. The pound fell after the Bank of England held rates when markets expected a hike. The euro also slipped, to about $1.071, despite the ECB's hike."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "+0.25 pt (Dec. 9)",
+        "direction": "flat",
+        "note": "Unchanged since last week's hike. The next Fed meeting is Jan. 26-27. The ECB's hike on Thursday fits the 'synchronous tightening' Fed Chair Kevin Warsh described last week."
+      }
+    ],
+    "summary": [
+      "Read the board in two layers. Stocks bounced hard, led by chips, but bonds did not. The 10-year yield rose six basis points on Wednesday and kept climbing on Thursday. When stocks and yields rise together, the usual story is that investors are moving money out of safe assets and back into risky ones. It also means borrowing costs aren't giving the economy any relief, which is the Fed's intent while it is still raising rates.",
+      "The other layer is the dollar. It is near its high for the year, and that helps explain why gold and bitcoin fell on Wednesday while stocks rose. Both are priced in dollars, so a stronger dollar makes them cost more for buyers using other currencies. Higher yields also make gold, which pays no interest, less attractive by comparison."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A chip-led rebound, a central-bank split and a hearing on Nvidia",
+      "stories": [
+        {
+          "headline": "Chip stocks lead a two-day rebound: Apple signs an $8.5 billion memory deal with Micron, and Beijing says Trump offered to sell more chips",
+          "tags": [
+            "Stocks",
+            "Semiconductors",
+            "China"
+          ],
+          "takeaway": "A U.S. manufacturing deal and an unconfirmed report about chip exports to China pulled semiconductor stocks off their lows, and Thursday's rally widened ahead of Micron's results tonight.",
+          "whatHappened": [
+            "On **Wednesday, Dec. 16**, **Apple** and **Micron Technology** announced an **$8.5 billion** agreement to develop and make memory chips in the U.S. for Apple's in-house 5G modems. Per Reuters and Tom's Hardware, the chips will come from Micron's plant in Manassas, Virginia, using LPDDR5X, a low-power type of DRAM memory that hasn't been mass-produced in the U.S. before. Output is slated to start in 2028 and run beyond 2030. Micron plans to invest more than $1 billion to expand the site. The companies didn't say what period the $8.5 billion covers. Micron shares rose about 7.9% to $801.79. Apple fell about 0.3%.",
+            "The same day, China's state media reported that President Trump told Chinese President Xi Jinping at a dinner after the G20 in Florida that the U.S. is willing to export more chips to China, and that the two had agreed to 'cooperate in the chip sector.' The White House hasn't released its own account. A U.S. official told ABC News that there is no change to chip export policy. AMD closed up 9.3% and the Philadelphia Semiconductor Index (SOX), which tracks about 30 chip companies, rose about 6%. Contract manufacturer **Jabil** jumped about 21%.",
+            "The rally grew on **Thursday**. By about 11 a.m. ET the Nasdaq was up 3%, Nvidia was up about 8.6% and the SOX was up about 6% again. WSJ said a flurry of chip deals had restored some optimism. That included a WSJ report that Micron will invest **$25 billion** in an advanced packaging site in Marcy, New York. Packaging is the step that stacks and connects chips, and it has become a bottleneck for AI hardware. Micron reports fiscal first-quarter results after Thursday's close. In September it guided to revenue of **$61.5 billion, plus or minus $1.5 billion**, and adjusted earnings of about **$38.15 a share**."
+          ],
+          "whyItMatters": [
+            "Chip stocks have been the center of this fall's selloff. Even after Wednesday's jump, the SOX was about 36% below its June peak, according to one market wrap, and Yahoo Finance noted Nvidia was still about 48% below its October record close. When a group has fallen that far, good news can set off a big rebound, partly because investors who bet against the stocks rush to buy them back. Today's first concept covers why moves like this depend on what was already expected.",
+            "The two catalysts are very different in quality. Apple's deal is signed and specific, though the money is spread over years and the chips are a small part of what Micron sells. The China story is one government's description of a private dinner, and the U.S. side denies any change. If the denial holds, the part of Wednesday's rally tied to China is resting on little. Micron's results tonight are the harder test. The company has guided to an adjusted gross margin of about 86%, an unusually high level for a memory maker, so investors will be checking whether prices for AI memory are holding up."
+          ],
+          "bigPicture": [
+            "Memory chips have historically been a boom-and-bust business. When supply is tight, prices and margins soar, and when manufacturers add capacity, prices crash. AI servers need huge amounts of high-bandwidth memory, which has kept supply tight for two years. Deals like Apple's, which lock in supply years ahead, are what buyers do when they worry about shortages. Sellers welcome them because they make the next downturn less painful."
+          ],
+          "whatToWatch": [
+            "- Micron's results after Thursday's close: revenue against the $61.5 billion guidance, the gross margin and the outlook for next quarter.\n- Any official U.S. readout of the Trump-Xi dinner, and whether 'more chips' means only lower-end chips.\n- The U.S.-China trade truce, which reports say expires Jan. 10."
+          ],
+          "sources": [
+            {
+              "name": "Reuters via Investing.com: Micron, Apple expand partnership with $8.5 billion deal",
+              "url": "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+            },
+            {
+              "name": "Tom's Hardware: Apple to procure American-made memory from Micron",
+              "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+            },
+            {
+              "name": "ABC News: Trump admin says no change in chip policy",
+              "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+            },
+            {
+              "name": "Eurasia Business News: Stock market at close, Dec. 16",
+              "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            },
+            {
+              "name": "WSJ: Micron to invest $25B in advanced packaging site in New York",
+              "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149"
+            },
+            {
+              "name": "WSJ live coverage, Dec. 17",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026"
+            },
+            {
+              "name": "Yahoo Finance live blog, Dec. 17",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            }
+          ]
+        },
+        {
+          "headline": "The ECB raises rates to 2.75% while the Bank of England holds at 4% in a 5-4 vote",
+          "tags": [
+            "Central banks",
+            "Europe",
+            "Rates",
+            "Currencies"
+          ],
+          "takeaway": "Europe's two biggest central banks read the same energy shock differently: one hiked, the other waited, and both currencies fell against a strong dollar.",
+          "whatHappened": [
+            "The **European Central Bank** raised its three key rates by a quarter point on Thursday. The **deposit rate**, which is the main one it steers by, goes to **2.75%** from Dec. 23. The ECB said the energy shock that began in March has 'proved more persistent' than expected. Its staff now expect headline inflation in the euro area to average **3.1%** in both 2026 and 2027, up from the September projections, before easing to 2.0% in 2029. They see economic growth of 1.1% this year. The ECB said the risks to inflation are still to the upside but 'have become more balanced,' and it didn't commit to further moves.",
+            "The **Bank of England** surprised markets by holding **Bank Rate at 4%**. The vote was 5-4, with four members wanting a hike to 4.25%. CNBC had reported that markets expected quarter-point hikes from both banks. The BoE said U.K. inflation was 3.6% in November and is expected to rise to around 4% by the middle of next year, a lower peak than it forecast in November, because energy prices have fallen since then. Having raised rates in November, it judged the evidence 'does not justify' a back-to-back increase, though another hike 'as soon as February is possible.' Its next decision is Feb. 4.",
+            "The pound fell about 0.6% against the dollar, to roughly $1.276, by Thursday morning. The euro slipped about 0.5% to around $1.071. U.S. and European bond yields rose, which WSJ attributed to stronger demand for stocks reducing demand for safe-haven bonds."
+          ],
+          "whyItMatters": [
+            "A currency usually rises when its central bank raises rates, because higher rates attract money looking for yield. The euro fell anyway. One likely reason is that the hike was expected, and the ECB's language about more balanced risks suggested fewer hikes ahead. Markets trade the gap between expectations and outcomes. The pound fell for a more straightforward reason: a hike that traders had expected didn't happen.",
+            "These decisions also matter for U.S. investors. The Fed hiked last week, and Fed Chair Kevin Warsh said a 'synchronous tightening' around the world is to be expected. When several big central banks tighten at once, global borrowing costs rise together and there is less room for money to flow into U.S. bonds and hold yields down. That's one reason the 10-year Treasury yield is close to 5%."
+          ],
+          "bigPicture": [
+            "The split shows a real dilemma. An energy shock pushes inflation up and slows growth at the same time. Raising rates fights the first problem and worsens the second. The ECB decided the risk of inflation spreading was bigger. The BoE's majority decided that with oil and gas prices down about a fifth since November, it could wait. The Bank of Japan decides on Friday, and a Reuters poll found every economist surveyed expects a hike to 1.5%."
+          ],
+          "whatToWatch": [
+            "- Bank of Japan decision on Friday, Dec. 18, and whether the yen, near 160 per dollar, strengthens.\n- Whether U.K. markets price a February hike after the 5-4 vote.\n- Whether the U.S. 10-year Treasury yield crosses 5%, which would add pressure on stock valuations."
+          ],
+          "sources": [
+            {
+              "name": "ECB: Monetary policy decisions, Dec. 17, 2026",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "name": "Bank of England: Monetary Policy Summary, December 2026",
+              "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+            },
+            {
+              "name": "CNBC: Bank of England and ECB expected to raise rates Thursday",
+              "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+            },
+            {
+              "name": "WSJ: Treasury yields rise after BOE, ECB rate decisions",
+              "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49"
+            }
+          ]
+        },
+        {
+          "headline": "Lutnick faces the Senate over Nvidia chips in China, and Nvidia's stock rises anyway",
+          "tags": [
+            "Policy",
+            "Semiconductors",
+            "Governance"
+          ],
+          "takeaway": "The Commerce Secretary told senators that the businesswoman at the center of the Nvidia probe will soon be indicted, while lawmakers from both parties asked whether his department let chips slip to China.",
+          "whatHappened": [
+            "Commerce Secretary **Howard Lutnick** testified before the **Senate Banking Committee** on Thursday about how restricted Nvidia AI chips reached China. Per the AP, he opened by saying Alice Huang, the Chinese businesswoman at the center of the investigation, will soon be indicted by the Justice Department. The House and Senate probes focus on **Megaspeed**, a Singapore-based cloud company she led, which bought Nvidia chips until Nvidia put it on a no-sale list. The scandal began with disclosures of Nvidia CEO Jensen Huang's affair with her. Beijing has called claims that she was a spy 'unsubstantiated.'",
+            "Committee chair **Tim Scott**, a Republican, demanded all documents on the department's handling of Nvidia. Ranking Democrat **Elizabeth Warren** accused Lutnick of rolling back export controls. She said Nvidia's top lawyer had testified that he was invited to help rewrite the rules and shared drafts with Chinese military-linked companies. Lutnick denies wrongdoing and has pointed to the Biden administration, saying his department 'ramped up' an investigation into Megaspeed that began under his predecessor. A WSJ report on Thursday said Lutnick shelved planned China chip curbs even as warnings piled up.",
+            "Lawmakers also asked about **Cantor Fitzgerald**, the investment firm Lutnick used to run and that his sons now lead. Per the AP, Cantor has helped sell stock and debt for several Nvidia customers and held Nvidia shares worth $228 million in September. Cantor says it has never been paid by Nvidia and holds the shares only to hedge for clients. Lutnick says he no longer owns any of the firm."
+          ],
+          "whyItMatters": [
+            "Export controls decide how big Nvidia's market can be. Loose controls and smuggling help its sales in the short run but invite a crackdown. A political fight over who failed raises the odds of stricter rules later, which would hurt Nvidia and other chipmakers. That's why Wednesday's report about selling 'more chips' to China and Thursday's hearing pull in opposite directions.",
+            "The stock's rise on Thursday shows how markets weigh this. Nvidia has lost almost half its value since October, much of it on the governance scandal. Testimony that points blame at individuals and agencies rather than at Nvidia's own conduct, plus a broad chip rally, was enough for buyers on Thursday. That could change quickly if documents show the company knew more."
+          ],
+          "whatToWatch": [
+            "- Whether the Commerce Department turns over the documents Scott requested.\n- Any indictment in the Megaspeed case, and whether it names Nvidia employees.\n- The New York attorney general's investigation of Jensen Huang, which ABC News reported this week."
+          ],
+          "sources": [
+            {
+              "name": "AP via NBC Washington: Lutnick faces Senate grilling over chip export controls",
+              "url": "https://www.nbcwashington.com/news/national-international/howard-lutnick-senate-hearing-nvidia-chips-china-export-controls/4197365/"
+            },
+            {
+              "name": "WSJ: Howard Lutnick shelved China chip curbs even as warnings piled up",
+              "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6"
+            },
+            {
+              "name": "Axios: Howard Lutnick faces Congress over Nvidia chip smuggling allegations",
+              "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+            }
+          ]
+        },
+        {
+          "headline": "Jobless claims fall to 181,000, oil rebounds on Gulf tanker attacks, and the dollar nears its high for the year",
+          "tags": [
+            "Economy",
+            "Labor",
+            "Oil",
+            "Dollar"
+          ],
+          "takeaway": "The labor market still isn't cracking, which keeps the Fed on its hiking path, and oil's bounce shows how quickly the Gulf can undo a price slide.",
+          "whatHappened": [
+            "Initial claims for unemployment benefits fell by **14,000 to 181,000** in the week ended Dec. 12, the Labor Department reported Thursday, per Yahoo Finance. Economists had expected 195,000. **Continuing claims**, a rough count of people still collecting benefits, rose by 30,000 to 1.65 million. Yahoo Finance described the job market as 'low hire, low fire': few layoffs, but also slow hiring, so people who lose jobs take longer to find new ones. The Philadelphia Fed's December factory survey and November housing starts were also due Thursday morning. We didn't confirm those figures in time for this edition.",
+            "On Wednesday, November **retail sales were flat**, as expected, while core sales excluding gasoline showed broad gains, per Eurasia Business News's wrap. Oil rebounded from a four-month low. Brent settled at **$86.18**, up 3.6%, its biggest gain since early November. The Energy Information Administration reported U.S. crude inventories fell 2.1 million barrels when analysts expected a rise. New attacks on tankers in the Gulf added to the move. WSJ reported Iran has widened its strikes to hit vessels carrying 'everything from gas to goats,' though oil flows backed by the U.S. have kept moving.",
+            "The **dollar index** was near its high for the year. Gold fell to a two-week low on Wednesday before bouncing on Thursday. Per Eurasia Business News, it is down roughly 30% from a peak above $5,250 early in 2026."
+          ],
+          "whyItMatters": [
+            "The Fed raised rates last week and markets expect another hike at the Jan. 26-27 meeting. Low jobless claims support that expectation. If layoffs were rising, the Fed would have a reason to pause. For now the main signs of weakness are in hiring and in businesses like homebuilders, not in layoffs.",
+            "Oil is the hinge between the Middle East and inflation. The Bank of England said this week that oil and gas prices are about a fifth below where they were in November, and that is why it could wait. A string of tanker attacks that pushes Brent back toward $90 or $100 would reverse that, in Europe and in the U.S."
+          ],
+          "whatToWatch": [
+            "- University of Michigan consumer sentiment on Friday, including households' inflation expectations.\n- Brent's reaction if tanker attacks continue near the Strait of Hormuz.\n- Fed speakers before the holiday lull, and futures odds for a January hike."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance live blog: jobless claims unexpectedly fall",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "name": "Eurasia Business News: Wall Street rebounds; gold and oil prices",
+              "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+            },
+            {
+              "name": "WSJ: Iran widens strikes to hit vessels carrying everything from gas to goats",
+              "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": [
+            "Quick hits",
+            "AI",
+            "Banks",
+            "Crypto"
+          ],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic, one of the companies named in this lawsuit. We have tried to present the states' arguments and Anthropic's response evenly, and readers should weigh our coverage with that conflict in mind.",
+          "takeaway": "AI regulation through the courts, a Google settlement, banks off the hook and a record year for crypto theft.",
+          "whatHappened": [
+            "- **States sue AI developers.** New Mexico, Rhode Island, Kentucky and New Hampshire sued nine AI companies in federal court in Rhode Island on Wednesday, including OpenAI, **Anthropic**, Google, Meta, SpaceX and four Chinese firms, per OPB and KPBS. They don't seek money. They want a court order requiring independent safety audits of the most advanced models before release, and they argue that the race to 'win' all but guarantees increasingly dangerous AI. Anthropic said it disagrees with the claims but supports requiring independent evaluation of the most advanced models by law. Critics of the suit argue that courts are a poor place to set technical safety rules.\n- **Google's $1 billion settlement.** WSJ reported Google agreed to a record $1 billion FTC settlement and will let schools and parents use a version of Google Search without AI Overviews or AI Mode. We haven't seen the FTC's own release.\n- **Debanking probes wind down.** WSJ reported Trump administration officials signaled an end to investigations into JPMorgan and other big banks over claims they cut off customers for political or religious reasons.\n- **Value has become more expensive than growth.** A WSJ column said value stocks, usually the cheaper half of the market, have been recorded as pricier than growth stocks for only the second time. That's a measure of how hard growth and tech shares have fallen.\n- **A record year for crypto theft.** Chainalysis said thieves stole more than $10 billion in crypto from January through early December, more than double 2025's $4.34 billion, per Yahoo Finance. Most came from a $6.3 billion hack of Binance in October.\n- **Goldman's AI warning.** A Goldman Sachs strategist wrote that markets could struggle even if AI spending keeps growing, if that growth merely slows, per Yahoo Finance."
+          ],
+          "whyItMatters": [
+            "The state lawsuit is the most important long-term item. If courts agree that frontier AI can be a public nuisance, model releases could need outside sign-off, which would change how fast these companies ship products and what that costs. It is an early-stage suit, and injunctions this broad are hard to win."
+          ],
+          "whatToWatch": [
+            "- Whether the court schedules a hearing on the states' request for a preliminary injunction.\n- Details of Google's FTC settlement once the agency publishes it."
+          ],
+          "sources": [
+            {
+              "name": "OPB: States sue OpenAI, Meta, Anthropic and Chinese AI firms",
+              "url": "https://www.opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety/"
+            },
+            {
+              "name": "KPBS: States sue AI giants over 'catastrophic' risks",
+              "url": "https://www.kpbs.org/news/science-technology/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks"
+            },
+            {
+              "name": "WSJ: Google agrees to restrict AI for children in $1 billion FTC settlement",
+              "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92"
+            },
+            {
+              "name": "WSJ: Trump officials signal end to debanking probes",
+              "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d"
+            },
+            {
+              "name": "WSJ: The search for value in the stock market has become really weird",
+              "url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248"
+            },
+            {
+              "name": "Yahoo Finance live blog (Chainalysis, Goldman Sachs)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A cancer vaccine's second act, a stealth buyout and a bet on betting",
+      "stories": [
+        {
+          "headline": "Merck and Moderna's personalized cancer vaccine passes an early check in bladder cancer, and Moderna jumps about 24%",
+          "tags": [
+            "Oncology",
+            "mRNA",
+            "Clinical trials"
+          ],
+          "takeaway": "The first sign that intismeran works outside melanoma sent Moderna sharply higher, though the companies released no numbers and the result wasn't formally tested.",
+          "whatHappened": [
+            "On **Thursday, Dec. 17**, **Merck** and **Moderna** said a Phase 2 trial called **INTerpath-005** met its 'criteria for clinical program expansion.' The trial tests **intismeran autogene** with Merck's immunotherapy **Keytruda** in patients with high-risk **muscle-invasive bladder cancer** who have had surgery to remove their bladder. In the main group, 210 patients were randomly split between intismeran plus Keytruda and placebo plus Keytruda, for up to about a year of treatment.",
+            "The study's plan called for an 'administrative interim analysis without formal statistical testing,' used only to decide whether to expand the program. At that look, the combination met a pre-set threshold for **disease-free survival** (time until the cancer returns or the patient dies), the trial's main goal. The trial continues to a final analysis where that goal will be formally tested. No new safety problems were seen. The companies didn't disclose any data.",
+            "Moderna shares were up about 24% at roughly $275 late Thursday morning, after rising as much as 40% before the open. Merck was up about 2%. Per Reuters, Moderna's stock had risen about 250% since August, when the vaccine succeeded in a large melanoma trial, cutting the risk of recurrence or death by 42%."
+          ],
+          "whyItMatters": [
+            "Intismeran is made separately for each patient. Doctors sequence the patient's tumor, pick up to 34 **neoantigens** (mutated proteins found only on the cancer cells) and make an mRNA that teaches the immune system to hunt them. Melanoma was seen as the easiest test because it carries many mutations, which gives the vaccine more targets. Bladder cancer has fewer. Merck's oncology head told Reuters that the early signal suggests the vaccine can still work when there are fewer targets. RBC analysts were more cautious, noting that bladder cancer still has a fairly high number of mutations, so the question for tumors with few mutations is still open.",
+            "The size of the stock move tells you how much of Moderna's value now rests on this one program. With COVID vaccine sales far below their pandemic peak, intismeran is its main growth story. A positive early look raises the odds of success, but the size of the benefit is what decides whether this becomes a big product or a niche one."
+          ],
+          "bigPicture": [
+            "Reuters called the melanoma win the first success for a therapeutic cancer vaccine in late-stage testing after more than 100 years of failed attempts. The INTerpath program now has nine Phase 2 and 3 trials across melanoma, lung, bladder and kidney cancer. Each tumor type is a separate bet, and early-stage cancers after surgery are where the companies think the vaccine fits best."
+          ],
+          "whatToWatch": [
+            "- The final INTerpath-005 analysis with actual disease-free survival numbers and, later, overall survival.\n- Lung cancer data from the Phase 3 program, the biggest market.\n- Manufacturing speed and cost: a custom drug for each patient must be made in weeks."
+          ],
+          "sources": [
+            {
+              "name": "Merck and Moderna press release via Yahoo Finance",
+              "url": "https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html"
+            },
+            {
+              "name": "Reuters via Yahoo: Moderna and Merck say mid-stage bladder cancer vaccine results encouraging",
+              "url": "https://www.yahoo.com/news/science/articles/moderna-merck-mid-stage-bladder-114711450.html"
+            },
+            {
+              "name": "Fierce Biotech: Merck, Moderna hail 'encouraging step'",
+              "url": "https://www.fiercebiotech.com/biotech/merck-moderna-hail-encouraging-step-mrna-vaccines-expansion-bladder-cancer"
+            },
+            {
+              "name": "STAT: mRNA cancer vaccine shows sign of efficacy in bladder cancer",
+              "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+            }
+          ]
+        },
+        {
+          "headline": "GSK buys a stealth startup for up to $1.4 billion to get a two-in-one lung antibody, and Bayer signs a heart-drug pact with China's Ribo",
+          "tags": [
+            "M&A",
+            "Respiratory",
+            "Licensing",
+            "China"
+          ],
+          "takeaway": "Big drugmakers keep buying early-stage drugs, often from new companies built around a single asset, and often with roots in China.",
+          "whatHappened": [
+            "**GSK** agreed on Wednesday to buy **Clement Therapeutics** in a deal worth up to **$1.4 billion**, including an upfront payment and milestone payments tied to development, regulatory and sales goals. The upfront amount wasn't disclosed. Clement is a company formed by the venture firm **TCG Labs Soleil** that never came out of stealth. Its drug, **CMT-133**, is a long-acting **bispecific antibody** in Phase 1 testing for chronic obstructive pulmonary disease (COPD) and asthma. It blocks two signals that drive airway inflammation, **TSLP** and **IL-33**. STAT's coverage placed the deal alongside the trend of China-linked 'NewCo' bets on lung-disease drugs, and Fierce Biotech said it caps a busy year of deals under CEO Luke Miels.",
+            "Separately, WSJ reported that **Bayer** signed a deal worth up to $1 billion with Hong Kong-listed **Ribo** to work on two programs that deliver drugs to the heart using Ribo's platform. Ribo develops siRNA medicines, which silence the genes that make specific proteins."
+          ],
+          "whyItMatters": [
+            "TSLP and IL-33 are both 'alarmins,' signals that damaged airway cells release early in inflammation. Drugs that block one of them already exist, and blocking both with one molecule might help more patients. GSK is already testing a combination of two separate antibodies for COPD flare-ups, so buying a single two-in-one antibody gives it a second route. COPD is a big market with few good options for patients whose disease is driven by inflammation.",
+            "The deal structure is part of a trend. Investors create a new company (a 'NewCo') around one drug, often licensed from a Chinese developer, then sell it to big pharma quickly. Buyers pay mostly in milestones, which limits their risk, and investors get a fast return. It is also why U.S. policymakers are increasingly scrutinizing biotech ties to China."
+          ],
+          "whatToWatch": [
+            "- Whether GSK discloses the upfront payment in its next earnings report.\n- Early clinical data on CMT-133, since a Phase 1 drug still faces long odds.\n- Year-end deal totals: last week's Rhythm purchase and Sanofi's $41 billion Insmed deal have made 2026 a big year for biotech M&A."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: GSK gains COPD drug in buyout of stealthy startup",
+              "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/"
+            },
+            {
+              "name": "Fierce Biotech: GSK caps 2026 M&A run with up to $1.4B bispecific deal",
+              "url": "https://www.fiercebiotech.com/biotech/gsk-caps-2026-ma-run-14b-respiratory-bispecific-deal"
+            },
+            {
+              "name": "STAT: GSK, RA Capital's China 'NewCo' bet",
+              "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/"
+            },
+            {
+              "name": "WSJ: Bayer partners with China's Ribo in up to $1 billion deal",
+              "url": "https://www.wsj.com/tech/biotech/bayer-partners-with-chinas-ribo-in-up-to-1-billion-deal-for-heart-drugs-b8a6f373"
+            }
+          ]
+        },
+        {
+          "headline": "Ocasio-Cortez and a West Virginia Republican want to ban prediction-market bets on drug trials and FDA decisions",
+          "tags": [
+            "Policy",
+            "Prediction markets",
+            "FDA"
+          ],
+          "takeaway": "A bipartisan bill would make it a federal violation to list contracts on clinical trial results and FDA approvals, a market that has grown quickly this year.",
+          "whatHappened": [
+            "On **Wednesday, Dec. 16**, Reps. **Alexandria Ocasio-Cortez** (D-N.Y.) and **Riley Moore** (R-W.Va.) introduced the **No Betting on Patients Act**. Per Ocasio-Cortez's office, it would make listing or offering prediction-market contracts tied to clinical trials and FDA decisions a prohibited act under the Federal Food, Drug, and Cosmetic Act, the main law the FDA enforces. Platforms would face the same criminal penalties and court orders as other violations. Sens. Jim Justice and Angela Alsobrooks are leading a Senate version.",
+            "**Kalshi** began offering contracts on clinical trials and FDA approvals earlier this year. A STAT analysis found the number of kinds of such bets has tripled this year and dollar volume has more than doubled. Kalshi has argued these contracts are no riskier than trading pharma stocks."
+          ],
+          "whyItMatters": [
+            "The sponsors' worry is **conflicts of interest**. Trial staff, company insiders or regulators who know results early could profit, and in the worst case could be tempted to influence an outcome. Trading stocks on inside information is already illegal, but prediction-market rules are newer and enforcement is less tested. Supporters of the markets argue the prices pull together scattered information and can show the odds of an outcome in real time, which can be useful to investors and patients.",
+            "For biotech investors, the practical question is whether these markets move stock prices or just mirror them. Our concept today on interim analyses shows why trial outcomes are hard to bet on. Even insiders often don't know the result until the data are unblinded."
+          ],
+          "whatToWatch": [
+            "- Whether the bill gets a committee hearing, and how the CFTC, which oversees these markets, responds.\n- Any new contracts listed on upcoming FDA decisions, such as Hansa's imlifidase, due Saturday."
+          ],
+          "sources": [
+            {
+              "name": "Office of Rep. Ocasio-Cortez: No Betting on Patients Act",
+              "url": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets"
+            },
+            {
+              "name": "STAT: Lawmakers introduce legislation to block prediction market bets on clinical trials",
+              "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/"
+            },
+            {
+              "name": "WV MetroNews: Riley Moore teams up with AOC",
+              "url": "https://wvmetronews.com/2026/12/16/riley-moore-teams-up-with-aoc-on-bill-to-block-wagers-on-clinical-trials/"
+            }
+          ]
+        },
+        {
+          "headline": "Washington and the clinic: an FDA date we got wrong, a 'noisy' hair-loss result, and Sanders eyes the FDA's funding model",
+          "tags": [
+            "FDA",
+            "Policy",
+            "Clinical trials",
+            "Correction"
+          ],
+          "takeaway": "Several smaller stories this week show how much of biotech runs through Washington, and one corrects our own calendar.",
+          "whatHappened": [
+            "- **Correction: Corcept's FDA date.** Our Dec. 14 and Dec. 15 editions listed Dec. 17 as an FDA decision date for Corcept's **relacorilant** for hypercortisolism (Cushing's syndrome). That was out of date. On Dec. 11 Corcept said the FDA extended its review by 90 days, to **March 17, 2027**, because the two sides needed more time to negotiate the drug's label. The FDA rejected relacorilant in late 2025 for lack of evidence, and Corcept resubmitted in June. Truist called the extension a delay, not a new efficacy problem. Corcept shares were up about 4% Thursday morning.\n- **Absci's AI-designed hair-loss drug.** BioPharma Dive reported Absci's drug showed 'proof of concept' in male pattern baldness, but investors called the data noisy and the stock dipped. In the same roundup, Capricor's CEO resigned.\n- **FDA funding.** STAT reported incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system, under which drug companies pay fees that fund much of the FDA's review work.\n- **Measles.** The CDC is circulating a draft plan to stop U.S. measles outbreaks and regain elimination status, with a heavy focus on vaccination, per STAT. Time is short for the Senate to pass a broader health package before year-end.\n- **Tamiflu.** A study across 18 countries found the flu drug helps early in infection but isn't useful once patients are hospitalized, STAT reported."
+          ],
+          "whyItMatters": [
+            "User fees pay for a big share of the FDA's drug-review staff, and in exchange the agency commits to review deadlines, the PDUFA dates we track every day. Changing how that system works could change how predictable those dates are, which matters to every biotech whose value hinges on one decision. Corcept's case shows the dates already move. An extension isn't a rejection, but it costs a small company three more months of waiting."
+          ],
+          "whatToWatch": [
+            "- Corcept's new March 17, 2027 FDA date.\n- Sanders' proposals when the user-fee law comes up for renewal.\n- Whether the Senate passes a health package before the holiday."
+          ],
+          "sources": [
+            {
+              "name": "Corcept press release: extension of FDA review period",
+              "url": "https://www.financialcontent.com/article/bizwire-2026-12-11-corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
+            },
+            {
+              "name": "Yahoo Finance/Zacks: CORT up despite FDA extending review timeline",
+              "url": "https://finance.yahoo.com/healthcare/articles/cort-despite-fda-extending-review-145300720.html"
+            },
+            {
+              "name": "BioPharma Dive: Absci dips on 'noisy' hair loss data; Capricor CEO resigns",
+              "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/"
+            },
+            {
+              "name": "STAT Pharmalittle: GSK data licensing deal, the FDA user fee system",
+              "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/"
+            },
+            {
+              "name": "STAT: CDC circulates draft plan to halt measles outbreaks",
+              "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/"
+            },
+            {
+              "name": "STAT: When is Tamiflu actually effective?",
+              "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "'Priced in': why markets move on surprises, not on news",
+      "body": [
+        "On Thursday the ECB raised rates and the euro fell. The Bank of England held rates and the pound fell. Two opposite decisions, the same reaction. The idea that makes sense of this is that prices already reflect what investors expect. When people say news is **priced in**, they mean the expected outcome is already part of today's price, so only the *difference* between the outcome and the expectation, the **surprise**, can move it.",
+        "Expectations are measurable. For rates, futures contracts imply a probability for each possible decision. For economic data, economists' surveys give a consensus forecast. For earnings, there are analyst estimates and, as we covered Dec. 14, the options market's **implied move**. In each case the market's reaction depends on how far reality lands from those numbers, and in which direction.",
+        "Two complications matter. First, the decision itself is only part of the news. Central banks also publish forecasts and language about the future, and a hike paired with softer guidance can be a 'dovish hike' that lowers expected future rates. That is one reading of the ECB's 'more balanced' risks. Second, other forces can swamp the surprise. The dollar was strong all week, so part of the euro's fall had nothing to do with the ECB."
+      ],
+      "example": [
+        "**A rate surprise.** Suppose futures had priced an 80% chance the Bank of England would hike from 4.00% to 4.25% and a 20% chance it would hold. (These odds are for illustration. We didn't confirm the exact market pricing.) The expected rate was 0.8 × 4.25% + 0.2 × 4.00% = 3.40% + 0.80% = **4.20%**. The actual decision was 4.00%, a surprise of **-0.20 percentage point**. Lower-than-expected U.K. rates make sterling assets slightly less attractive, which is consistent with the pound's roughly 0.6% fall.",
+        "**A data surprise.** Economists expected 195,000 jobless claims. The actual figure was 181,000, a surprise of **-14,000**, meaning fewer layoffs than expected. That supports the case for another Fed hike, which helps explain why Treasury yields rose on Thursday. If claims had come in at exactly 195,000, the same 'low layoffs' fact would have moved little, because it was already expected.",
+        "**Earnings tonight.** Micron guided to $61.5 billion in revenue. If it reports $62.0 billion, it beats its own guidance midpoint by about 0.8%. Whether the stock rises depends less on that beat than on how it compares with what investors privately hoped for, and above all on next quarter's guidance."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Interim analyses: looking at a trial's results before it ends",
+      "body": [
+        "Large trials can run for years, so sponsors often plan one or more **interim analyses**, early looks at the data before the planned end. An independent **data monitoring committee** usually does the looking, so the company and the doctors in the trial stay blinded to which patients got which treatment. Interim looks have three typical purposes: to stop early for **efficacy** if the benefit is overwhelming, to stop early for **futility** if the drug clearly isn't working, and to make business decisions such as whether to expand a program or start new trials.",
+        "Every extra look is another chance to see a 'significant' result by luck, the same problem as testing many outcomes, which we covered yesterday under multiplicity. So trials that might stop early for efficacy spend their error budget carefully. A common approach, the **O'Brien-Fleming** boundary, sets a very strict bar at early looks and saves almost the full bar for the end. That is how a trial can keep its overall false-positive rate at 5%.",
+        "Merck and Moderna's bladder cancer look was a third kind: an 'administrative' interim analysis with *no formal statistical test*, used only to decide on expanding the program. Because it wasn't a test, it can't be called statistically significant, and it can't stop the trial for efficacy. It tells you the sponsors saw enough to invest more. The formal answer comes at the final analysis."
+      ],
+      "example": [
+        "**Why peeking inflates false positives.** If a drug does nothing and you test the data at five equally spaced looks, each at the usual p < 0.05 bar, the chance that at least one look crosses the bar by luck is about **14%**, not 5%, according to classic calculations by the statistician Peter Armitage and colleagues. The looks are correlated because they share patients, which is why the answer isn't simply 1 - 0.95^5 (about 23%).",
+        "**How a two-look O'Brien-Fleming design spends its budget.** With one interim look halfway through and one final look, and an overall false-positive rate of 5% (two-sided), the interim bar is about **p < 0.005** and the final bar is about **p < 0.048**. The early look needs an effect so strong it would be very unlikely by chance. In exchange, the final analysis gives up almost none of its power.",
+        "**What 'met the threshold' might mean.** Suppose a hypothetical program-expansion rule said: expand if the observed **hazard ratio** for disease-free survival is below 0.80, meaning about a 20% lower rate of recurrence or death. An observed hazard ratio of 0.75 at an early look would meet that rule, but with relatively few events counted, its confidence interval could easily run from about 0.5 to above 1.0. (These numbers are illustrations. Merck and Moderna didn't disclose their threshold or results.) That's why an expansion decision is encouraging but isn't proof."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Thu, Dec. 17 · after the close",
+      "event": "Micron fiscal first-quarter results; Nike also reports",
+      "why": "Micron guided to $61.5 billion in revenue and about $38.15 in adjusted earnings per share. Its outlook is the next test of whether AI memory demand and prices are holding up."
+    },
+    {
+      "when": "Fri, Dec. 18",
+      "event": "Bank of Japan rate decision",
+      "why": "A Reuters poll found every economist surveyed expects a hike to 1.5%. A stronger yen could unwind trades funded by cheap yen loans."
+    },
+    {
+      "when": "Fri, Dec. 18",
+      "event": "University of Michigan consumer sentiment; quarterly options and futures expiration",
+      "why": "Watch households' inflation expectations. The quarterly expiration of many options and futures contracts can add to volatility near the close."
+    },
+    {
+      "when": "Sat, Dec. 19",
+      "event": "FDA target date for Hansa Biopharma's imlifidase",
+      "why": "It would be the first U.S. treatment for highly sensitized patients awaiting a kidney transplant. The FDA can act before a weekend goal date."
+    },
+    {
+      "when": "Mon, Dec. 21 · before the open",
+      "event": "Anthropic (ANT) set to join the Nasdaq-100, as reported in earlier editions",
+      "why": "Index funds that track the Nasdaq-100 must buy the stock, as covered in our Dec. 5 concept on index inclusion."
+    },
+    {
+      "when": "Wed, Dec. 23",
+      "event": "FDA target date for Gilead and Arcellx's anito-cel",
+      "why": "A CAR-T therapy for relapsed multiple myeloma, per AJMC's list of 2026 FDA decisions."
+    },
+    {
+      "when": "Jan. 10, 2027",
+      "event": "U.S.-China trade truce expires, per reports",
+      "why": "The future of chip exports to China is part of these talks."
+    },
+    {
+      "when": "Jan. 26-27 and Feb. 4, 2027",
+      "event": "Fed meeting; Bank of England decision",
+      "why": "Markets expect another Fed hike in January. The BoE said a hike 'as soon as February is possible.'"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Priced in",
+      "definition": "When an expected event is already reflected in today's price, so only a surprise relative to that expectation moves the price."
+    },
+    {
+      "term": "Surprise",
+      "definition": "The gap between an actual outcome (a rate decision, data release or earnings) and what markets expected."
+    },
+    {
+      "term": "Dovish hike",
+      "definition": "A rate increase paired with signals that few or no further increases are coming, which can lower expected future rates."
+    },
+    {
+      "term": "Deposit facility rate",
+      "definition": "The rate the ECB pays banks on overnight deposits. It is the ECB's main policy rate, now 2.75%."
+    },
+    {
+      "term": "Bank Rate",
+      "definition": "The Bank of England's main policy rate, held at 4% on Dec. 17."
+    },
+    {
+      "term": "Philadelphia Semiconductor Index (SOX)",
+      "definition": "An index of about 30 chip designers, makers and equipment suppliers, used as a barometer for the chip industry."
+    },
+    {
+      "term": "LPDDR5X",
+      "definition": "A low-power type of DRAM memory used in phones and other mobile devices."
+    },
+    {
+      "term": "Advanced packaging",
+      "definition": "The manufacturing step that stacks and connects chips, now a bottleneck for AI hardware."
+    },
+    {
+      "term": "Export controls",
+      "definition": "Government rules that restrict selling certain technologies, such as advanced AI chips, to specific countries or companies."
+    },
+    {
+      "term": "Initial jobless claims",
+      "definition": "Weekly count of new applications for unemployment benefits, a timely gauge of layoffs."
+    },
+    {
+      "term": "Continuing claims",
+      "definition": "The number of people still receiving unemployment benefits, a rough gauge of how hard it is to find a new job."
+    },
+    {
+      "term": "Neoantigen",
+      "definition": "A protein fragment, created by a tumor's mutations, that appears only on cancer cells and can be targeted by the immune system."
+    },
+    {
+      "term": "Disease-free survival (DFS)",
+      "definition": "In a trial after surgery, the time until the cancer comes back or the patient dies."
+    },
+    {
+      "term": "Interim analysis",
+      "definition": "A planned look at a trial's results before it ends, to stop early for benefit or futility or to make program decisions."
+    },
+    {
+      "term": "Data monitoring committee",
+      "definition": "An independent group of experts that reviews unblinded trial data during a study, so the sponsor stays blinded."
+    },
+    {
+      "term": "O'Brien-Fleming boundary",
+      "definition": "A rule that sets very strict significance bars at early interim looks and a near-normal bar at the final analysis."
+    },
+    {
+      "term": "Bispecific antibody",
+      "definition": "An engineered antibody that binds two different targets at once."
+    },
+    {
+      "term": "TSLP and IL-33",
+      "definition": "'Alarmin' signals released by damaged airway cells that kick off inflammation in asthma and COPD."
+    },
+    {
+      "term": "User fees (PDUFA)",
+      "definition": "Fees drug companies pay the FDA to fund drug reviews, in exchange for the agency committing to review deadlines."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Priced in",
+      "question": "The Bank of England held rates at 4% when markets expected a hike to 4.25%. Why did the pound fall?",
+      "choices": [
+        "Holding rates always weakens a currency",
+        "Rates came in lower than expected, making pound assets slightly less attractive than investors had assumed",
+        "The BoE announced it would sell pounds",
+        "U.K. inflation jumped on the same day"
+      ],
+      "answer": 1,
+      "explanation": "Markets had already priced in a hike. The surprise was a lower-than-expected rate, which reduces the expected return on holding pounds. A hold that everyone expected would have moved the pound much less."
+    },
+    {
+      "topic": "Priced in",
+      "question": "If futures priced a 70% chance of a hike to 4.25% and a 30% chance of a hold at 4.00%, what was the expected rate?",
+      "choices": [
+        "4.00%",
+        "4.125%",
+        "4.175%",
+        "4.25%"
+      ],
+      "answer": 2,
+      "explanation": "0.7 × 4.25% + 0.3 × 4.00% = 2.975% + 1.20% = 4.175%. A hold at 4.00% would then be a surprise of -0.175 percentage point."
+    },
+    {
+      "topic": "ECB",
+      "question": "What did the ECB do on Thursday, Dec. 17?",
+      "choices": [
+        "Held its deposit rate at 2.50%",
+        "Cut its deposit rate to 2.25%",
+        "Raised its deposit rate by a quarter point, to 2.75%",
+        "Raised its deposit rate by half a point, to 3.00%"
+      ],
+      "answer": 2,
+      "explanation": "The ECB raised all three key rates by 25 basis points, taking the deposit rate to 2.75% from Dec. 23, citing an energy shock that has proved more persistent."
+    },
+    {
+      "topic": "Chips",
+      "question": "Why is the Wednesday chip rally's China catalyst weaker than the Apple-Micron deal?",
+      "choices": [
+        "The China report came from Apple",
+        "It rests on Chinese state media's account of a private dinner, and a U.S. official said export policy hasn't changed",
+        "China banned U.S. chips the same day",
+        "The Apple-Micron deal was canceled"
+      ],
+      "answer": 1,
+      "explanation": "The Apple-Micron agreement is signed and specific. The China story is one side's description of a conversation, which the U.S. side says didn't change policy."
+    },
+    {
+      "topic": "Rates and stocks",
+      "question": "On Wednesday stocks rose and the 10-year Treasury yield rose six basis points. What does that combination usually signal?",
+      "choices": [
+        "Investors fleeing to safety",
+        "Investors moving money from safe bonds back into riskier assets",
+        "The Fed cutting rates",
+        "A recession beginning"
+      ],
+      "answer": 1,
+      "explanation": "Selling bonds pushes yields up. Doing so while buying stocks is the classic 'risk-on' pattern. It also means borrowing costs aren't easing."
+    },
+    {
+      "topic": "Jobless claims",
+      "question": "Claims fell to 181,000 versus an expected 195,000. Why does that matter for the Fed?",
+      "choices": [
+        "Fewer layoffs than expected support the case for continuing to raise rates",
+        "It forces the Fed to cut in January",
+        "Jobless claims set the fed funds rate directly",
+        "It means continuing claims fell too"
+      ],
+      "answer": 0,
+      "explanation": "A labor market that isn't shedding jobs removes a key reason for the Fed to pause. Continuing claims actually rose, to 1.65 million, which fits the 'low hire, low fire' description."
+    },
+    {
+      "topic": "Intismeran",
+      "question": "Why is a bladder cancer result an important test for a neoantigen vaccine after its melanoma success?",
+      "choices": [
+        "Bladder cancer has more mutations than melanoma",
+        "Bladder cancer has fewer mutations, so there are fewer targets for the vaccine to train the immune system against",
+        "Bladder cancer can't be treated with Keytruda",
+        "The vaccine is a different drug in bladder cancer"
+      ],
+      "answer": 1,
+      "explanation": "The vaccine is built from a tumor's own mutations. Melanoma has among the most, so it was the easiest test. Working with fewer targets suggests the approach may extend to more cancers, though RBC noted bladder cancer's mutation count is still fairly high."
+    },
+    {
+      "topic": "Interim analyses",
+      "question": "Merck and Moderna's interim look had 'no formal statistical testing.' What follows?",
+      "choices": [
+        "The result is statistically significant",
+        "The trial is over and the drug will be filed for approval",
+        "It supports expanding the program, but the main goal will only be formally tested at the final analysis",
+        "The FDA has approved the drug for bladder cancer"
+      ],
+      "answer": 2,
+      "explanation": "An administrative interim analysis informs business decisions such as expansion. Because no formal test was done, the result can't be called significant, and the final analysis is where disease-free survival is tested."
+    },
+    {
+      "topic": "Interim analyses",
+      "question": "Why do trials that may stop early for efficacy use very strict bars, such as about p < 0.005, at early looks?",
+      "choices": [
+        "Early data are always wrong",
+        "Each extra look adds a chance of a false positive, so the trial must spend its 5% error budget carefully",
+        "The FDA bans early stopping",
+        "Strict bars make trials finish faster"
+      ],
+      "answer": 1,
+      "explanation": "With five unadjusted looks at p < 0.05, the chance of a false positive rises to about 14%. Boundaries like O'Brien-Fleming keep the overall rate at 5% by demanding overwhelming evidence early."
+    },
+    {
+      "topic": "Biotech policy",
+      "question": "What would the No Betting on Patients Act do?",
+      "choices": [
+        "Ban trading in biotech stocks during trials",
+        "Make offering prediction-market contracts on clinical trials and FDA decisions a prohibited act under federal drug law",
+        "Require the FDA to publish all trial results early",
+        "Tax prediction-market winnings at 50%"
+      ],
+      "answer": 1,
+      "explanation": "The bill, from Reps. Ocasio-Cortez and Moore, would treat such contracts as a violation of the Federal Food, Drug, and Cosmetic Act, citing conflicts of interest and manipulation risk."
+    }
+  ],
+  "footer": "Corrections and caveats: Our Dec. 14 and Dec. 15 editions listed Dec. 17 as an FDA decision date for Corcept's relacorilant. The FDA had already extended that review to March 17, 2027. Our Dec. 16 edition gave near-close Wednesday readings that came in slightly above the final closes (for example, the S&P 500 at roughly 6,984 versus a final 6,974.08). Thursday index, yield, currency and commodity figures in this edition are approximate readings from about 11:05 a.m. ET, not closes. We couldn't confirm Thursday's Philadelphia Fed survey or housing starts figures before publication. Google's settlement and Bayer's Ribo deal rely on WSJ headlines and summaries because the articles are paywalled. This brief is educational and not investment advice."
+}
