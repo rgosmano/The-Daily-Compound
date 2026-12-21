@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-21",
+  "title": "A three-day surge carries stocks into Christmas week, Anthropic slides on its Nasdaq-100 debut, and Novo's Glemway arrives at a lower price",
+  "dek": "The S&P 500 rose 5.9% in three sessions and the fear gauge fell to a six-week low, but Micron's cautious outlook, a fast-moving chip-export bill and a 10-year yield back above 5% kept the rally on edge; in biotech, a cheaper new obesity shot, a $2.2 billion China licensing deal and a manufacturing rejection for a transplant drug.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "A week ago the S&P 500 was in a correction. By Friday's close it had rallied 5.9% in three sessions, its biggest three-day gain since late April 2025, according to Reuters. Thursday alone was worth 3.2%. Chip stocks led the turn, and the Philadelphia Semiconductor Index had its best two days since November 2002. Friday was also the largest quarterly options expiration on record, and the VIX, Wall Street's fear gauge, closed at 17.39, its lowest level since Nov. 4. On Monday stocks kept rising, but only modestly, and WSJ described the mood as a winning streak with lingering 'AI jitters'.",
+    "Those jitters have specific sources. **Micron**, the memory-chip maker whose deal with Apple helped start the rally, posted record results on Thursday but warned that export controls, weak consumer demand in China and data-center rules are denting demand, and its stock fell 6.2% on Friday. Over the weekend the Senate passed, without objection, a package of chip-export restrictions aimed at China, and the House planned to vote on it Monday afternoon. Our investing concept uses Micron's $36 billion addition to its buyback plan to explain how share repurchases work and when they help shareholders.",
+    "Rates are the other weight. The Bank of Japan raised its policy rate to 1.5%, its highest since 1995, and New York Fed President John Williams said demand, not supply, is now driving U.S. inflation, which argues for 'somewhat higher' rates. On Monday the 10-year Treasury yield rose above 5% for the first time in two weeks. Wednesday brings third-quarter GDP and the Fed's preferred inflation gauge, both crammed into a holiday week.",
+    "Anthropic, which makes Claude, the AI model that writes this brief, joined the Nasdaq-100 on Monday and fell more than 11%, giving back a run-up that index funds were expected to fuel. In biotech, the FDA approved **Glemway**, Novo Nordisk's two-hormone obesity shot, at a cash price below its rivals', AbbVie paid $150 million upfront for a Chinese obesity drug in a deal with a $2.2 billion headline value, and the FDA turned down Hansa Biopharma's transplant drug over problems at a contract manufacturer rather than its data. Our biotech concept explains why that headline deal value and the money that actually changes hands are so different."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Friday, Dec. 18, with daily changes versus Thursday's close. Index closes and the VIX are from Reuters and match Yahoo Finance's daily history. The 10-year yield is the Dec. 18 close reported by Advisor Perspectives, consistent with Yahoo Finance's Monday reading; we couldn't load the Treasury's own par-yield table. Oil, gold and bitcoin are Yahoo Finance closing prices, with a second source noted where we found one. This edition was written during Monday's session, so the notes give Monday readings from Yahoo Finance at about 1:25 p.m. ET. Those will change by the close.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change": "+1.46%",
+        "direction": "up",
+        "note": "Up 3.33% for the week and 5.9% over three sessions. Thursday's close was 7,196.60 (+3.2%). It is now about 6.6% below the Oct. 6 record close of 7,818.93, so no longer more than 10% below its peak. Monday at about 1:25 p.m.: roughly 7,339, up about 0.5%."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,888.18",
+        "change": "+1.92%",
+        "direction": "up",
+        "note": "Up 5.51% for the week and 7.7% over three sessions. Thursday's close was 24,420.18 (+4.1%). Monday at about 1:25 p.m.: roughly 24,973, up about 0.3%."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change": "+1.23%",
+        "direction": "up",
+        "note": "Up 600.84 points Friday and 1.19% for the week. Thursday's close was 48,973.79 (+2.2%). Monday at about 1:25 p.m.: roughly 49,734, up about 0.3%."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "17.39",
+        "change": "-14.7%",
+        "direction": "flat",
+        "note": "Third straight daily drop and the lowest close since Nov. 4, down from 20.38 on Thursday and 23.77 on Wednesday. Back below 20, the rough line between calm and nervous. Monday it was near 17.3. Flat tile because a higher VIX isn't good news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "~4.98%",
+        "change": "~+8 bp vs. Wed.",
+        "direction": "flat",
+        "note": "Up from 4.90% on Wednesday. The 2-year was about 4.81%, so the gap between the two was about 0.17 percentage point. On Monday the 10-year rose above 5% (about 5.02%) for the first time in two weeks, and the 30-year reached 5.40%, per Yahoo Finance. A basis point (bp) is 0.01 percentage point."
+      },
+      {
+        "name": "Brent crude",
+        "value": "~$90.0/bbl",
+        "change": "+0.4%",
+        "direction": "up",
+        "note": "Up about 6% for the week as attacks on Gulf shipping continued. U.S. crude (WTI) closed near $81.25, up about 5% for the week. Oil rose again Monday after Houthi rebels targeted a Saudi port, but Monday quotes we saw conflict (likely a contract roll), so we leave out a Monday figure."
+      },
+      {
+        "name": "Gold",
+        "value": "~$3,660-$3,680/oz",
+        "change": "~-1% to -1.5%",
+        "direction": "down",
+        "note": "Sources differ by contract. Yahoo Finance's futures price closed at $3,677.90, down 1.5%. MeltValue's spot close was $3,657.89, down 1%. Gold kept falling Monday, to about $3,632 in futures, as higher yields made a metal that pays no interest less attractive."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$45,700",
+        "change": "Fri. close",
+        "direction": "flat",
+        "note": "Friday close on Yahoo Finance. We didn't confirm a Thursday close to compare it with. It slipped to about ,800 by early Monday afternoon on both Yahoo Finance and CoinGecko, down about 4% over 24 hours, even as stocks rose."
+      },
+      {
+        "name": "Japan policy rate",
+        "value": "1.50%",
+        "change": "+0.25 pt (Dec. 18)",
+        "direction": "up",
+        "note": "Bank of Japan's highest rate since 1995, decided by a 7-2 vote. The yen still traded around 161 per dollar, weak enough that Tokyo could intervene to support it."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "unchanged",
+        "direction": "flat",
+        "note": "Unchanged since the Dec. 9 hike. Markets still price more hikes in 2027. The next Fed meeting is Jan. 26-27."
+      }
+    ],
+    "summary": [
+      "Read the board as two markets telling different stories. Stocks and the VIX say investors have stopped bracing for a crash: the S&P 500 recovered almost half of its fall from the October record in three days, and the cost of options insurance dropped back to early-November levels. Bonds say the Fed and other central banks aren't done. The 10-year yield rose through the rally and crossed 5% again on Monday. Higher yields raise the rate used to value future profits, which is why fast-growing tech stocks are the most sensitive to them.",
+      "Gold and bitcoin fell while stocks rose. Both have been trading less like hedges and more like assets that suffer when yields and the dollar climb. Oil is the wild card. Brent gained about 6% last week on attacks on Gulf shipping, and every leg higher feeds the inflation worry that keeps central banks raising rates."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A relief rally, a chipmaker's caution and a debut that went the wrong way",
+      "stories": [
+        {
+          "headline": "Stocks post their best three days since April 2025, then grind higher into a holiday week with 'AI jitters'",
+          "tags": [
+            "Stocks",
+            "Options",
+            "Seasonality"
+          ],
+          "takeaway": "A short, violent rebound pulled the S&P 500 well out of correction territory and pushed the VIX below 20, but Monday's smaller gains and nervous credit markets show investors aren't sure the rally is built to last.",
+          "whatHappened": [
+            "On **Thursday, Dec. 17**, the S&P 500 rose **3.2%** to 7,196.60, the Nasdaq jumped **4.1%** and the Dow gained 1,057 points, or 2.2%, per AP. Nvidia did the most to lift the S&P 500, and Micron rose ahead of its results. Reuters said the chip index gained **15.2%** over Wednesday and Thursday, its biggest two-day rise since November 2002.",
+            "On **Friday, Dec. 18**, all three indexes rose again: the Dow 1.23% to 49,574.63, the S&P 500 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18. All 11 S&P 500 sectors gained, led by consumer stocks after cruise line Carnival rose 6.5% on its results. For the week the S&P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%. Friday was a quarterly **triple witching** day, when stock options, index options and index futures expire together. Reuters, citing Asym Research, said options tied to about **$8.3 trillion** of stocks expired, the most on record, and volume reached 26.99 billion shares versus a 20-day average of 20.23 billion. The VIX fell to 17.39.",
+            "On **Monday**, stocks opened higher but pared gains. At about 1:25 p.m. ET the S&P 500 was up about 0.5% and the Nasdaq and Dow about 0.3%. WSJ said many AI-related stocks fell even as the Nasdaq rose. A WSJ markets column said credit markets are failing to confirm the optimism, and a separate WSJ report said elevated yield premiums on AI-related bonds show investors pricing the risk that the investment boom turns to bust. Yahoo Finance reported that RBC warned AI infrastructure spending could be a bubble that pops in 2027. Investopedia noted the S&P 500 and Nasdaq were up roughly 7% for 2026 and the Dow about 3%, after the Dow and Nasdaq briefly turned negative for the year last Tuesday."
+          ],
+          "whyItMatters": [
+            "Rallies this sharp usually have two engines. One is valuation: after a two-month slide, Wedbush's Stephen Massocca told Reuters that many stocks outside the AI trade had 'absolutely collapsed' and looked cheap. The other is positioning. Investors who had bet on further declines, or who had bought put options as insurance, had to unwind those positions as prices rose, and that buying feeds on itself. Expiring options add to it: dealers who sold puts hedge by shorting stock, and when those puts expire worthless they buy the stock back. Massocca also said a slowdown in **tax-loss selling**, when investors sell losers before year-end to cut their tax bill, was helping.",
+            "The bond market is the reason for caution. Corporate bond spreads, the extra yield investors demand over Treasuries, are the lender's view of risk, and lenders get paid back first, so they tend to be less excitable than stockholders. When stocks rally but spreads on AI-linked debt stay wide, it means the people financing the data-center buildout are less relaxed than the people owning the shares. WSJ has reported that analysts expect more than $400 billion of AI-related bond issuance next year, which would test that appetite."
+          ],
+          "bigPicture": [
+            "The **Santa Claus rally** is the name traders give to the last five trading days of December and the first two of January, a stretch when the S&P 500 has historically tended to rise. Explanations include holiday optimism, light trading volume and the end of tax-loss selling. It's a pattern, not a law: plenty of years buck it, and WSJ's Spencer Jakab wrote that Santa 'came early' this year, meaning some of the usual gains may already be in prices."
+          ],
+          "whatToWatch": [
+            "- Wednesday's GDP and PCE inflation data, the main event of a three-and-a-half-day week.\n- Whether the S&P 500 can hold above 7,037, the level that marked a 10% drop from its record.\n- Corporate bond spreads on AI-heavy borrowers such as Oracle and the data-center lenders."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Stocks close higher for third day but Micron weighs on chip rally",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            },
+            {
+              "name": "La Nacion (AP): How major US stock indexes fared Thursday, Dec. 17",
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/"
+            },
+            {
+              "name": "Investopedia: Markets news, Dec. 18, 2026",
+              "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245"
+            },
+            {
+              "name": "WSJ live coverage, Dec. 21",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026"
+            },
+            {
+              "name": "WSJ: Warning signs in AI debt are making stock investors nervous",
+              "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515"
+            },
+            {
+              "name": "WSJ: The mighty dollar will dent corporate profits (Santa came early)",
+              "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9"
+            },
+            {
+              "name": "Yahoo Finance live blog, Dec. 21",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+            }
+          ]
+        },
+        {
+          "headline": "Micron posts a record $63.6 billion quarter and adds $36 billion to its buyback, then falls 6% on a demand warning as the Senate moves to tighten chip exports",
+          "tags": [
+            "Earnings",
+            "Semiconductors",
+            "China",
+            "Policy"
+          ],
+          "takeaway": "Micron beat every headline number, but its outlook named export controls and China as drags just as Congress raced to pass the toughest chip-export package in years.",
+          "whatHappened": [
+            "After Thursday's close, **Micron** reported fiscal first-quarter revenue of **$63.61 billion**, above the roughly $62.1 billion to $62.3 billion analysts expected and above the $61.5 billion midpoint of its own guidance. Adjusted earnings were **$39.93 a share** versus estimates near $38.50. On standard accounting (GAAP), net income was **$47.21 billion**, or $41.19 a share. Revenue rose 17% from the prior quarter.",
+            "Micron guided next-quarter revenue to **$68 billion, plus or minus $1.5 billion**, slightly above the $67.64 billion LSEG consensus. Reuters calculated that the midpoint implies about **7%** sequential growth, down from about 17%. CEO Sanjay Mehrotra said export-control licensing, data-center regulation and financing, and consumer weakness have hit the demand outlook, and estimated the combined effect at a single-digit percentage of the industry's total market in 2027 and 2028. Micron expects smartphone and PC shipments to fall. It said it is sold out of high-bandwidth memory (HBM) for 2027, with customers signing multi-year take-or-pay contracts. The board added **$36 billion** to its share repurchase program, and Micron said it had bought back about **$19 billion** of stock since Dec. 9. The shares fell **6.2%** on Friday to $806.50.",
+            "Early **Sunday**, the Senate passed by unanimous consent a package that combines three bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. Per Reuters, CNBC and The Guardian, it would give Congress power over exports of advanced AI chips, require companies to track chips to fight smuggling, and push U.S. allies to restrict more sales of chipmaking equipment to China, including ASML's DUV immersion lithography machines. The House scheduled a vote for Monday afternoon under a fast-track procedure that needs a two-thirds majority. Lawmakers cited recent hearings with Nvidia executives and Commerce Secretary Howard Lutnick, who told senators last week that 'smuggling happens.' China's foreign ministry accused the U.S. of 'abusing export controls,' and Foreign Minister Wang Yi warned against a 'silicon curtain,' per Yahoo Finance."
+          ],
+          "whyItMatters": [
+            "Memory is a cyclical business, and investors know the pattern: shortages push prices and margins to extremes, then manufacturers add capacity and prices collapse. Micron guided to an adjusted gross margin of about 87%, a level more typical of software. So the market cares less about a record quarter than about signs the cycle is turning. A slowdown from 17% to 7% growth, plus a warning about phones and PCs, is the kind of signal investors watch for, even with HBM sold out. That's why a stock that tripled this year fell on a beat.",
+            "The export bill connects directly. Micron named export licensing as a demand drag before the bill even passed. If it becomes law, the rules for selling advanced chips and the machines that make them to China get stricter and harder for a president to loosen, because Congress would have a say. That matters for Nvidia, which Yahoo Finance said has gained about 25% in six sessions, and for equipment makers like ASML. It also raises the stakes in U.S.-China trade talks, since Beijing's main counter is its control of rare-earth minerals. The trade truce expires Jan. 10."
+          ],
+          "bigPicture": [
+            "Micron's buyback is unusually large: $19 billion in under two weeks is about 2% of its shares at recent prices. Buying back stock near a cyclical peak is controversial, because the company spends cash when its shares are expensive and earnings may be at their best. Our investing concept works through the math."
+          ],
+          "whatToWatch": [
+            "- The House vote on the chip package, then whether President Trump signs it.\n- Any official Chinese countermeasures, especially on rare earths.\n- Memory prices in January, and whether DRAM stays tight while NAND weakens."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Micron flags pressure on chip demand from export controls, China weakness",
+              "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+            },
+            {
+              "name": "Micron press release: record results for Q1 fiscal 2027",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+            },
+            {
+              "name": "Newsquawk: Micron Q1 vs. expectations",
+              "url": "https://www.newsquawk.com/headlines/micron-technology-inc-mu-q1-2027-usd-adj-eps-3993-exp-3850-revenue-636bln-exp-623bln"
+            },
+            {
+              "name": "Reuters: US Senate passes export-control legislation amid Nvidia concerns",
+              "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+            },
+            {
+              "name": "CNBC: Senate approves AI chip export control bills",
+              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+            },
+            {
+              "name": "The Guardian: US Senate passes export-control bill",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+            },
+            {
+              "name": "Yahoo Finance: Senate passes chip export legislation, House vote set for Monday",
+              "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-house-vote-set-for-monday-142919104.html"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic falls more than 11% on its first day in the Nasdaq-100 after a run-up that index buying was supposed to fuel",
+          "tags": [
+            "Stocks",
+            "AI",
+            "Index funds",
+            "IPOs"
+          ],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. We have reported Anthropic's stock move from outside sources and included skeptical views, and readers should weigh our coverage with that conflict in mind.",
+          "takeaway": "Investors bought ahead of the index funds and sold when the funds arrived, a textbook case of an expected event being priced in before it happened.",
+          "whatHappened": [
+            "**Anthropic** (ticker ANT) joined the Nasdaq-100 before Monday's open, replacing CoreWeave. Reuters said the shares were down **11.2% at $137.70** late Monday morning. They had risen for six straight sessions, including nearly **13%** on Friday, taking the company's market value to **$2.07 trillion** at Friday's close. Through Friday the stock was up **87%** from its $83 IPO price in November and **28%** since the Dec. 3 announcement that it would join the index.",
+            "J.P. Morgan estimated Anthropic would carry a **2.78%** weight in the index, bringing roughly **$12.8 billion** of buying from funds that track it, such as Invesco's QQQ, which manages nearly $470 billion. Steve Sosnick of Interactive Brokers told Reuters that much of Friday's gain came in the last 10 to 15 minutes of trading, which he tied directly to index funds buying at the close, and said it was 'not at all unreasonable' for the stock to give back most of those gains. General Motors, Hilton, Kimberly-Clark and Medline also joined the Nasdaq-100 on Monday, and Cheniere Energy and Roivant Sciences joined the S&P 500.",
+            "Earlier this month, financial officials from five states urged index providers to delay Anthropic's inclusion, citing volatile trading after SpaceX was fast-tracked into indexes this summer. Reuters noted SpaceX was up just 12% from its offering price including Monday's moves. Anthropic hasn't yet set a date for its first earnings report as a public company."
+          ],
+          "whyItMatters": [
+            "Index funds don't choose when to buy. They must hold the new member by the moment it joins, so they buy at the closing price on the last day before inclusion, here Friday's close. Everyone knows that, so traders buy earlier and sell to the funds at that close. Our Dec. 5 concept on index inclusion described the mechanics, and our Dec. 17 concept on 'priced in' explained why the event itself often moves a stock the wrong way. Monday's drop is both ideas in action.",
+            "The larger question is valuation. At about $138 a share, Anthropic was still worth roughly $1.8 trillion, and the stock has no public earnings history yet. Skeptics argue that a few weeks of trading, a lockup that passed quietly and forced buying by index funds have done more to set the price than any evidence about long-run profits. Supporters point to the company's revenue growth. The first earnings report will be the first real test of either view."
+          ],
+          "whatToWatch": [
+            "- Whether the stock stabilizes once index-related trading fades.\n- The date of Anthropic's first quarterly report.\n- Whether other index providers add the stock, which would bring another round of forced buying."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Anthropic slumps on first day in Nasdaq 100",
+              "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+            },
+            {
+              "name": "Yahoo Finance: Anthropic stock sinks on its first day in the Nasdaq-100",
+              "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html"
+            },
+            {
+              "name": "Nasdaq: Anthropic to join the Nasdaq-100",
+              "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+            },
+            {
+              "name": "Moomoo: The Capital Breakdown, Dec. 21 (index changes)",
+              "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-monday-december-21-2026-117823895437317"
+            }
+          ]
+        },
+        {
+          "headline": "Japan raises rates to a 31-year high, the Fed's Williams blames demand for inflation, and the 10-year yield tops 5% again",
+          "tags": [
+            "Rates",
+            "Fed",
+            "Japan",
+            "Bonds",
+            "Oil"
+          ],
+          "takeaway": "Central banks are still tightening around the world, and the U.S. bond market is starting the holiday week with yields climbing ahead of a crucial inflation report.",
+          "whatHappened": [
+            "On **Friday**, the **Bank of Japan** raised its policy rate by a quarter point to **1.5%**, the highest since 1995, in a 7-2 vote, with two board members saying more time was needed to judge the effect of past hikes. It was the third hike since June. Governor Kazuo Ueda warned that the yen's slide is pushing up inflation as companies pass on higher import costs, and said the BOJ will judge each meeting on the data, including January's. Japan's core consumer inflation rose to 2.6% in November. The yen rebounded briefly, then weakened again as Ueda spoke, trading around 161.30 per dollar, per Reuters.",
+            "The same day, **New York Fed President John Williams** told CNBC that demand, rather than supply shocks, is now the main driver of U.S. inflation, partly because of heavy AI investment, and that this calls for 'somewhat higher' interest rates to keep demand and supply in balance, according to several reports of the interview. He still expects inflation to ease over the next few years. The University of Michigan's final December reading of **consumer sentiment** rose to **56.4** from 51.5 in November, and year-ahead inflation expectations fell to **3.5%** from 3.7%.",
+            "On **Monday**, the 10-year Treasury yield rose above **5%** for the first time in two weeks and the 30-year reached 5.40%, per Yahoo Finance. Oil extended last week's roughly 6% gain as Iran stepped up attacks in the Middle East and Iran-backed Houthi rebels targeted a Saudi Arabian port. The WSJ Dollar Index rose 0.69% last week, though WSJ said the dollar slipped in thin trading Monday after eight weeks of gains."
+          ],
+          "whyItMatters": [
+            "Williams's distinction matters for how long the Fed keeps going. A supply shock, like an oil spike from Gulf attacks, raises prices but also hurts growth, and central banks often wait for it to fade. Demand-driven inflation means the economy is running hotter than it can sustain, and only higher rates cool it. If the New York Fed president, who is vice chair of the Fed's rate-setting committee, believes AI spending is now the source, the case for more hikes in 2027 gets stronger.",
+            "Japan matters to U.S. bonds through the carry trade. For years investors borrowed cheaply in yen and bought higher-yielding assets abroad, including Treasuries. As Japanese rates rise, that trade pays less, and Japanese investors may keep more money at home. That's one reason global long-term yields have stayed high even as growth worries build. A 10-year yield above 5% also raises borrowing costs for mortgages and companies and makes stocks look less attractive by comparison."
+          ],
+          "whatToWatch": [
+            "- Wednesday's November PCE price index; a Reuters poll expects core PCE up 3.3% from a year earlier.\n- Wednesday's delayed third-quarter GDP estimate.\n- Any sign of Japanese intervention to support the yen.\n- BMO's rates team told WSJ the 10-year could retest its September peak early in 2027."
+          ],
+          "sources": [
+            {
+              "name": "Reuters: Bank of Japan raises rates to 31-year high, signals more hikes",
+              "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
+            },
+            {
+              "name": "InvestingLive: Williams says policy needs to be more restrictive as demand becomes the 'new thing' for inflation",
+              "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/"
+            },
+            {
+              "name": "Virginia Business: Fed's Williams says 'some further' tightening likely in 2027",
+              "url": "https://virginiabusiness.com/feds-williams-signals-more-policy-tightening-likely-in-2027/"
+            },
+            {
+              "name": "University of Michigan Surveys of Consumers",
+              "url": "https://www.sca.isr.umich.edu/"
+            },
+            {
+              "name": "Yahoo Finance live blog, Dec. 21 (yields and oil)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+            },
+            {
+              "name": "WSJ: 10-year Treasury yield could retest September peak, BMO says",
+              "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999"
+            },
+            {
+              "name": "Newsquawk: Week in focus, Dec. 21-24 (PCE poll)",
+              "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": [
+            "Quick hits",
+            "Deals",
+            "Retail",
+            "Insurance"
+          ],
+          "takeaway": "Nike's China slump, three deals, a Berkshire stake and a collapsed insurance buyout.",
+          "whatHappened": [
+            "- **Nike's China slide.** Nike's fiscal second-quarter revenue fell 11% to $11.02 billion, slightly below estimates, and sales in Greater China fell 29%, or 32% excluding currency moves, the steepest drop on record there, per Reuters and StockAnalysis. Nike kept its forecast for a high-single-digit revenue decline this fiscal year. The shares fell 6.7% on Friday.\n- **Capital One buys Cars.com.** Capital One agreed to buy the online car marketplace for about **$993 million** in cash, and Cars.com shares jumped about 33% Monday, roughly matching the premium, per Yahoo Finance.\n- **DuPont's packaging deal.** DuPont agreed to buy healthcare packaging maker Nelipak from Kohlberg for about **$1.63 billion** in cash, per WSJ.\n- **Berkshire's Delta stake.** Berkshire Hathaway bought about $308 million of Delta Air Lines stock last week and now owns roughly 10.6% of the airline, according to SEC filings cited by Yahoo Finance.\n- **Tobacco bid deadline.** Altria and Japan Tobacco raised their joint offer for Imperial Brands to **£38 a share**, about $36.4 billion, after two rejections. Some shareholders had hoped for more than £40. The bidders must make a firm offer or walk away by 5 p.m. London time on **Dec. 24**.\n- **A buyout undone by insurance rules.** WSJ reported that a **$4 billion** buyout collapsed amid tougher scrutiny of private-equity-backed life insurers after probes involving Dodgers owner Mark Walter."
+          ],
+          "whyItMatters": [
+            "Nike's numbers show a turnaround that is taking longer than investors hoped, and China is the weakest link. The Cars.com and DuPont deals fit a pattern from recent editions: companies with strong balance sheets buying smaller, focused businesses as valuations fall. The insurance story matters for private credit, because life insurers owned by investment firms have become big buyers of the loans that fund deals like these."
+          ],
+          "whatToWatch": [
+            "- Imperial Brands' response before Thursday's deadline.\n- Regulators' rules for private-equity-owned life insurers in 2027."
+          ],
+          "sources": [
+            {
+              "name": "StockAnalysis: Nike misses Q2 estimates as Greater China drops 29%",
+              "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+            },
+            {
+              "name": "The Star (Reuters): Nike misses sales estimates as record China slump clouds turnaround",
+              "url": "https://www.thestar.com.my/business/2026/12/18/nike-misses-sales-estimates-as-record-china-slump-clouds-hill039s-turnaround"
+            },
+            {
+              "name": "Yahoo Finance: Capital One makes a $993 million bet on how Americans buy cars",
+              "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
+            },
+            {
+              "name": "WSJ: DuPont to acquire Nelipak for $1.63 billion",
+              "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272"
+            },
+            {
+              "name": "Yahoo Finance: Berkshire Hathaway now owns 10% of Delta",
+              "url": "https://finance.yahoo.com/markets/stocks/article/berkshire-hathaway-now-owns-10-of-delta-air-lines-151627573.html"
+            },
+            {
+              "name": "Virginia Business: Altria, Japan Tobacco sweeten Imperial bid to $36.4B",
+              "url": "https://virginiabusiness.com/altria-and-japan-tobacco-raise-imperial-bid-to-36-4-billion-after-rejections/"
+            },
+            {
+              "name": "WSJ: A $4 billion buyout collapsed in a wrangle over scrutiny of life insurers",
+              "url": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A cheaper obesity shot, a deal priced in 'biobucks' and a rejection that wasn't about the drug",
+      "stories": [
+        {
+          "headline": "The FDA approves Novo's Glemway, and AbbVie licenses a Chinese obesity drug in a deal worth up to $2.2 billion",
+          "tags": [
+            "FDA",
+            "Obesity",
+            "Deals",
+            "China",
+            "Drug pricing"
+          ],
+          "takeaway": "The obesity market is shifting from a two-drug race to a crowded field competing on price, dosing convenience and new hormone combinations, and China is becoming a major source of candidates.",
+          "whatHappened": [
+            "On **Thursday, Dec. 17**, the FDA approved **Glemway**, the drug Novo Nordisk developed as CagriSema. It's a once-weekly injection that combines semaglutide, the active ingredient in Wegovy, with **cagrilintide**, a long-acting version of the hormone **amylin**. Novo says it is the first approved weight-loss treatment pairing a GLP-1 drug with an amylin analog. In Novo's main trial, REDEFINE 1, patients lost **22.7%** of their weight on average after 68 weeks. In a head-to-head trial against Eli Lilly's Zepbound, Glemway patients lost about 20% versus about 23.6%, per WSJ as cited by IBTimes, and BioPharma Dive said it failed to show it was no worse than Zepbound. The label carries a boxed warning about thyroid tumors, like other GLP-1 drugs.",
+            "Novo set a self-pay price of **$299** per fill, with a $149 first fill on the two lowest doses. BioPharma Dive said that's 33% below Zepbound's and 15% below Wegovy's comparable prices. Novo expects broad availability in early January, with some telehealth providers starting in late December.",
+            "On **Monday**, **AbbVie** licensed **RAY1225** from China's Guangdong Raynovent Biotech, per BioPharma Dive and Reuters. RAY1225 targets two gut hormones, GLP-1 and GIP, like Zepbound, but may be dosed every other week rather than weekly. AbbVie pays **$150 million upfront**, with up to **$2.1 billion** more in milestone payments plus royalties. BioPharma Dive said patients in a Chinese late-stage trial lost up to 22% of their weight after a year, and global trials would still be needed. Viking Therapeutics, which is developing a similar drug and has long been seen as a takeover candidate, fell about **25%** in morning trading, according to a William Blair note cited by BioPharma Dive."
+          ],
+          "whyItMatters": [
+            "Glemway shows how quickly obesity drugs are turning into a price competition. A drug that loses a head-to-head trial can still win patients if it's cheaper, easier to tolerate or works differently. Amylin is a hormone released with insulin that makes people feel full, and adding it to a GLP-1 is one of several ways companies are trying to get more weight loss or better tolerability. The cash price matters because many insurers still don't cover obesity drugs, so a growing share of patients pay themselves through direct-to-consumer channels.",
+            "AbbVie's deal shows the other trend: big drugmakers are buying late-stage candidates from Chinese biotechs because they're cheaper and faster to develop there. A WSJ report on Monday said U.S. drugmakers 'can't quit China' even as Washington tries to make that harder. Viking's fall reflects simple logic. When a large buyer finds a cheaper source of a similar drug, the odds that it pays a premium for a U.S. company go down."
+          ],
+          "bigPicture": [
+            "The 'up to $2.2 billion' headline is mostly money AbbVie may never pay. Only $150 million is guaranteed today. Our biotech concept explains how to read these deals."
+          ],
+          "whatToWatch": [
+            "- Glemway's early prescription numbers in January.\n- Insurer coverage decisions for Glemway.\n- AbbVie's plan for global trials of RAY1225."
+          ],
+          "sources": [
+            {
+              "name": "Novo Nordisk: FDA approves Glemway (CagriSema)",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+            },
+            {
+              "name": "BioPharma Dive: Novo to undercut Lilly on price with new obesity drug",
+              "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/"
+            },
+            {
+              "name": "IBTimes: FDA approves Novo Nordisk's Glemway",
+              "url": "https://www.ibtimes.com/fda-approves-novo-nordisk-glemway-3811061"
+            },
+            {
+              "name": "Fierce Pharma: CagriSema becomes Glemway",
+              "url": "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity"
+            },
+            {
+              "name": "BioPharma Dive: AbbVie boosts obesity portfolio with $2.2B deal",
+              "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/"
+            },
+            {
+              "name": "WSJ: America's drugmakers can't quit China",
+              "url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730"
+            }
+          ]
+        },
+        {
+          "headline": "The FDA rejects Hansa's transplant drug over a contract factory, and a Novartis immune drug misses again",
+          "tags": [
+            "FDA",
+            "CRL",
+            "Manufacturing",
+            "Trials"
+          ],
+          "takeaway": "A drug can fail at the FDA without anything being wrong with the science, and a drug inherited in an acquisition can quietly lose value one trial at a time.",
+          "whatHappened": [
+            "On **Dec. 18**, a day before its Dec. 19 target date, Swedish biotech **Hansa Biopharma** said the FDA issued a **complete response letter** (a rejection in its current form) for **imlifidase**. The drug is an enzyme that quickly cuts up a patient's antibodies so that highly sensitized kidney patients, whose immune systems would attack most donor organs, can receive a transplant. Hansa said the letter cited compliance problems at a third-party manufacturing plant and did not raise issues with the clinical safety or efficacy data or ask for new studies. Hansa plans to request a Type A meeting, the FDA's fastest meeting category, to plan a resubmission, and said its cash lasts into 2028. The drug is already sold in Europe as Idefirix under a conditional approval. Investing.com reported the shares tumbled; we couldn't confirm the size of the drop.",
+            "On **Monday**, **Novartis** said **ianalumab**, an antibody it gained by buying MorphoSys, numerically favored patients in first-line immune thrombocytopenia (ITP), a disorder in which the immune system destroys blood platelets, but did not reach statistical significance against steroids alone, per BioPharma Dive. RBC analyst Trung Huynh said his $4 billion peak sales estimate for ITP now looks 'stretched.'"
+          ],
+          "whyItMatters": [
+            "Manufacturing problems are among the most common reasons for rejections, especially for biologics, which are made in living cells and are hard to copy. When a company relies on a contract manufacturer, it doesn't control the timeline for a fix. The delay could be months if the plant resolves its problems quickly, or much longer if it doesn't. For a small company, every month of delay burns cash, which is why Hansa stressed its runway.",
+            "Novartis's miss shows how acquired pipelines lose value. When a big company buys a smaller one, the price reflects hopes for several uses of a drug. Each failed trial removes one of those uses, and analysts cut their peak-sales estimates. 'Numerically favored but not significant' usually means the drug may do something, but not enough to prove it with the trial's size, a theme from our Dec. 15 concept on statistical versus clinical significance."
+          ],
+          "whatToWatch": [
+            "- Hansa's Type A meeting and resubmission timeline.\n- **Wednesday, Dec. 23**: the FDA's target date for **anito-cel**, Gilead and Arcellx's CAR-T therapy for multiple myeloma. Gilead bought Arcellx for about $7.8 billion plus a contingent value right that pays $5 a share if global sales hit $6 billion by the end of 2029."
+          ],
+          "sources": [
+            {
+              "name": "Investing.com: Hansa Biopharma tumbles after FDA declines to approve imlifidase",
+              "url": "https://www.investing.com/news/stock-market-news/hansa-biopharma-tumbles-after-fda-declines-to-approve-kidney-drug-imlifidase-5097655"
+            },
+            {
+              "name": "BioPharm International: FDA issues CRL for Hansa's imlifidase over manufacturing deficiencies",
+              "url": "https://www.biopharminternational.com/view/fda-issues-complete-response-letter-for-hansa-s-imlifidase-over-manufacturing-deficiencies"
+            },
+            {
+              "name": "BioPharma Dive: Novartis immune drug stumbles in latest key test",
+              "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/"
+            },
+            {
+              "name": "Yahoo Finance: Gilead acquires Arcellx for $7.8bn",
+              "url": "https://finance.yahoo.com/news/gilead-acquires-car-t-specialist-164447977.html"
+            }
+          ]
+        },
+        {
+          "headline": "Congress passes a health package that bans PBM 'spread pricing' in Medicaid and ends the special label for interchangeable biosimilars, and the FDA proposes a trial overhaul",
+          "tags": [
+            "Policy",
+            "PBMs",
+            "Biosimilars",
+            "FDA"
+          ],
+          "takeaway": "In its final hours, Congress sent the president a bipartisan health bill that touches drug middlemen and copies of biologic drugs, while the FDA proposed the biggest change to clinical-trial rules in about 40 years.",
+          "whatHappened": [
+            "On **Sunday, Dec. 20**, the Senate passed the Health Care Extenders and Improvement Act by voice vote. The House had passed it 358-6 on Dec. 14, so it goes straight to President Trump, per PharmaVoice and Pharmacy Times. It bans pharmacy benefit managers (PBMs) from charging Medicaid managed-care plans more for a drug than they pay the pharmacy, a practice called **spread pricing**. It streamlines biosimilar development and eliminates the FDA's separate **interchangeable** designation. It also offsets a scheduled 2.3% cut in Medicare doctor pay for a year and funds community health centers through Dec. 31, 2027. Some coverage put its cost at about $12.5 billion; we didn't confirm that in an official estimate.",
+            "On **Dec. 18**, HHS and the FDA proposed what they called the first major overhaul of clinical-trial regulations in nearly 40 years, part of an initiative called Operation TrialBlazer. The proposal aims to cut paperwork and clarify the roles of sponsors and investigators, including requiring sponsors to scale risk-management efforts to each risk's actual effect on patient safety and data reliability. Separately, the FDA picked nine partnerships of drug developers and research centers, from more than 100 applicants, for a pilot meant to shorten the time from choosing a drug candidate to the first human trial. STAT said the goal is to cut 6 to 12 months."
+          ],
+          "whyItMatters": [
+            "PBMs negotiate drug prices for insurers and decide which drugs get covered. Spread pricing lets them keep the difference between what the plan pays and what the pharmacy receives, which critics say hides costs from taxpayers. Banning it in Medicaid is narrow but sets a precedent for wider PBM rules. The biosimilar change matters because, as our Dec. 4 concept explained, the 'interchangeable' label let pharmacists swap a biosimilar for the brand without a doctor's sign-off, and earning it required extra studies. Dropping it should make biosimilars cheaper to bring to market, which is bad news for makers of aging blockbuster biologics.",
+            "The trial proposal matters for every drug company's costs. Running trials is the biggest expense in drug development, and months saved early in development are worth a lot in present value. But it's only a proposal. It needs a comment period and a final rule, and critics will want assurances that faster doesn't mean less safe."
+          ],
+          "whatToWatch": [
+            "- The president's signature on the health package.\n- The comment period on the FDA's trial proposal.\n- Whether PBM reform expands beyond Medicaid next year."
+          ],
+          "sources": [
+            {
+              "name": "PharmaVoice: Senate passes healthcare package in Congress' final hours",
+              "url": "https://www.pharmavoice.com/news/senate-passes-healthcare-package-in-congress-final-hours/886417/"
+            },
+            {
+              "name": "Pharmacy Times: PBM reforms head to Trump's desk",
+              "url": "https://www.pharmacytimes.com/view/pharmacist-test-and-treat-pbm-reforms-head-to-trumps-desk"
+            },
+            {
+              "name": "HHS: FDA proposes first major clinical trial regulatory overhaul in 40 years",
+              "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html"
+            },
+            {
+              "name": "STAT: FDA proposes rule to speed up clinical trials",
+              "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/"
+            },
+            {
+              "name": "RAPS: HHS and FDA propose clinical trial reforms",
+              "url": "https://raps.org/resource/hhs-and-fda-propose-clinical-trial-reforms-to-expedite-drug-development.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Share buybacks: how a company shrinks itself, and when that helps you",
+      "body": [
+        "A **share buyback** (or repurchase) is when a company uses its cash to buy its own stock, usually on the open market, and then retires those shares. Micron's board just added $36 billion to its program, and the company says it bought about $19 billion since Dec. 9. Buybacks and dividends are the two main ways companies return cash to shareholders. A dividend hands every shareholder cash. A buyback gives cash only to the shareholders who sell, and leaves everyone else owning a slightly bigger slice of the company.",
+        "The key effect is on **earnings per share (EPS)**. Profit is divided among fewer shares, so EPS rises even if total profit doesn't. That's why buybacks are called 'accretive.' But the gain isn't free: the company gives up the cash, which could have paid down debt, funded factories or earned interest. Whether a buyback creates value depends on the price paid. Buying shares below what the business is truly worth benefits the remaining owners. Buying above that value transfers wealth to the sellers.",
+        "Cyclical companies face a special trap. Their profits, and usually their cash, peak at the top of the cycle, when their stock is often most expensive. A company that buys back heavily at the peak and stops in the downturn does the opposite of 'buy low, sell high.' Investors also watch for buybacks that merely offset new shares issued as employee pay, which shrink nothing. A buyback **authorization** is permission, not a promise, so check how much is actually spent."
+      ],
+      "example": [
+        "**Micron's share count.** Micron reported GAAP net income of $47.21 billion and EPS of $41.19, so it had about $47.21B / $41.19 = **1.146 billion** diluted shares. At roughly $800 a share, $19 billion buys about $19B / $800 = **23.75 million** shares, or 23.75 / 1,146 = **about 2.1%** of the company. (This is an estimate. Micron's actual average purchase price and share count may differ.)",
+        "**The EPS effect.** Suppose quarterly profit stays at $47.21 billion and shares fall by 2.1% to about 1.122 billion. EPS becomes $47.21B / 1.122B = **$42.08**, up from $41.19, a gain of about 2.2% with no growth in the business. Ignore, for simplicity, the interest the $19 billion would have earned.",
+        "**Does the price matter?** Say the business is truly worth $1,000 a share and the company buys 2% of its shares at $800. Remaining owners gain the $200 discount on each share bought: 2% × $200 = about **$4 of value per remaining share**. If the business is only worth $600, the same buyback costs remaining owners about 2% × $200 = **$4 per share**. Same transaction, opposite result. That's why investors ask what a company thinks its shares are worth before cheering a buyback."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "'Biobucks': why a $2.2 billion licensing deal might really be worth a few hundred million",
+      "body": [
+        "When a drug company licenses a drug from another company, the press release usually leads with the biggest possible number. AbbVie's deal for RAY1225 is 'worth up to $2.2 billion.' Only **$150 million** is paid upfront. The rest is **milestone payments**: amounts AbbVie owes only if the drug hits specific goals, such as starting a trial, winning approval in a given country or reaching annual sales targets. On top come **royalties**, a percentage of future sales. Industry people call the contingent money 'biobucks' because so much of it is never paid.",
+        "Deals are built this way to share risk. The buyer pays less today and pays more only if the drug proves itself, much like the contingent value rights in our Dec. 14 concept. The seller gets cash now and keeps some of the upside. To compare deals, investors look first at the upfront payment, then at how milestones are split between near-term development goals and far-off sales targets, which are much less likely to be reached.",
+        "A rough way to value a deal is to multiply each milestone by the probability it will be paid, then discount it for time, the same logic as the rNPV method from our Nov. 28 concept. The result is usually a small fraction of the headline number."
+      ],
+      "example": [
+        "**A hypothetical split.** AbbVie didn't disclose how its $2.1 billion of milestones are divided, so assume: $300 million for development and regulatory goals with a 50% chance of being paid, $600 million for approvals in major markets with a 35% chance, and $1.2 billion for sales targets with a 15% chance.",
+        "**Expected milestones.** 0.50 × $300M = $150M. 0.35 × $600M = $210M. 0.15 × $1,200M = $180M. Total expected milestones = **$540 million**. Add the $150 million upfront and the expected payments are about **$690 million**, about 31% of the $2.2 billion headline.",
+        "**Add time.** If those milestones arrive on average in about five years and you discount at 10% a year, $540M / 1.10^5 = $540M / 1.61 = **about $335 million** today. Upfront plus discounted milestones is about **$485 million**, roughly a fifth of the headline. Royalties could add meaningfully more if the drug succeeds, which is why sellers fight hard over the royalty rate."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Mon, Dec. 21 · afternoon",
+      "event": "House vote on the Senate-passed chip export-control package",
+      "why": "Needs a two-thirds majority under the fast-track procedure. If it passes, it goes to President Trump."
+    },
+    {
+      "when": "Wed, Dec. 23 · 8:30 a.m.",
+      "event": "November PCE price index, durable goods orders and the delayed third-quarter GDP estimate",
+      "why": "PCE is the Fed's preferred inflation gauge. A Reuters poll expects core PCE up 3.3% from a year earlier. A hot reading would support more hikes in 2027."
+    },
+    {
+      "when": "Wed, Dec. 23",
+      "event": "FDA target date for Gilead and Arcellx's anito-cel",
+      "why": "A CAR-T therapy for multiple myeloma and the main asset in Gilead's $7.8 billion Arcellx deal."
+    },
+    {
+      "when": "Thu, Dec. 24 · 1 p.m.",
+      "event": "U.S. stock market closes early for Christmas Eve; Imperial Brands bid deadline (5 p.m. London time)",
+      "why": "Altria and Japan Tobacco must make a firm offer or walk away. Weekly jobless claims may also come Thursday; schedules we saw conflict."
+    },
+    {
+      "when": "Fri, Dec. 25",
+      "event": "U.S. markets closed for Christmas",
+      "why": "Trading resumes Monday, Dec. 28, inside the traditional Santa Claus rally window."
+    },
+    {
+      "when": "Fri, Jan. 8, 2027",
+      "event": "University of Michigan preliminary January consumer sentiment",
+      "why": "Inflation expectations fell in December; another drop would ease some pressure on the Fed."
+    },
+    {
+      "when": "Jan. 10, 2027",
+      "event": "U.S.-China trade truce expires, per reports",
+      "why": "Chip export controls are now a central sticking point, and China has threatened a response."
+    },
+    {
+      "when": "Jan. 26-27, 2027",
+      "event": "Fed meeting",
+      "why": "The first chance to act on Williams's view that demand-driven inflation calls for higher rates."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Share buyback",
+      "definition": "When a company uses cash to purchase and retire its own shares, raising each remaining share's claim on profits."
+    },
+    {
+      "term": "Buyback authorization",
+      "definition": "Board approval to repurchase up to a set dollar amount of stock. It is permission, not a commitment to buy."
+    },
+    {
+      "term": "Accretive",
+      "definition": "Increasing earnings per share. A buyback is accretive when it shrinks the share count by more than it reduces profit."
+    },
+    {
+      "term": "Triple witching",
+      "definition": "The quarterly day when stock options, index options and index futures all expire, often bringing heavy trading volume."
+    },
+    {
+      "term": "Santa Claus rally",
+      "definition": "The historical tendency for stocks to rise in the last five trading days of December and the first two of January."
+    },
+    {
+      "term": "Tax-loss selling",
+      "definition": "Selling losing investments, usually before year-end, to realize losses that reduce taxes on gains."
+    },
+    {
+      "term": "Credit spread",
+      "definition": "The extra yield a corporate bond pays over a Treasury of similar maturity, a measure of how risky lenders think the borrower is."
+    },
+    {
+      "term": "Take-or-pay contract",
+      "definition": "An agreement in which a buyer must pay for a minimum amount of product whether or not it takes delivery."
+    },
+    {
+      "term": "High-bandwidth memory (HBM)",
+      "definition": "Stacked memory chips that feed data to AI processors very quickly, now the scarcest and most profitable type of memory."
+    },
+    {
+      "term": "Carry trade",
+      "definition": "Borrowing in a low-interest-rate currency, such as the yen, to invest in higher-yielding assets elsewhere."
+    },
+    {
+      "term": "Demand-driven inflation",
+      "definition": "Inflation caused by spending outrunning what the economy can produce, as opposed to a supply shock such as an oil spike."
+    },
+    {
+      "term": "Amylin",
+      "definition": "A hormone released with insulin that slows digestion and increases fullness. Glemway pairs an amylin analog with semaglutide."
+    },
+    {
+      "term": "Milestone payment",
+      "definition": "Money owed under a licensing deal only when a drug reaches a set goal, such as a trial start, approval or sales target."
+    },
+    {
+      "term": "Biobucks",
+      "definition": "Industry slang for the contingent milestone portion of a deal's headline value, much of which is never paid."
+    },
+    {
+      "term": "Complete response letter (CRL)",
+      "definition": "The FDA's letter saying it can't approve an application in its current form and explaining why."
+    },
+    {
+      "term": "Spread pricing",
+      "definition": "When a pharmacy benefit manager charges a health plan more for a drug than it pays the pharmacy and keeps the difference."
+    },
+    {
+      "term": "Interchangeable biosimilar",
+      "definition": "A biosimilar that a pharmacist may substitute for the brand drug without a prescriber's approval. The new law eliminates the separate designation."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Buybacks",
+      "question": "A company earns $10 billion and has 1 billion shares. It buys back 5% of its shares and its profit stays the same. Roughly what is its new EPS?",
+      "choices": [
+        "$9.50",
+        "$10.00",
+        "$10.53",
+        "$15.00"
+      ],
+      "answer": 2,
+      "explanation": "EPS starts at $10. After retiring 5% of shares, 950 million remain, so EPS = $10B / 0.95B ≈ $10.53. Profit didn't grow; the same profit is split among fewer shares."
+    },
+    {
+      "topic": "Buybacks",
+      "question": "When does a buyback hurt the shareholders who don't sell?",
+      "choices": [
+        "Whenever EPS rises",
+        "When the company uses cash instead of debt",
+        "Never, because fewer shares always means more value",
+        "When the company pays more than the shares are truly worth"
+      ],
+      "answer": 3,
+      "explanation": "Overpaying transfers value from remaining owners to sellers, even though EPS still rises. That's why the price paid matters more than the EPS boost."
+    },
+    {
+      "topic": "Micron",
+      "question": "Micron beat revenue and earnings estimates, yet its stock fell 6.2% on Friday. Which explanation fits the edition best?",
+      "choices": [
+        "Its outlook implied growth slowing from about 17% to about 7%, and it named export controls and China as demand drags",
+        "It missed its own guidance",
+        "It cut its buyback",
+        "It reported a loss on a GAAP basis"
+      ],
+      "answer": 0,
+      "explanation": "In a cyclical business, investors look for signs the cycle is turning. Slower growth and a demand warning mattered more than a record quarter that was already expected."
+    },
+    {
+      "topic": "Index inclusion",
+      "question": "Why did Anthropic's stock fall on its first day in the Nasdaq-100 even though index funds bought billions of dollars of shares?",
+      "choices": [
+        "Index funds sold the stock on Monday",
+        "The expected buying was priced in by traders who bought earlier and sold to the funds at Friday's close",
+        "The Nasdaq removed it the same day",
+        "Its lockup expired on Monday"
+      ],
+      "answer": 1,
+      "explanation": "Funds must buy at the close before inclusion, so traders buy ahead and sell to them. Once that forced buying is done, the support disappears. Its lockup actually expired Dec. 15."
+    },
+    {
+      "topic": "Market board",
+      "question": "Which pair of facts best describes Friday's market?",
+      "choices": [
+        "The VIX rose above 25 and the S&P 500 fell",
+        "Bitcoin and gold both rose sharply",
+        "The 10-year yield fell below 4.5%",
+        "The S&P 500 rose 1.46% and the VIX closed at its lowest level since Nov. 4"
+      ],
+      "answer": 3,
+      "explanation": "Stocks rose for a third day and the VIX fell to 17.39. Gold fell, and the 10-year yield was near 4.98% before topping 5% on Monday."
+    },
+    {
+      "topic": "Rates",
+      "question": "Why does it matter that John Williams says inflation is now demand-driven rather than supply-driven?",
+      "choices": [
+        "Demand-driven inflation reflects an economy running too hot, which only higher rates cool, strengthening the case for more hikes",
+        "Supply shocks always require bigger rate hikes",
+        "It means inflation is already falling",
+        "It means the Fed will cut rates in January"
+      ],
+      "answer": 0,
+      "explanation": "Central banks often wait out supply shocks because they also slow growth. Excess demand is what rate hikes are designed to fix."
+    },
+    {
+      "topic": "Japan",
+      "question": "How can Bank of Japan rate hikes push up U.S. Treasury yields?",
+      "choices": [
+        "The BOJ sets U.S. rates",
+        "A stronger yen makes Treasuries cheaper",
+        "Japan is required to sell Treasuries when it hikes",
+        "Higher Japanese rates make the yen carry trade less profitable and may lead Japanese investors to keep more money at home, reducing demand for Treasuries"
+      ],
+      "answer": 3,
+      "explanation": "Japanese investors are big buyers of foreign bonds. When yields at home rise, they need less of that foreign yield, and less demand for Treasuries means higher yields."
+    },
+    {
+      "topic": "Biobucks",
+      "question": "A deal pays $100 million upfront plus $900 million in milestones you estimate have a 30% overall chance of being paid. Ignoring time, what are the expected payments?",
+      "choices": [
+        "$270 million",
+        "$370 million",
+        "$900 million",
+        "$1 billion"
+      ],
+      "answer": 1,
+      "explanation": "Expected milestones = 0.30 × $900M = $270M. Add the guaranteed $100M upfront for $370M, well below the $1 billion headline."
+    },
+    {
+      "topic": "Hansa CRL",
+      "question": "What did the FDA's rejection of Hansa's imlifidase cite?",
+      "choices": [
+        "The drug didn't work in its main trial",
+        "Safety problems in patients",
+        "Compliance deficiencies at a third-party manufacturing plant",
+        "The company's lack of cash"
+      ],
+      "answer": 2,
+      "explanation": "Hansa said the letter raised no issues with the clinical data and asked for no new studies. The problem was a contract manufacturer, which Hansa doesn't directly control."
+    },
+    {
+      "topic": "Health policy",
+      "question": "What does the new health package do to 'interchangeable' biosimilars, and why does it matter?",
+      "choices": [
+        "It bans them",
+        "It requires all biosimilars to run new trials",
+        "It eliminates the separate interchangeability designation, which should make biosimilars cheaper to bring to market",
+        "It raises their prices to match the brand"
+      ],
+      "answer": 2,
+      "explanation": "Earning the label required extra studies. Dropping it lowers development costs and should speed competition with expensive brand biologics."
+    }
+  ],
+  "footer": "Corrections and caveats: Our Dec. 17 edition gave Thursday readings from about 11 a.m. ET; the final Thursday closes were higher (for example, the S&P 500 closed at 7,196.60 versus a midday reading of about 7,132). We couldn't load the Treasury's official par-yield table, so the 10-year figure relies on Advisor Perspectives and Yahoo Finance. Monday oil quotes conflicted, likely because of a futures contract roll, so we omitted them. We couldn't confirm the size of Hansa's share drop, the House vote result, or an official cost estimate for the health package. AbbVie's milestone breakdown in our concept is hypothetical. Monday index, yield, gold and bitcoin figures are approximate readings from about 1:25 p.m. ET, not closes. WSJ items rely on headlines and summaries because the articles are paywalled. This brief is educational and not investment advice."
+}
