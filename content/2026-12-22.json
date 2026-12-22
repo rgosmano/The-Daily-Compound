@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-22",
+  "title": "Congress tightens the chip rules, S&P cuts Nvidia's rating, and Gilead wins its CAR-T approval",
+  "dek": "Chip stocks fell after the House sent a sweeping export-control bill to the president, consumer confidence fell sharply on the eve of a key inflation report, and the FDA approved a new cell therapy for multiple myeloma a day early.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "On Monday the S&P 500 rose for a fourth straight session and closed at 7,349.16, about 6% below its Oct. 6 record. On Tuesday that streak looked likely to end. The reason came from Washington: on Monday afternoon the House voted 331-0 to pass the **Export Controls Modernization Act**, a three-part package that limits what American chipmakers and their foreign partners can sell to China. The Senate had passed it without objection early Sunday. Chip stocks led the market lower on Tuesday, with the Philadelphia Semiconductor Index down nearly 5% in the afternoon.",
+    "Then came a second blow for the biggest chip company. **S&P Global Ratings** cut Nvidia's long-term credit rating one notch, to AA- from AA, and kept a negative outlook. S&P said Nvidia's business is still strong but that possible export-control violations, weak internal controls and gaps in executive oversight raise the risk to its lenders. Our investing concept uses the downgrade to explain how credit ratings work, what a 'notch' is worth, and why the line between investment grade and junk matters far more than the step Nvidia just took.",
+    "The economy sent its own warning. The Conference Board's **consumer confidence index** fell 10.2 points to 92.2 in December, far below the roughly 103 economists expected, as people grew gloomier about jobs. That lands one day before the delayed third-quarter GDP estimate and November's **PCE price index**, the Fed's preferred inflation gauge. The 10-year Treasury yield is holding just above 5%, the dollar is heading for its best year since 2015, and gold has slid to a three-week low, all signs that markets expect the Fed to keep raising rates.",
+    "In biotech, the FDA approved **Zenddmya**, Gilead's cell therapy for multiple myeloma, a day before its Dec. 23 target date. It's an accelerated approval, and it sets up a direct fight with Johnson & Johnson and Legend Biotech's Carvykti. Our biotech concept explains how a CAR-T therapy is made from a patient's own cells, and why that is the reason Zenddmya's label shows two different response rates. We also cover AstraZeneca scrapping a once-prized cancer drug, and why Western drugmakers keep signing deals with Chinese biotechs even as Washington tightens tech links with China."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Monday, Dec. 21, with daily changes versus Friday's close. Index closes are from Yahoo Finance's daily history and match CNBC's closing report. The VIX, 10-year yield, gold and bitcoin are Yahoo Finance closes, with a second source noted where we found one. Brent's settlement is from Reuters. This edition was written during Tuesday's session, so the notes give Tuesday readings from Yahoo Finance at about 2:20 p.m. ET. Those are not closing values and will change by the close.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,349.16",
+        "change": "+0.66%",
+        "direction": "up",
+        "note": "Fourth straight gain, up 47.83 points. About 6.0% below the Oct. 6 record close of 7,818.93. Tuesday at about 2:20 p.m.: roughly 7,305, down about 0.6%, which would end the streak."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,017.28",
+        "change": "+0.52%",
+        "direction": "up",
+        "note": "Up 129.10 points. Tuesday at about 2:20 p.m.: roughly 24,700, down about 1.3%, as chip stocks fell after the House passed the export-control bill."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,799.83",
+        "change": "+0.45%",
+        "direction": "up",
+        "note": "Up 225.20 points. Tuesday at about 2:20 p.m.: roughly 49,700, down about 0.2%. The Dow holds fewer chip stocks, so it fell less."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "17.00",
+        "change": "-2.2%",
+        "direction": "flat",
+        "note": "Fourth straight daily drop, below Friday's 17.39, which had been the lowest close since Nov. 4. It edged up to about 17.3 on Tuesday. Flat tile because a higher VIX isn't good news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "~5.01%",
+        "change": "~+3 bp",
+        "direction": "flat",
+        "note": "Yahoo Finance's Cboe 10-year index, up from about 4.98% on Friday. CNBC said the 10-year held just above 5% on Tuesday, while the 30-year was near 5.39% and the 2-year about 4.85%. A basis point (bp) is 0.01 percentage point. Flat tile because rising yields aren't good news for borrowers or bond holders."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$90.61/bbl",
+        "change": "+0.66%",
+        "direction": "up",
+        "note": "Reuters' settlement price, after briefly turning negative during the session. Brent is up roughly 49% this year as attacks on Gulf shipping continue. U.S. crude (WTI) was near $82. Tuesday Brent traded near $90.90."
+      },
+      {
+        "name": "Gold (futures)",
+        "value": "$3,635.90/oz",
+        "change": "-1.1%",
+        "direction": "down",
+        "note": "Yahoo Finance's February futures close, down from $3,677.90 on Friday. On Tuesday it fell to about $3,611, the lowest in nearly three weeks according to WSJ, as traders bet on more Fed rate hikes."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$44,980",
+        "change": "~-3.1%",
+        "direction": "down",
+        "note": "Yahoo Finance's daily close for Dec. 21 (measured in UTC time), down from about $46,410 the day before. On Tuesday afternoon it was near $45,150 on Yahoo Finance and about $45,190 on CoinGecko's exchange listings."
+      },
+      {
+        "name": "U.S. dollar index (DXY)",
+        "value": "106.16",
+        "change": "-0.1%",
+        "direction": "flat",
+        "note": "Measures the dollar against six major currencies. WSJ says it is up about 8% this year, on track for its best year since 2015. It was near 106.1 on Tuesday."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "unchanged",
+        "direction": "flat",
+        "note": "Unchanged since the Dec. 9 hike. CNBC says markets widely expect another quarter-point hike at the Jan. 26-27 meeting, to 4.25%-4.50%."
+      }
+    ],
+    "summary": [
+      "Read Monday's board as calm before a policy shock. Stocks rose, the VIX fell to 17, and oil held near $90. The one warning light was in the bond market: the 10-year yield stayed above 5% and the 30-year above 5.4%, levels that make borrowing more expensive for companies, homebuyers and the government alike.",
+      "Tuesday's moves tell you where the risk sits. The Nasdaq fell about twice as much as the S&P 500 and the Dow barely moved, because the damage was concentrated in chipmakers and AI infrastructure stocks. Meanwhile gold kept sliding and the dollar stayed near its highs. Both are consistent with a market that expects the Fed to keep tightening, which is why Wednesday's PCE inflation report matters so much."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "A chip bill, a credit downgrade and a sudden chill in consumer mood",
+      "stories": [
+        {
+          "headline": "Congress sends the president the toughest chip-export package in years, and chip stocks slide",
+          "tags": [
+            "Chips",
+            "China",
+            "Policy"
+          ],
+          "takeaway": "A unanimous House vote turned the export-control bill from a threat into a near-certainty, and investors started pricing in a smaller China market for American and allied chip companies.",
+          "whatHappened": [
+            "The House passed the **Export Controls Modernization Act** on Monday afternoon by a vote of **331-0**, NBC News reported, sending it to President Trump. The Senate had approved it without objection in the early hours of Sunday. Sen. Jim Banks, an Indiana Republican who sponsored parts of it, called it the strongest export-control package ever.",
+            "The bill bundles three measures. The **AI OVERWATCH Act** restricts exports of advanced AI chips to China and other 'countries of concern.' The **Chip Security Act** would require location-tracking technology in AI chips so they can't quietly be rerouted to blacklisted buyers. The **MATCH Act** aims to stop Chinese companies from buying chipmaking equipment from non-U.S. suppliers that they're already barred from buying from American firms. That last part reaches companies like the Netherlands' ASML and Japan's Tokyo Electron, Canon and Nikon.",
+            "Reactions came fast. The European Union said late Monday it 'regrets' the MATCH Act's approval and called export controls that reach beyond U.S. borders inappropriate between close partners. ASML said it was reviewing the impact and warned the law could weaken its ability to service machines already in China and worsen global chip shortages, per CNBC. JPMorgan analysts estimated in November that the MATCH Act could cut ASML's revenue by about 10%, NBC reported. NBC also noted it was unclear whether Trump would sign the bill.",
+            "On Tuesday chip stocks fell hard. By about 2:20 p.m. ET the Philadelphia Semiconductor Index was down about 4.8%, AMD about 6%, Nvidia about 4% and ASML's U.S. shares about 4%, per Yahoo Finance and CNBC. In Asia, SK Hynix fell 5.17% and Samsung 3.34%, and South Korea's Kospi dropped 2.21%. Separately, CNBC reported that the Commerce Department is moving to close a loophole that lets Chinese companies rent computing power in U.S.-based AI data centers, which hit data center suppliers such as Lam Research and Coherent before the open."
+          ],
+          "whyItMatters": [
+            "A stock's price reflects the profits investors expect it to earn for years. If a law shrinks the set of customers a company is allowed to sell to, the expected profit stream shrinks, and so does the price. Vital Knowledge's Adam Crisafulli summed up the worry for CNBC: the bill 'could shrink the [total addressable market]' for U.S. chip suppliers. Total addressable market, or TAM, is the full revenue a product could earn if it won every possible customer. Cut China out and the TAM gets smaller.",
+            "The MATCH Act is the piece with the widest reach. Earlier U.S. rules mostly stopped American firms from selling certain tools to China. Chinese buyers could sometimes get similar machines from Dutch or Japanese suppliers instead. By pressing allies to match U.S. rules, the law tries to close that gap. That is why European and Japanese equipment makers fell too, and why the EU objected so sharply.",
+            "There is also a second-order risk. When the Netherlands and Japan matched U.S. tool restrictions in 2023, Beijing responded by requiring licenses for exports of gallium and germanium, two minerals used in chips, a policy analyst told NBC. China's Commerce Ministry has warned that the MATCH Act would disrupt global supply chains. If China retaliates with tighter limits on rare earths or other materials, costs could rise for companies far outside the chip sector."
+          ],
+          "bigPicture": [
+            "This is the latest step in a fight we've followed all month: the Nvidia smuggling probe, Commerce Secretary Howard Lutnick's Senate testimony (Dec. 17 edition), and Micron's warning last week that export rules were already denting demand (Dec. 21 edition). The chip rally of Dec. 16-21 happened partly on hopes that tensions with China were easing. The bill's unanimous passage suggests lawmakers in both parties want the opposite. Chip stocks have been unusually jumpy all year: CNBC, citing Jefferies, said Tuesday was the 38th day in 2026 that the iShares Semiconductor ETF moved more than 5%, versus nine times last year."
+          ],
+          "whatToWatch": [
+            "- **The president's decision.** Under the Constitution he has 10 days, not counting Sundays, to sign or veto a bill once it's presented to him.\n- **Retaliation from Beijing**, especially on rare earths, gallium and germanium.\n- **ASML and Tokyo Electron guidance** in January, for the first estimates of lost China revenue.\n- **The data center rule** Commerce is drafting to stop Chinese firms from renting U.S. computing power."
+          ],
+          "sources": [
+            {
+              "name": "NBC News: House passes AI chip export restrictions",
+              "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+            },
+            {
+              "name": "Washington Sun: Congress passes stricter AI chip export controls",
+              "url": "https://www.washingtonsun.com/congress/congress-ai-chip-export-controls"
+            },
+            {
+              "name": "CNBC live updates, Dec. 22",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Chip-trade restrictions, S&P downgrade of Nvidia push tech stocks lower",
+              "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926"
+            },
+            {
+              "name": "Yahoo Finance: PHLX Semiconductor Index history",
+              "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+            }
+          ]
+        },
+        {
+          "headline": "S&P cuts Nvidia's credit rating to AA-, citing governance and the export-control investigations",
+          "tags": [
+            "Nvidia",
+            "Credit",
+            "Governance"
+          ],
+          "takeaway": "Nvidia is still one of the most creditworthy companies in the world, but a ratings agency has now put a formal cost on the questions about how it is run.",
+          "whatHappened": [
+            "On Tuesday S&P Global Ratings lowered Nvidia's long-term issuer credit rating by one notch, to **AA-** from **AA**, and assigned a **negative outlook**. Its rating for Nvidia's short-term debt, called commercial paper, stayed at A-1+, the top grade.",
+            "In its report, S&P said recent developments, including **disclosed material weaknesses in internal controls**, 'deficiencies in executive oversight' and ongoing investigations, confirmed its negative view of Nvidia's management and governance. It said the company's business and finances remain strong but that possible export-control violations pose downside risks. The negative outlook means another cut is possible if further findings show Nvidia's reputation or business prospects have been materially damaged.",
+            "Nvidia's stock was down about 4% at roughly $135 on Tuesday afternoon, per Yahoo Finance, though much of that drop came with the rest of the chip sector after the House vote. WSJ said the downgrade pushed tech stocks further down after the open."
+          ],
+          "whyItMatters": [
+            "A credit rating answers one question: how likely is it that this borrower pays its lenders back in full and on time? Stock investors care about growth, but bond investors care mostly about not losing money. A downgrade usually means lenders will demand a slightly higher interest rate on new debt. For Nvidia, which earns far more cash than it owes, that extra cost is small. The bigger message is the reason. S&P didn't cut the rating because sales are slowing. It cut it because of governance, which is how well a company's leaders and board are overseen and kept honest.",
+            "A 'material weakness' is an accounting term for a flaw in a company's internal controls serious enough that a significant error in its financial statements might not be caught in time (we explained it in our Dec. 6 edition). When that combines with criminal or regulatory investigations, a lender has to think about fines, lost customers and management distraction, even if the core business is fine.",
+            "There's also a signal for stock investors. Ratings agencies move slowly and cautiously. When one acts on governance at a company this profitable, it suggests the investigations are being treated as serious, not as noise. The negative outlook tells you S&P isn't sure it's done."
+          ],
+          "bigPicture": [
+            "AA- is still a very strong rating, six notches above the lowest investment-grade rung, BBB-. Only a handful of American companies are rated AA or higher. The cut matters more as a trend than as a level. Last week a WSJ analysis argued that Nvidia's unusually smooth profit margins deserve more scrutiny after small accounting changes, and lawmakers from both parties have pressed Commerce over chip sales to China. Our investing concept below explains the ratings ladder and what a notch is worth in dollars."
+          ],
+          "whatToWatch": [
+            "- **Moody's and Fitch.** If other agencies follow, the governance concern becomes a consensus view.\n- **Investigation findings and disclosures** in Nvidia's next quarterly filing.\n- **Nvidia's bond spreads**, the extra yield its bonds pay over Treasuries, for how much lenders actually care."
+          ],
+          "sources": [
+            {
+              "name": "S&P Global Ratings: NVIDIA Corp. rating lowered to 'AA-'",
+              "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+            },
+            {
+              "name": "CNBC live updates: S&P cuts Nvidia credit rating",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "WSJ: Nvidia's smooth profit margins deserve more scrutiny",
+              "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138"
+            },
+            {
+              "name": "Yahoo Finance: NVDA history",
+              "url": "https://finance.yahoo.com/quote/NVDA/history/"
+            }
+          ]
+        },
+        {
+          "headline": "Consumer confidence drops to 92.2, the day before a crowded inflation-and-growth report",
+          "tags": [
+            "Economy",
+            "Consumers",
+            "Fed"
+          ],
+          "takeaway": "Americans got noticeably gloomier about jobs in early December, but they still expect prices and interest rates to keep rising, which is an awkward mix for the Fed.",
+          "whatHappened": [
+            "The Conference Board said its **Consumer Confidence Index** fell **10.2 points to 92.2** in December from a revised 102.4 in November. Economists polled by Dow Jones had expected about 103.3, CNBC said. The survey ran Dec. 1-16, during the stock market's sharp drop in the first half of the month.",
+            "Both parts of the index fell. The **Present Situation Index**, which measures how people see business and job conditions now, dropped 11.4 points to 119.9. The **Expectations Index**, which measures the outlook six months ahead, fell 9.2 points to **73.8**. The share of people saying jobs are 'plentiful' fell to 26.3% from 30.1%, and the share expecting fewer jobs in six months rose to 24.0% from 19.6%.",
+            "The Conference Board's economist said the drop probably reflected stock market losses, higher interest rates signaled by the Fed, persistent inflation and a sense that job growth is weakening, partly offset by falling gas prices. Consumers' average expectation for inflation over the next 12 months eased for a third month but stayed high at **5.4%**, and more people expect interest rates to rise. Separately, the Conference Board's **Leading Economic Index**, which combines 10 forward-looking indicators, fell 0.5% in November.",
+            "Bond yields barely moved. The 10-year Treasury yield held just above 5% on Tuesday, CNBC said, after closing Monday at its highest in about two weeks."
+          ],
+          "whyItMatters": [
+            "Consumer spending is about two-thirds of the U.S. economy, so economists watch how people feel for clues about how they'll spend. The expectations index matters most. The Conference Board has long treated readings below 80 as a sign that a recession could follow within a year, and at 73.8 it is well under that line. It's not a perfect signal: sentiment surveys often swing with stock prices and headlines, and people sometimes keep spending even when they say they're worried.",
+            "The trouble for the Fed is the combination. Weaker job confidence would normally argue for easier policy. But consumers still expect 5.4% inflation, and when people expect high inflation they tend to ask for bigger raises and accept higher prices, which can make inflation stick. Last week New York Fed President John Williams argued that demand, not supply, is now driving inflation. If that's right, a cooling consumer could eventually help. For now the Fed has signaled more hikes, and CNBC says markets widely expect a quarter-point increase in January."
+          ],
+          "bigPicture": [
+            "Wednesday is unusually busy for a holiday week. At 8:30 a.m. ET the government will publish November's PCE price index, November durable goods orders and a delayed estimate of third-quarter GDP, all held up by this fall's data backlog. The PCE index is the Fed's preferred inflation measure because it covers a broader basket than the CPI and adjusts as people switch between goods. One preview, from StockTitan, suggested core PCE (excluding food and energy) could rise to about 3.4% from a year earlier, which would be a three-year high. We couldn't confirm a consensus forecast from a major outlet, so treat that number as one estimate."
+          ],
+          "whatToWatch": [
+            "- **Core PCE on Wednesday.** A reading at or above 3.4% year over year would support the case for a January hike.\n- **The 10-year yield.** A sustained move well above 5% would add pressure on stock valuations and mortgage rates.\n- **Holiday sales data** in early January, to see whether gloomy surveys turn into weaker spending."
+          ],
+          "sources": [
+            {
+              "name": "The Conference Board (via PR Newswire): US consumer confidence retreated in December",
+              "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+            },
+            {
+              "name": "The Conference Board: Leading Economic Index declined again in November",
+              "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html"
+            },
+            {
+              "name": "CNBC live updates, Dec. 22",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "StockTitan: November 2026 PCE inflation preview",
+              "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-preview"
+            }
+          ]
+        },
+        {
+          "headline": "The dollar heads for its best year since 2015 while gold slides and oil holds near $90",
+          "tags": [
+            "Dollar",
+            "Commodities",
+            "Rates"
+          ],
+          "takeaway": "Higher U.S. interest rates are pulling money into the dollar and out of gold, and a strong dollar is starting to look like a headwind for American companies' 2027 profits.",
+          "whatHappened": [
+            "The **ICE U.S. dollar index (DXY)**, which tracks the dollar against six major currencies such as the euro and yen, was near 106.1 on Tuesday. WSJ said it is up about **8%** in 2026, on track for its best year since 2015. A WSJ column on Monday argued the strong dollar will dent corporate profits.",
+            "**Gold** futures fell about 1.1% on Monday to $3,635.90 an ounce and slipped to roughly $3,611 on Tuesday, the lowest in nearly three weeks, as expectations of more Fed hikes weighed on the metal, WSJ reported.",
+            "**Oil** went the other way. Brent crude settled at **$90.61** a barrel on Monday, up 0.66%, after briefly turning lower during the session, Reuters said. Attacks on ships in the Middle East outweighed forecasts that the world will have more oil than it needs next year. Brent is up about 49% this year and U.S. crude more than 43%. The International Energy Agency said earlier this month it now expects a smaller oil surplus in 2027 than it had predicted, and a WSJ column on Tuesday questioned the widely expected 2027 glut."
+          ],
+          "whyItMatters": [
+            "Money tends to flow toward the currency that pays the most interest, adjusted for risk. With the Fed hiking and 10-year Treasuries yielding over 5%, holding dollars pays well, so investors around the world buy them. That pushes the dollar up.",
+            "Gold pays no interest at all. When you can earn 5% on a safe government bond, holding gold has a real cost: the interest you give up. Economists call that the **opportunity cost**. Rising rate expectations raise that cost, which is why gold usually weakens when the Fed turns more aggressive. A strong dollar also makes gold, which is priced in dollars, more expensive for buyers paying in euros or yen.",
+            "A strong dollar hurts many U.S. companies in a less obvious way. Suppose a company earns €100 million in Europe. When the euro buys $1.10, that's $110 million in its U.S.-dollar results. If the euro falls to $1.00, the same European business reports only $100 million. Nothing changed on the ground, but reported revenue fell about 9%. Big multinationals earn a large share of their sales abroad, so analysts often cut profit forecasts when the dollar climbs this fast.",
+            "Oil is a tug-of-war between supply forecasts and supply risks. Analysts expect new production to outrun demand in 2027. But every attack on a tanker or port raises the chance that oil can't reach buyers, and traders pay up for that insurance. Higher oil also feeds inflation, which ties back to the Fed."
+          ],
+          "whatToWatch": [
+            "- **The euro and yen.** Japan raised rates last week to 1.5%, yet the yen stayed weak, near 161 per dollar last week, raising the odds Tokyo steps in to support it.\n- **Gulf shipping attacks** and any new damage to export terminals.\n- **January earnings calls**, where multinationals will put numbers on the currency hit."
+          ],
+          "sources": [
+            {
+              "name": "WSJ: Dollar on track for best year since 2015",
+              "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9"
+            },
+            {
+              "name": "WSJ: The mighty dollar will dent corporate profits",
+              "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9"
+            },
+            {
+              "name": "WSJ: Gold futures at lowest in nearly three weeks",
+              "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409"
+            },
+            {
+              "name": "Reuters: Oil settles higher as Middle East attacks outweigh oversupply concerns",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+            },
+            {
+              "name": "WSJ: Analysts expect a 2027 oil glut. Not so fast.",
+              "url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e"
+            }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": [
+            "Quick hits",
+            "AI",
+            "Deals",
+            "Activists"
+          ],
+          "disclosure": "The Daily Compound is written by Claude, an AI model made by Anthropic. We report on Anthropic's stock the same way we cover any other company, including skeptical views.",
+          "takeaway": "Anthropic gives back more of its index run-up, an activist buys into Amrize, and a media stake changes hands.",
+          "whatHappened": [
+            "- **Anthropic keeps sliding.** Anthropic, which makes Claude, the AI model that writes this brief, closed Monday at **$148.50**, down **4.2%** on its first day in the Nasdaq-100 after falling as much as 12% during the session, Yahoo Finance reported. It fell about 8% more on Tuesday, to roughly $137, amid the chip selloff. JPMorgan had estimated index funds would need to buy about $12.8 billion of the stock, but much of that buying seems to have been priced in. On Monday Anthropic released new Claude Opus 5.6 and Sonnet 5.6 models, which some testers praised, while some AI researchers criticized limits on what the models will do. The stock is still well above its $83 IPO price. (See the correction in the footer.)\n- **Elliott takes a stake in Amrize.** The building materials company jumped nearly 6% before the open after activist investor Elliott Investment Management disclosed a 3.26% stake, CNBC said. Activists buy stakes and then push management for changes they think will raise the share price.\n- **Versant's control shifts.** Access Industries, the firm founded by billionaire Leonard Blavatnik, agreed to buy Brian Roberts's stake in Versant Media Group, giving it all of the company's Class B shares, WSJ reported. Class B shares often carry extra voting power, so whoever holds them can have outsized control.\n- **Oracle's funding question.** WSJ reports that Oracle says its data center build-out is fully funded, but getting paid back depends on OpenAI, its biggest AI customer.\n- **One new high.** Welltower, a senior-housing landlord, was the only S&P 500 stock to hit a record on Tuesday, CNBC said. It is up about 39% in 2026, a sign of how investors are hiding in steady businesses.\n- **Cybersecurity outruns the market.** Several cybersecurity ETFs are up at least 15% in December, while the S&P 500 is down about 0.4% for the month, per CNBC."
+          ],
+          "whyItMatters": [
+            "Anthropic's slide is a live example of the 'priced in' idea from our Dec. 17 edition and the index-inclusion concept from Dec. 5: when everyone knows big buyers are coming, traders buy early and sell to them when they arrive. SpaceX followed a similar path after joining the Nasdaq-100 in July. The Amrize and Versant items show two routes to influence over a company: buying ordinary shares and campaigning, or buying the special shares that carry the votes."
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance: Anthropic stock extends losses after Nasdaq-100 debut",
+              "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html"
+            },
+            {
+              "name": "Yahoo Finance: ANT history",
+              "url": "https://finance.yahoo.com/quote/ANT/history/"
+            },
+            {
+              "name": "WSJ: Stocks climb but tech is mixed",
+              "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012"
+            },
+            {
+              "name": "WSJ: Access Industries to buy Brian Roberts's stake in Versant Media",
+              "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353"
+            },
+            {
+              "name": "WSJ: Oracle says it's fully funded. It needs OpenAI to do the same.",
+              "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4"
+            },
+            {
+              "name": "CNBC live updates, Dec. 22",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "A new CAR-T, a cancer drug abandoned and a China deal boom that won't quit",
+      "stories": [
+        {
+          "headline": "The FDA approves Gilead's Zenddmya, setting up a showdown with Carvykti in multiple myeloma",
+          "tags": [
+            "FDA",
+            "Cell therapy",
+            "Oncology"
+          ],
+          "takeaway": "Gilead got its one-time myeloma therapy approved a day early, but under the FDA's conditional pathway and with questions about how long its benefit lasts.",
+          "whatHappened": [
+            "On Tuesday the FDA granted **accelerated approval** to **Zenddmya** (anitocabtagene autoleucel, or anito-cel), a CAR-T cell therapy from Gilead and its Kite unit, for adults with multiple myeloma that has come back or stopped responding after **at least three earlier lines of treatment**. The decision came a day before its Dec. 23 target date, which we listed in Monday's calendar. Gilead acquired the therapy through its roughly **$7.8 billion** purchase of Arcellx, according to Fierce Pharma.",
+            "Multiple myeloma is a cancer of plasma cells, the white blood cells that make antibodies. Zenddmya targets **BCMA**, a protein found on myeloma cells. It competes directly with **Carvykti**, from Johnson & Johnson and Legend Biotech, the market leader since its 2022 approval, and Bristol Myers Squibb's older Abecma.",
+            "According to the label, as reported by Fierce Pharma, **95%** of 113 evaluable patients in the single-arm iMMagine-1 study responded, and 61% had a complete response or better. An FDA-adjudicated analysis that also counted patients whose cells were collected but who may never have received the therapy showed an **83%** response rate. In updated data at the American Society of Hematology meeting, median **progression-free survival** (how long patients lived before the cancer worsened) was about **26.5 months**, versus 34.9 months reported for Carvykti in its pivotal trial with longer follow-up. The trials enrolled different patients, so direct comparisons are unreliable.",
+            "Gilead's main pitch is safety. Across more than 400 patients dosed so far, it reported **no cases of delayed neurotoxicity** such as parkinsonism, a movement disorder that has worried doctors using Carvykti. Gilead shares were up about 3% on Tuesday afternoon, per Yahoo Finance. Analysts have put peak sales at about $4.6 billion, BioSpace reported."
+          ],
+          "whyItMatters": [
+            "Accelerated approval lets the FDA clear a drug based on an early signal, here tumor response, on the condition that the company later proves real clinical benefit in a confirmatory trial (see our Dec. 5 concept). Fierce notes that Carvykti and Abecma won regular approvals on similar single-arm response data, so Gilead got a slightly weaker label than its rivals did. That doesn't change what doctors can prescribe today, but it adds a requirement and a small risk later.",
+            "The commercial fight will turn on a trade-off. Carvykti has longer follow-up showing durable remissions. Zenddmya offers a cleaner safety record so far. Doctors treating older or frailer patients may weigh neurotoxicity heavily, while others may prioritize the drug with the longest track record. The progression-free survival gap is the bear case, but Kite executives argued the curve is immature: more than half of patients hadn't progressed yet, so a few events can swing the median a lot.",
+            "The two response rates on the label are a lesson in how cell therapies are measured, which our biotech concept explains."
+          ],
+          "whatToWatch": [
+            "- **Launch speed.** CAR-T sales depend on manufacturing slots and how many treatment centers are certified, not just demand.\n- **Longer iMMagine-1 follow-up**, to see whether the PFS curve flattens.\n- **The confirmatory trial**, which Gilead must complete to keep the accelerated approval."
+          ],
+          "sources": [
+            {
+              "name": "Fierce Pharma: Gilead's myeloma CAR-T Zenddmya wins FDA nod",
+              "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+            },
+            {
+              "name": "Gilead press release",
+              "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+            },
+            {
+              "name": "STAT: FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
+              "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/"
+            },
+            {
+              "name": "BioSpace: Gilead scores CAR-T approval for Zenddmya",
+              "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma"
+            },
+            {
+              "name": "Reuters: Gilead shares gain as FDA approves CAR-T therapy",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-approves-gileads-blood-cancer-cell-therapy-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "headline": "AstraZeneca scraps volrustomig after a futility check, ending three late-stage cancer trials",
+          "tags": [
+            "Clinical trials",
+            "Oncology",
+            "Pharma"
+          ],
+          "takeaway": "A drug once seen as a multibillion-dollar prospect is gone, and it went because a planned early look at the data said the trial was unlikely to succeed.",
+          "whatHappened": [
+            "AstraZeneca said on Tuesday it is discontinuing **volrustomig**, a bispecific antibody that blocks two immune 'brakes,' **PD-1 and CTLA-4**, at once. The decision ends Phase 3 trials in head and neck cancer, cervical cancer and mesothelioma, a cancer of the lining around the lungs. The company said it was informed by data across the program, including a prespecified **futility analysis** of the eVOLVE-HNSCC trial in head and neck cancer. It said it would share the data later.",
+            "The program had already been shrinking. In August AstraZeneca stopped a Phase 3 trial testing volrustomig with chemotherapy in first-line lung cancer. Fierce Biotech described the arc as a slide from a $5 billion prospect to scrap.",
+            "The same day, AstraZeneca signed a license worth up to **$440 million** for a respiratory antisense oligonucleotide (ASO) from SpliSense, Fierce reported. An ASO is a short strand of genetic material designed to stick to a specific RNA message and block or change the protein it makes. AstraZeneca's U.S.-listed shares were roughly flat."
+          ],
+          "whyItMatters": [
+            "PD-1 and CTLA-4 drugs, such as Merck's Keytruda and Bristol Myers' Yervoy, release brakes on immune cells so they can attack tumors. Combining both often works better but causes more side effects. Volrustomig was AstraZeneca's attempt to get the benefit of both in one molecule with fewer side effects. Its failure suggests that putting two targets on one antibody doesn't automatically beat existing combinations.",
+            "A futility analysis is a planned interim look, usually run by an independent data monitoring committee, that asks whether a trial has any realistic chance of hitting its goal if it continues. (Our Dec. 17 concept covered interim analyses.) Stopping for futility saves money and keeps patients from staying on a treatment that probably won't help. For investors, it's a reminder that a Phase 3 program in several cancers is not three independent bets: once one trial fails for a reason tied to the drug itself, the others often go too.",
+            "AstraZeneca's shares barely moved because the market had already marked the drug down after the August setback. Big companies with many programs can absorb a loss like this. For a small biotech with one drug, the same news could cut its value by most of its market cap."
+          ],
+          "whatToWatch": [
+            "- **The full data**, to see whether the drug failed on efficacy, safety or both.\n- **Rival PD-1/CTLA-4 bispecifics** from other companies, whose valuations may now be questioned.\n- **AstraZeneca's next pipeline update**, expected with its full-year results."
+          ],
+          "sources": [
+            {
+              "name": "Fierce Biotech: AstraZeneca axes asset, capping slide from $5B prospect",
+              "url": "https://www.fiercebiotech.com/"
+            },
+            {
+              "name": "Pharmacally: AstraZeneca halts volrustomig development",
+              "url": "https://pharmacally.com/astrazeneca-discontinues-volrustomig-development/"
+            },
+            {
+              "name": "MarketScreener: AstraZeneca discontinues the volrustomig program",
+              "url": "https://www.marketscreener.com/news/astrazeneca-discontinues-the-volrustomig-clinical-development-programme-after-a-futility-analysis-of-ce7850d3df8ff522"
+            }
+          ]
+        },
+        {
+          "headline": "Western drugmakers have staked more than $173 billion on Chinese biotech this year, even as Washington tightens tech ties",
+          "tags": [
+            "China",
+            "Deals",
+            "Policy"
+          ],
+          "takeaway": "On the same day Congress moved to cut China off from advanced chips, the drug industry kept signing licensing deals with Chinese companies, and that contrast is drawing attention in Washington.",
+          "whatHappened": [
+            "As of Dec. 22, U.S. and European drugmakers had committed more than **$173 billion** in potential deal value to alliances with Chinese drug developers in 2026, nearly double last year's total, according to BioPharma Dive's tracker. Those headline figures are mostly 'biobucks,' future payments that depend on milestones (our Dec. 21 concept), so the cash actually paid upfront is much smaller.",
+            "The deals kept coming this week. San Diego's cAMPfield Therapeutics licensed an oral drug for inflammatory bowel disease from China's Salubris in a deal worth up to $825 million. AbbVie paid $150 million upfront for Raynovent's obesity drug. J&J-backed Airfield launched with $285 million and a lung drug from China. Within China, Innovent agreed to buy Suzhou Puhe Biopharma for 1.5 billion yuan, about $224 million.",
+            "Not every China tie is growing. Chinese vaccine maker Chongqing Zhifei said it agreed to end its partnership with GSK, citing changes in the external environment and a new strategy, and its shares fell about 7.4% on Tuesday, CNBC reported.",
+            "WSJ reported this week that U.S. drugmakers 'can't quit China' because the industry has found a cheaper, faster way to develop drugs there, while Washington wants to make that harder. Fierce Biotech reported last week that a congressional commission focused on biotech has been watching the flow of technology and money to China closely."
+          ],
+          "whyItMatters": [
+            "Chinese biotechs can often run early studies faster and at lower cost, and they have produced many drugs aimed at popular targets in obesity, immunology and cancer. For a big Western company facing patent cliffs (our Nov. 24 concept), licensing a Chinese drug that already has human data can be cheaper than building one from scratch. That's why the deal count keeps rising.",
+            "The risk is political. The chip bill shows Congress can act quickly and unanimously when it frames an issue as national security. If lawmakers decide that licensing drugs or sharing patient data with Chinese companies is a security risk, rules could limit these deals, raise their costs or force companies to unwind them. Investors would then have to discount drugs sourced from China more heavily, the same way the chip bill just lowered the expected China revenue for chipmakers."
+          ],
+          "whatToWatch": [
+            "- **Any biotech provisions** in early-2027 legislation, especially around data and contract manufacturing.\n- **The J.P. Morgan Healthcare Conference** in mid-January, where many licensing deals, including from China, are often announced.\n- **Whether upfront payments** in China deals start shrinking relative to headline values, a sign buyers are pricing in policy risk."
+          ],
+          "sources": [
+            {
+              "name": "BioPharma Dive: Drugs from China are reshaping biotech (deal tracker)",
+              "url": "https://www.biopharmadive.com/"
+            },
+            {
+              "name": "WSJ: America's drugmakers can't quit China",
+              "url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730"
+            },
+            {
+              "name": "Fierce Biotech: cAMPfield pens $825M oral IBD deal with China's Salubris",
+              "url": "https://www.fiercebiotech.com/"
+            },
+            {
+              "name": "CNBC: China's Zhifei Bio falls 7% after ending GSK partnership",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        {
+          "headline": "Biotech quick hits: a paused ADC, two IPO filings and a $7 billion headline",
+          "tags": [
+            "Quick hits",
+            "Biotech",
+            "Deals"
+          ],
+          "takeaway": "Safety pauses, new IPOs and big-headline partnerships show a sector still busy in the last week of the year.",
+          "whatHappened": [
+            "- **GSK pauses an ADC.** GSK paused enrollment in trials of a high-profile antibody-drug conjugate while it investigates whether the drug is linked to deaths from sepsis, a severe infection-driven reaction, Fierce Biotech reported. ADCs (our Nov. 23 concept) attach a toxic drug to an antibody, and some can lower white blood cell counts, which raises infection risk.\n- **MacroGenics drops a bispecific.** MacroGenics cut a midstage bispecific antibody after serious side effects, Fierce said.\n- **Two IPOs line up for 2027.** Big Pharma-backed Artios Pharma and Diagonal Therapeutics filed to go public, positioning themselves among the first drug developers to list next year, per Fierce and BioPharma Dive.\n- **Amgen's big recipe.** Amgen expanded its collaboration with RNA biotech Soufflé Therapeutics into a deal Fierce said could be worth $7 billion in biobucks. As our Dec. 21 concept explained, most of that depends on milestones that may never be reached.\n- **FDA picks pilot sponsors.** The FDA named nine sponsor pairs for an expedited pilot program meant to shorten the time it takes to start clinical trials, part of the trial-rules overhaul it proposed last week.\n- **More layoffs.** Vistagen cut 36% of its staff in its third round of layoffs this year, Fierce reported."
+          ],
+          "whyItMatters": [
+            "Safety pauses like GSK's are routine but important: companies stop enrolling new patients while they check whether deaths were caused by the drug or by the disease and other treatments. Most pauses end with changes to dosing or patient selection, but some end programs. The two IPO filings suggest bankers expect investors to keep buying new biotech stocks in early 2027, after a year in which BioPharma Dive says acquisition spending hit seven-year highs."
+          ],
+          "sources": [
+            {
+              "name": "Fierce Biotech: latest news (GSK, MacroGenics, Amgen, Vistagen, FDA pilot)",
+              "url": "https://www.fiercebiotech.com/"
+            },
+            {
+              "name": "BioPharma Dive: biotech IPO tracker",
+              "url": "https://www.biopharmadive.com/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Credit ratings: what a one-notch cut from AA to AA- means, and where the real cliff is",
+      "body": [
+        "A **credit rating** is an agency's opinion of how likely a borrower is to repay its debts in full and on time. The three big agencies are S&P Global, Moody's and Fitch. S&P's scale for long-term debt runs from **AAA** (strongest) down through AA, A, BBB, BB, B, CCC and below to D (in default). Each letter from AA to CCC is split into three steps with a plus or minus: AA+, AA, AA-. Each step is called a **notch**. Moody's uses a parallel scale (Aaa, Aa1, Aa2, Aa3 and so on).",
+        "The most important line is between **BBB-** and **BB+**. Everything at BBB- or above is **investment grade**. Everything below is **high yield**, also called junk. Many pension funds, insurers and bond funds are only allowed to hold investment-grade debt. When a company falls below that line, those holders may be forced to sell, and its borrowing costs can jump. A company cut from investment grade to junk is called a **fallen angel**.",
+        "Ratings also come with an **outlook**: positive, stable or negative. A negative outlook, like Nvidia's, signals the agency could cut again, usually within one to two years. A **CreditWatch** placement is a stronger warning that a decision could come within about 90 days.",
+        "What a rating changes in practice is the **credit spread**, the extra yield a company's bonds pay over Treasury bonds of the same maturity. Lower-rated borrowers pay wider spreads because lenders want compensation for the risk of not getting paid back. A one-notch cut high up the scale usually widens spreads only slightly. Crossing into junk can widen them several times over."
+      ],
+      "example": [
+        "These numbers are hypothetical, chosen to show the mechanics. Suppose the 10-year Treasury yields 5.00%. A company rated AA might pay a spread of 0.55 percentage point, so its 10-year bonds yield 5.55%. After a cut to AA-, suppose the spread widens to 0.65 point, a yield of 5.65%.",
+        "If the company issues $10 billion of new 10-year bonds, the extra 0.10 point costs 0.001 × $10 billion = **$10 million a year** in interest, or about $100 million over 10 years. For a company earning tens of billions a year, that's tiny.",
+        "Existing bondholders feel it through prices. A 10-year bond's price falls by roughly its duration times the change in yield (our Nov. 27 concept). With a duration of about 8, a 0.10-point rise in yield cuts the price by about 8 × 0.10% = **0.8%**.",
+        "Now compare a fallen angel. Suppose a BBB- company paying a 1.50-point spread gets cut to BB+ and its spread jumps to 2.75 points. On $10 billion of new debt, the extra 1.25 points costs **$125 million a year**, and with a duration of 8 its existing bonds would drop about 8 × 1.25% = **10%**. That's why the investment-grade line matters far more than a single notch near the top."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "CAR-T therapy: a drug made from your own cells, and why Zenddmya's label has two response rates",
+      "body": [
+        "**CAR-T** stands for chimeric antigen receptor T-cell therapy. T cells are immune cells that can kill infected or cancerous cells, but cancer often hides from them. A CAR-T therapy re-engineers a patient's T cells so they carry a new receptor, the CAR, that locks onto a specific protein on cancer cells. For Zenddmya and Carvykti that protein is **BCMA**, found on myeloma cells.",
+        "Most approved CAR-Ts are **autologous**, meaning made from the patient's own cells. The process has several steps. First, the patient's blood is filtered to collect white cells, a procedure called **leukapheresis**. The cells are shipped to a factory, where a modified virus inserts the CAR gene, and the cells are multiplied into the hundreds of millions. That takes weeks. Meanwhile the patient may get 'bridging' therapy to keep the cancer in check. Just before infusion the patient receives chemotherapy to clear space for the new cells. Then the CAR-T cells are infused once, and they keep multiplying inside the body.",
+        "The time from collection to infusion is called **vein-to-vein time**, and it matters enormously. Myeloma patients in fourth-line treatment are very sick. Some get worse, become too ill or die while waiting, and occasionally the manufacturing fails. Those patients had their cells collected but never received the therapy.",
+        "That's why cell therapy trials report results two ways. An **as-treated** (or 'efficacy evaluable') analysis counts only the patients who were infused. An **intent-to-treat** analysis counts everyone who enrolled and had cells collected, whether or not they were infused. The first answers 'how well does the product work once you get it?' The second answers 'what happens to a patient when a doctor decides to use this therapy?' Regulators and doctors care about both. Zenddmya's label shows 95% for the first and an FDA-adjudicated 83% that includes more patients who had leukapheresis.",
+        "CAR-Ts can cause serious side effects, mainly **cytokine release syndrome** (a dangerous surge of immune signaling that causes fever and low blood pressure) and neurotoxicity. Both appear in boxed warnings on these products. Zenddmya's pitch is that it hasn't shown the delayed nerve problems, such as parkinsonism, seen with Carvykti."
+      ],
+      "example": [
+        "These numbers are hypothetical and simplified to show why the two rates differ. Suppose 100 patients have their cells collected. During the weeks of manufacturing, 8 patients' disease gets worse too quickly to treat and 4 batches fail or the patients become too ill. So **88 patients** are infused.",
+        "Of those 88, suppose 84 respond. The as-treated response rate is 84 ÷ 88 = **95%**. The intent-to-treat rate is 84 ÷ 100 = **84%**. Same drug, same patients, two honest answers to two different questions.",
+        "Now see why manufacturing speed is a competitive weapon. If a rival could cut vein-to-vein time enough that only 5 of the 100 patients drop out, and 95% of the 95 infused respond, it would get about 90 responders, an intent-to-treat rate near 90%, without the product itself working any better.",
+        "Capacity limits sales too. If a factory can make 200 doses a month and the list price is, hypothetically, $500,000 a dose, the most that factory can generate is 200 × 12 × $500,000 = **$1.2 billion a year**, no matter how many doctors want the therapy. That is why CAR-T launches tend to ramp up slowly."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Wed, Dec. 23 · 8:30 a.m.",
+      "event": "November PCE price index, November durable goods orders and the delayed third-quarter GDP estimate",
+      "why": "The Fed's preferred inflation gauge and a fresh read on growth, landing the day after a weak consumer confidence report. A hot core PCE number would strengthen the case for a January hike."
+    },
+    {
+      "when": "Through early January",
+      "event": "President's decision on the Export Controls Modernization Act",
+      "why": "He has 10 days, excluding Sundays, after the bill is presented to sign or veto it. Watch for any reaction from Beijing on rare earths and other minerals."
+    },
+    {
+      "when": "Thu, Dec. 24 · 1 p.m.",
+      "event": "U.S. stock market closes early for Christmas Eve; Imperial Brands bid deadline (5 p.m. London time)",
+      "why": "Thin holiday trading can exaggerate moves. Altria and Japan Tobacco must make a firm offer for Imperial or walk away."
+    },
+    {
+      "when": "Fri, Dec. 25",
+      "event": "U.S. markets closed for Christmas",
+      "why": "Bond markets are closed too."
+    },
+    {
+      "when": "Fri, Jan. 8, 2027",
+      "event": "University of Michigan preliminary January consumer sentiment",
+      "why": "A second, differently built survey to check whether December's drop in confidence is lasting."
+    },
+    {
+      "when": "Jan. 10, 2027",
+      "event": "U.S.-China trade truce expires, per reports",
+      "why": "The chip bill raises the stakes for any renewal talks."
+    },
+    {
+      "when": "Mid-January 2027",
+      "event": "J.P. Morgan Healthcare Conference week in San Francisco",
+      "why": "The biggest annual gathering for drug deals and company outlooks. Expect new licensing deals, including from China, and 2027 guidance."
+    },
+    {
+      "when": "Jan. 26-27, 2027",
+      "event": "Fed meeting",
+      "why": "Markets widely expect a quarter-point hike to 4.25%-4.50%."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Export controls",
+      "definition": "Government rules that limit which goods and technologies can be sold to certain countries or buyers, usually for national security reasons."
+    },
+    {
+      "term": "Total addressable market (TAM)",
+      "definition": "The total revenue a product could earn if it won every possible customer. Rules that bar sales to a country shrink it."
+    },
+    {
+      "term": "Credit rating",
+      "definition": "An agency's opinion of how likely a borrower is to repay its debts in full and on time, expressed on a letter scale such as AAA to D."
+    },
+    {
+      "term": "Notch",
+      "definition": "One step on a credit rating scale, such as from AA to AA-."
+    },
+    {
+      "term": "Investment grade",
+      "definition": "A credit rating of BBB- or higher at S&P and Fitch (Baa3 or higher at Moody's). Many institutions may only own debt rated this high."
+    },
+    {
+      "term": "Fallen angel",
+      "definition": "A company whose credit rating has been cut from investment grade to high yield (junk)."
+    },
+    {
+      "term": "Credit spread",
+      "definition": "The extra yield a company's bond pays over a Treasury bond of the same maturity, compensating lenders for the risk of not being repaid."
+    },
+    {
+      "term": "Material weakness",
+      "definition": "A flaw in a company's internal accounting controls serious enough that a significant error in its financial statements might not be caught in time."
+    },
+    {
+      "term": "Expectations Index",
+      "definition": "The part of the Conference Board's consumer confidence survey that measures people's six-month outlook for income, business and jobs."
+    },
+    {
+      "term": "PCE price index",
+      "definition": "The Commerce Department's measure of prices for what consumers buy, and the Fed's preferred inflation gauge. 'Core' excludes food and energy."
+    },
+    {
+      "term": "Dollar index (DXY)",
+      "definition": "A measure of the U.S. dollar's value against six major currencies, weighted mostly toward the euro."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "What you give up by choosing one option over another, such as the interest you forgo by holding gold instead of a bond."
+    },
+    {
+      "term": "CAR-T therapy",
+      "definition": "A treatment in which a patient's T cells are engineered to carry a receptor that recognizes a protein on cancer cells, then infused back into the patient."
+    },
+    {
+      "term": "BCMA",
+      "definition": "B-cell maturation antigen, a protein on the surface of myeloma cells that several therapies target."
+    },
+    {
+      "term": "Leukapheresis",
+      "definition": "A procedure that filters a patient's blood to collect white blood cells, the first step in making an autologous CAR-T therapy."
+    },
+    {
+      "term": "Intent-to-treat",
+      "definition": "An analysis that counts every patient who enrolled in a trial, whether or not they received the full treatment."
+    },
+    {
+      "term": "Futility analysis",
+      "definition": "A planned interim check of whether a trial has a realistic chance of meeting its goal. If not, it is usually stopped."
+    },
+    {
+      "term": "Bispecific antibody",
+      "definition": "An engineered antibody that binds two different targets at once, such as PD-1 and CTLA-4."
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "Chip bill",
+      "question": "Which part of the Export Controls Modernization Act most directly affects equipment makers like ASML and Tokyo Electron?",
+      "choices": [
+        "The AI OVERWATCH Act",
+        "The Chip Security Act",
+        "The MATCH Act",
+        "The CHIPS Act subsidies"
+      ],
+      "answer": 2,
+      "explanation": "The MATCH Act aims to stop Chinese firms from buying chipmaking equipment from non-U.S. suppliers that they can't buy from American companies. That reaches Dutch and Japanese toolmakers, which is why the EU objected and ASML warned about servicing its machines in China."
+    },
+    {
+      "topic": "Valuation",
+      "question": "Why would a law limiting sales to China lower chip stocks even before it takes effect?",
+      "choices": [
+        "Because stock prices reflect expected future profits, and a smaller market lowers those expectations",
+        "Because the law raises corporate tax rates",
+        "Because chip companies must immediately repay their debt",
+        "Because index funds are required to sell chip stocks"
+      ],
+      "answer": 0,
+      "explanation": "A stock's price is roughly the value of the profits investors expect over many years. If a company can sell to fewer customers, its total addressable market shrinks, expected profits fall, and investors reprice the stock right away rather than waiting for the law to bite."
+    },
+    {
+      "topic": "Credit ratings",
+      "question": "S&P cut Nvidia to AA- from AA. Which statement is correct?",
+      "choices": [
+        "Nvidia is now rated junk",
+        "The cut means Nvidia missed a debt payment",
+        "A negative outlook means the rating will be raised soon",
+        "Nvidia is still investment grade, six notches above BBB-"
+      ],
+      "answer": 3,
+      "explanation": "AA- is well inside investment grade. Counting down, the notches are A+, A, A-, BBB+, BBB and BBB-, so AA- sits six steps above the junk line. A downgrade reflects higher risk, not a missed payment, and a negative outlook signals a possible further cut."
+    },
+    {
+      "topic": "Fallen angels",
+      "question": "Why does a cut from BBB- to BB+ usually hurt a company's bonds much more than a cut from AA to AA-?",
+      "choices": [
+        "Because BB+ bonds can't be traded",
+        "Because many institutions may only hold investment-grade debt and may have to sell, so spreads can jump",
+        "Because the Fed stops buying the company's stock",
+        "Because BB+ companies can't issue new shares"
+      ],
+      "answer": 1,
+      "explanation": "BBB- is the lowest investment-grade rating. Below it, pension funds, insurers and many bond funds may be required to sell. That forced selling and the higher risk can widen spreads sharply, so the price drop is much bigger than for a notch near the top."
+    },
+    {
+      "topic": "Bond math",
+      "question": "A bond has a duration of about 8. If its yield rises by 0.10 percentage point because of a downgrade, roughly how much does its price fall?",
+      "choices": [
+        "0.1%",
+        "8%",
+        "0.8%",
+        "10%"
+      ],
+      "answer": 2,
+      "explanation": "Price change is roughly duration times the change in yield: 8 × 0.10% = 0.8%. That's why a one-notch cut near the top of the scale barely dents existing bonds."
+    },
+    {
+      "topic": "Consumer confidence",
+      "question": "In December, which reading from the Conference Board survey is most worrying as a recession signal?",
+      "choices": [
+        "The Expectations Index at 73.8",
+        "The Present Situation Index at 119.9",
+        "Household income expectations holding steady",
+        "Falling gas prices"
+      ],
+      "answer": 0,
+      "explanation": "The Conference Board has long treated an Expectations Index below 80 as a sign a recession could follow within a year. At 73.8 it is well below that line, though sentiment surveys are imperfect predictors."
+    },
+    {
+      "topic": "Gold and rates",
+      "question": "Why does gold tend to fall when markets expect the Fed to keep raising rates?",
+      "choices": [
+        "Because the Fed sells its gold reserves",
+        "Because mining costs fall when rates rise",
+        "Because gold is priced in euros",
+        "Because gold pays no interest, so higher rates raise the opportunity cost of holding it"
+      ],
+      "answer": 3,
+      "explanation": "Gold earns nothing while you hold it. When safe bonds pay 5% or more, holding gold means giving up that interest. Higher expected rates make that trade-off worse, and a stronger dollar makes gold pricier for foreign buyers too."
+    },
+    {
+      "topic": "Strong dollar",
+      "question": "A U.S. company earns €100 million in Europe. The euro falls from $1.10 to $1.00. What happens to the dollar value of those euro earnings?",
+      "choices": [
+        "It rises from $100 million to $110 million",
+        "It falls from $110 million to $100 million, about 9%",
+        "It stays at $110 million",
+        "It falls by half"
+      ],
+      "answer": 1,
+      "explanation": "At $1.10, €100 million converts to $110 million. At $1.00 it converts to $100 million. The European business didn't change, but reported dollar revenue fell about 9%. That's how a strong dollar dents U.S. multinationals' profits."
+    },
+    {
+      "topic": "CAR-T",
+      "question": "Of 100 patients who had cells collected for a CAR-T, 88 were infused and 84 responded. What are the as-treated and intent-to-treat response rates?",
+      "choices": [
+        "95% and 84%",
+        "84% and 95%",
+        "88% and 84%",
+        "95% and 88%"
+      ],
+      "answer": 0,
+      "explanation": "As-treated counts only infused patients: 84 ÷ 88 ≈ 95%. Intent-to-treat counts everyone who enrolled: 84 ÷ 100 = 84%. The gap comes from patients who got sicker or whose manufacturing failed during the wait, which is why Zenddmya's label shows two different numbers."
+    },
+    {
+      "topic": "Accelerated approval",
+      "question": "What does Zenddmya's accelerated approval require of Gilead that a regular approval would not?",
+      "choices": [
+        "It can only be sold outside the U.S.",
+        "It must be given with Carvykti",
+        "It must confirm real clinical benefit in a follow-up trial to keep the approval",
+        "It must cut its price by half"
+      ],
+      "answer": 2,
+      "explanation": "Accelerated approval is granted on an early signal, here tumor response, on the condition that the company proves clinical benefit later in a confirmatory trial. Carvykti and Abecma won regular approvals on similar data, so Gilead's label carries an extra requirement."
+    }
+  ],
+  "footer": "Corrections: Our Dec. 21 edition said Anthropic fell more than 11% on its first day in the Nasdaq-100. That was an intraday drop measured while we were writing. The stock closed Monday at $148.50, down 4.2%, per Yahoo Finance. The same edition's bitcoin note contained a garbled figure; Yahoo Finance's daily close for Dec. 21 (UTC) was about $44,980. Caveats: Tuesday figures are approximate readings from about 2:20 p.m. ET, not closes. The 10-year yield uses Yahoo Finance's Cboe index, consistent with CNBC's description, because we didn't load the Treasury's own par-yield table. U.S. crude quotes conflicted between contracts, so we give only an approximate WTI level. We couldn't confirm a consensus forecast for Wednesday's PCE report from a major outlet. We didn't find details behind a WSJ headline about Anthropic selling stock, so we left it out. The hypothetical spread, dropout and capacity numbers in our concepts are illustrations, not company data. WSJ items rely on headlines and summaries because the articles are paywalled. This brief is educational and not investment advice."
+}
