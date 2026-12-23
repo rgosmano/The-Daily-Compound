@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-23",
+  "title": "Core inflation hits a three-year high, Trump wavers on the chip bill, and a psychedelic drug gets its FDA date",
+  "dek": "Stocks rose anyway as Nvidia bounced and oil fell; new-home sales sank to a four-year low; two tobacco giants made a 'final' £40-a-share bid; and biotech delivered a psilocybin review date, an mRNA cancer vaccine deadline and an ALS trial failure.",
+  "readingMinutes": 30,
+  "bigPicture": [
+    "The last major inflation report of 2026 came in warm. The Fed's preferred gauge, the **PCE price index**, rose 3.8% in November from a year earlier, a touch above forecasts. **Core PCE**, which leaves out food and energy, rose 3.4%, a three-year high according to CNBC. In the same hour, the government confirmed that the economy grew at a fast **4.3%** annual rate in the third quarter. Strong growth plus sticky inflation is the combination that makes a central bank raise rates, and markets still expect the Fed to do that again in January.",
+    "Yet stocks climbed. By about 2:15 p.m. ET the S&P 500 was up roughly 0.6% and the VIX, Wall Street's fear gauge, had dropped below 16. Several things may have helped. Oil fell more than 3% after President Trump said he had no immediate plan to strike Iran. And Trump told The Wall Street Journal that the chip-export bill we covered yesterday could cause a 'large-scale trade war,' which raised the odds of a veto. And Nvidia, which fell hard on Tuesday, recovered part of its loss. China added pressure of its own: Reuters reported that Beijing is weighing new limits on rare earth exports, possibly a full ban.",
+    "Look below the headline growth number and the economy is splitting. Business investment and consumer spending drove a strong summer, but November's **new-home sales** fell to their lowest level in more than four years and orders for long-lasting factory goods dropped 1.6%. Those are the parts of the economy most sensitive to interest rates, so they tend to weaken first.",
+    "In biotech, the FDA accepted **Compass Pathways'** application for a synthetic psilocybin treatment for depression, set a date for the first personalized **mRNA cancer vaccine**, and an ALS drug failed its main test in an unusually instructive way. Our two concepts follow the news. The investing one uses the £40 bid for Imperial Brands to show how a stock price can reveal the market's odds that a deal will happen. The biotech one explains **functional unblinding**, the problem that hangs over every psychedelic trial: what happens when patients can tell which treatment they got."
+  ],
+  "marketPulse": {
+    "asOf": "Closing levels from Tuesday, Dec. 22, with Wednesday, Dec. 23 readings from about 2:15 p.m. ET where noted. Wednesday's figures are not closes.",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": "7,318.07",
+        "change": "-0.42%",
+        "direction": "down",
+        "note": "Ended a four-day winning streak, and sits about 6.4% below the Oct. 6 record close of 7,818.93. Nine of 11 sectors actually rose; technology dragged the index down. Wednesday at about 2:15 p.m.: roughly 7,359, up about 0.6%."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,745.98",
+        "change": "-1.08%",
+        "direction": "down",
+        "note": "Down 271.30 points as the Philadelphia Semiconductor Index fell 4.57%. Wednesday at about 2:15 p.m.: roughly 24,945, up about 0.8%."
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,781.23",
+        "change": "-0.04%",
+        "direction": "flat",
+        "note": "Down just 18.60 points. Wednesday at about 2:15 p.m.: roughly 50,024, up about 0.5% and back above 50,000."
+      },
+      {
+        "name": "VIX (fear gauge)",
+        "value": "17.35",
+        "change": "+2.1%",
+        "direction": "flat",
+        "note": "A small rise from Monday's 17.00. By Wednesday afternoon it had fallen to about 15.8. Flat tile because a higher VIX isn't good news."
+      },
+      {
+        "name": "10-yr Treasury yield",
+        "value": "5.02%",
+        "change": "unchanged",
+        "direction": "flat",
+        "note": "The Treasury's own par yield, the same as Monday. The 2-year was 4.85% and the 30-year 5.41%. WSJ said the 10-year touched 5.032% after Wednesday's inflation data before slipping back."
+      },
+      {
+        "name": "Brent crude",
+        "value": "$93.90/bbl",
+        "change": "+3.6%",
+        "direction": "up",
+        "note": "Near a three-week closing high after tanker attacks. It then reversed on Wednesday, trading around $90.64, down 3.5%, per CNBC. U.S. crude (WTI) closed Tuesday at $84.34 and was near $81.11 on Wednesday."
+      },
+      {
+        "name": "Gold (futures)",
+        "value": "$3,607.30/oz",
+        "change": "-0.8%",
+        "direction": "down",
+        "note": "Yahoo Finance's futures close, down from $3,635.90 on Monday. Wednesday afternoon it was near $3,623. We confirmed this one on a single data source."
+      },
+      {
+        "name": "Bitcoin",
+        "value": "~$47,980",
+        "change": "~+6.7%",
+        "direction": "up",
+        "note": "Yahoo Finance's daily close for Dec. 22, measured in UTC time, up from about $44,980. On Wednesday afternoon both Yahoo Finance and CoinGecko showed about $46,900-$47,000."
+      },
+      {
+        "name": "U.S. dollar index (DXY)",
+        "value": "~106.1",
+        "change": "~flat",
+        "direction": "flat",
+        "note": "Near 106.3 on Wednesday. CNBC said the dollar is holding near a 21-month high, which makes oil and other dollar-priced goods more expensive for foreign buyers."
+      },
+      {
+        "name": "Fed funds target range",
+        "value": "4.00%-4.25%",
+        "change": "unchanged",
+        "direction": "flat",
+        "note": "The Fed raised rates in September and December. Zacks put the futures-implied odds of a January hike at 85% before Wednesday's data. The next meeting is Jan. 26-27."
+      }
+    ],
+    "summary": [
+      "Tuesday's board tells two stories. The averages fell, but most of the market didn't: nine of the S&P 500's 11 sectors gained. When one very large group, here chips, falls hard enough, it can pull down an index in which most sectors are rising. That is market-cap weighting at work, our Nov. 24 concept.",
+      "Wednesday's odd pairing is a hot inflation report alongside a falling VIX. Part of the explanation is that the report wasn't much of a surprise. Headline inflation beat forecasts by only a tenth of a point, and a January hike was already widely expected. Holiday trading is also thin, so be careful about reading too much into any single session this week."
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets & the economy",
+      "kicker": "Hot data, cooler oil and a bill nobody wants to own",
+      "stories": [
+        {
+          "headline": "Core inflation climbs to 3.4% while the economy is confirmed growing at 4.3%",
+          "tags": ["Inflation", "Fed", "GDP"],
+          "takeaway": "Growth is strong and inflation is far above the Fed's 2% goal, which keeps a January rate hike on the table, although the latest monthly price increases were noticeably milder than the yearly numbers suggest.",
+          "whatHappened": [
+            "The Bureau of Economic Analysis (BEA) said the **PCE price index** rose **0.1%** in November from October and **3.8%** from a year earlier. **Core PCE** rose **0.2%** on the month and **3.4%** on the year. Economists surveyed by Dow Jones had expected 3.7% for the headline number, CNBC said, and October's core rate was 3.3%.",
+            "Household finances looked steady. Personal income rose 0.3% and spending rose 0.4%, or 0.3% after inflation. The **saving rate**, the share of after-tax income people don't spend, was 4.2%.",
+            "Separately, the BEA's third estimate left third-quarter **real GDP** growth at a **4.3%** annual rate, up from 2.2% in the second quarter. The mix changed a little: investment and exports were revised up and consumer spending was revised down, to a 3.9% pace from 4.2%, according to Quartz. Corporate profits rose $200.9 billion.",
+            "One discrepancy to flag: CNBC's live blog said core prices rose 0.3% in November alone. The BEA's release says 0.2%, and we use the BEA's figure because it's the primary source."
+          ],
+          "whyItMatters": [
+            "The Fed targets 2% inflation measured by PCE, not the better-known CPI. At 3.4%, core inflation isn't close, and it moved in the wrong direction last month. An economy growing this fast gives the Fed little reason to hesitate over jobs, so the case for another quarter-point hike in January stands.",
+            "But year-over-year and month-over-month numbers answer different questions. The yearly rate includes everything that happened since last November, including price jumps from months ago. The monthly rate shows what is happening now. A 0.1% monthly rise, repeated for a year, would be only about 1.2% inflation. A 0.2% monthly core rise would be about 2.4%. One mild month proves little, but if several follow, the yearly rate will come down on its own.",
+            "The GDP report hints at the same thing. Its PCE price measure rose at a 2.2% annual rate in the third quarter, well below the 3.8% yearly figure for November. So the Fed is weighing a high yearly number against a softer recent trend."
+          ],
+          "bigPicture": [
+            "There is a cleaner measure of demand inside the GDP report. **Real final sales to private domestic purchasers** adds consumer spending to business and housing investment, and leaves out volatile items such as trade, inventories and government. It grew **5.5%**. New York Fed President John Williams said last week that demand, not supply, is now driving inflation. A 5.5% reading is the kind of number that supports his view."
+          ],
+          "whatToWatch": [
+            "- **Fed minutes, listed for Dec. 30.** They cover the Dec. 8-9 meeting and should show how divided officials were about 2027.\n- **The December PCE report on Jan. 28.** It arrives the day after the Fed's January decision, so officials won't have it.\n- **The first estimate of fourth-quarter GDP, also Jan. 28**, for signs that higher rates are slowing spending."
+          ],
+          "sources": [
+            { "name": "BEA: Personal Income and Outlays, November 2026", "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026" },
+            { "name": "BEA: GDP, third estimate, Q3 2026", "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" },
+            { "name": "CNBC live updates", "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html" },
+            { "name": "Quartz on Q3 GDP", "url": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits" },
+            { "name": "WSJ on Treasury yields", "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a" }
+          ]
+        },
+        {
+          "headline": "Trump says the chip bill could start a 'large-scale trade war,' and China weighs a rare earth ban",
+          "tags": ["Chips", "China", "Policy"],
+          "takeaway": "A bill that looked nearly certain to become law on Monday is now in doubt, and Beijing is signaling that it would answer with the one export America can't easily replace.",
+          "whatHappened": [
+            "Yesterday we covered the **Export Controls Modernization Act**, which the House passed 331-0 after the Senate cleared it without objection. On Tuesday President Trump told The Wall Street Journal that it could push chip stocks down 'very substantially.' In a follow-up text he said it would likely cause a trade war 'and worse.' He hasn't said whether he'll sign or veto it, and says he is still studying it. StockAnalysis, citing Bloomberg, said his remarks point toward a veto.",
+            "The clock is running. The bill was presented on Monday, and the president has 10 days, not counting Sundays, which StockAnalysis calculates as **Jan. 1**. At least one other outlet says Jan. 2.",
+            "Meanwhile Reuters, citing two people familiar with the matter, reported that China is considering broad new limits on **rare earth** exports, up to an outright ban. It is also weighing controls on foreign-made chip equipment that contains Chinese rare earths. Nothing has been decided. China's Commerce Ministry said Tuesday it would take countermeasures if Washington goes ahead.",
+            "Markets picked winners quickly. **MP Materials**, which runs a rare earth mine in California, rose about 14% on Tuesday and another 11% or so by Wednesday afternoon. **USA Rare Earth** was up about 24% on Wednesday. Nvidia recovered about 3% after closing down 4.6% on Tuesday, while equipment makers Applied Materials and Lam Research were still slightly lower."
+          ],
+          "whyItMatters": [
+            "Rare earths are a group of 17 metals used in the strong magnets inside electric motors, wind turbines, missiles and hard drives. They aren't especially rare in the ground. The hard part is refining them, and China dominates that step: it produced 91% of the refined rare earths used in magnets and 94% of high-performance magnets in 2024, according to the International Energy Agency. That gives Beijing a chokepoint similar to the one the U.S. and its allies hold in advanced chips.",
+            "This is why the two issues travel together. Each side controls something the other needs and can't rebuild for years. A threat works as leverage only while it isn't used, because actually cutting off supply pushes the other side to build its own.",
+            "For investors, the rare earth rally deserves some skepticism. A ban would raise the value of non-Chinese supply, but it wouldn't make new plants open sooner. USA Rare Earth has only just begun selling magnets, and analysts don't expect meaningful revenue until 2027, one report noted."
+          ],
+          "bigPicture": [
+            "A veto might not kill the bill. The House vote was unanimous, far above the two-thirds needed to override. The complication is the calendar: a new Congress takes over on Jan. 3, with Democrats controlling both chambers, and bills that haven't become law expire when the old Congress ends. Democrats have signaled they would pass it again. Even if it becomes law now, key equipment limits wouldn't take effect right away. Officials would first have 150 days to negotiate with allies, and a 90-day waiver could push the limits to late 2027."
+          ],
+          "whatToWatch": [
+            "- **The president's decision by about Jan. 1.**\n- **Jan. 10**, when both the U.S.-China trade truce and China's suspension of its wider rare earth rules are due to expire.\n- **Export license delays.** Analyst Paul Triolo told CNBC there are already signs China could slow shipments to U.S. companies that hold licenses, a quieter form of pressure than a ban."
+          ],
+          "sources": [
+            { "name": "CNBC on Trump and the chip bill", "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html" },
+            { "name": "WSJ: Trump on the chip bill", "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a" },
+            { "name": "StockAnalysis on the veto deadline", "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/" },
+            { "name": "Quartz on the bill's contents", "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326" },
+            { "name": "FinanceFeeds on rare earth stocks", "url": "https://financefeeds.com/why-rare-earth-stocks-jumped-china-export-ban/" },
+            { "name": "Yahoo Finance on USA Rare Earth", "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-19-145343648.html" }
+          ]
+        },
+        {
+          "headline": "New-home sales sink to a four-year low and factory orders slip, showing where higher rates bite",
+          "tags": ["Housing", "Economy"],
+          "takeaway": "The third quarter was strong, but November's data on homes and big-ticket factory goods show the rate-sensitive parts of the economy weakening.",
+          "whatHappened": [
+            "Sales of **new single-family homes** ran at an annual rate of **562,000** in November, the Census Bureau said. That's down 11.1% from October and **25.8%** from a year earlier. Economists surveyed by Dow Jones expected about 650,000, and CNBC said it was the lowest level since September 2022.",
+            "Unsold homes are piling up relative to demand. At the current pace it would take **10.1 months** to sell the new homes on the market, up from 7.7 months a year ago. The median price was $411,800.",
+            "Builders are feeling it. **KB Home** said Tuesday that fourth-quarter revenue fell 9% to $1.54 billion, and WSJ tied the drop to high interest rates.",
+            "Also on Wednesday, the government said orders for **durable goods**, meaning products built to last at least three years, fell **1.6%** in November, more than expected and the first drop since May. Aircraft caused much of it. But **core capital goods** orders, which strip out aircraft and defense and act as a guide to business investment, also fell, by 1.5%."
+          ],
+          "whyItMatters": [
+            "Interest rates don't hit every purchase equally. People buy groceries with cash, but they buy homes with 30-year loans. Mortgage rates tend to follow the 10-year Treasury yield, which is now about 5%. When it rises, the monthly payment on the same house rises too, and some buyers simply no longer qualify.",
+            "Months of supply is the number builders watch. Around six months is often described as a balanced market. Above that, builders have to cut prices, offer to pay part of a buyer's mortgage rate, or build less. Building less means fewer construction jobs and fewer orders for appliances, lumber and furniture, which is how a housing slump can spread.",
+            "One caution about precision. The Census Bureau's margin of error on the monthly change is plus or minus 11.5 percentage points, which is larger than the 11.1% drop itself. So the government can't say with confidence that sales fell from October. The 25.8% yearly decline is well outside its margin of error, and that's the more reliable signal."
+          ],
+          "bigPicture": [
+            "This is how rate hikes are supposed to work. The Fed can't lower inflation directly. It raises borrowing costs, the most rate-sensitive spending slows first, and the slowdown gradually reaches the rest of the economy. The hard question is how much slowing is enough, since the effects arrive with a long delay. GDP for July through September looks backward. Housing orders in November look forward."
+          ],
+          "whatToWatch": [
+            "- **The full factory orders report on Jan. 7**, which will revise the durable goods numbers.\n- **Homebuilder incentives and margins** in January and February earnings.\n- **The 10-year yield around 5%.** A lasting move lower would do more for housing than any builder discount."
+          ],
+          "sources": [
+            { "name": "U.S. Census Bureau: New Residential Sales", "url": "https://www.census.gov/construction/nrs/current/index.html" },
+            { "name": "CNBC live updates", "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html" },
+            { "name": "StockAnalysis on durable goods", "url": "https://stockanalysis.com/news/us-durable-goods-orders-november-2026/" },
+            { "name": "WSJ on durable goods", "url": "https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e" },
+            { "name": "WSJ on KB Home", "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a" }
+          ]
+        },
+        {
+          "headline": "Altria and Japan Tobacco make a 'best and final' £40-a-share bid for Imperial Brands, one day before the deadline",
+          "tags": ["M&A", "U.K."],
+          "takeaway": "The bidders have given up their right to pay more in most circumstances, so Imperial's board now has to say yes, negotiate for time, or let the offer expire.",
+          "whatHappened": [
+            "On Wednesday Altria, the U.S. maker of Marlboro, and Japan Tobacco raised their proposal for Britain's **Imperial Brands** to **£40 in cash per share** and called it their best and final offer. WSJ valued it at **$38.58 billion**. Reuters' figure was slightly lower, at about $38.4 billion.",
+            "It's the fifth proposal. The first, on Dec. 12, was worth £36.40. The fourth, £38.50 on Monday, was unanimously rejected by Imperial's board, which said it 'significantly undervalues' the company. The new price is a **32%** premium to Imperial's £30.30 close on Nov. 25, before the bid became public.",
+            "Shareholders could also keep certain dividends paid before the deal closes, worth up to about £1.70 a share if it completes in the last quarter of 2027. Imperial has argued that shareholders would get those dividends anyway, so they shouldn't count as part of the price.",
+            "Imperial's stock jumped 6.7% to about **£36.57** in London, still well below £40. We found no response from its board to the new proposal by early afternoon."
+          ],
+          "whyItMatters": [
+            "Under U.K. takeover rules, a publicly named bidder gets a fixed window to make a firm offer or walk away, a rule nicknamed 'put up or shut up.' It protects the target from being left in limbo. Imperial's deadline is **5 p.m. London time on Thursday**, unless the regulator, the Takeover Panel, agrees to an extension.",
+            "In the U.K., the word 'final' also has legal force. The bidders can't raise the price unless a rival appears or the Panel allows it, which they said would happen only in 'wholly exceptional' circumstances. In the U.S., a 'final offer' is often just a negotiating line. Giving up the option to pay more makes the threat to walk away believable, and it puts the decision on Imperial's shareholders, whom the bidders are urging to press the board for more time.",
+            "The gap between £36.57 and £40 is the market's way of saying this isn't a sure thing. Today's investing concept shows how to turn that gap into a rough probability."
+          ],
+          "whatToWatch": [
+            "- **Thursday, 5 p.m. London time (noon ET).** The outcomes are a firm offer, an extension, or a walk-away.\n- **Statements from large Imperial shareholders**, who could push the board toward talks.\n- **The split.** Under the plan, Japan Tobacco would take Imperial's U.S. business, which regulators would examine closely."
+          ],
+          "sources": [
+            { "name": "Altria announcement (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/altria-announces-best-final-offer-133800417.html" },
+            { "name": "Quartz on the final bid", "url": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326" },
+            { "name": "WSJ on the $38.6 billion proposal", "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942" },
+            { "name": "Alliance News on Monday's rejection", "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797866388112301200/update-imperial-brands-rejects-new-tilt-from-altria-japan-tobacco" }
+          ]
+        },
+        {
+          "headline": "Quick hits",
+          "tags": ["Roundup"],
+          "disclosure": "This brief is written by Claude, an AI model made by Anthropic, which is one of the companies covered below.",
+          "takeaway": "Oil gives back its war premium, SpaceX's giant chip bill, and a sharp bounce for Anthropic.",
+          "whatHappened": [
+            "- **Oil reverses.** Brent had rallied for five days on tanker attacks near the Strait of Hormuz. On Wednesday it fell about 3.5%, to roughly $90.64, after Trump said there was no 'immediate plan' for action against Iran. U.S. crude stockpiles also rose by 828,000 barrels last week when analysts expected a drop. Attacks on shipping continue, so the risk hasn't gone away.\n- **SpaceX's $250 billion chip bill.** SpaceX is set to spend about $250 billion on Nvidia chips next year, roughly a third of Nvidia's projected sales, The New York Times reported, citing unnamed sources. The report said SpaceX's rebates in some recent quarters exceeded those of all other customers combined. The figure isn't confirmed by either company. If right, it means a big share of Nvidia's growth depends on one buyer's ability to raise money.\n- **Anthropic bounces about 10%.** The stock closed Tuesday at **$137.85**, down 7.2% and 11% lower over two days, its worst stretch since its IPO, per The Next Web. By Wednesday afternoon it was near $152. We didn't find a single clear cause. Only about 10% of the shares trade publicly, which exaggerates moves in both directions, and early holders can start selling up to 303 million more on **Jan. 5** (see our Dec. 15 concept on lockups).\n- **Shell sells solar.** Shell agreed to sell its stake in solar developer Silicon Ranch to Apollo for $1.46 billion, WSJ reported, as it shifts money toward businesses it expects to earn more.\n- **SAP shops for AI.** The German software company is working toward buying Pigment, an AI business-planning startup, for about $2.3 billion, according to WSJ.\n- **Brokers go dark.** Trading platform Tastytrade was down for about an hour on Wednesday morning, days after Charles Schwab's Thinkorswim suffered a roughly two-day outage following suspicious activity, CNBC said. WSJ reported this week that AI-powered cyberattacks are among Wall Street's biggest worries for 2027."
+          ],
+          "whyItMatters": [
+            "The SpaceX and Anthropic items share a theme: concentration. When one customer makes up a third of a supplier's sales, or when only a sliver of a company's shares trade, a single decision can move prices far more than the underlying business changed."
+          ],
+          "sources": [
+            { "name": "CNBC on oil", "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html" },
+            { "name": "Unusual Whales on the NYT's SpaceX report", "url": "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23" },
+            { "name": "The Next Web on Anthropic", "url": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai" },
+            { "name": "WSJ on Shell and Silicon Ranch", "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d" },
+            { "name": "WSJ on SAP and Pigment", "url": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c" },
+            { "name": "WSJ on AI cyberattacks", "url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "title": "Biotech & pharma",
+      "kicker": "Two review dates, one failure and a lesson in small numbers",
+      "stories": [
+        {
+          "headline": "The FDA accepts Compass Pathways' psilocybin application, with a decision due by July 4 and possibly much sooner",
+          "tags": ["FDA", "Mental health"],
+          "takeaway": "A classic psychedelic is closer to U.S. approval than ever, but the measured benefit is modest, patients can often tell whether they got the drug, and approval alone wouldn't make it legal to sell.",
+          "whatHappened": [
+            "Compass Pathways said Wednesday that the FDA accepted its application for **COMP360**, a synthetic form of **psilocybin**, the active compound in 'magic mushrooms,' for **treatment-resistant depression**. That means depression that hasn't improved enough after at least two antidepressants. Compass estimates about 4 million Americans have it.",
+            "The FDA granted **priority review**, with a target date of **July 4, 2027**. The drug also holds a national priority voucher, meant to shorten reviews to one or two months, and Compass said the FDA plans to act early. The agency hasn't flagged any review issues so far and doesn't currently plan a public advisory meeting.",
+            "The application rests on more than 1,000 participants. In the COMP005 trial, one 25 mg dose beat placebo by **3.6 points** on the MADRS, a depression scale that runs from 0 to 60. In COMP006, two 25 mg doses beat a tiny 1 mg dose by **3.8 points**. Both results were highly statistically significant.",
+            "The stock barely moved, trading around $11.27 on Wednesday afternoon, up about 1%."
+          ],
+          "whyItMatters": [
+            "If approved, COMP360 would be the first classic psychedelic medicine on the U.S. market. Most antidepressants are taken daily and take weeks to work. This one is given once or twice in a supervised session lasting several hours, and the company reports benefits lasting months. That's a different kind of treatment and a different business, one that needs clinics and trained staff rather than a pharmacy counter.",
+            "The size of the effect is the first open question. Compass counted a drop of 25% or more in MADRS score as clinically meaningful. By that bar, 25% of patients responded after one dose in COMP005 and 39% after two doses in COMP006, so most patients did not. As our Dec. 15 concept explained, statistically significant and clinically meaningful are separate tests.",
+            "The second is trust in the comparison. A strong psychedelic experience is hard to miss, so many patients can guess what they received. That's **functional unblinding**, and it hurt the last psychedelic to reach the FDA, Lykos Therapeutics' MDMA therapy for PTSD, which the agency turned down in 2024. Our biotech concept explains the problem.",
+            "The third is the law. Psilocybin is a Schedule I controlled substance, the strictest category. Even after an FDA approval, the Drug Enforcement Administration would have to reclassify it before Compass could sell it, and the timing of state rules is uncertain too."
+          ],
+          "bigPicture": [
+            "The competition isn't standing still. On Monday the FDA approved the **first generic of Spravato**, Johnson & Johnson's esketamine nasal spray for the same kind of depression, made by Hikma. It carries the same restrictions as the brand, including supervised dosing and at least two hours of monitoring. A cheaper version of an established in-clinic treatment gives insurers a natural price comparison."
+          ],
+          "whatToWatch": [
+            "- **An early decision.** The voucher program aims for one to two months, but Psychiatric Times noted reports in November that it had been quietly shelved. A Health Department spokesperson said it was still running.\n- **The label and safety program**, especially how many hours of monitoring the FDA requires.\n- **DEA scheduling** after any approval."
+          ],
+          "sources": [
+            { "name": "Compass Pathways press release", "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx" },
+            { "name": "Psychiatric Times", "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression" },
+            { "name": "BioPharma Dive", "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/" },
+            { "name": "pharmaphorum on the Phase 3 data", "url": "https://pharmaphorum.com/news/compass-points-strong-psilocybin-data-depression" },
+            { "name": "FDA on generic esketamine", "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare" }
+          ]
+        },
+        {
+          "headline": "Merck and Moderna's personalized cancer vaccine gets a June 28 decision date in melanoma",
+          "tags": ["FDA", "Cancer", "mRNA"],
+          "takeaway": "The first mRNA cancer vaccine could reach patients next summer, backed by strong data on preventing relapse but no proof yet that patients live longer.",
+          "whatHappened": [
+            "The FDA accepted the application for **intismeran autogene** and granted it priority review, with a target date of **June 28, 2027**, the companies said Tuesday. It would be given with Merck's immunotherapy Keytruda to people whose stage IIB to IV melanoma has been completely removed by surgery.",
+            "The application is based on the Phase 3 **INTerpath-001** trial of 1,137 patients. After two years, **82.2%** of those on the combination were alive without a recurrence, against **70.0%** on Keytruda plus placebo. The **hazard ratio** was 0.58, a 42% lower risk of relapse or death.",
+            "Overall survival isn't settled. At an interim look the hazard ratio was 0.77, but the plausible range ran from 0.45 to 1.31, which includes both a large benefit and some harm. The companies are still following patients.",
+            "Last week we reported that the same vaccine passed an early efficacy check in bladder cancer. Moderna shares, which jumped on that news, were little changed near $250 on Wednesday."
+          ],
+          "whyItMatters": [
+            "Intismeran is made separately for each patient. Doctors sequence the tumor, pick up to 34 mutations that healthy cells don't have, and encode them in mRNA. The vaccine teaches the immune system to recognize those targets and attack any cancer cells left after surgery.",
+            "The absolute numbers help here. A 12.2-point improvement at two years means about **eight patients** need treatment for one additional person to be free of recurrence at that point (100 divided by 12.2). That's a large effect for a treatment given after surgery.",
+            "The timing of the benefit is also telling. In the first six months, the two groups did about the same, with a hazard ratio of 0.99. After that, the risk was 58% lower with the vaccine. A likely reason is manufacturing: the typical patient waited 64 days for a first dose, and an immune response takes time to build. Making the vaccine faster could therefore improve results as well as cut costs."
+          ],
+          "whatToWatch": [
+            "- **Overall survival updates** in 2027.\n- **Price.** A custom product for each patient, used on top of Keytruda, will test insurers.\n- **Manufacturing time**, given the delay before benefits appear.\n- **Tolerability.** More patients stopped a study drug on the combination, 16.6% against 9.5%."
+          ],
+          "sources": [
+            { "name": "OncLive", "url": "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma" },
+            { "name": "Endpoints News", "url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/" },
+            { "name": "Targeted Oncology", "url": "https://www.targetedonc.com/view/intismeran-pembrolizumab-priority-review-resected-melanoma" }
+          ]
+        },
+        {
+          "headline": "MediciNova's ALS drug fails, and its average and its median point in opposite directions",
+          "tags": ["Trial readout", "ALS"],
+          "takeaway": "A failed trial can still contain numbers that look encouraging, and the skill is knowing which ones the company was allowed to count.",
+          "whatHappened": [
+            "MediciNova said Wednesday that **MN-166 (ibudilast)** missed its main goal in COMBAT-ALS, a 12-month trial of 234 people with **ALS**, a fatal disease that destroys the nerve cells controlling movement. The stock fell about **57%**, to roughly $0.60.",
+            "The main measure was the **CAFS**, a combined score that ranks patients on both survival and daily function. Higher is better. The *average* score favored placebo, 118.5 to 112.6. The *median*, the middle patient's score, favored the drug, 119.0 to 113.5. Neither gap was statistically significant.",
+            "The company highlighted people whose disease began in the muscles used for speech and swallowing, known as bulbar onset. They scored higher on the drug by both measures. That comparison was planned in advance, but it wasn't statistically significant either, and MediciNova itself calls it exploratory."
+          ],
+          "whyItMatters": [
+            "When the average and the median disagree, a treatment effect is probably small or absent and the data are noisy. The average is pulled around by patients at the extremes, while the median ignores them. A drug with a real, consistent effect would usually move both the same way.",
+            "The combined score exists for a good reason. If a trial measured only physical function, patients who died would drop out of the data, and a drug could look better simply because the sickest people were no longer counted. Ranking deaths as the worst outcome fixes that.",
+            "The subgroup result is a familiar trap. Split a failed trial enough ways and one slice will look good by chance, as our Dec. 16 concept on multiplicity explained. A promising subgroup is a reason to run another trial, and that takes money that a company with a 60-cent stock will struggle to raise."
+          ],
+          "whatToWatch": [
+            "- **More analyses in 2027**, including nerve-damage blood markers, after an open-label extension ends in the first half.\n- **Funding.** Look for a reverse split, a partnership or a new share sale.\n- **QurAlis**, which just raised $86 million to start a pivotal ALS trial in the first half of 2027, per Endpoints."
+          ],
+          "sources": [
+            { "name": "MediciNova press release", "url": "https://www.financialcontent.com/article/gnwcq-2026-12-23-medicinova-announces-topline-results-from-the-combat-als-phase-2b3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-studied-als-population" },
+            { "name": "Endpoints News briefing", "url": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/" },
+            { "name": "Endpoints on QurAlis", "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/" }
+          ]
+        },
+        {
+          "headline": "Quick hits: three patients, one side effect and a pair of approvals",
+          "tags": ["Roundup"],
+          "takeaway": "Early data from tiny groups moved valuations this week, while the FDA cleared new options for blood pressure and pain.",
+          "whatHappened": [
+            "- **Vertex's thin good news.** Its drug VX-670 for **myotonic dystrophy type 1**, an inherited muscle disease, did nothing for the underlying RNA defect at doses up to 8 mg/kg. At 12 mg/kg it corrected 38.6% of the defect by Day 120, but that figure comes from **three patients**. BioPharma Dive said analysts are split. The next update is due in the second half of 2027.\n- **Cullinan falls on one case.** Cullinan's CLN-978, which directs immune cells against autoimmune disease, put 4 of 5 rheumatoid arthritis patients in its multi-dose group into remission. The stock still fell more than 15% on Tuesday because one patient had a severe (Grade 3) neurological reaction called **ICANS**. It resolved within 48 hours. Doctors accept risks in late-stage cancer that they won't accept in arthritis.\n- **BioAge wins and drops.** Its oral anti-inflammatory BGE-102 met the main goal of a Phase 2 heart-risk study, Endpoints reported, yet the shares are down sharply this week.\n- **A second new-style blood pressure drug.** The FDA approved Mineralys' **Lohypto** for adults whose blood pressure stays high despite other medicines. It blocks the enzyme that makes aldosterone, a hormone that causes the body to hold salt. AstraZeneca's Baxfendy, approved in May, got there first and has a far larger sales force.\n- **A non-opioid painkiller.** Viatris won approval for **Kladglo**, a fast-acting form of the anti-inflammatory meloxicam, for moderate-to-severe acute pain. Launch is planned for early in the first quarter.\n- **FDA turnover.** Acting chief of staff Lowell Zeta will leave on Jan. 9, Endpoints reported.\n- **Grail raises cash.** The cancer blood-test company raised $403 million in a stock offering, per Endpoints."
+          ],
+          "whyItMatters": [
+            "With three to five patients, one person can change the result completely. If four of five respond, that's 80%. If one of those had not, it would be 60%. Early trials are designed to check safety and find a dose, so read their percentages as hints about what to test next."
+          ],
+          "sources": [
+            { "name": "Vertex press release", "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-provides-update-phase-12-galileo-study-vx-670-myotonic" },
+            { "name": "BioPharma Dive on Vertex", "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/" },
+            { "name": "Investing.com on Cullinan", "url": "https://www.investing.com/news/stock-market-news/cullinan-therapeutics-stock-falls-after-phase-1-cln978-data-release-5100546" },
+            { "name": "Endpoints on BioAge", "url": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/" },
+            { "name": "The Pharma Letter on Lohypto", "url": "https://www.thepharmaletter.com/pharma-news/mineralys-wins-fda-approval-for-lohypto-as-second-aldosterone-inhibitor" },
+            { "name": "The Pharma Letter on Kladglo", "url": "https://www.thepharmaletter.com/pharma-news/viatris-secures-fda-approval-for-non-opioid-pain-drug-kladglo" },
+            { "name": "Endpoints on the FDA departure", "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/" }
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "area": "Investing",
+      "title": "Merger arbitrage: how a stock price reveals the odds that a deal gets done",
+      "body": [
+        "When a company receives a cash takeover offer, its stock usually jumps toward the offer price and then stops short. The remaining gap is called the **deal spread**. It exists because deals can fail. Boards refuse, regulators object, financing falls through. If the deal collapses, the stock tends to fall back toward where it traded before the news, called the **undisturbed price**.",
+        "Traders who specialize in **merger arbitrage** buy the target after the announcement and try to earn that spread. Despite the name, this isn't free money. They collect a small gain most of the time and take a large loss when a deal breaks. In effect they're selling insurance to shareholders who would rather take today's price than wait.",
+        "Because the stock sits between two possible endings, you can work backward to a rough probability. If the price is a weighted average of the success price and the failure price, then: **implied probability = (current price - undisturbed price) ÷ (offer price - undisturbed price)**.",
+        "Three things blur the answer. The failure price is a guess, since the company or the whole market may have changed since the bid. Time matters, because money tied up for a year should earn something, and that lowers today's price even if the deal is certain. And dividends or a higher rival bid can add value beyond the offer. So use the number as a gauge of market mood, not as a fact."
+      ],
+      "example": [
+        "**Imperial Brands on Wednesday.** The offer is 4,000 pence. The undisturbed price on Nov. 25 was 3,030p. The stock closed near 3,657p.",
+        "- Gain if the deal happens: 4,000 - 3,657 = 343p, or about **9.4%**\n- Loss if it fails and the stock returns to 3,030p: 3,657 - 3,030 = 627p, or about **17.1%**\n- Implied probability: 627 ÷ 970 = about **65%**",
+        "Compare Tuesday, when the bid on the table was 3,850p and the stock closed at 3,428p: (3,428 - 3,030) ÷ (3,850 - 3,030) = 398 ÷ 820, or about **49%**. Calling the offer final and raising the price moved the market's rough odds from a coin flip to about two in three.",
+        "Now test the assumption. Suppose a failed bid would leave the stock at 3,400p, because investors now see Imperial as more valuable. Then the math is (3,657 - 3,400) ÷ (4,000 - 3,400) = 257 ÷ 600, or about **43%**. The same stock price gives a very different answer, so always ask what the failure price is based on. These calculations ignore dividends and the time until closing."
+      ]
+    },
+    {
+      "area": "Biotech",
+      "title": "Functional unblinding: what happens when patients can tell they got the real drug",
+      "body": [
+        "The strongest kind of drug trial is **double-blind**: neither patients nor the staff rating them know who got the drug and who got a placebo. Blinding matters because expectations change results. People who believe they've been treated often feel better, and doctors who believe it may score them more generously. This is especially powerful in depression and pain, where the outcome is what patients report rather than something a lab machine measures.",
+        "**Functional unblinding** happens when the drug's own effects give the game away. Nobody opens the sealed envelope, but a patient who spends hours seeing vivid patterns can guess they didn't get the placebo. Patients who feel nothing can guess too, and their disappointment may make them score worse. Both effects widen the gap between the groups, and the trial counts all of it as the drug's benefit.",
+        "It isn't unique to psychedelics. Dry mouth or nausea can tip off patients in ordinary antidepressant trials. It's just more extreme here.",
+        "Companies have partial fixes. One is an **active comparator**, a low dose or another drug that produces some sensation, so guessing is harder. Compass compared 25 mg with 1 mg in COMP006 and also included a middle 10 mg dose. Others are to use independent raters who never see the dosing session, to limit how many participants have used psychedelics before, to ask patients what they think they received, and to follow them longer, since pure expectation may fade faster than a drug effect. None of these solves the problem completely.",
+        "It also doesn't mean a drug fails to work. It means the measured difference is the real effect plus an unknown extra, and regulators have to judge how large that extra might be."
+      ],
+      "example": [
+        "Here's a made-up trial with invented numbers, not Compass's data. Suppose the drug truly improves depression scores by **1.5 points**, and simply *believing* you got the drug adds **4 points** of improvement.",
+        "- **Perfect blinding.** Half of each group believes they got the drug. The belief boost is 4 × 50% = 2 points in both groups, so it cancels out. Measured difference: **1.5 points**, the true effect.\n- **Functional unblinding.** In the drug group, 85% believe they got it. In the placebo group, only 35% do. The belief boost is 4 × 85% = 3.4 points against 4 × 35% = 1.4 points, a 2-point gap. Measured difference: 1.5 + 2.0 = **3.5 points**.",
+        "The second trial reports more than double the true effect, and it could be highly statistically significant. A bigger trial wouldn't help either. More patients shrink random error, but this is **bias**, a consistent push in one direction, and it stays the same size however many people enroll."
+      ]
+    }
+  ],
+  "weekAhead": [
+    {
+      "when": "Thu, Dec. 24 · 12 p.m. ET",
+      "event": "Deadline for Altria and Japan Tobacco to make a firm offer for Imperial Brands (5 p.m. London time)",
+      "why": "They must commit, get an extension from the Takeover Panel or walk away. Imperial's stock could move sharply either way."
+    },
+    {
+      "when": "Thu, Dec. 24 · 1 p.m. ET",
+      "event": "U.S. stock market closes early for Christmas Eve",
+      "why": "Trading will be thin. The period some call the Santa Claus rally, the last five trading days of the year and the first two of the next, begins."
+    },
+    {
+      "when": "Fri, Dec. 25",
+      "event": "U.S. markets closed for Christmas",
+      "why": "Trading resumes Monday, Dec. 28."
+    },
+    {
+      "when": "Wed, Dec. 30",
+      "event": "Minutes of the Fed's Dec. 8-9 meeting (listed date)",
+      "why": "They'll show how strongly officials favor more hikes in 2027. One calendar we saw listed Dec. 28 instead, so check the Fed's site."
+    },
+    {
+      "when": "By about Fri, Jan. 1, 2027",
+      "event": "President's decision on the Export Controls Modernization Act",
+      "why": "A signature risks Chinese retaliation. A veto would send the fight to a new Congress that takes office Jan. 3."
+    },
+    {
+      "when": "Tue, Jan. 5, 2027",
+      "event": "Up to 303 million more Anthropic shares become eligible for sale",
+      "why": "A large increase in tradable supply for a stock where only about 10% of shares trade now."
+    },
+    {
+      "when": "Sun, Jan. 10, 2027",
+      "event": "U.S.-China trade truce and China's pause on wider rare earth rules expire",
+      "why": "The date turns a threat into a real decision for both governments."
+    },
+    {
+      "when": "Jan. 26-28, 2027",
+      "event": "Fed meeting (Jan. 26-27), then fourth-quarter GDP and December PCE inflation (Jan. 28)",
+      "why": "Markets lean strongly toward a quarter-point hike. The next inflation reading arrives a day too late to affect it."
+    }
+  ],
+  "glossary": [
+    { "term": "PCE price index", "definition": "The inflation measure the Fed targets at 2%. It covers a broader set of spending than CPI and adjusts as people switch between products." },
+    { "term": "Core inflation", "definition": "Inflation without food and energy, whose prices swing a lot. It's used to judge the underlying trend." },
+    { "term": "Real GDP", "definition": "The total value of goods and services produced, adjusted for inflation. U.S. quarterly growth is reported as an annual rate." },
+    { "term": "Final sales to private domestic purchasers", "definition": "Consumer spending plus private fixed investment. A steadier guide to underlying demand than total GDP." },
+    { "term": "Durable goods", "definition": "Manufactured products meant to last at least three years, such as cars, machinery and appliances." },
+    { "term": "Core capital goods", "definition": "Business equipment orders excluding aircraft and defense, watched as a sign of companies' investment plans." },
+    { "term": "Months' supply", "definition": "How long it would take to sell all homes on the market at the current sales pace." },
+    { "term": "Rare earths", "definition": "A group of 17 metals used in powerful magnets and electronics. Refining is heavily concentrated in China." },
+    { "term": "Put up or shut up", "definition": "The U.K. rule that gives a named potential bidder a fixed deadline to make a firm offer or walk away." },
+    { "term": "Undisturbed price", "definition": "A target company's share price before takeover news affected it." },
+    { "term": "Deal spread", "definition": "The gap between a takeover target's current stock price and the offer price." },
+    { "term": "Priority review", "definition": "An FDA designation that shortens the goal for reviewing an application to about six months from the usual 10, counted for many new drugs from the date the application is accepted." },
+    { "term": "Treatment-resistant depression", "definition": "Depression that hasn't responded well enough to at least two adequate courses of antidepressants." },
+    { "term": "MADRS", "definition": "A 0-to-60 scale that clinicians use to rate the severity of depression. Higher scores are worse." },
+    { "term": "Functional unblinding", "definition": "When a drug's noticeable effects let patients or staff guess who received it, which can bias results." },
+    { "term": "CAFS", "definition": "Combined Assessment of Function and Survival, an ALS trial score that ranks patients on both how long they live and how well they function." },
+    { "term": "ICANS", "definition": "A neurological side effect of therapies that activate immune cells, ranging from confusion to seizures." },
+    { "term": "Schedule I", "definition": "The strictest U.S. category for controlled substances, for drugs treated as having no accepted medical use." }
+  ],
+  "quiz": [
+    {
+      "topic": "Inflation data",
+      "question": "What did the BEA report for core PCE inflation in November?",
+      "choices": [
+        "2.0% from a year earlier, exactly on target",
+        "3.8% from a year earlier and 0.1% on the month",
+        "3.4% from a year earlier and 0.2% on the month",
+        "4.3% from a year earlier and 0.4% on the month"
+      ],
+      "answer": 2,
+      "explanation": "Core PCE rose 3.4% over the year and 0.2% on the month. The 3.8% and 0.1% figures are the headline index, which includes food and energy, and 4.3% was third-quarter GDP growth."
+    },
+    {
+      "topic": "Monthly vs. yearly",
+      "question": "Why might a 0.1% monthly price increase be more encouraging than a 3.8% yearly rate suggests?",
+      "choices": [
+        "The monthly rate shows current momentum, while the yearly rate still includes price jumps from months ago",
+        "The Fed's 2% target applies to monthly inflation",
+        "Monthly data are never revised, so they're more reliable",
+        "Yearly rates leave out services"
+      ],
+      "answer": 0,
+      "explanation": "The yearly rate adds up 12 months of changes, including old ones. A 0.1% monthly pace kept up for a year would be only about 1.2%. One month isn't a trend, though, so several mild readings are needed before drawing conclusions."
+    },
+    {
+      "topic": "Statistical noise",
+      "question": "New-home sales fell 11.1% from October with a margin of error of plus or minus 11.5 points, and 25.8% from a year earlier with a margin of 9.5 points. What's the best reading?",
+      "choices": [
+        "Neither decline tells us anything",
+        "The monthly drop is certain, but the yearly drop isn't",
+        "Both declines are equally certain",
+        "The yearly drop is solid evidence of weakness, while the monthly drop could be noise"
+      ],
+      "answer": 3,
+      "explanation": "When the margin of error is larger than the change, the true change could be zero. That's the case for the monthly figure. The yearly decline is far larger than its margin, so it's the more dependable signal."
+    },
+    {
+      "topic": "Rate sensitivity",
+      "question": "Why does housing usually weaken before most other parts of the economy when the Fed raises rates?",
+      "choices": [
+        "The Fed sets home prices directly",
+        "Homes are mostly bought with long-term loans, so higher rates raise the monthly payment right away",
+        "Builders are required to stop building when rates rise",
+        "Home sales are left out of GDP"
+      ],
+      "answer": 1,
+      "explanation": "A home purchase depends heavily on borrowing. As mortgage rates climb, the same house costs more per month and some buyers no longer qualify. Spending that's mostly paid in cash reacts later."
+    },
+    {
+      "topic": "Rare earth leverage",
+      "question": "What is the main source of China's leverage in rare earths?",
+      "choices": [
+        "It controls most of the refining and magnet-making, which take years to rebuild elsewhere",
+        "The metals exist only in China",
+        "The U.S. has banned rare earth mining",
+        "It owns MP Materials and USA Rare Earth"
+      ],
+      "answer": 0,
+      "explanation": "The metals are found in many places, but China made 91% of refined rare earths for magnets and 94% of high-performance magnets in 2024, per the IEA. The bottleneck is processing, not geology."
+    },
+    {
+      "topic": "Deal odds",
+      "question": "A stock traded at $50 before a $70 cash offer and now trades at $64. Using the simple formula, what probability does the market imply for the deal?",
+      "choices": [
+        "30%",
+        "64%",
+        "70%",
+        "91%"
+      ],
+      "answer": 2,
+      "explanation": "(64 - 50) ÷ (70 - 50) = 14 ÷ 20 = 70%. The 91% answer comes from dividing 64 by 70, which ignores that the stock would still be worth something if the deal failed."
+    },
+    {
+      "topic": "Merger arbitrage risk",
+      "question": "Imperial's stock closed near 3,657p against a 4,000p offer and a 3,030p pre-bid price. Why isn't buying it for the 9.4% spread free money?",
+      "choices": [
+        "U.K. law forbids buying shares during a takeover",
+        "The offer price will automatically fall over time",
+        "The spread is paid only to the company's directors",
+        "If the bid fails, the stock could fall about 17% back toward its earlier price"
+      ],
+      "answer": 3,
+      "explanation": "The possible loss of 627p is nearly twice the possible gain of 343p. The spread is payment for taking the risk that the deal breaks, as well as for waiting."
+    },
+    {
+      "topic": "Functional unblinding",
+      "question": "In our made-up trial, why wouldn't enrolling more patients fix the problem of patients guessing their treatment?",
+      "choices": [
+        "Larger trials are always unblinded",
+        "Extra patients reduce random error, but expectation bias pushes in the same direction at any size",
+        "More patients would make the placebo stronger",
+        "The FDA limits how many people can join depression trials"
+      ],
+      "answer": 1,
+      "explanation": "Random error averages out as a trial grows. Bias doesn't, because it's built into the comparison. A huge trial would just measure the inflated 3.5-point difference more precisely."
+    },
+    {
+      "topic": "Reading trial data",
+      "question": "In INTerpath-001, 82.2% of vaccine patients and 70.0% of control patients were recurrence-free at two years. About how many patients must be treated for one more to be recurrence-free?",
+      "choices": [
+        "About 2",
+        "About 8",
+        "About 42",
+        "About 82"
+      ],
+      "answer": 1,
+      "explanation": "The absolute difference is 12.2 percentage points, and 100 ÷ 12.2 is about 8. The 42% figure is the relative reduction in risk, which sounds larger but doesn't tell you how many people benefit."
+    },
+    {
+      "topic": "Failed trials",
+      "question": "MediciNova's ALS trial missed its main goal, but a subgroup scored higher on the drug. What's the right conclusion?",
+      "choices": [
+        "It's a lead worth testing in a new trial, since it wasn't statistically significant and could be chance",
+        "The drug is proven for that subgroup",
+        "The FDA must approve it for that subgroup",
+        "The main result should be ignored because the median favored the drug"
+      ],
+      "answer": 0,
+      "explanation": "Subgroups of a failed trial often look good by luck, especially when there are several to choose from. The bulbar-onset result wasn't statistically significant, and the company calls it exploratory. The average score actually favored placebo."
+    }
+  ],
+  "footer": "Caveats: Wednesday's market figures are approximate readings from about 2:15 p.m. ET, not closes. Yahoo Finance and CNBC quote different Brent contracts, so we use CNBC's figures for Wednesday. Gold's level comes from one data source. Sources disagree on the exact deadline for the chip bill (Jan. 1 or 2) and on the dollar value of the Imperial bid. We rely on other outlets' accounts of the Reuters rare earth report and the New York Times SpaceX report, and on headlines and summaries for paywalled WSJ, Endpoints, BioPharma Dive and Pharma Letter articles. Updates to yesterday's edition: Tuesday's intraday readings have been replaced by closes. Anthropic closed down 7.2% at $137.85, and Nvidia closed down 4.6%. The trial example in our biotech concept is invented for teaching. This brief is educational and not investment advice."
+}
